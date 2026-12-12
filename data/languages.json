@@ -25,7 +25,30 @@
       "tagline": "ちょうどいい日常英語 × 瞬発力 × 発音チェック",
       "textbookLabel": "教科書英語",
       "searchPlaceholder": "英語・日本語で検索（例：ラテ、すごい、友達）",
-      "statusLabel": "80選"
+      "statusLabel": "80選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「英語 → 日本語（控えめ）→ 英語×2」のリズムで聞き流しに最適化したネイティブ音声です。",
+        "tracks": [
+          {
+            "title": "日常フレーズ 80選（通し版）",
+            "desc": "8シーン×10フレーズを一気に聞き流し（通勤・散歩に最適）",
+            "duration": "14分48秒",
+            "size": "20MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v1/WorldDaily_EN_DailyPhrases80.mp3",
+            "filename": "WorldDaily_EN_DailyPhrases80.mp3"
+          },
+          {
+            "title": "日常フレーズ80選 ＋ 日常英会話12シーン（完全版）",
+            "desc": "フレーズ帳と3往復ミニ会話をすべて収録したオフライン決定版",
+            "duration": "32分12秒",
+            "size": "44MB",
+            "badge": "完全版",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v1/WorldDaily_EN_DailyComplete.mp3",
+            "filename": "WorldDaily_EN_DailyComplete.mp3"
+          }
+        ]
+      }
     },
     {
       "id": "ko",

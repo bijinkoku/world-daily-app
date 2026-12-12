@@ -15,7 +15,7 @@
   <title>World Daily — ちょうどいい世界の日常フレーズ</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
   <script>if (window.self !== window.top || location.search.includes('embedded=1')) document.body.classList.add('embedded');</script>
@@ -34,6 +34,11 @@
           </div>
         </div>
         <div class="header-stats">
+          <button id="openMp3ModalBtn" type="button" class="mp3-trigger-btn" aria-label="無料MP3音声をダウンロード">
+            <span class="mp3-btn-icon">🎧</span>
+            <span class="mp3-btn-label">無料MP3</span>
+            <span id="mp3BtnBadge" class="mp3-btn-badge">FREE</span>
+          </button>
           <button id="openLangModalBtn" type="button" class="all-langs-btn" aria-label="すべての言語をエリア別に選ぶ">
             🌐 言語一覧
           </button>
@@ -112,6 +117,7 @@
               <button id="shufflePhrasesBtn" type="button" class="btn-ghost">🔀 シャッフル</button>
               <button id="playAllBtn" type="button" class="btn-primary">▶ 連続聞き流し</button>
               <button id="stopAudioBtn" type="button" class="btn-ghost">■ 停止</button>
+              <button id="inlineMp3Btn" type="button" class="btn-ghost mp3-inline-btn">🎧 MP3保存</button>
             </div>
           </div>
         </div>
@@ -243,9 +249,23 @@
     </div>
   </div>
 
+  <!-- Free MP3 Download Modal -->
+  <div id="mp3Modal" class="lang-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="mp3ModalTitle">
+    <div class="lang-modal-card mp3-modal-card">
+      <div class="lang-modal-head">
+        <div>
+          <h2 id="mp3ModalTitle" class="lang-modal-title">🎧 無料MP3音声ダウンロード</h2>
+          <p id="mp3ModalSub" class="lang-modal-sub">オフライン・飛行機内・通勤中の聞き流しに使える無料音声プレゼント</p>
+        </div>
+        <button id="closeMp3ModalBtn" type="button" class="lang-modal-close" aria-label="閉じる">✕</button>
+      </div>
+      <div id="mp3ModalBody" class="lang-modal-body mp3-modal-body"></div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=6"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>

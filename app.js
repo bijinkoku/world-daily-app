@@ -1647,6 +1647,150 @@ function closeLangModal() {
   document.getElementById('langModal')?.classList.add('hidden');
 }
 
+// -------------------- Free MP3 Download Modal --------------------
+function getLangMp3Tracks(lang) {
+  if (!lang || !lang.mp3 || !Array.isArray(lang.mp3.tracks)) return [];
+  return lang.mp3.tracks.filter(t => t && t.url);
+}
+
+function updateMp3ButtonState(lang) {
+  const tracks = getLangMp3Tracks(lang);
+  const isReady = tracks.length > 0;
+  const headerBtn = document.getElementById('openMp3ModalBtn');
+  const badgeEl = document.getElementById('mp3BtnBadge');
+  const inlineBtn = document.getElementById('inlineMp3Btn');
+
+  if (headerBtn) {
+    headerBtn.classList.toggle('is-soon', !isReady);
+    headerBtn.title = isReady
+      ? `${lang.name}の無料MP3音声をダウンロード（${tracks.length}件）`
+      : `${lang.name}のMP3音声は順次公開予定`;
+  }
+  if (badgeEl) {
+    badgeEl.textContent = isReady ? 'FREE' : '準備中';
+  }
+  if (inlineBtn) {
+    inlineBtn.classList.toggle('is-soon', !isReady);
+    inlineBtn.textContent = isReady ? '🎧 無料MP3' : '🎧 MP3(準備中)';
+  }
+}
+
+function renderMp3Modal() {
+  const body = document.getElementById('mp3ModalBody');
+  const titleEl = document.getElementById('mp3ModalTitle');
+  const subEl = document.getElementById('mp3ModalSub');
+  const lang = state.currentLang;
+  if (!body || !lang) return;
+
+  const tracks = getLangMp3Tracks(lang);
+  if (titleEl) titleEl.textContent = `🎧 ${lang.flag} ${lang.name} 無料MP3ダウンロード`;
+  if (subEl) subEl.textContent = 'オフライン・飛行機内・通勤中の聞き流しに使える無料音声プレゼント';
+
+  body.innerHTML = '';
+
+  if (tracks.length > 0) {
+    const banner = document.createElement('div');
+    banner.className = 'mp3-lang-banner';
+    banner.innerHTML = `
+      <div>
+        <div class="mp3-lang-banner-title">${escapeHtml(lang.flag)} ${escapeHtml(lang.name)} 聞き流しMP3</div>
+        <div class="mp3-lang-banner-note">${escapeHtml((lang.mp3 && lang.mp3.note) || 'オフラインで繰り返し聞き流せるネイティブ音声ファイルです。')}</div>
+      </div>
+      <span class="mp3-free-pill">無料プレゼント</span>
+    `;
+    body.appendChild(banner);
+
+    const list = document.createElement('div');
+    list.className = 'mp3-track-list';
+    tracks.forEach(track => {
+      const card = document.createElement('div');
+      card.className = 'mp3-track-card';
+      const badgeHtml = track.badge ? `<span class="mp3-track-badge">${escapeHtml(track.badge)}</span>` : '';
+      const metaParts = [];
+      if (track.duration) metaParts.push(`<span>⏱ ${escapeHtml(track.duration)}</span>`);
+      if (track.size) metaParts.push(`<span>💾 ${escapeHtml(track.size)}</span>`);
+      metaParts.push('<span>🎵 MP3</span>');
+
+      card.innerHTML = `
+        <div class="mp3-track-top">
+          <div>
+            <div class="mp3-track-title-row">
+              <span class="mp3-track-title">${escapeHtml(track.title)}</span>
+              ${badgeHtml}
+            </div>
+            ${track.desc ? `<div class="mp3-track-desc">${escapeHtml(track.desc)}</div>` : ''}
+          </div>
+        </div>
+        <div class="mp3-track-bottom">
+          <div class="mp3-track-meta">${metaParts.join('')}</div>
+          <a class="mp3-download-btn" href="${escapeHtml(track.url)}" download="${escapeHtml(track.filename || '')}" target="_blank" rel="noopener noreferrer">
+            ⬇ 無料ダウンロード
+          </a>
+        </div>
+      `;
+      const dlLink = card.querySelector('.mp3-download-btn');
+      dlLink?.addEventListener('click', () => {
+        showToast(`🎧 ${track.title} のダウンロードを開始しました`);
+      });
+      list.appendChild(card);
+    });
+    body.appendChild(list);
+
+    const tips = document.createElement('div');
+    tips.className = 'mp3-tips-box';
+    tips.innerHTML = '💡 <strong>おすすめ活用法：</strong>スマホの「ファイル」アプリや音楽プレイヤーに保存しておくと、<strong>海外旅行の飛行機内や地下鉄などオフライン環境</strong>でも通信量ゼロで聞き流せます。登録不要・完全無料です。';
+    body.appendChild(tips);
+  } else {
+    const empty = document.createElement('div');
+    empty.className = 'mp3-empty-state';
+    const readyLangs = state.languages.filter(l => getLangMp3Tracks(l).length > 0);
+    const readyHtml = readyLangs.length
+      ? `
+        <div class="mp3-ready-langs">
+          <div class="mp3-ready-label">現在MP3配布中の言語（クリックで切り替え）</div>
+          <div class="mp3-ready-chips">
+            ${readyLangs.map(l => `<button type="button" class="btn-ghost mp3-switch-ready" data-lang-id="${escapeHtml(l.id)}">${escapeHtml(l.flag)} ${escapeHtml(l.shortName || l.name)}</button>`).join('')}
+          </div>
+        </div>
+      `
+      : '';
+
+    empty.innerHTML = `
+      <div class="mp3-empty-icon">🎙️</div>
+      <div class="mp3-empty-title">${escapeHtml(lang.flag)} ${escapeHtml(lang.name)} のMP3音声は現在制作中です</div>
+      <div class="mp3-empty-desc">
+        ネイティブ音声の聞き流しMP3を順次追加しています。<br />
+        今すぐ聴きたい場合は、このアプリ内の「▶ 連続聞き流し」で全フレーズを連続再生できます。
+      </div>
+      <button type="button" class="btn-primary mp3-play-now-btn">▶ この画面で連続聞き流しを始める</button>
+      ${readyHtml}
+    `;
+    empty.querySelector('.mp3-play-now-btn')?.addEventListener('click', () => {
+      closeMp3Modal();
+      switchMode('phrases');
+      if (!state.isPlayingAll) playAllFiltered();
+    });
+    empty.querySelectorAll('.mp3-switch-ready').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const targetId = btn.dataset.langId;
+        if (!targetId) return;
+        await switchLanguage(targetId, true);
+        renderMp3Modal();
+      });
+    });
+    body.appendChild(empty);
+  }
+}
+
+function openMp3Modal() {
+  renderMp3Modal();
+  document.getElementById('mp3Modal')?.classList.remove('hidden');
+}
+
+function closeMp3Modal() {
+  document.getElementById('mp3Modal')?.classList.add('hidden');
+}
+
 async function switchLanguage(langId, updateUrl = true) {
   const lang = state.languages.find(l => l.id === langId) || state.languages[0];
   if (!lang) return;
@@ -1663,6 +1807,7 @@ async function switchLanguage(langId, updateUrl = true) {
   if (searchEl) searchEl.value = '';
 
   applyLanguageTheme(lang);
+  updateMp3ButtonState(lang);
   renderAreaSwitcher();
   renderLangSwitcher();
 
@@ -1681,8 +1826,8 @@ async function switchLanguage(langId, updateUrl = true) {
     let cached = state.langCache[lang.id];
     if (!cached) {
       const [phrasesRes, dialoguesRes] = await Promise.all([
-        fetch(`./data/${lang.id}/phrases.json?v=6`, { cache: 'no-cache' }),
-        fetch(`./data/${lang.id}/dialogues.json?v=6`, { cache: 'no-cache' })
+        fetch(`./data/${lang.id}/phrases.json?v=7`, { cache: 'no-cache' }),
+        fetch(`./data/${lang.id}/dialogues.json?v=7`, { cache: 'no-cache' })
       ]);
       const phrasesData = await phrasesRes.json();
       const dialoguesData = await dialoguesRes.json();
@@ -1746,15 +1891,26 @@ async function init() {
   document.getElementById('langModal')?.addEventListener('click', e => {
     if (e.target && e.target.id === 'langModal') closeLangModal();
   });
+
+  document.getElementById('openMp3ModalBtn')?.addEventListener('click', openMp3Modal);
+  document.getElementById('inlineMp3Btn')?.addEventListener('click', openMp3Modal);
+  document.getElementById('closeMp3ModalBtn')?.addEventListener('click', closeMp3Modal);
+  document.getElementById('mp3Modal')?.addEventListener('click', e => {
+    if (e.target && e.target.id === 'mp3Modal') closeMp3Modal();
+  });
+
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') closeLangModal();
+    if (e.key === 'Escape') {
+      closeLangModal();
+      closeMp3Modal();
+    }
   });
 
   setupHorizontalScrollers();
   bindEvents();
 
   try {
-    const res = await fetch('./data/languages.json?v=6', { cache: 'no-cache' });
+    const res = await fetch('./data/languages.json?v=7', { cache: 'no-cache' });
     const manifest = await res.json();
     state.areas = manifest.areas || [];
     state.languages = manifest.languages || [];
@@ -1770,6 +1926,9 @@ async function init() {
       : ((savedLang && state.languages.some(l => l.id === savedLang)) ? savedLang : (manifest.defaultLang || 'en'));
 
     await switchLanguage(initialId, Boolean(paramLang));
+    if (params.get('mp3') === '1') {
+      openMp3Modal();
+    }
   } catch (err) {
     console.error(err);
     showToast('言語一覧の読み込みに失敗しました');
