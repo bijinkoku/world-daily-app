@@ -1279,3 +1279,86 @@ html, body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Horizontal Scroll Wrapper with Left/Right Arrow Buttons */
+.hscroll-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hscroll-lang {
+  margin-bottom: 4px;
+}
+
+.hscroll-lang .lang-switcher {
+  margin-bottom: 0;
+  width: 100%;
+  scroll-behavior: smooth;
+}
+
+.hscroll-scene {
+  margin-bottom: 12px;
+}
+
+.hscroll-scene .scene-shelf {
+  margin-bottom: 0;
+  width: 100%;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.hscroll-scene .scene-shelf::-webkit-scrollbar {
+  display: none;
+}
+
+.hscroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 12;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, rgba(148, 163, 184, 0.35));
+  background: rgba(11, 17, 32, 0.92);
+  color: #f8fafc;
+  font-size: 1.35rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0 2px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+}
+
+.hscroll-btn:hover {
+  background: color-mix(in srgb, var(--accent) 30%, rgba(15, 23, 42, 0.95));
+  border-color: var(--accent);
+  transform: translateY(-50%) scale(1.06);
+}
+
+.hscroll-btn.prev {
+  left: -4px;
+}
+
+.hscroll-btn.next {
+  right: -4px;
+}
+
+.hscroll-lang .hscroll-btn {
+  top: calc(50% - 4px);
+}
+
+@media (max-width: 600px) {
+  .hscroll-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 1.15rem;
+  }
+  .hscroll-btn.prev { left: 0; }
+  .hscroll-btn.next { right: 0; }
+}

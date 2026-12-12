@@ -1566,6 +1566,52 @@ function renderLangModal() {
   });
 }
 
+function updateScrollerButtons(scroller) {
+  if (!scroller) return;
+  const wrap = scroller.closest('.hscroll-wrap');
+  if (!wrap) return;
+  const prevBtn = wrap.querySelector('.hscroll-btn.prev');
+  const nextBtn = wrap.querySelector('.hscroll-btn.next');
+  const maxScroll = scroller.scrollWidth - scroller.clientWidth;
+  if (prevBtn) prevBtn.classList.toggle('hidden', scroller.scrollLeft <= 4);
+  if (nextBtn) nextBtn.classList.toggle('hidden', maxScroll <= 4 || scroller.scrollLeft >= maxScroll - 4);
+}
+
+function refreshHorizontalScrollers() {
+  requestAnimationFrame(() => {
+    ['langSwitcher', 'sceneShelf'].forEach(id => {
+      updateScrollerButtons(document.getElementById(id));
+    });
+  });
+}
+
+function setupHorizontalScrollers() {
+  document.querySelectorAll('.hscroll-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const targetId = btn.dataset.scrollTarget;
+      const dir = Number(btn.dataset.dir || 1);
+      const scroller = document.getElementById(targetId);
+      if (!scroller) return;
+      const step = Math.max(220, Math.round(scroller.clientWidth * 0.65));
+      scroller.scrollBy({ left: dir * step, behavior: 'smooth' });
+    });
+  });
+
+  ['langSwitcher', 'sceneShelf'].forEach(id => {
+    const scroller = document.getElementById(id);
+    if (!scroller) return;
+    scroller.addEventListener('scroll', () => updateScrollerButtons(scroller), { passive: true });
+    scroller.addEventListener('wheel', e => {
+      if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && scroller.scrollWidth > scroller.clientWidth) {
+        e.preventDefault();
+        scroller.scrollLeft += e.deltaY;
+      }
+    }, { passive: false });
+  });
+
+  window.addEventListener('resize', refreshHorizontalScrollers);
+}
+
 function openLangModal() {
   renderLangModal();
   document.getElementById('langModal')?.classList.remove('hidden');
@@ -1644,6 +1690,7 @@ async function switchLanguage(langId, updateUrl = true) {
   else if (state.mode === 'quick') buildQuickQueue(false);
   else if (state.mode === 'pronounce') buildPronounceQueue(false);
   else if (state.mode === 'dialogue') startDialogue(state.selectedDialogueId, false);
+  refreshHorizontalScrollers();
 }
 
 async function init() {
@@ -1675,6 +1722,7 @@ async function init() {
     if (e.key === 'Escape') closeLangModal();
   });
 
+  setupHorizontalScrollers();
   bindEvents();
 
   try {
