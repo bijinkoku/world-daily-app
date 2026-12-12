@@ -1,0 +1,398 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#dc2626",
+      "desc": "バリ島やジャカルタで笑顔が生まれる相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#fb923c",
+      "desc": "ローマ字読みで超覚えやすい挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "ワルン（食堂）やバリのカフェでの注文＆感想"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "ウブドや市場での買い物・写真のお願い"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "柔らかく頼む・誘う・断るインドネシア語"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫だよ、を温かく伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "趣味トーク・SNS交換で仲良くなる表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#06b6d4",
+      "desc": "聞き取れなかったときに笑顔でつなぐ表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "id-r1",
+      "scene": "reactions",
+      "text": "Mantap!",
+      "ja": "最高！めっちゃいいね！",
+      "textbook": "Bagus sekali!",
+      "pronunciationTip": "マンタップ！",
+      "nuance": "インドネシア人が料理やアイデアを褒めるときに連発する超定番ワード！",
+      "casual": 2,
+      "alt": [
+        "Keren! (ケレン！かっこいい！)",
+        "Oke, siap! (オーケー、シアップ！了解！)"
+      ]
+    },
+    {
+      "id": "id-r2",
+      "scene": "reactions",
+      "text": "Serius?!",
+      "ja": "マジで！？本当！？",
+      "textbook": "Benarkah?",
+      "pronunciationTip": "セリウス？！",
+      "nuance": "会話のテンポが良くなるリアルな驚き表現。",
+      "casual": 2,
+      "alt": [
+        "Beneran?! (ブネラン？！本当に！？)",
+        "Betul! (ブトゥル！その通り！)"
+      ]
+    },
+    {
+      "id": "id-r3",
+      "scene": "reactions",
+      "text": "Boleh!",
+      "ja": "いいよ！もちろんOK！",
+      "textbook": "Boleh saja.",
+      "pronunciationTip": "ボレー！",
+      "nuance": "「いいよ」「大丈夫だよ」と快く応じる万能ワード。",
+      "casual": 2,
+      "alt": [
+        "Siap! (シアップ！了解！)",
+        "Oke! (オーケー！)"
+      ]
+    },
+    {
+      "id": "id-g1",
+      "scene": "greetings",
+      "text": "Halo! Apa kabar?",
+      "ja": "こんにちは！元気？",
+      "textbook": "Selamat siang, apa kabar?",
+      "pronunciationTip": "ハロー！アパ カバール？",
+      "nuance": "ローマ字読みそのまま！返しは「Baik, terima kasih（元気だよ、ありがとう）」。",
+      "casual": 2,
+      "alt": [
+        "Selamat pagi! (おはようございます)",
+        "Baik-baik aja! (元気だよ！)"
+      ]
+    },
+    {
+      "id": "id-g2",
+      "scene": "greetings",
+      "text": "Senang bertemu denganmu!",
+      "ja": "はじめまして！会えて嬉しいです！",
+      "textbook": "Senang berkenalan dengan Anda.",
+      "pronunciationTip": "スナン ブルトゥム ドゥンガンム！",
+      "nuance": "初対面の相手に温かく伝える定番挨拶。",
+      "casual": 2,
+      "alt": [
+        "Lama tidak bertemu! (お久しぶり！)",
+        "Salam kenal! (よろしくね！)"
+      ]
+    },
+    {
+      "id": "id-g3",
+      "scene": "greetings",
+      "text": "Sampai jumpa lagi!",
+      "ja": "また今度会おうね！",
+      "textbook": "Sampai bertemu kembali.",
+      "pronunciationTip": "サンパイ ジュンパ ラギ！",
+      "nuance": "別れ際の温かい一言。短く「Sampai jumpa!（またね！）」も超頻出。",
+      "casual": 2,
+      "alt": [
+        "Hati-hati di jalan! (気をつけて帰ってね！)",
+        "Dadah! (ダダー！バイバイ！)"
+      ]
+    },
+    {
+      "id": "id-c1",
+      "scene": "cafe",
+      "text": "Saya mau es kopi satu, ya.",
+      "ja": "アイスコーヒーを1つください。",
+      "textbook": "Saya ingin memesan satu es kopi.",
+      "pronunciationTip": "サヤ マウ エス コピ サトゥ、ヤ",
+      "nuance": "「Saya mau 〜（〜が欲しい）」でカフェもワルンも全部注文できる！",
+      "casual": 2,
+      "alt": [
+        "Kurang manis, ya. (甘さ控えめで)",
+        "Bungkus, ya. (持ち帰りでお願いします)"
+      ]
+    },
+    {
+      "id": "id-c2",
+      "scene": "cafe",
+      "text": "Minta bonnya, ya!",
+      "ja": "お会計お願いします！",
+      "textbook": "Boleh minta tagihannya?",
+      "pronunciationTip": "ミンタ ボンニャ、ヤ！",
+      "nuance": "バリ島のカフェやレストランでそのまま通じる定番お会計。",
+      "casual": 2,
+      "alt": [
+        "Bisa pakai kartu? (カード使えますか？)",
+        "Tidak pedas, ya. (辛くしないでね)"
+      ]
+    },
+    {
+      "id": "id-c3",
+      "scene": "cafe",
+      "text": "Enak banget!",
+      "ja": "めっちゃ美味しい！",
+      "textbook": "Sangat enak!",
+      "pronunciationTip": "エナック バンゲット！",
+      "nuance": "ナシゴレンやサテを食べてこれを言うと、お店の人が満面の笑みに！",
+      "casual": 2,
+      "alt": [
+        "Enak sekali! (とても美味しい！)",
+        "Mantap! (最高！)"
+      ]
+    },
+    {
+      "id": "id-t1",
+      "scene": "travel",
+      "text": "Berapa harganya?",
+      "ja": "これいくらですか？",
+      "textbook": "Berapa harga barang ini?",
+      "pronunciationTip": "ブラパ ハルガニャ？",
+      "nuance": "ウブド市場や雑貨屋で毎日使う旅の必須フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Bisa kurang sedikit? (少し安くなりますか？)",
+        "Semuanya berapa? (全部でいくら？)"
+      ]
+    },
+    {
+      "id": "id-t2",
+      "scene": "travel",
+      "text": "Lihat-lihat dulu, ya. Makasih.",
+      "ja": "ちょっと見てるだけです、ありがとう。",
+      "textbook": "Saya hanya melihat-lihat dulu.",
+      "pronunciationTip": "リハット リハット ドゥル、ヤ。マカシ",
+      "nuance": "「Makasih（マカシ）」は Terima kasih のネイティブ短縮版！",
+      "casual": 2,
+      "alt": [
+        "Tidak perlu plastik. (袋はいりません)",
+        "Boleh dicoba? (試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "id-t3",
+      "scene": "travel",
+      "text": "Boleh minta tolong fotoin?",
+      "ja": "写真を撮ってもらえますか？",
+      "textbook": "Bisakah Anda mengambilkan foto saya?",
+      "pronunciationTip": "ボレー ミンタ トロン フォトイン？",
+      "nuance": "バリ島のビーチや棚田で写真をお願いするときの自然な表現。",
+      "casual": 2,
+      "alt": [
+        "Makasih banyak! (本当にありがとう！)",
+        "Ke sana lewat mana? (そこへはどう行きますか？)"
+      ]
+    },
+    {
+      "id": "id-q1",
+      "scene": "requests",
+      "text": "Boleh minta tolong sebentar?",
+      "ja": "ちょっと手伝ってもらえますか？",
+      "textbook": "Bisakah Anda membantu saya sebentar?",
+      "pronunciationTip": "ボレー ミンタ トロン スブンタール？",
+      "nuance": "「tolong（助けて・お願い）」を添えた優しい依頼表現。",
+      "casual": 2,
+      "alt": [
+        "Permisi! (プルミシ！すみません、通ります！)",
+        "Tunggu sebentar, ya. (ちょっと待ってね)"
+      ]
+    },
+    {
+      "id": "id-q2",
+      "scene": "requests",
+      "text": "Yuk, pergi bareng!",
+      "ja": "一緒に行こうよ！",
+      "textbook": "Ayo pergi bersama.",
+      "pronunciationTip": "ユック、プルギ バレン！",
+      "nuance": "「Yuk!（〜しようよ！）」はインドネシア人の大好きな明るい掛け声。",
+      "casual": 2,
+      "alt": [
+        "Ayo! (アヨ！行こう！)",
+        "Mau banget! (めっちゃ行きたい！)"
+      ]
+    },
+    {
+      "id": "id-q3",
+      "scene": "requests",
+      "text": "Maaf, hari ini saya lagi sibuk.",
+      "ja": "ごめんね、今日はちょっと忙しくて。",
+      "textbook": "Maaf, saya tidak bisa hari ini.",
+      "pronunciationTip": "マアフ、ハリ イニ サヤ ラギ シブック",
+      "nuance": "角を立てずに予定があることを伝える表現。",
+      "casual": 2,
+      "alt": [
+        "Lain kali ya! (また今度ね！)",
+        "Sayang banget! (すごく残念！)"
+      ]
+    },
+    {
+      "id": "id-f1",
+      "scene": "feelings",
+      "text": "Senang banget!",
+      "ja": "めっちゃ嬉しい！",
+      "textbook": "Saya sangat senang.",
+      "pronunciationTip": "スナン バンゲット！",
+      "nuance": "banget（めっちゃ）をつけるだけで一気にネイティブ口語になる。",
+      "casual": 2,
+      "alt": [
+        "Seru banget! (めっちゃ楽しい！)",
+        "Nggak sabar! (待ちきれない！)"
+      ]
+    },
+    {
+      "id": "id-f2",
+      "scene": "feelings",
+      "text": "Maaf ya, saya telat.",
+      "ja": "ごめんね、遅れちゃった。",
+      "textbook": "Maaf, saya terlambat.",
+      "pronunciationTip": "マアフ ヤ、サヤ トゥラット",
+      "nuance": "待ち合わせに遅れたときの自然な謝罪。",
+      "casual": 2,
+      "alt": [
+        "Maaf ya! (ごめんね！)",
+        "Sudah lama nunggu? (長く待った？)"
+      ]
+    },
+    {
+      "id": "id-f3",
+      "scene": "feelings",
+      "text": "Tidak apa-apa!",
+      "ja": "大丈夫だよ！気にしないで！",
+      "textbook": "Tidak masalah.",
+      "pronunciationTip": "ティダック アパ アパ！（口語では「Nggak apa-apa ガパッパ！」）",
+      "nuance": "相手を優しくフォローするインドネシア定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Santai aja! (サンタイ アジャ！気楽にいこう！)",
+        "Sama-sama! (どういたしまして！)"
+      ]
+    },
+    {
+      "id": "id-s1",
+      "scene": "social",
+      "text": "Biasanya suka ngapain kalau libur?",
+      "ja": "休みの日は普段何するのが好き？",
+      "textbook": "Apa hobi Anda?",
+      "pronunciationTip": "ビアサニャ スカ ガパイン カラウ リブール？",
+      "nuance": "バリ島のカフェやサーフィン仲間と盛り上がる質問。",
+      "casual": 2,
+      "alt": [
+        "Saya juga suka! (私も好き！)",
+        "Kamu dari mana? (出身はどこ？)"
+      ]
+    },
+    {
+      "id": "id-s2",
+      "scene": "social",
+      "text": "Kamu punya Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "Boleh minta akun Instagramnya?",
+      "pronunciationTip": "カム プニャ インスタグラム？",
+      "nuance": "バリ島やジャカルタで仲良くなった人との連絡先交換の定番。",
+      "casual": 2,
+      "alt": [
+        "Kamu pakai WhatsApp? (WhatsApp使ってる？)",
+        "Tetap kontak ya! (また連絡しようね！)"
+      ]
+    },
+    {
+      "id": "id-s3",
+      "scene": "social",
+      "text": "Hari ini seru banget!",
+      "ja": "今日めっちゃ楽しかった！",
+      "textbook": "Hari ini sangat menyenangkan.",
+      "pronunciationTip": "ハリ イニ スル バンゲット！",
+      "nuance": "一日の終わりに笑顔で伝える最高の一言。",
+      "casual": 2,
+      "alt": [
+        "Makasih untuk hari ini! (今日はありがとう！)",
+        "Sampai jumpa! (またね！)"
+      ]
+    },
+    {
+      "id": "id-b1",
+      "scene": "trouble",
+      "text": "Maaf, bisa diulang lagi?",
+      "ja": "すみません、もう一度言ってもらえますか？",
+      "textbook": "Maaf, bisakah Anda mengulanginya?",
+      "pronunciationTip": "マアフ、ビサ ディウラン ラギ？",
+      "nuance": "聞き取れなかったときの丁寧で自然な聞き返し。",
+      "casual": 2,
+      "alt": [
+        "Saya kurang paham. (あまり分かりませんでした)",
+        "Apa ya? (えっ、何ですか？)"
+      ]
+    },
+    {
+      "id": "id-b2",
+      "scene": "trouble",
+      "text": "Bisa ngomong pelan-pelan sedikit?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Tolong bicara lebih pelan.",
+      "pronunciationTip": "ビサ ゴモン プラン プラン スディキット？",
+      "nuance": "「pelan-pelan（ゆっくり）」は覚えておくと超便利！",
+      "casual": 2,
+      "alt": [
+        "Bahasa Indonesianya apa? (インドネシア語で何て言うの？)",
+        "Artinya apa? (どういう意味？)"
+      ]
+    },
+    {
+      "id": "id-b3",
+      "scene": "trouble",
+      "text": "Saya masih belajar bahasa Indonesia.",
+      "ja": "インドネシア語はまだ勉強中なんです。",
+      "textbook": "Saya sedang belajar bahasa Indonesia.",
+      "pronunciationTip": "サヤ マシ ブラジャール バハサ インドネシア",
+      "nuance": "これを言うとバリ島の人はみんな大喜びして優しく教えてくれる！",
+      "casual": 2,
+      "alt": [
+        "Saya cuma bisa sedikit. (少しだけ話せます)",
+        "Oh, mengerti! (なるほど、わかりました！)"
+      ]
+    }
+  ]
+}

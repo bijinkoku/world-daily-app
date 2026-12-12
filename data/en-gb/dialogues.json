@@ -1,0 +1,143 @@
+{
+  "dialogues": [
+    {
+      "id": "uk-cafe",
+      "title": "ロンドンのカフェでフラットホワイト",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "ロンドンのソーホー地区のカフェでコーヒーを注文する場面。",
+      "partnerName": "バリスタ",
+      "turns": [
+        {
+          "partnerText": "Hiya! You alright? What can I get for you?",
+          "partnerJa": "こんにちは！調子どう？何にしましょう？",
+          "userJa": "フラットホワイトを1ついただけますか？",
+          "userText": "Could I get a flat white, please?",
+          "tip": "クダイ ゲッタ フラット ホワイト、プリーズ？",
+          "accept": [
+            "could i get a flat white please",
+            "flat white please"
+          ]
+        },
+        {
+          "partnerText": "Sure! Having in or taking away?",
+          "partnerJa": "かしこまりました！店内ですか、お持ち帰りですか？",
+          "userJa": "持ち帰りでお願いします。",
+          "userText": "To take away, please.",
+          "tip": "トゥ テイク アウェイ、プリーズ",
+          "accept": [
+            "to take away please",
+            "take away please",
+            "takeaway"
+          ]
+        },
+        {
+          "partnerText": "Lovely, here you go!",
+          "partnerJa": "素敵、こちらどうぞ！",
+          "userJa": "ありがとう！またね！",
+          "userText": "Cheers! See you later!",
+          "tip": "チアーズ！シー ユー レイター！",
+          "accept": [
+            "cheers",
+            "cheers see you later"
+          ]
+        }
+      ],
+      "closingText": "Cheers, have a lovely day!",
+      "closingJa": "ありがとう、素敵な一日を！"
+    },
+    {
+      "id": "uk-pub",
+      "title": "パブで友達と週末トーク",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "ロンドンのパブで現地の友達と会話が弾む場面。",
+      "partnerName": "オリバー",
+      "turns": [
+        {
+          "partnerText": "Alright, mate? Lovely to meet you!",
+          "partnerJa": "やあ元気？会えて嬉しいよ！",
+          "userJa": "お会いできて嬉しいです！週末は普段何をして過ごすの？",
+          "userText": "Lovely to meet you! What do you get up to at the weekend?",
+          "tip": "ラヴリー トゥ ミート ユー！ワット ドゥ ユー ゲット アップ トゥ アット ザ ウィークエンド？",
+          "accept": [
+            "lovely to meet you",
+            "what do you get up to at the weekend"
+          ]
+        },
+        {
+          "partnerText": "Usually going to galleries and grabbing coffee. Fancy grabbing a coffee sometime?",
+          "partnerJa": "ギャラリー行ったりコーヒー飲んだりかな。今度コーヒーでも行かない？",
+          "userJa": "素敵だね！インスタやってる？",
+          "userText": "Lovely! Are you on Instagram?",
+          "tip": "ラヴリー！アー ユー オン インスタグラム？",
+          "accept": [
+            "lovely are you on instagram",
+            "are you on instagram"
+          ]
+        },
+        {
+          "partnerText": "Yeah, here's my handle!",
+          "partnerJa": "うん、これが僕のアカウントだよ！",
+          "userJa": "今日めちゃくちゃ楽しかった！ありがとう！",
+          "userText": "Had a brilliant time today! Cheers!",
+          "tip": "ハド ア ブリリアント タイム トゥデイ！チアーズ！",
+          "accept": [
+            "had a brilliant time today",
+            "cheers"
+          ]
+        }
+      ],
+      "closingText": "Cheers, catch you soon!",
+      "closingJa": "ありがとう、またすぐ会おうね！"
+    },
+    {
+      "id": "uk-tube",
+      "title": "駅で聞き返しながら道を尋ねる",
+      "scene": "trouble",
+      "icon": "💬",
+      "level": "初級",
+      "setting": "ロンドンの街中で少し早口のイギリス英語を丁寧に聞き返す場面。",
+      "partnerName": "ロンドナー",
+      "turns": [
+        {
+          "partnerText": "Just pop down the road past the chemist and the Tube's right there.",
+          "partnerJa": "この道を薬局の先に進めばすぐ地下鉄駅だよ。",
+          "userJa": "すみません、もう一度言ってもらえますか？",
+          "userText": "Sorry, could you say that again?",
+          "tip": "ソーリー、クッジュ セイ ザット アゲイン？",
+          "accept": [
+            "sorry could you say that again",
+            "could you say that again"
+          ]
+        },
+        {
+          "partnerText": "Oh sorry! Go straight for two minutes and you'll see the station.",
+          "partnerJa": "あ、ごめんね！2分まっすぐ行けば駅が見えるよ。",
+          "userJa": "ありがとう！イギリス英語にまだ慣れているところなんです。",
+          "userText": "Cheers! I'm still getting used to British English.",
+          "tip": "チアーズ！アイム スティル ゲッティング ユーズド トゥ ブリティッシュ イングリッシュ",
+          "accept": [
+            "cheers",
+            "getting used to british english"
+          ]
+        },
+        {
+          "partnerText": "No worries at all! You're doing great.",
+          "partnerJa": "全然大丈夫だよ！すごく上手だよ。",
+          "userJa": "素敵だね！ありがとう！",
+          "userText": "Lovely, cheers!",
+          "tip": "ラヴリー、チアーズ！",
+          "accept": [
+            "lovely cheers",
+            "cheers"
+          ]
+        }
+      ],
+      "closingText": "Have a brilliant trip!",
+      "closingJa": "最高な旅をね！"
+    }
+  ]
+}

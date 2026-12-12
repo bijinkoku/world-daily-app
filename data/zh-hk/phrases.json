@@ -1,0 +1,422 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#ec4899",
+      "desc": "香港の街で飛び交うテンポのいい広東語リアクション"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#f59e0b",
+      "desc": "早安の先へ！親しみやすい香港流の挨拶"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f97316",
+      "desc": "飲茶・茶餐廳でそのまま通じる注文＆お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "マーケット・トラム・写真のお願いなど香港旅表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "「唔該（ムゴイ）」を活かした香港流のお願い"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ef4444",
+      "desc": "嬉しい・ごめん・大丈夫だよ、を広東語で伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "香港の友達とIG交換・趣味トークを楽しむ表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#06b6d4",
+      "desc": "聞き取れなかったときに笑顔でつなぐフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "hk-r1",
+      "scene": "reactions",
+      "text": "好正！",
+      "ja": "めっちゃいい！最高！",
+      "textbook": "非常好！ (北京語: 太棒了)",
+      "pronunciationTip": "ホウ ジェン！",
+      "nuance": "香港人が美味しいもの・素敵なものを見たときに連発する超定番ワード！",
+      "casual": 2,
+      "alt": [
+        "好勁！ (ホウ ゲン！すごい！)",
+        "係呀！ (ハイ アー！そうそう！)"
+      ],
+      "reading": "hóu jeng!"
+    },
+    {
+      "id": "hk-r2",
+      "scene": "reactions",
+      "text": "真係㗎？！",
+      "ja": "マジで！？本当！？",
+      "textbook": "真的嗎？",
+      "pronunciationTip": "ジャン ハイ ガー？！",
+      "nuance": "語尾の「㗎（ガー）」で香港広東語らしい驚きの響きになる。",
+      "casual": 2,
+      "alt": [
+        "唔係啩！ (ム ハイ グワー！うそでしょ！)",
+        "係咪呀？ (ハイ マイ アー？本当？)"
+      ],
+      "reading": "jān haih gaa?!"
+    },
+    {
+      "id": "hk-r3",
+      "scene": "reactions",
+      "text": "無問題！",
+      "ja": "問題ないよ！OK！",
+      "textbook": "沒問題！",
+      "pronunciationTip": "モウ マン タイ！",
+      "nuance": "日本語でもおなじみ！香港現地で明るく言うとすごく通じる。",
+      "casual": 2,
+      "alt": [
+        "好呀！ (ホウ アー！いいよ！)",
+        "得啦！ (ダック ラー！OK、大丈夫！)"
+      ],
+      "reading": "mòuh mahn tàih!"
+    },
+    {
+      "id": "hk-g1",
+      "scene": "greetings",
+      "text": "你好！",
+      "ja": "こんにちは！",
+      "textbook": "你好！",
+      "pronunciationTip": "ネイ ホウ！",
+      "nuance": "広東語の基本挨拶。朝なら「早晨（ジョウ サン：おはよう）」が超頻出！",
+      "casual": 2,
+      "alt": [
+        "早晨！ (ジョウ サン！おはよう！)",
+        "最近點呀？ (ジョイ ガン ディム アー？最近どう？)"
+      ],
+      "reading": "néih hóu!"
+    },
+    {
+      "id": "hk-g2",
+      "scene": "greetings",
+      "text": "好耐無見！",
+      "ja": "お久しぶり！",
+      "textbook": "好久不見！",
+      "pronunciationTip": "ホウ ノイ モウ ギン！",
+      "nuance": "久しぶりの再会にパッと出る香港定番の挨拶。",
+      "casual": 2,
+      "alt": [
+        "好高興認識你！ (お会いできて嬉しいです！)",
+        "食咗飯未呀？ (ご飯食べた？※香港流の挨拶)"
+      ],
+      "reading": "hóu noih mòuh gin!"
+    },
+    {
+      "id": "hk-g3",
+      "scene": "greetings",
+      "text": "下次見！",
+      "ja": "また今度ね！",
+      "textbook": "下次見！",
+      "pronunciationTip": "ハー チー ギン！",
+      "nuance": "別れ際の軽やかで温かい一言。バイバイはそのまま「拜拜（バイバイ）」。",
+      "casual": 2,
+      "alt": [
+        "拜拜！ (バイバイ！)",
+        "小心啲呀！ (シウ サム ディー アー！気をつけてね！)"
+      ],
+      "reading": "hah chi gin!"
+    },
+    {
+      "id": "hk-c1",
+      "scene": "cafe",
+      "text": "唔該，一杯凍奶茶。",
+      "ja": "すみません、アイスミルクティー1つ。",
+      "textbook": "請給我一杯冰奶茶。",
+      "pronunciationTip": "ムゴイ、ヤッ ブイ ドン ナイ チャー",
+      "nuance": "香港の茶餐廳（チャーチャンテン）名物！店員さんを呼ぶのもお礼も「唔該（ムゴイ）」。",
+      "casual": 2,
+      "alt": [
+        "少甜 (シウ ティム：甘さ控えめ)",
+        "外賣 (ンゴイ マイ：持ち帰り)"
+      ],
+      "reading": "m̀h gōi, yāt būi dung náaih chàah."
+    },
+    {
+      "id": "hk-c2",
+      "scene": "cafe",
+      "text": "唔該，埋單！",
+      "ja": "すみません、お会計お願いします！",
+      "textbook": "請問買單！",
+      "pronunciationTip": "ムゴイ、マイ ダーン！",
+      "nuance": "飲茶やローカル食堂で必ず使う香港旅の必須フレーズ！",
+      "casual": 2,
+      "alt": [
+        "收唔收八達通？ (オクトパスカード使えますか？)",
+        "多謝晒！ (ドー ジェ サーイ！本当にありがとう！)"
+      ],
+      "reading": "m̀h gōi, màaih dāan!"
+    },
+    {
+      "id": "hk-c3",
+      "scene": "cafe",
+      "text": "好好食！",
+      "ja": "めっちゃ美味しい！",
+      "textbook": "很好吃！",
+      "pronunciationTip": "ホウ ホウ セック！",
+      "nuance": "飲茶やワンタン麺を食べてこれを言うと、お店の人が満面の笑みに！",
+      "casual": 2,
+      "alt": [
+        "好正！ (ホウ ジェン！最高！)",
+        "好好飲！ (ホウ ホウ ヤム！飲み物が美味しい！)"
+      ],
+      "reading": "hóu hóu sihk!"
+    },
+    {
+      "id": "hk-t1",
+      "scene": "travel",
+      "text": "請問呢個幾多錢？",
+      "ja": "すみません、これいくらですか？",
+      "textbook": "請問這個多少錢？",
+      "pronunciationTip": "チェン マン ネイ ゴ ゲイ ドー チン？",
+      "nuance": "ナイトマーケットやお店で値段を聞く定番表現。",
+      "casual": 2,
+      "alt": [
+        "平啲得唔得呀？ (ペン ディー ダック ム ダック アー？少し安くなる？)",
+        "總共幾多錢？ (全部でいくら？)"
+      ],
+      "reading": "chéng mahn nī go géi dō chín?"
+    },
+    {
+      "id": "hk-t2",
+      "scene": "travel",
+      "text": "我睇下先，唔該。",
+      "ja": "ちょっと見てるだけです、ありがとう。",
+      "textbook": "我先看看，謝謝。",
+      "pronunciationTip": "ンゴ タイ ハー シン、ムゴイ",
+      "nuance": "お店で店員さんに声をかけられたときの柔らかい返し。",
+      "casual": 2,
+      "alt": [
+        "唔使袋，唔該 (ム サイ ドイ、ムゴイ：袋はいりません)",
+        "可以試下嗎？ (試着できますか？)"
+      ],
+      "reading": "ngóh tái háh sīn, m̀h gōi."
+    },
+    {
+      "id": "hk-t3",
+      "scene": "travel",
+      "text": "唔該，可唔可以幫我影張相？",
+      "ja": "すみません、写真を撮ってもらえますか？",
+      "textbook": "可以幫我拍張照嗎？",
+      "pronunciationTip": "ムゴイ、ホー ム ホー イー ボーン ンゴ イェン ジョン ション？",
+      "nuance": "ビクトリアピークや街中で写真をお願いするときの丁寧なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "唔該晒！ (ムゴイ サーイ！本当にありがとう！)",
+        "呢度點去呀？ (ここどうやって行きますか？)"
+      ],
+      "reading": "m̀h gōi, hó m̀h hó yíh bōng ngóh yíng jēung séung?"
+    },
+    {
+      "id": "hk-q1",
+      "scene": "requests",
+      "text": "唔該，幫下我得唔得呀？",
+      "ja": "すみません、ちょっと手伝ってもらえますか？",
+      "textbook": "可以幫我一下嗎？",
+      "pronunciationTip": "ムゴイ、ボーン ハー ンゴ ダック ム ダック アー？",
+      "nuance": "困ったときに「唔該」を頭に置いて頼む自然な表現。",
+      "casual": 2,
+      "alt": [
+        "唔該借借！ (ムゴイ ジェージェー！すみません通ります！)",
+        "等陣先 (ダン ジャン シン：ちょっと待ってね)"
+      ],
+      "reading": "m̀h gōi, bōng háh ngóh dāk m̀h dāk a?"
+    },
+    {
+      "id": "hk-q2",
+      "scene": "requests",
+      "text": "一齊去啦！",
+      "ja": "一緒に行こうよ！",
+      "textbook": "一起去吧！",
+      "pronunciationTip": "ヤッ チャイ フイ ラー！",
+      "nuance": "友達や旅仲間を明るく誘う一言。",
+      "casual": 2,
+      "alt": [
+        "好呀，去啦！ (いいよ、行こう！)",
+        "無問題！ (問題ないよ！)"
+      ],
+      "reading": "yāt chàih heui lāa!"
+    },
+    {
+      "id": "hk-q3",
+      "scene": "requests",
+      "text": "唔好意思，今日唔得閒。",
+      "ja": "ごめんなさい、今日は予定があって。",
+      "textbook": "不好意思，今天沒空。",
+      "pronunciationTip": "ム ホウ イー シー、ガム ヤッ ム ダック ハーン",
+      "nuance": "角を立てずに断る丁寧な広東語。",
+      "casual": 2,
+      "alt": [
+        "下次再約啦！ (また今度約束しよう！)",
+        "真係可惜 (本当に残念)"
+      ],
+      "reading": "m̀h hóu yi si, gām yaht m̀h dāk hàahn."
+    },
+    {
+      "id": "hk-f1",
+      "scene": "feelings",
+      "text": "好開心呀！",
+      "ja": "めっちゃ嬉しい！楽しい！",
+      "textbook": "好開心喔！",
+      "pronunciationTip": "ホウ ホイ サム アー！",
+      "nuance": "嬉しさや楽しさをストレートに伝える定番表現。",
+      "casual": 2,
+      "alt": [
+        "好期待呀！ (すごく楽しみ！)",
+        "多謝你！ (ありがとう！※贈り物・親切には多謝)"
+      ],
+      "reading": "hóu hōi sām a!"
+    },
+    {
+      "id": "hk-f2",
+      "scene": "feelings",
+      "text": "唔好意思，我遲咗。",
+      "ja": "ごめんなさい、遅れました。",
+      "textbook": "不好意思，我遲到了。",
+      "pronunciationTip": "ム ホウ イー シー、ンゴ チー ジョー",
+      "nuance": "待ち合わせに少し遅れたときの自然な謝罪。",
+      "casual": 2,
+      "alt": [
+        "對唔住！ (ドイ ム チュー！ごめんなさい！)",
+        "等咗好耐？ (長く待った？)"
+      ],
+      "reading": "m̀h hóu yi si, ngóh chìh jó."
+    },
+    {
+      "id": "hk-f3",
+      "scene": "feelings",
+      "text": "唔緊要啦！",
+      "ja": "大丈夫だよ！気にしないで！",
+      "textbook": "沒關係啦！",
+      "pronunciationTip": "ム ガン イウ ラー！",
+      "nuance": "相手が謝ったときの温かいフォローフレーズ。",
+      "casual": 2,
+      "alt": [
+        "無所謂 (気にしないよ)",
+        "唔使客氣！ (どういたしまして！)"
+      ],
+      "reading": "m̀h gán yiu lāa!"
+    },
+    {
+      "id": "hk-s1",
+      "scene": "social",
+      "text": "你平時鍾意做咩呀？",
+      "ja": "普段何をするのが好き？",
+      "textbook": "你平時喜歡做什麼？",
+      "pronunciationTip": "ネイ ペン シー ジョン イー ゾウ メ アー？",
+      "nuance": "香港の友達と趣味トークで盛り上がる定番質問。",
+      "casual": 2,
+      "alt": [
+        "我都好鍾意！ (私も大好き！)",
+        "好犀利呀！ (ホウ サイ レイ アー！すごいね！)"
+      ],
+      "reading": "néih pìhng sìh jūng yi jouh mē a?"
+    },
+    {
+      "id": "hk-s2",
+      "scene": "social",
+      "text": "你有無IG呀？",
+      "ja": "インスタやってる？",
+      "textbook": "請問你有IG嗎？",
+      "pronunciationTip": "ネイ ヤウ モウ アイジー アー？",
+      "nuance": "香港でもInstagramは「IG（アイジー）」！気軽に交換できる。",
+      "casual": 2,
+      "alt": [
+        "保持聯絡呀！ (また連絡しようね！)",
+        "多謝你今日！ (今日はありがとう！)"
+      ],
+      "reading": "néih yáuh móuh IG a?"
+    },
+    {
+      "id": "hk-s3",
+      "scene": "social",
+      "text": "今日玩得好開心！",
+      "ja": "今日めっちゃ楽しかった！",
+      "textbook": "今天玩得很開心！",
+      "pronunciationTip": "ガム ヤッ ワーン ダック ホウ ホイ サム！",
+      "nuance": "楽しい一日の締めに笑顔で伝える最高の一言。",
+      "casual": 2,
+      "alt": [
+        "下次再見！ (また今度ね！)",
+        "多謝晒！ (本当にありがとう！)"
+      ],
+      "reading": "gām yaht wáan dāk hóu hōi sām!"
+    },
+    {
+      "id": "hk-b1",
+      "scene": "trouble",
+      "text": "唔好意思，可唔可以講多次？",
+      "ja": "すみません、もう一度言ってもらえますか？",
+      "textbook": "可以再說一次嗎？",
+      "pronunciationTip": "ム ホウ イー シー、ホー ム ホー イー ゴーン ドー チー？",
+      "nuance": "聞き取れなかったときの自然な聞き返し。",
+      "casual": 2,
+      "alt": [
+        "唔好意思，我聽唔明 (よく聞き取れなくて…)",
+        "講慢啲得唔得？ (ゆっくり話してもらえる？)"
+      ],
+      "reading": "m̀h hóu yi si, hó m̀h hó yíh góng dō chi?"
+    },
+    {
+      "id": "hk-b2",
+      "scene": "trouble",
+      "text": "可唔可以講慢啲呀？",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "可以說慢一點嗎？",
+      "pronunciationTip": "ホー ム ホー イー ゴーン マーン ディー アー？",
+      "nuance": "広東語はテンポが速いので、これを笑顔で言えると一気に楽になる。",
+      "casual": 2,
+      "alt": [
+        "廣東話點講呀？ (広東語で何て言うの？)",
+        "咩意思呀？ (どういう意味？)"
+      ],
+      "reading": "hó m̀h hó yíh góng maahn dī a?"
+    },
+    {
+      "id": "hk-b3",
+      "scene": "trouble",
+      "text": "我仲學緊廣東話。",
+      "ja": "広東語はまだ勉強中なんです。",
+      "textbook": "我還在學廣東話。",
+      "pronunciationTip": "ンゴ ジョン ホック ガン グォン ドン ワー",
+      "nuance": "香港の人は広東語を話そうとする日本人にめちゃくちゃ優しく接してくれる！",
+      "casual": 2,
+      "alt": [
+        "我識少少廣東話 (少しだけ広東語わかります)",
+        "明白晒！ (完全にわかりました！)"
+      ],
+      "reading": "ngóh juhng hohk gán gwóng dūng wá."
+    }
+  ]
+}

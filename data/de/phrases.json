@@ -1,0 +1,398 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#f59e0b",
+      "desc": "ドイツで毎日飛び交うテンポのいい相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#64748b",
+      "desc": "Halloの先へ！自然な挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f97316",
+      "desc": "ベルリンのカフェ・ビアホールでの注文＆お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "買い物・駅・写真のお願いなどドイツ旅の必須表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "スマートに頼む・誘う・断るドイツ語表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫、を率直に伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "趣味トーク・SNS交換で打ち解ける表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#06b6d4",
+      "desc": "聞き取れなかったときにスマートにつなぐ表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "de-r1",
+      "scene": "reactions",
+      "text": "Alles klar!",
+      "ja": "了解！OK！わかったよ！",
+      "textbook": "In Ordnung.",
+      "pronunciationTip": "アレス クラー！",
+      "nuance": "ドイツで1日何十回も聞く超定番の「了解！OK！」。",
+      "casual": 2,
+      "alt": [
+        "Super! (最高！)",
+        "Genau! (ゲナウ！まさにその通り！)"
+      ]
+    },
+    {
+      "id": "de-r2",
+      "scene": "reactions",
+      "text": "Echt jetzt?!",
+      "ja": "マジで！？本当！？",
+      "textbook": "Wirklich?",
+      "pronunciationTip": "エヒト イェッツト？！",
+      "nuance": "ネイティブの会話でよく使うリアルな驚きリアクション。",
+      "casual": 2,
+      "alt": [
+        "Wirklich? (本当に？)",
+        "Stimmt! (たしかに！)"
+      ]
+    },
+    {
+      "id": "de-r3",
+      "scene": "reactions",
+      "text": "Kein Problem!",
+      "ja": "問題ないよ！大丈夫！",
+      "textbook": "Das ist kein Problem.",
+      "pronunciationTip": "カイン プロブレーム！",
+      "nuance": "頼まれごとにもお礼への返しにも使える万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Gerne! (ゲルネ！喜んで／どういたしまして！)",
+        "Passt! (ぴったり／OK！)"
+      ]
+    },
+    {
+      "id": "de-g1",
+      "scene": "greetings",
+      "text": "Hallo! Wie geht's?",
+      "ja": "こんにちは！元気？",
+      "textbook": "Guten Tag, wie geht es Ihnen?",
+      "pronunciationTip": "ハロー！ヴィー ゲーツ？",
+      "nuance": "友達や気さくなお店で使える自然な挨拶。",
+      "casual": 2,
+      "alt": [
+        "Guten Tag! (こんにちは・丁寧)",
+        "Mir geht's gut, danke! (元気だよ、ありがとう！)"
+      ]
+    },
+    {
+      "id": "de-g2",
+      "scene": "greetings",
+      "text": "Freut mich!",
+      "ja": "はじめまして！お会いできて嬉しいです！",
+      "textbook": "Sehr erfreut.",
+      "pronunciationTip": "フロイト ミッヒ！",
+      "nuance": "短くてスマートな初対面の定番挨拶。",
+      "casual": 2,
+      "alt": [
+        "Schön, dich zu sehen! (会えて嬉しいよ！)",
+        "Lange nicht gesehen! (お久しぶり！)"
+      ]
+    },
+    {
+      "id": "de-g3",
+      "scene": "greetings",
+      "text": "Bis bald!",
+      "ja": "またすぐね！",
+      "textbook": "Auf Wiedersehen.",
+      "pronunciationTip": "ビス バルト！",
+      "nuance": "別れ際の温かくてカジュアルな一言。お店を出るときは「Tschüss!（チュース）」も定番。",
+      "casual": 2,
+      "alt": [
+        "Tschüss! (バイバイ！)",
+        "Schönen Tag noch! (よい一日を！)"
+      ]
+    },
+    {
+      "id": "de-c1",
+      "scene": "cafe",
+      "text": "Einen Eiskaffee, bitte.",
+      "ja": "アイスコーヒーを1つお願いします。",
+      "textbook": "Ich hätte gern einen Eiskaffee.",
+      "pronunciationTip": "アイネン アイスカフェ、ビッテ",
+      "nuance": "カフェやパン屋での最短注文。ビールなら 'Ein Bier, bitte.'。",
+      "casual": 2,
+      "alt": [
+        "Einen Cappuccino, bitte. (カプチーノ1つ)",
+        "Mit Karte, bitte. (カードでお願いします)"
+      ]
+    },
+    {
+      "id": "de-c2",
+      "scene": "cafe",
+      "text": "Zum Mitnehmen, bitte.",
+      "ja": "持ち帰りでお願いします。",
+      "textbook": "Ich möchte es mitnehmen.",
+      "pronunciationTip": "ツム ミットネーメン、ビッテ",
+      "nuance": "パン屋やカフェで超頻出！店内なら 'Hier essen'。",
+      "casual": 2,
+      "alt": [
+        "Hier trinken, bitte. (店内で飲みます)",
+        "Zahlen, bitte! (お会計お願いします！)"
+      ]
+    },
+    {
+      "id": "de-c3",
+      "scene": "cafe",
+      "text": "Das ist super lecker!",
+      "ja": "これめっちゃ美味しい！",
+      "textbook": "Das schmeckt sehr gut.",
+      "pronunciationTip": "ダス イスト スーパー レッカー！",
+      "nuance": "ドイツ料理やソーセージ、ケーキを褒める定番表現。",
+      "casual": 2,
+      "alt": [
+        "Sehr lecker! (とても美味しい！)",
+        "Köstlich! (絶品！)"
+      ]
+    },
+    {
+      "id": "de-t1",
+      "scene": "travel",
+      "text": "Was kostet das?",
+      "ja": "これいくらですか？",
+      "textbook": "Wie viel kostet das?",
+      "pronunciationTip": "ヴァス コステット ダス？",
+      "nuance": "クリスマスマーケットやお店で値段を聞く定番。",
+      "casual": 2,
+      "alt": [
+        "Kann ich mit Karte zahlen? (カードで払えますか？)",
+        "Das war's, danke. (以上で大丈夫です)"
+      ]
+    },
+    {
+      "id": "de-t2",
+      "scene": "travel",
+      "text": "Ich schaue mich nur um, danke.",
+      "ja": "ちょっと見ているだけです、ありがとう。",
+      "textbook": "Ich sehe mich nur um.",
+      "pronunciationTip": "イッヒ シャウエ ミッヒ ヌア ウム、ダンケ",
+      "nuance": "お店で店員さんに声をかけられたときの自然な返し。",
+      "casual": 2,
+      "alt": [
+        "Ich brauche keine Tüte, danke. (袋はいりません)",
+        "Kann ich das anprobieren? (試着できますか？)"
+      ]
+    },
+    {
+      "id": "de-t3",
+      "scene": "travel",
+      "text": "Könnten Sie ein Foto von uns machen?",
+      "ja": "私たちの写真を撮ってもらえますか？",
+      "textbook": "Würden Sie bitte ein Foto machen?",
+      "pronunciationTip": "クンテン ジー アイン フォト フォン ウンス マッヘン？",
+      "nuance": "観光地で写真をお願いするときの丁寧なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Vielen Dank! (本当にありがとう！)",
+        "Wo ist der Bahnhof? (駅はどこですか？)"
+      ]
+    },
+    {
+      "id": "de-q1",
+      "scene": "requests",
+      "text": "Könnten Sie mir kurz helfen?",
+      "ja": "ちょっと手伝ってもらえますか？",
+      "textbook": "Können Sie mir bitte helfen?",
+      "pronunciationTip": "クンテン ジー ミア クルツ ヘルフェン？",
+      "nuance": "駅や道で助けを求めるときの丁寧な一言。",
+      "casual": 2,
+      "alt": [
+        "Entschuldigung! (すみません！)",
+        "Einen Moment, bitte. (少々お待ちください)"
+      ]
+    },
+    {
+      "id": "de-q2",
+      "scene": "requests",
+      "text": "Gehen wir zusammen?",
+      "ja": "一緒に行かない？",
+      "textbook": "Möchten Sie mitkommen?",
+      "pronunciationTip": "ゲーエン ヴィア ツザメン？",
+      "nuance": "カフェや街歩きに気軽に誘う表現。",
+      "casual": 2,
+      "alt": [
+        "Ja, sehr gerne! (うん、ぜひ！)",
+        "Klar, ich bin dabei! (もちろん、参加するよ！)"
+      ]
+    },
+    {
+      "id": "de-q3",
+      "scene": "requests",
+      "text": "Schade, heute klappt es leider nicht.",
+      "ja": "残念、今日はちょっと難しそう。",
+      "textbook": "Es tut mir leid, heute habe ich keine Zeit.",
+      "pronunciationTip": "シャーデ、ホイテ クラップト エス ライダー ニヒト",
+      "nuance": "Schade（残念）と leider（残念ながら）で角を立てずに断る表現。",
+      "casual": 2,
+      "alt": [
+        "Nächstes Mal bestimmt! (次は必ずね！)",
+        "Danke fürs Fragen! (誘ってくれてありがとう)"
+      ]
+    },
+    {
+      "id": "de-f1",
+      "scene": "feelings",
+      "text": "Ich freue mich riesig!",
+      "ja": "めっちゃ嬉しい！楽しみ！",
+      "textbook": "Ich freue mich sehr.",
+      "pronunciationTip": "イッヒ フロイエ ミッヒ リージッヒ！",
+      "nuance": "喜びやワクワクを伝える自然な表現。",
+      "casual": 2,
+      "alt": [
+        "Mega! (メガ！最高！)",
+        "Wie schön! (素敵だね！)"
+      ]
+    },
+    {
+      "id": "de-f2",
+      "scene": "feelings",
+      "text": "Sorry, ich bin zu spät.",
+      "ja": "ごめん、遅れちゃった。",
+      "textbook": "Entschuldigung für die Verspätung.",
+      "pronunciationTip": "ソーリー、イッヒ ビン ツー シュペート",
+      "nuance": "現代ドイツではカジュアルに Sorry もよく使われる。",
+      "casual": 2,
+      "alt": [
+        "Tut mir leid! (ごめんなさい！)",
+        "Danke fürs Warten! (待っててくれてありがとう)"
+      ]
+    },
+    {
+      "id": "de-f3",
+      "scene": "feelings",
+      "text": "Macht nichts!",
+      "ja": "気にしないで！大丈夫だよ！",
+      "textbook": "Das macht gar nichts.",
+      "pronunciationTip": "マハト ニヒツ！",
+      "nuance": "相手が謝ったときにサラッと返す定番フォロー。",
+      "casual": 2,
+      "alt": [
+        "Kein Ding! (大したことないよ！)",
+        "Alles gut! (大丈夫だよ！)"
+      ]
+    },
+    {
+      "id": "de-s1",
+      "scene": "social",
+      "text": "Was machst du gern in deiner Freizeit?",
+      "ja": "休みの日は何をするのが好き？",
+      "textbook": "Was sind Ihre Hobbys?",
+      "pronunciationTip": "ヴァス マハスト ドゥ ゲルン イン ダイナー フライツァイト？",
+      "nuance": "ベルリンのカフェやバーで会話が広がる質問。",
+      "casual": 2,
+      "alt": [
+        "Ich auch! (私も！)",
+        "Woher kommst du? (出身はどこ？)"
+      ]
+    },
+    {
+      "id": "de-s2",
+      "scene": "social",
+      "text": "Hast du Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "Sind Sie auf Instagram?",
+      "pronunciationTip": "ハスト ドゥ インスタグラム？",
+      "nuance": "シンプルにSNS交換を切り出す一言。",
+      "casual": 2,
+      "alt": [
+        "Bleiben wir in Kontakt! (また連絡しようね！)",
+        "Cool! (クールだね！)"
+      ]
+    },
+    {
+      "id": "de-s3",
+      "scene": "social",
+      "text": "Es hat heute total Spaß gemacht!",
+      "ja": "今日めっちゃ楽しかった！",
+      "textbook": "Es hat mir sehr viel Spaß gemacht.",
+      "pronunciationTip": "エス ハット ホイテ トタール シュパース ゲマハト！",
+      "nuance": "楽しい時間のあとに笑顔で伝える一言。",
+      "casual": 2,
+      "alt": [
+        "Danke für heute! (今日はありがとう！)",
+        "Bis bald! (またすぐね！)"
+      ]
+    },
+    {
+      "id": "de-b1",
+      "scene": "trouble",
+      "text": "Entschuldigung, noch einmal bitte?",
+      "ja": "すみません、もう一度お願いできますか？",
+      "textbook": "Könnten Sie das bitte wiederholen?",
+      "pronunciationTip": "エンチュルディグング、ノッホ アインマール ビッテ？",
+      "nuance": "短くて使いやすい丁寧な聞き返し。",
+      "casual": 2,
+      "alt": [
+        "Wie bitte? (えっ、もう一度？)",
+        "Ich habe es nicht verstanden. (聞き取れませんでした)"
+      ]
+    },
+    {
+      "id": "de-b2",
+      "scene": "trouble",
+      "text": "Könnten Sie etwas langsamer sprechen?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Sprechen Sie bitte langsamer.",
+      "pronunciationTip": "クンテン ジー エトヴァス ラングザーマー シュプレッヒェン？",
+      "nuance": "etwas（少し）を入れると柔らかい頼み方になる。",
+      "casual": 2,
+      "alt": [
+        "Was bedeutet das? (それどういう意味？)",
+        "Wie heißt das auf Deutsch? (ドイツ語で何て言うの？)"
+      ]
+    },
+    {
+      "id": "de-b3",
+      "scene": "trouble",
+      "text": "Ich lerne noch Deutsch.",
+      "ja": "ドイツ語はまだ勉強中なんです。",
+      "textbook": "Ich bin noch dabei, Deutsch zu lernen.",
+      "pronunciationTip": "イッヒ レルネ ノッホ ドイチュ",
+      "nuance": "これを言うと相手もわかりやすく丁寧に話してくれる。",
+      "casual": 2,
+      "alt": [
+        "Ich spreche nur ein bisschen Deutsch. (少しだけ話せます)",
+        "Verstanden! (わかりました！)"
+      ]
+    }
+  ]
+}

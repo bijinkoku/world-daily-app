@@ -1,0 +1,398 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#2563eb",
+      "desc": "ロンドンで毎日飛び交うイギリス流の軽快な相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#06b6d4",
+      "desc": "You alright? から始まるイギリス流の自然な挨拶"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "パブやロンドンのカフェで使えるUK表現"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "Tube・Takeaway・Queueなどイギリス旅の必須表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "イギリスらしい丁寧で柔らかい頼み方・誘い方"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・気にしないで、をUK流に伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "趣味トークやSNS交換で打ち解ける表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "聞き取れなかったときに上品につなぐフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "uk-r1",
+      "scene": "reactions",
+      "text": "Lovely!",
+      "ja": "素敵だね！いいね！",
+      "textbook": "That's very nice.",
+      "pronunciationTip": "ラヴリー！",
+      "nuance": "アメリカ英語の Awesome! に相当するイギリス人の超定番リアクション。",
+      "casual": 2,
+      "alt": [
+        "Brilliant! (最高だね！)",
+        "Spot on! (ドンピシャ！)"
+      ]
+    },
+    {
+      "id": "uk-r2",
+      "scene": "reactions",
+      "text": "Cheers!",
+      "ja": "ありがとう！／じゃあね！／乾杯！",
+      "textbook": "Thank you! / Goodbye!",
+      "pronunciationTip": "チアーズ！",
+      "nuance": "イギリスでは乾杯だけでなく「ありがとう」「じゃあね」まで1日何回も使う万能ワード。",
+      "casual": 2,
+      "alt": [
+        "Cheers, mate! (ありがとな！)",
+        "Ta! (ありがとう！・超カジュアル)"
+      ]
+    },
+    {
+      "id": "uk-r3",
+      "scene": "reactions",
+      "text": "No way, really?",
+      "ja": "うそでしょ、マジで？",
+      "textbook": "Is that true?",
+      "pronunciationTip": "ノー ウェイ、リアリー？",
+      "nuance": "驚きを自然に返す定番リアクション。",
+      "casual": 2,
+      "alt": [
+        "Blimey! (おやまあ！・UK特有)",
+        "Are you serious? (本気？)"
+      ]
+    },
+    {
+      "id": "uk-g1",
+      "scene": "greetings",
+      "text": "You alright?",
+      "ja": "調子どう？（元気？）",
+      "textbook": "How are you?",
+      "pronunciationTip": "ユー オールライト？",
+      "nuance": "イギリスの挨拶の定番！「大丈夫？」ではなく「やあ元気？」の意味。返しは 'Yeah, good thanks, you?'。",
+      "casual": 2,
+      "alt": [
+        "Alright, mate? (よっ、元気？)",
+        "How's it going? (調子どう？)"
+      ]
+    },
+    {
+      "id": "uk-g2",
+      "scene": "greetings",
+      "text": "Lovely to meet you!",
+      "ja": "お会いできて嬉しいです！",
+      "textbook": "Nice to meet you.",
+      "pronunciationTip": "ラヴリー トゥ ミート ユー！",
+      "nuance": "イギリスらしい温かくて上品な初対面の挨拶。",
+      "casual": 2,
+      "alt": [
+        "Pleased to meet you. (はじめまして)",
+        "Good to see you! (会えてよかった！)"
+      ]
+    },
+    {
+      "id": "uk-g3",
+      "scene": "greetings",
+      "text": "See you later, cheers!",
+      "ja": "またね、ありがとう！",
+      "textbook": "Goodbye!",
+      "pronunciationTip": "シー ユー レイター、チアーズ！",
+      "nuance": "別れ際に Cheers! を添えると一気にロンドン現地感が出る。",
+      "casual": 2,
+      "alt": [
+        "Take care! (気をつけてね！)",
+        "Catch you soon! (またすぐね！)"
+      ]
+    },
+    {
+      "id": "uk-c1",
+      "scene": "cafe",
+      "text": "Could I get a flat white, please?",
+      "ja": "フラットホワイトを1ついただけますか？",
+      "textbook": "I would like a coffee.",
+      "pronunciationTip": "クダイ ゲッタ フラット ホワイト、プリーズ？",
+      "nuance": "イギリスのカフェではフラットホワイトが大人気。Could I get 〜? が丁寧で自然。",
+      "casual": 2,
+      "alt": [
+        "Can I have an iced latte, please?",
+        "A pint of lager, please. (パブでビール1パイント)"
+      ]
+    },
+    {
+      "id": "uk-c2",
+      "scene": "cafe",
+      "text": "To take away, please.",
+      "ja": "持ち帰りでお願いします。",
+      "textbook": "To go, please. (US)",
+      "pronunciationTip": "トゥ テイク アウェイ、プリーズ",
+      "nuance": "アメリカは To go、イギリスは Takeaway（テイクアウェイ）を使う！",
+      "casual": 2,
+      "alt": [
+        "To have in, please. (店内で)",
+        "Could I get the bill, please? (お会計お願いします ※USはcheck)"
+      ]
+    },
+    {
+      "id": "uk-c3",
+      "scene": "cafe",
+      "text": "This is gorgeous!",
+      "ja": "これ最高に美味しい！",
+      "textbook": "This is delicious.",
+      "pronunciationTip": "ディス イズ ゴージャス！",
+      "nuance": "イギリスでは食べ物に対しても gorgeous や lovely を使って褒める。",
+      "casual": 2,
+      "alt": [
+        "It's proper nice! (めっちゃ美味しい！)",
+        "So good! (すごく美味しい！)"
+      ]
+    },
+    {
+      "id": "uk-t1",
+      "scene": "travel",
+      "text": "How much is this, please?",
+      "ja": "これおいくらですか？",
+      "textbook": "How much does this cost?",
+      "pronunciationTip": "ハウ マッチ イズ ディス、プリーズ？",
+      "nuance": "語尾に please を添えるのがイギリス流のマナー。",
+      "casual": 2,
+      "alt": [
+        "Do you take contactless? (タッチ決済できますか？)",
+        "Is this the queue? (ここが列ですか？ ※USはline)"
+      ]
+    },
+    {
+      "id": "uk-t2",
+      "scene": "travel",
+      "text": "Just having a look, thanks.",
+      "ja": "ちょっと見てるだけです、ありがとう。",
+      "textbook": "I'm just browsing.",
+      "pronunciationTip": "ジャスト ハヴィング ア ルック、サンクス",
+      "nuance": "ショップで店員さんに声をかけられたときの自然なイギリス流返し。",
+      "casual": 2,
+      "alt": [
+        "Just browsing, cheers!",
+        "No bag, thanks. (袋は大丈夫です)"
+      ]
+    },
+    {
+      "id": "uk-t3",
+      "scene": "travel",
+      "text": "Would you mind taking a quick photo?",
+      "ja": "ちょっと写真を撮っていただけますか？",
+      "textbook": "Can you take a picture?",
+      "pronunciationTip": "ウッジュ マインド テイキング ア クイック フォト？",
+      "nuance": "丁寧で感じのいいお願い。ロンドンの観光地でそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Cheers, that's brilliant! (ありがとう、最高！)",
+        "Where's the nearest Tube station? (一番近い地下鉄駅はどこ？)"
+      ]
+    },
+    {
+      "id": "uk-q1",
+      "scene": "requests",
+      "text": "Could you give me a hand for a sec?",
+      "ja": "ちょっとだけ手を貸してもらえますか？",
+      "textbook": "Can you help me?",
+      "pronunciationTip": "クッジュ ギヴ ミー ア ハンド フォー ア セック？",
+      "nuance": "柔らかくてスマートな助けの求め方。",
+      "casual": 2,
+      "alt": [
+        "Sorry to bother you... (お手数ですが…)",
+        "Excuse me, could I squeeze past? (すみません、通していただけますか？)"
+      ]
+    },
+    {
+      "id": "uk-q2",
+      "scene": "requests",
+      "text": "Fancy grabbing a coffee?",
+      "ja": "コーヒーでも飲みに行かない？",
+      "textbook": "Do you want to get coffee?",
+      "pronunciationTip": "ファンシー グラビング ア コーヒー？",
+      "nuance": "「Fancy 〜ing?（〜したい気分？）」はイギリス英語ならではの超オシャレな誘い方！",
+      "casual": 2,
+      "alt": [
+        "Sounds brilliant, I'm in! (最高、行くよ！)",
+        "I'd love to! (ぜひ！)"
+      ]
+    },
+    {
+      "id": "uk-q3",
+      "scene": "requests",
+      "text": "Sorry, I can't make it today.",
+      "ja": "ごめんね、今日は行けないんだ。",
+      "textbook": "I cannot come today.",
+      "pronunciationTip": "ソーリー、アイ カーント メイク イット トゥデイ",
+      "nuance": "イギリス発音の can't（カーント）でやんわり断る表現。",
+      "casual": 2,
+      "alt": [
+        "Another time for sure! (また今度必ず！)",
+        "What a shame! (残念だな！)"
+      ]
+    },
+    {
+      "id": "uk-f1",
+      "scene": "feelings",
+      "text": "I'm chuffed!",
+      "ja": "めっちゃ嬉しい！",
+      "textbook": "I'm really happy!",
+      "pronunciationTip": "アイム チャフト！",
+      "nuance": "イギリスならではの「すごく嬉しい・満足してる」を表す可愛い口語。",
+      "casual": 2,
+      "alt": [
+        "I'm thrilled! (大興奮だよ！)",
+        "Can't wait! (待ちきれない！)"
+      ]
+    },
+    {
+      "id": "uk-f2",
+      "scene": "feelings",
+      "text": "So sorry I'm late!",
+      "ja": "遅れて本当にごめんなさい！",
+      "textbook": "I apologize for being late.",
+      "pronunciationTip": "ソー ソーリー アイム レイト！",
+      "nuance": "イギリス人は Sorry をとてもよく使うので、笑顔で素直に伝えると好印象。",
+      "casual": 2,
+      "alt": [
+        "Sorry about that! (ごめんね！)",
+        "Thanks for waiting! (待っててくれてありがとう！)"
+      ]
+    },
+    {
+      "id": "uk-f3",
+      "scene": "feelings",
+      "text": "No worries at all!",
+      "ja": "全然大丈夫だよ！気にしないで！",
+      "textbook": "Don't worry about it.",
+      "pronunciationTip": "ノー ウォリーズ アット オール！",
+      "nuance": "イギリスでも日常でよく使われる温かいフォロー表現。",
+      "casual": 2,
+      "alt": [
+        "Not a problem! (問題ないよ！)",
+        "Don't mention it! (どういたしまして！)"
+      ]
+    },
+    {
+      "id": "uk-s1",
+      "scene": "social",
+      "text": "What do you get up to at the weekend?",
+      "ja": "週末は普段何をして過ごすの？",
+      "textbook": "What do you do on weekends? (US)",
+      "pronunciationTip": "ワット ドゥ ユー ゲット アップ トゥ アット ザ ウィークエンド？",
+      "nuance": "イギリスでは at the weekend（USは on the weekend）を使う！",
+      "casual": 2,
+      "alt": [
+        "Are you into music? (音楽好き？)",
+        "Same here! (私も同じ！)"
+      ]
+    },
+    {
+      "id": "uk-s2",
+      "scene": "social",
+      "text": "Are you on Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "Do you use Instagram?",
+      "pronunciationTip": "アー ユー オン インスタグラム？",
+      "nuance": "友達づくりやイベントでのSNS交換の定番。",
+      "casual": 2,
+      "alt": [
+        "Let's keep in touch! (また連絡しようね！)",
+        "I'll give you a follow! (フォローするね！)"
+      ]
+    },
+    {
+      "id": "uk-s3",
+      "scene": "social",
+      "text": "Had a brilliant time today!",
+      "ja": "今日めちゃくちゃ楽しかった！",
+      "textbook": "I had a great time today.",
+      "pronunciationTip": "ハド ア ブリリアント タイム トゥデイ！",
+      "nuance": "楽しい時間のあとに添えるイギリス流の最高の一言。",
+      "casual": 2,
+      "alt": [
+        "Lovely catching up! (久しぶりに話せてよかった！)",
+        "See you soon! (またすぐね！)"
+      ]
+    },
+    {
+      "id": "uk-b1",
+      "scene": "trouble",
+      "text": "Sorry, could you say that again?",
+      "ja": "すみません、もう一度言ってもらえますか？",
+      "textbook": "Please repeat that.",
+      "pronunciationTip": "ソーリー、クッジュ セイ ザット アゲイン？",
+      "nuance": "聞き取れなかったときのイギリス流の丁寧な聞き返し。",
+      "casual": 2,
+      "alt": [
+        "Sorry, I didn't quite catch that. (うまく聞き取れなくて…)",
+        "Pardon? (もう一度？)"
+      ]
+    },
+    {
+      "id": "uk-b2",
+      "scene": "trouble",
+      "text": "Could you speak a bit slower, please?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Please speak slowly.",
+      "pronunciationTip": "クッジュ スピーク ア ビット スロウアー、プリーズ？",
+      "nuance": "a bit（ちょっと）を入れるととてもイギリスらしい柔らかい頼み方になる。",
+      "casual": 2,
+      "alt": [
+        "What does that mean? (それどういう意味？)",
+        "How do you say this? (これ何て言うの？)"
+      ]
+    },
+    {
+      "id": "uk-b3",
+      "scene": "trouble",
+      "text": "I'm still getting used to British English.",
+      "ja": "イギリス英語にまだ慣れているところなんです。",
+      "textbook": "I'm learning British English.",
+      "pronunciationTip": "アイム スティル ゲッティング ユーズド トゥ ブリティッシュ イングリッシュ",
+      "nuance": "これを言うと現地の人が笑顔でイギリスの面白いスラングを教えてくれる！",
+      "casual": 2,
+      "alt": [
+        "My English is still a work in progress.",
+        "Thanks for being so patient! (ゆっくり聞いてくれてありがとう)"
+      ]
+    }
+  ]
+}

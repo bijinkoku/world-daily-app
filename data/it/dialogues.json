@@ -1,0 +1,140 @@
+{
+  "dialogues": [
+    {
+      "id": "it-bar",
+      "title": "ローマのバールでエスプレッソ",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "ローマの朝、バールのカウンターでエスプレッソを注文する場面。",
+      "partnerName": "バリスタ",
+      "turns": [
+        {
+          "partnerText": "Buongiorno! Cosa prende?",
+          "partnerJa": "おはようございます！何になさいますか？",
+          "userJa": "エスプレッソを1つお願いします。",
+          "userText": "Un caffè, per favore.",
+          "tip": "ウン カッフェ、ペル ファヴォーレ",
+          "accept": [
+            "un caffe per favore",
+            "un caffe"
+          ]
+        },
+        {
+          "partnerText": "Subito! Ecco a lei!",
+          "partnerJa": "すぐに！はいどうぞ！",
+          "userJa": "めっちゃ美味しい！ありがとう！",
+          "userText": "Buonissimo! Grazie mille!",
+          "tip": "ブオニッシモ！グラッツィエ ミッレ！",
+          "accept": [
+            "buonissimo",
+            "grazie mille"
+          ]
+        },
+        {
+          "partnerText": "Prego!",
+          "partnerJa": "どういたしまして！",
+          "userJa": "お会計お願いします。",
+          "userText": "Il conto, per favore.",
+          "tip": "イル コント、ペル ファヴォーレ",
+          "accept": [
+            "il conto per favore",
+            "il conto"
+          ]
+        }
+      ],
+      "closingText": "Grazie a lei, buona giornata!",
+      "closingJa": "ありがとう、よい一日を！"
+    },
+    {
+      "id": "it-friend",
+      "title": "フィレンツェで友達とインスタ交換",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "フィレンツェの広場で意気投合したイタリア人とSNS交換する場面。",
+      "partnerName": "マルコ",
+      "turns": [
+        {
+          "partnerText": "Ciao! Parli benissimo italiano!",
+          "partnerJa": "チャオ！イタリア語すごく上手だね！",
+          "userJa": "イタリア語はまだ勉強中なんです。",
+          "userText": "Sto ancora imparando l'italiano.",
+          "tip": "スト アンコーラ インパランド リタリアーノ",
+          "accept": [
+            "sto ancora imparando litaliano"
+          ]
+        },
+        {
+          "partnerText": "Fantastico! Hai Instagram?",
+          "partnerJa": "最高だね！インスタやってる？",
+          "userJa": "完璧！今日めっちゃ楽しかった！",
+          "userText": "Perfetto! Mi sono divertito tantissimo oggi!",
+          "tip": "ペルフェット！ミ ソノ ディヴェルティート タンティッシモ オッジ！",
+          "accept": [
+            "perfetto",
+            "mi sono divertito tantissimo oggi"
+          ]
+        },
+        {
+          "partnerText": "Anch'io! Restiamo in contatto!",
+          "partnerJa": "僕もだよ！また連絡しようね！",
+          "userJa": "またすぐ会おうね！",
+          "userText": "Ci vediamo presto!",
+          "tip": "チ ヴェディアーモ プレスト！",
+          "accept": [
+            "ci vediamo presto",
+            "a presto"
+          ]
+        }
+      ],
+      "closingText": "Ciao, a presto!",
+      "closingJa": "チャオ、またすぐね！"
+    },
+    {
+      "id": "it-shop",
+      "title": "ミラノのショップでお買い物",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "ミラノの雑貨屋で値段を聞いて楽しく買い物する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Buongiorno! Posso aiutarla?",
+          "partnerJa": "こんにちは！お手伝いしましょうか？",
+          "userJa": "これいくらですか？",
+          "userText": "Quanto costa questo?",
+          "tip": "クアント コスタ クエスト？",
+          "accept": [
+            "quanto costa questo"
+          ]
+        },
+        {
+          "partnerText": "Costa venti euro.",
+          "partnerJa": "20ユーロですよ。",
+          "userJa": "完璧！ありがとう！",
+          "userText": "Perfetto! Grazie mille!",
+          "tip": "ペルフェット！グラッツィエ ミッレ！",
+          "accept": [
+            "perfetto",
+            "grazie mille"
+          ]
+        },
+        {
+          "partnerText": "Prego! Buona giornata!",
+          "partnerJa": "どういたしまして！よい一日を！",
+          "userJa": "よい一日を！",
+          "userText": "Buona giornata!",
+          "tip": "ブオナ ジョルナータ！",
+          "accept": [
+            "buona giornata",
+            "ciao"
+          ]
+        }
+      ],
+      "closingText": "Arrivederci!",
+      "closingJa": "さようなら！"
+    }
+  ]
+}

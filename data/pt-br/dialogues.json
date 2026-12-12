@@ -1,0 +1,140 @@
+{
+  "dialogues": [
+    {
+      "id": "br-cafe",
+      "title": "サンパウロのカフェで注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "サンパウロのカフェでアイスコーヒーを注文して感想を伝える場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Oi! Tudo bem? O que você vai querer?",
+          "partnerJa": "やあ！元気？何にしますか？",
+          "userJa": "アイスコーヒーを1つお願いします。",
+          "userText": "Um café gelado, por favor.",
+          "tip": "ウン カフェ ジェラード、ポル ファヴォール",
+          "accept": [
+            "um cafe gelado por favor",
+            "um cafe gelado"
+          ]
+        },
+        {
+          "partnerText": "Beleza! Aqui está seu café!",
+          "partnerJa": "了解！はいコーヒーどうぞ！",
+          "userJa": "めっちゃ美味しい！ありがとう！",
+          "userText": "Está uma delícia! Valeu!",
+          "tip": "エスタ ウマ デリシア！ヴァレウ！",
+          "accept": [
+            "esta uma delicia",
+            "valeu"
+          ]
+        },
+        {
+          "partnerText": "Imagina! Precisa de mais alguma coisa?",
+          "partnerJa": "どういたしまして！他に何か必要ですか？",
+          "userJa": "お会計お願いします。",
+          "userText": "A conta, por favor.",
+          "tip": "ア コンタ、ポル ファヴォール",
+          "accept": [
+            "a conta por favor",
+            "a conta"
+          ]
+        }
+      ],
+      "closingText": "Beleza! Até mais, tchau!",
+      "closingJa": "了解！またね、バイバイ！"
+    },
+    {
+      "id": "br-friend",
+      "title": "リオで友達になってインスタ交換",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "リオのカフェで仲良くなったブラジル人とインスタ交換する場面。",
+      "partnerName": "ガブリエル",
+      "turns": [
+        {
+          "partnerText": "Oi! Que legal, você fala português!",
+          "partnerJa": "やあ！すごいね、ポルトガル語話すんだ！",
+          "userJa": "ポルトガル語はまだ勉強中なんです。",
+          "userText": "Ainda estou aprendendo português.",
+          "tip": "アインダ エストウ アプレンデンド ポルトゥゲス",
+          "accept": [
+            "ainda estou aprendendo portugues"
+          ]
+        },
+        {
+          "partnerText": "Show! Você tem Instagram?",
+          "partnerJa": "最高！インスタやってる？",
+          "userJa": "了解！今日めっちゃ最高だった！",
+          "userText": "Beleza! Hoje foi demais!",
+          "tip": "ベレーザ！オージ フォイ ジマイス！",
+          "accept": [
+            "beleza",
+            "hoje foi demais"
+          ]
+        },
+        {
+          "partnerText": "Com certeza! A gente se fala!",
+          "partnerJa": "もちろん！また話そうね！",
+          "userJa": "ありがとう！またね！",
+          "userText": "Valeu! Até mais!",
+          "tip": "ヴァレウ！アテ マイス！",
+          "accept": [
+            "valeu ate mais",
+            "ate mais"
+          ]
+        }
+      ],
+      "closingText": "Tchau, se cuida!",
+      "closingJa": "バイバイ、気をつけてね！"
+    },
+    {
+      "id": "br-shop",
+      "title": "マーケットでお買い物",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "サンパウロの雑貨マーケットで値段を聞いて買い物する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Oi! Tudo bem? Pode ficar à vontade!",
+          "partnerJa": "こんにちは！元気？自由に見ていってね！",
+          "userJa": "これいくらですか？",
+          "userText": "Quanto custa isso?",
+          "tip": "クアント クスタ イッソ？",
+          "accept": [
+            "quanto custa isso"
+          ]
+        },
+        {
+          "partnerText": "Trinta reais!",
+          "partnerJa": "30レアルだよ！",
+          "userJa": "了解！ありがとう！",
+          "userText": "Beleza! Valeu!",
+          "tip": "ベレーザ！ヴァレウ！",
+          "accept": [
+            "beleza valeu",
+            "valeu"
+          ]
+        },
+        {
+          "partnerText": "Imagina! Bom passeio!",
+          "partnerJa": "どういたしまして！楽しんでね！",
+          "userJa": "またね！",
+          "userText": "Até mais!",
+          "tip": "アテ マイス！",
+          "accept": [
+            "ate mais",
+            "tchau"
+          ]
+        }
+      ],
+      "closingText": "Tchau!",
+      "closingJa": "バイバイ！"
+    }
+  ]
+}

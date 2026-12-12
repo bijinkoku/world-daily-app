@@ -1,0 +1,398 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#16a34a",
+      "desc": "ブラジルで毎日飛び交う陽気で温かい相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#facc15",
+      "desc": "Oi! Tudo bem? から始まるフレンドリーな挨拶"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f97316",
+      "desc": "カフェ・シュラスコ・アサイー屋での注文＆感想"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "リオ・サンパウロ旅の買い物・写真のお願い"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "ブラジル流の柔らかい頼み方・誘い方"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・気にしないで、を温かく伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "趣味トーク・SNS交換で一気に仲良くなる表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#06b6d4",
+      "desc": "聞き取れなかったときに笑顔でつなぐフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "br-r1",
+      "scene": "reactions",
+      "text": "Beleza!",
+      "ja": "了解！いいね！バッチリ！",
+      "textbook": "Tudo certo.",
+      "pronunciationTip": "ベレーザ！",
+      "nuance": "ブラジルで1日何十回も使う超定番の「OK！いいね！」。",
+      "casual": 2,
+      "alt": [
+        "Que legal! (ケ レガウ！めっちゃいいね！)",
+        "Show! (ショウ！最高！)"
+      ]
+    },
+    {
+      "id": "br-r2",
+      "scene": "reactions",
+      "text": "Sério?!",
+      "ja": "マジで！？本当！？",
+      "textbook": "É verdade?",
+      "pronunciationTip": "セリオ？！（語尾を上げて）",
+      "nuance": "驚いたときにパッと出るネイティブ定番表現。",
+      "casual": 2,
+      "alt": [
+        "Nossa! (ノッサ！うわあ！すごい！)",
+        "Mentira! (メンチーラ！うそでしょ！)"
+      ]
+    },
+    {
+      "id": "br-r3",
+      "scene": "reactions",
+      "text": "Valeu!",
+      "ja": "ありがとう！サンキュー！",
+      "textbook": "Muito obrigado.",
+      "pronunciationTip": "ヴァレウ！",
+      "nuance": "ブラジル流のカジュアルで温かい「ありがとう！」。丁寧なら Obrigado / Obrigada。",
+      "casual": 2,
+      "alt": [
+        "Obrigado! (ありがとう・男性話者)",
+        "Obrigada! (ありがとう・女性話者)"
+      ]
+    },
+    {
+      "id": "br-g1",
+      "scene": "greetings",
+      "text": "Oi! Tudo bem?",
+      "ja": "やあ！元気？",
+      "textbook": "Olá, como vai?",
+      "pronunciationTip": "オイ！トゥード ベン？",
+      "nuance": "ブラジルで一番使われる挨拶。返しはそのまま「Tudo bem, e você?（元気だよ、そっちは？）」！",
+      "casual": 2,
+      "alt": [
+        "Tudo ótimo! (最高に元気だよ！)",
+        "E aí? (イ アイ？よっ、調子どう？)"
+      ]
+    },
+    {
+      "id": "br-g2",
+      "scene": "greetings",
+      "text": "Muito prazer!",
+      "ja": "はじめまして！",
+      "textbook": "Prazer em conhecê-lo.",
+      "pronunciationTip": "ムイト プラゼール！",
+      "nuance": "初対面の挨拶の定番。笑顔で言えばすぐ仲良くなれる。",
+      "casual": 2,
+      "alt": [
+        "Prazer! (はじめまして！・短縮)",
+        "Quanto tempo! (お久しぶり！)"
+      ]
+    },
+    {
+      "id": "br-g3",
+      "scene": "greetings",
+      "text": "Até mais!",
+      "ja": "またね！じゃあまた！",
+      "textbook": "Até logo.",
+      "pronunciationTip": "アテ マイス！",
+      "nuance": "別れ際の明るい定番挨拶。「Tchau!（チャウ）」とセットで使うことも多い。",
+      "casual": 2,
+      "alt": [
+        "Tchau! (バイバイ！)",
+        "Se cuida! (気をつけてね！)"
+      ]
+    },
+    {
+      "id": "br-c1",
+      "scene": "cafe",
+      "text": "Um café gelado, por favor.",
+      "ja": "アイスコーヒーを1つお願いします。",
+      "textbook": "Eu gostaria de um café gelado.",
+      "pronunciationTip": "ウン カフェ ジェラード、ポル ファヴォール",
+      "nuance": "カフェやジューススタンドでそのまま使える注文フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Um açaí, por favor. (アサイー1つください)",
+        "Um pão de queijo! (ポンデケージョ1つ！)"
+      ]
+    },
+    {
+      "id": "br-c2",
+      "scene": "cafe",
+      "text": "A conta, por favor.",
+      "ja": "お会計お願いします。",
+      "textbook": "Pode trazer a conta, por favor?",
+      "pronunciationTip": "ア コンタ、ポル ファヴォール",
+      "nuance": "レストランやカフェでのお会計の基本。",
+      "casual": 2,
+      "alt": [
+        "Aceita cartão? (カード使えますか？)",
+        "Para viagem, por favor. (持ち帰りでお願いします)"
+      ]
+    },
+    {
+      "id": "br-c3",
+      "scene": "cafe",
+      "text": "Está uma delícia!",
+      "ja": "めっちゃ美味しい！絶品！",
+      "textbook": "Está muito gostoso.",
+      "pronunciationTip": "エスタ ウマ デリシア！",
+      "nuance": "ブラジル料理やアサイーを食べて感動したときの最高の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Muito bom! (めっちゃ美味しい！)",
+        "Adorei! (大好きになった！)"
+      ]
+    },
+    {
+      "id": "br-t1",
+      "scene": "travel",
+      "text": "Quanto custa isso?",
+      "ja": "これいくらですか？",
+      "textbook": "Qual é o preço?",
+      "pronunciationTip": "クアント クスタ イッソ？",
+      "nuance": "マーケットやビーチ沿いのお店で値段を聞く定番。",
+      "casual": 2,
+      "alt": [
+        "Quanto fica? (合計いくらになりますか？)",
+        "Posso experimentar? (試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "br-t2",
+      "scene": "travel",
+      "text": "Estou só dando uma olhadinha, obrigado.",
+      "ja": "ちょっと見てるだけです、ありがとう。",
+      "textbook": "Estou apenas olhando.",
+      "pronunciationTip": "エストウ ソー ダンド ウマ オジャジーニャ、オブリガード",
+      "nuance": "「olhadinha（ちょっと見）」と縮小辞を使うのが超ブラジル流！",
+      "casual": 2,
+      "alt": [
+        "Só olhando, valeu! (見てるだけ、ありがと！)",
+        "Não precisa de sacola. (袋は大丈夫です)"
+      ]
+    },
+    {
+      "id": "br-t3",
+      "scene": "travel",
+      "text": "Você pode tirar uma foto para mim?",
+      "ja": "写真を撮ってもらえますか？",
+      "textbook": "Poderia tirar uma foto?",
+      "pronunciationTip": "ヴォセ ポージ チラー ウマ フォト パラ ミン？",
+      "nuance": "リオやサンパウロの観光地で写真をお願いするときの自然な表現。",
+      "casual": 2,
+      "alt": [
+        "Muito obrigado! (本当にありがとう！)",
+        "Como chego lá? (そこどうやって行きますか？)"
+      ]
+    },
+    {
+      "id": "br-q1",
+      "scene": "requests",
+      "text": "Pode me dar uma ajudinha?",
+      "ja": "ちょっと手伝ってもらえますか？",
+      "textbook": "Você pode me ajudar?",
+      "pronunciationTip": "ポージ ミ ダー ウマ アジュジーニャ？",
+      "nuance": "「ajudinha（ちょっとした助け）」で可愛く柔らかく頼める！",
+      "casual": 2,
+      "alt": [
+        "Com licença! (すみません、通ります！)",
+        "Só um minutinho! (ちょっと1分待ってね)"
+      ]
+    },
+    {
+      "id": "br-q2",
+      "scene": "requests",
+      "text": "Vamos juntos?",
+      "ja": "一緒に行かない？",
+      "textbook": "Quer ir comigo?",
+      "pronunciationTip": "ヴァモス ジュントス？",
+      "nuance": "カフェやビーチに気軽に誘う一言。",
+      "casual": 2,
+      "alt": [
+        "Bora! (ボラ！よし行こう！・ブラジル超頻出)",
+        "Com certeza! (もちろん！)"
+      ]
+    },
+    {
+      "id": "br-q3",
+      "scene": "requests",
+      "text": "Que pena, hoje não consigo.",
+      "ja": "残念だけど、今日は行けないんだ。",
+      "textbook": "Desculpe, hoje não posso.",
+      "pronunciationTip": "ケ ペナ、オージ ナウン コンシーゴ",
+      "nuance": "Que pena（残念！）を添えて優しく断る表現。",
+      "casual": 2,
+      "alt": [
+        "Na próxima a gente vai! (次は絶対行こうね！)",
+        "Fica para a próxima! (また次回に！)"
+      ]
+    },
+    {
+      "id": "br-f1",
+      "scene": "feelings",
+      "text": "Estou muito feliz!",
+      "ja": "めっちゃ嬉しい！",
+      "textbook": "Fico muito feliz.",
+      "pronunciationTip": "エストウ ムイト フェリス！",
+      "nuance": "素直な喜びをストレートに伝える定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Que alegria! (嬉しいな！)",
+        "Estou animado! (ワクワクしてる！)"
+      ]
+    },
+    {
+      "id": "br-f2",
+      "scene": "feelings",
+      "text": "Desculpa, cheguei atrasado.",
+      "ja": "ごめん、遅れちゃった。",
+      "textbook": "Desculpe pelo atraso.",
+      "pronunciationTip": "デスクウパ、シェゲイ アトラザード（女性は atrasada）",
+      "nuance": "待ち合わせに遅れたときの自然な謝罪。",
+      "casual": 2,
+      "alt": [
+        "Foi mal! (ごめんごめん！・超カジュアル)",
+        "Desculpa! (すみません／ごめん！)"
+      ]
+    },
+    {
+      "id": "br-f3",
+      "scene": "feelings",
+      "text": "Imagina!",
+      "ja": "気にしないで！どういたしまして！",
+      "textbook": "De nada.",
+      "pronunciationTip": "イマジナ！",
+      "nuance": "ブラジル人が「ありがとう」「ごめん」の両方に笑顔で返す超温かい一言！",
+      "casual": 2,
+      "alt": [
+        "Tranquilo! (大丈夫だよ！)",
+        "Sem problema! (問題ないよ！)"
+      ]
+    },
+    {
+      "id": "br-s1",
+      "scene": "social",
+      "text": "O que você gosta de fazer no tempo livre?",
+      "ja": "休みの日は何をするのが好き？",
+      "textbook": "Quais são seus hobbies?",
+      "pronunciationTip": "オ ケ ヴォセ ゴスタ ジ ファゼール ノ テンポ リーヴレ？",
+      "nuance": "陽気なブラジル人と趣味の話で一気に盛り上がる質問。",
+      "casual": 2,
+      "alt": [
+        "Eu também adoro! (私も大好き！)",
+        "Você é de onde? (出身はどこ？)"
+      ]
+    },
+    {
+      "id": "br-s2",
+      "scene": "social",
+      "text": "Você tem Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "Qual é o seu Instagram?",
+      "pronunciationTip": "ヴォセ テン インスタグラム？",
+      "nuance": "ブラジルは世界有数のInstagram大国！すぐ繋がれる。",
+      "casual": 2,
+      "alt": [
+        "Me passa seu Insta! (インスタ教えて！)",
+        "A gente se fala! (また話そうね！)"
+      ]
+    },
+    {
+      "id": "br-s3",
+      "scene": "social",
+      "text": "Hoje foi demais!",
+      "ja": "今日めっちゃ最高だった！",
+      "textbook": "Hoje foi muito divertido.",
+      "pronunciationTip": "オージ フォイ ジマイス！",
+      "nuance": "demais（最高すぎる！）で楽しい一日を締めくくるブラジル流。",
+      "casual": 2,
+      "alt": [
+        "Adorei te conhecer! (会えて本当によかった！)",
+        "Até mais! (またね！)"
+      ]
+    },
+    {
+      "id": "br-b1",
+      "scene": "trouble",
+      "text": "Desculpa, pode repetir?",
+      "ja": "すみません、もう一度言ってもらえますか？",
+      "textbook": "Poderia repetir, por favor?",
+      "pronunciationTip": "デスクウパ、ポージ ヘペチール？",
+      "nuance": "聞き取れなかったときの丁寧で自然な聞き返し。",
+      "casual": 2,
+      "alt": [
+        "Não entendi bem. (よく聞き取れませんでした)",
+        "Como? (えっ、何ですか？)"
+      ]
+    },
+    {
+      "id": "br-b2",
+      "scene": "trouble",
+      "text": "Pode falar um pouquinho mais devagar?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Fale mais devagar, por favor.",
+      "pronunciationTip": "ポージ ファラー ウン ポウキーニョ マイス ジヴァガール？",
+      "nuance": "pouquinho（ちょっとだけ）を入れるとブラジルらしく柔らかい。",
+      "casual": 2,
+      "alt": [
+        "O que significa isso? (それどういう意味？)",
+        "Como se diz isso em português? (ポルトガル語で何て言うの？)"
+      ]
+    },
+    {
+      "id": "br-b3",
+      "scene": "trouble",
+      "text": "Ainda estou aprendendo português.",
+      "ja": "ポルトガル語はまだ勉強中なんです。",
+      "textbook": "Estou estudando português.",
+      "pronunciationTip": "アインダ エストウ アプレンデンド ポルトゥゲス",
+      "nuance": "ブラジル人は自分の言葉を学んでくれる外国人をめちゃくちゃ歓迎してくれる！",
+      "casual": 2,
+      "alt": [
+        "Falo só um pouquinho. (少しだけ話せます)",
+        "Entendi! (わかりました！)"
+      ]
+    }
+  ]
+}

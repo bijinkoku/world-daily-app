@@ -1,0 +1,140 @@
+{
+  "dialogues": [
+    {
+      "id": "de-cafe",
+      "title": "ベルリンのカフェでコーヒー注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "ベルリンの人気カフェでアイスコーヒーをテイクアウトする場面。",
+      "partnerName": "バリスタ",
+      "turns": [
+        {
+          "partnerText": "Hallo! Was darf es sein?",
+          "partnerJa": "こんにちは！何になさいますか？",
+          "userJa": "アイスコーヒーを1つお願いします。",
+          "userText": "Einen Eiskaffee, bitte.",
+          "tip": "アイネン アイスカフェ、ビッテ",
+          "accept": [
+            "einen eiskaffee bitte",
+            "eiskaffee bitte"
+          ]
+        },
+        {
+          "partnerText": "Hier trinken oder zum Mitnehmen?",
+          "partnerJa": "店内ですか、お持ち帰りですか？",
+          "userJa": "持ち帰りでお願いします。",
+          "userText": "Zum Mitnehmen, bitte.",
+          "tip": "ツム ミットネーメン、ビッテ",
+          "accept": [
+            "zum mitnehmen bitte",
+            "zum mitnehmen"
+          ]
+        },
+        {
+          "partnerText": "Alles klar, bitteschön!",
+          "partnerJa": "了解です、はいどうぞ！",
+          "userJa": "ありがとう！よい一日を！",
+          "userText": "Vielen Dank! Schönen Tag noch!",
+          "tip": "フィーレン ダンク！シェーネン ターク ノッホ！",
+          "accept": [
+            "vielen dank",
+            "schonen tag noch"
+          ]
+        }
+      ],
+      "closingText": "Danke, dir auch! Tschüss!",
+      "closingJa": "ありがとう、あなたもね！バイバイ！"
+    },
+    {
+      "id": "de-friend",
+      "title": "ベルリンで友達とインスタ交換",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "イベントで仲良くなったドイツ人とSNS交換する場面。",
+      "partnerName": "ルーカス",
+      "turns": [
+        {
+          "partnerText": "Hey! Du sprichst echt gut Deutsch!",
+          "partnerJa": "やあ！ドイツ語めっちゃ上手だね！",
+          "userJa": "ドイツ語はまだ勉強中なんです。",
+          "userText": "Ich lerne noch Deutsch.",
+          "tip": "イッヒ レルネ ノッホ ドイチュ",
+          "accept": [
+            "ich lerne noch deutsch"
+          ]
+        },
+        {
+          "partnerText": "Cool! Hast du Instagram?",
+          "partnerJa": "いいね！インスタやってる？",
+          "userJa": "了解！今日めっちゃ楽しかった！",
+          "userText": "Alles klar! Es hat heute total Spaß gemacht!",
+          "tip": "アレス クラー！エス ハット ホイテ トタール シュパース ゲマハト！",
+          "accept": [
+            "alles klar",
+            "es hat heute total spass gemacht"
+          ]
+        },
+        {
+          "partnerText": "Mir auch! Bleiben wir in Kontakt!",
+          "partnerJa": "僕もだよ！また連絡しようね！",
+          "userJa": "またすぐね！",
+          "userText": "Bis bald!",
+          "tip": "ビス バルト！",
+          "accept": [
+            "bis bald",
+            "tschuss"
+          ]
+        }
+      ],
+      "closingText": "Tschüss, bis bald!",
+      "closingJa": "バイバイ、またすぐね！"
+    },
+    {
+      "id": "de-market",
+      "title": "マーケットでお買い物＆美味しい感想",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "ミュンヘンのマーケットで値段を聞いて食べる場面。",
+      "partnerName": "店主",
+      "turns": [
+        {
+          "partnerText": "Hallo! Kann ich helfen?",
+          "partnerJa": "こんにちは！お手伝いしましょうか？",
+          "userJa": "これいくらですか？",
+          "userText": "Was kostet das?",
+          "tip": "ヴァス コステット ダス？",
+          "accept": [
+            "was kostet das"
+          ]
+        },
+        {
+          "partnerText": "Vier Euro fünfzig!",
+          "partnerJa": "4ユーロ50セントだよ！",
+          "userJa": "了解！これめっちゃ美味しい！",
+          "userText": "Alles klar! Das ist super lecker!",
+          "tip": "アレス クラー！ダス イスト スーパー レッカー！",
+          "accept": [
+            "alles klar",
+            "das ist super lecker"
+          ]
+        },
+        {
+          "partnerText": "Das freut mich!",
+          "partnerJa": "よかったよ！",
+          "userJa": "ありがとう！バイバイ！",
+          "userText": "Vielen Dank! Tschüss!",
+          "tip": "フィーレン ダンク！チュース！",
+          "accept": [
+            "vielen dank",
+            "tschuss"
+          ]
+        }
+      ],
+      "closingText": "Tschüss, schönen Tag!",
+      "closingJa": "バイバイ、よい一日を！"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "dialogues": [
+    {
+      "id": "id-warung",
+      "title": "バリ島のカフェで注文＆感想",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "ウブドのおしゃれカフェでアイスコーヒーとご飯を楽しむ場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Halo! Mau pesan apa?",
+          "partnerJa": "こんにちは！何をご注文されますか？",
+          "userJa": "アイスコーヒーを1つください。",
+          "userText": "Saya mau es kopi satu, ya.",
+          "tip": "サヤ マウ エス コピ サトゥ、ヤ",
+          "accept": [
+            "saya mau es kopi satu ya",
+            "es kopi satu"
+          ]
+        },
+        {
+          "partnerText": "Siap! Ini es kopinya, silakan!",
+          "partnerJa": "了解です！アイスコーヒーどうぞ！",
+          "userJa": "めっちゃ美味しい！最高！",
+          "userText": "Enak banget! Mantap!",
+          "tip": "エナック バンゲット！マンタップ！",
+          "accept": [
+            "enak banget",
+            "mantap"
+          ]
+        },
+        {
+          "partnerText": "Wah, makasih banyak!",
+          "partnerJa": "わあ、本当にありがとう！",
+          "userJa": "お会計お願いします！",
+          "userText": "Minta bonnya, ya!",
+          "tip": "ミンタ ボンニャ、ヤ！",
+          "accept": [
+            "minta bonnya ya",
+            "minta bonnya"
+          ]
+        }
+      ],
+      "closingText": "Sama-sama! Sampai jumpa lagi!",
+      "closingJa": "どういたしまして！またお越しくださいね！"
+    },
+    {
+      "id": "id-friend",
+      "title": "バリ島で友達になってインスタ交換",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "ビーチカフェで仲良くなったインドネシア人とSNS交換する場面。",
+      "partnerName": "プトゥ",
+      "turns": [
+        {
+          "partnerText": "Wah, bahasa Indonesiamu bagus!",
+          "partnerJa": "わあ、インドネシア語上手だね！",
+          "userJa": "インドネシア語はまだ勉強中なんです。",
+          "userText": "Saya masih belajar bahasa Indonesia.",
+          "tip": "サヤ マシ ブラジャール バハサ インドネシア",
+          "accept": [
+            "saya masih belajar bahasa indonesia"
+          ]
+        },
+        {
+          "partnerText": "Keren! Kamu punya Instagram?",
+          "partnerJa": "すごいね！インスタやってる？",
+          "userJa": "いいよ！今日めっちゃ楽しかった！",
+          "userText": "Boleh! Hari ini seru banget!",
+          "tip": "ボレー！ハリ イニ スル バンゲット！",
+          "accept": [
+            "boleh",
+            "hari ini seru banget"
+          ]
+        },
+        {
+          "partnerText": "Sama-sama! Tetap kontak ya!",
+          "partnerJa": "こちらこそ！また連絡しようね！",
+          "userJa": "また今度会おうね！",
+          "userText": "Sampai jumpa lagi!",
+          "tip": "サンパイ ジュンパ ラギ！",
+          "accept": [
+            "sampai jumpa lagi",
+            "sampai jumpa"
+          ]
+        }
+      ],
+      "closingText": "Hati-hati di jalan, dadah!",
+      "closingJa": "気をつけてね、バイバイ！"
+    },
+    {
+      "id": "id-market",
+      "title": "ウブド市場でお買い物",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "ウブド市場で雑貨の値段を聞いて買う場面。",
+      "partnerName": "お店の人",
+      "turns": [
+        {
+          "partnerText": "Halo! Lihat-lihat dulu ya!",
+          "partnerJa": "こんにちは！見ていってね！",
+          "userJa": "これいくらですか？",
+          "userText": "Berapa harganya?",
+          "tip": "ブラパ ハルガニャ？",
+          "accept": [
+            "berapa harganya"
+          ]
+        },
+        {
+          "partnerText": "Lima puluh ribu rupiah!",
+          "partnerJa": "5万ルピアだよ！",
+          "userJa": "最高！ありがとう！",
+          "userText": "Mantap! Makasih banyak!",
+          "tip": "マンタップ！マカシ バニャック！",
+          "accept": [
+            "mantap",
+            "makasih banyak"
+          ]
+        },
+        {
+          "partnerText": "Sama-sama!",
+          "partnerJa": "どういたしまして！",
+          "userJa": "また今度会おうね！",
+          "userText": "Sampai jumpa lagi!",
+          "tip": "サンパイ ジュンパ ラギ！",
+          "accept": [
+            "sampai jumpa lagi",
+            "dadah"
+          ]
+        }
+      ],
+      "closingText": "Dadah!",
+      "closingJa": "バイバイ！"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "dialogues": [
+    {
+      "id": "fr-cafe",
+      "title": "パリのカフェでコーヒー注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "マレ地区のおしゃれなカフェでカフェクレームを注文する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Bonjour ! Qu'est-ce que je vous sers ?",
+          "partnerJa": "こんにちは！何になさいますか？",
+          "userJa": "カフェクレームを1つお願いします。",
+          "userText": "Un café crème, s'il vous plaît.",
+          "tip": "アン カフェ クレーム、シル ヴ プレ",
+          "accept": [
+            "un cafe creme sil vous plait",
+            "un cafe creme"
+          ]
+        },
+        {
+          "partnerText": "Sur place ou à emporter ?",
+          "partnerJa": "店内ですか、お持ち帰りですか？",
+          "userJa": "持ち帰りでお願いします。",
+          "userText": "À emporter, s'il vous plaît.",
+          "tip": "ア アンポルテ、シル ヴ プレ",
+          "accept": [
+            "a emporter sil vous plait",
+            "a emporter"
+          ]
+        },
+        {
+          "partnerText": "Voilà pour vous !",
+          "partnerJa": "はい、どうぞ！",
+          "userJa": "ありがとう！よい一日を！",
+          "userText": "Merci beaucoup ! Bonne journée !",
+          "tip": "メルシー ボークー！ボンヌ ジュルネ！",
+          "accept": [
+            "merci beaucoup bonne journee",
+            "bonne journee"
+          ]
+        }
+      ],
+      "closingText": "Merci, bonne journée à vous aussi !",
+      "closingJa": "ありがとう、あなたもよい一日を！"
+    },
+    {
+      "id": "fr-friend",
+      "title": "パリのギャラリーで友達と交流",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "アートイベントで話が弾んだフランス人とインスタ交換する場面。",
+      "partnerName": "クロエ",
+      "turns": [
+        {
+          "partnerText": "Salut ! Tu parles bien français !",
+          "partnerJa": "やあ！フランス語上手だね！",
+          "userJa": "フランス語はまだ勉強中なんです。",
+          "userText": "J'apprends encore le français.",
+          "tip": "ジャプラン アンコール ル フランセ",
+          "accept": [
+            "japprends encore le francais"
+          ]
+        },
+        {
+          "partnerText": "C'est super ! Tu as Instagram ?",
+          "partnerJa": "すごいね！インスタやってる？",
+          "userJa": "いいね！了解！今日めっちゃ楽しかった！",
+          "userText": "Ça marche ! C'était trop bien aujourd'hui !",
+          "tip": "サ マルシュ！セテ トロ ビアン オジュルドゥイ！",
+          "accept": [
+            "ca marche",
+            "cetait trop bien aujourdhui"
+          ]
+        },
+        {
+          "partnerText": "Carrément ! On reste en contact !",
+          "partnerJa": "ほんとそれ！また連絡しようね！",
+          "userJa": "よい一日を！またすぐね！",
+          "userText": "Bonne journée ! À bientôt !",
+          "tip": "ボンヌ ジュルネ！ア ビアント！",
+          "accept": [
+            "bonne journee",
+            "a bientot"
+          ]
+        }
+      ],
+      "closingText": "À très vite, salut !",
+      "closingJa": "またすぐね、バイバイ！"
+    },
+    {
+      "id": "fr-shop",
+      "title": "パリのマルシェでお買い物",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "週末のマルシェでチーズや雑貨の値段を聞いて買う場面。",
+      "partnerName": "店主",
+      "turns": [
+        {
+          "partnerText": "Bonjour ! Vous désirez ?",
+          "partnerJa": "こんにちは！何をお探しですか？",
+          "userJa": "これいくらですか？",
+          "userText": "C'est combien, s'il vous plaît ?",
+          "tip": "セ コンビアン、シル ヴ プレ？",
+          "accept": [
+            "cest combien sil vous plait",
+            "cest combien"
+          ]
+        },
+        {
+          "partnerText": "C'est cinq euros !",
+          "partnerJa": "5ユーロだよ！",
+          "userJa": "いいね！了解！これめっちゃ美味しい！",
+          "userText": "Ça marche ! C'est trop bon !",
+          "tip": "サ マルシュ！セ トロ ボン！",
+          "accept": [
+            "ca marche",
+            "cest trop bon"
+          ]
+        },
+        {
+          "partnerText": "Merci beaucoup !",
+          "partnerJa": "ありがとうございます！",
+          "userJa": "よい一日を！",
+          "userText": "Bonne journée !",
+          "tip": "ボンヌ ジュルネ！",
+          "accept": [
+            "bonne journee"
+          ]
+        }
+      ],
+      "closingText": "Bonne journée, au revoir !",
+      "closingJa": "よい一日を、さようなら！"
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#22c55e",
+      "desc": "イタリアの街で会話が弾む陽気なリアクション"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#f43f5e",
+      "desc": "Ciaoの先へ！イタリア流の温かい挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "バールやトラットリアでの注文・感動・お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "ローマ・フィレンツェ旅の買い物・写真のお願い"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "フレンドリーに頼む・誘う・断るイタリア語表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫、を表情豊かに伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "趣味トーク・SNS交換で一気に仲良くなる表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#06b6d4",
+      "desc": "聞き取れなかったときに笑顔でつなぐフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "it-r1",
+      "scene": "reactions",
+      "text": "Perfetto!",
+      "ja": "完璧！いいね！それでいこう！",
+      "textbook": "Va benissimo.",
+      "pronunciationTip": "ペルフェット！",
+      "nuance": "イタリア人が1日何回も使う爽快な「いいね！OK！」。",
+      "casual": 2,
+      "alt": [
+        "Fantastico! (最高！)",
+        "Esatto! (まさにその通り！)"
+      ]
+    },
+    {
+      "id": "it-r2",
+      "scene": "reactions",
+      "text": "Davvero?!",
+      "ja": "マジで！？本当！？",
+      "textbook": "Veramente?",
+      "pronunciationTip": "ダッヴェーロ？！（語尾を上げて）",
+      "nuance": "驚きや興味を示すイタリア定番リアクション。",
+      "casual": 2,
+      "alt": [
+        "Ma dai! (うそでしょ！まさか！)",
+        "Sul serio? (本気で？)"
+      ]
+    },
+    {
+      "id": "it-r3",
+      "scene": "reactions",
+      "text": "Va bene!",
+      "ja": "OK！わかったよ！",
+      "textbook": "D'accordo.",
+      "pronunciationTip": "ヴァ ベーネ！",
+      "nuance": "賛成・了解の万能フレーズ。短く「Bene!」もよく使う。",
+      "casual": 2,
+      "alt": [
+        "Certo! (もちろん！)",
+        "Volentieri! (喜んで！)"
+      ]
+    },
+    {
+      "id": "it-g1",
+      "scene": "greetings",
+      "text": "Ciao! Come va?",
+      "ja": "やあ！調子どう？",
+      "textbook": "Buongiorno, come sta?",
+      "pronunciationTip": "チャオ！コメ ヴァ？",
+      "nuance": "友達や気さくなお店での定番挨拶。丁寧にするなら「Buongiorno!（ボンジョルノ）」。",
+      "casual": 2,
+      "alt": [
+        "Buongiorno! (おはようございます／こんにちは)",
+        "Tutto bene! (全部順調だよ！)"
+      ]
+    },
+    {
+      "id": "it-g2",
+      "scene": "greetings",
+      "text": "Piacere!",
+      "ja": "はじめまして！",
+      "textbook": "Molto lieto.",
+      "pronunciationTip": "ピアチェーレ！",
+      "nuance": "短くて覚えやすく、誰にでも使える初対面の挨拶。",
+      "casual": 2,
+      "alt": [
+        "Piacere mio! (こちらこそ！)",
+        "Che bello vederti! (会えて嬉しいよ！)"
+      ]
+    },
+    {
+      "id": "it-g3",
+      "scene": "greetings",
+      "text": "Ci vediamo presto!",
+      "ja": "またすぐ会おうね！",
+      "textbook": "Arrivederci.",
+      "pronunciationTip": "チ ヴェディアーモ プレスト！",
+      "nuance": "温かい別れ際の挨拶。お店を出るときは「Buona giornata!（よい一日を）」。",
+      "casual": 2,
+      "alt": [
+        "Buona giornata! (よい一日を！)",
+        "A presto! (またすぐね！)"
+      ]
+    },
+    {
+      "id": "it-c1",
+      "scene": "cafe",
+      "text": "Un caffè, per favore.",
+      "ja": "エスプレッソを1つお願いします。",
+      "textbook": "Vorrei un caffè, per favore.",
+      "pronunciationTip": "ウン カッフェ、ペル ファヴォーレ",
+      "nuance": "イタリアで「caffè」といえばエスプレッソ！カプチーノは午前中が定番。",
+      "casual": 2,
+      "alt": [
+        "Un cappuccino, per favore. (カプチーノ1つ)",
+        "Un gelato al pistacchio! (ピスタチオのジェラート！)"
+      ]
+    },
+    {
+      "id": "it-c2",
+      "scene": "cafe",
+      "text": "Il conto, per favore.",
+      "ja": "お会計お願いします。",
+      "textbook": "Posso avere il conto?",
+      "pronunciationTip": "イル コント、ペル ファヴォーレ",
+      "nuance": "レストランやバールで必ず使う必須フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Posso pagare con la carta? (カードで払えますか？)",
+        "Da portare via. (持ち帰りで)"
+      ]
+    },
+    {
+      "id": "it-c3",
+      "scene": "cafe",
+      "text": "Buonissimo!",
+      "ja": "めっちゃ美味しい！最高！",
+      "textbook": "È molto buono.",
+      "pronunciationTip": "ブオニッシモ！",
+      "nuance": "パスタやジェラートを食べてこれを言うと、イタリア人は満面の笑みに！",
+      "casual": 2,
+      "alt": [
+        "Delizioso! (絶品！)",
+        "Che buono! (おいしい〜！)"
+      ]
+    },
+    {
+      "id": "it-t1",
+      "scene": "travel",
+      "text": "Quanto costa questo?",
+      "ja": "これいくらですか？",
+      "textbook": "Qual è il prezzo?",
+      "pronunciationTip": "クアント コスタ クエスト？",
+      "nuance": "お店や市場で値段を聞く定番表現。",
+      "casual": 2,
+      "alt": [
+        "Quanto viene? (合計いくらですか？)",
+        "Posso provarlo? (試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "it-t2",
+      "scene": "travel",
+      "text": "Sto solo dando un'occhiata, grazie.",
+      "ja": "ちょっと見ているだけです、ありがとう。",
+      "textbook": "Sto solo guardando.",
+      "pronunciationTip": "スト ソロ ダンド ウノッキアータ、グラッツィエ",
+      "nuance": "ショップで店員さんにスマートに返す一言。",
+      "casual": 2,
+      "alt": [
+        "Guardo solo, grazie. (シンプル版)",
+        "Non serve la busta, grazie. (袋は大丈夫です)"
+      ]
+    },
+    {
+      "id": "it-t3",
+      "scene": "travel",
+      "text": "Mi può fare una foto, per favore?",
+      "ja": "写真を撮ってもらえますか？",
+      "textbook": "Potrebbe scattarmi una foto?",
+      "pronunciationTip": "ミ プオ ファーレ ウナ フォト、ペル ファヴォーレ？",
+      "nuance": "コロッセオやヴェネツィアで写真をお願いするときの丁寧な表現。",
+      "casual": 2,
+      "alt": [
+        "Grazie mille! (本当にありがとう！)",
+        "Dov'è la stazione? (駅はどこですか？)"
+      ]
+    },
+    {
+      "id": "it-q1",
+      "scene": "requests",
+      "text": "Mi può aiutare un attimo?",
+      "ja": "ちょっと手伝ってもらえますか？",
+      "textbook": "Potrebbe aiutarmi?",
+      "pronunciationTip": "ミ プオ アユターレ ウン ナッティモ？",
+      "nuance": "困ったときに優しく助けを求めるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Scusi! (すみません！)",
+        "Un attimo, per favore. (ちょっと待ってください)"
+      ]
+    },
+    {
+      "id": "it-q2",
+      "scene": "requests",
+      "text": "Andiamo insieme?",
+      "ja": "一緒に行かない？",
+      "textbook": "Vuole venire con me?",
+      "pronunciationTip": "アンディアーモ インシエーメ？",
+      "nuance": "食事や散歩に気軽に誘う一言。",
+      "casual": 2,
+      "alt": [
+        "Sì, volentieri! (うん、喜んで！)",
+        "Dai, andiamo! (よし、行こう！)"
+      ]
+    },
+    {
+      "id": "it-q3",
+      "scene": "requests",
+      "text": "Peccato, oggi non posso.",
+      "ja": "残念、今日は行けないんだ。",
+      "textbook": "Mi dispiace, oggi sono occupato.",
+      "pronunciationTip": "ペッカート、オッジ ノン ポッソ",
+      "nuance": "Peccato（残念！）を添えて柔らかく断る表現。",
+      "casual": 2,
+      "alt": [
+        "Sarà per la prossima volta! (また次回ね！)",
+        "Grazie per l'invito! (誘ってくれてありがとう)"
+      ]
+    },
+    {
+      "id": "it-f1",
+      "scene": "feelings",
+      "text": "Sono contentissimo!",
+      "ja": "めっちゃ嬉しい！",
+      "textbook": "Sono molto felice.",
+      "pronunciationTip": "ソノ コンテンティッシモ！（女性は contentissima）",
+      "nuance": "イタリア語らしい最上級「-issimo」で喜びを全開にする表現。",
+      "casual": 2,
+      "alt": [
+        "Non vedo l'ora! (待ちきれない！)",
+        "Che bello! (素敵だね！)"
+      ]
+    },
+    {
+      "id": "it-f2",
+      "scene": "feelings",
+      "text": "Scusa, sono in ritardo.",
+      "ja": "ごめん、遅れちゃった。",
+      "textbook": "Mi scusi per il ritardo.",
+      "pronunciationTip": "スクーザ、ソノ イン リタルド",
+      "nuance": "少し遅れたときの自然な謝罪。",
+      "casual": 2,
+      "alt": [
+        "Mi dispiace! (ごめんなさい！)",
+        "Grazie per aver aspettato! (待っててくれてありがとう)"
+      ]
+    },
+    {
+      "id": "it-f3",
+      "scene": "feelings",
+      "text": "Non ti preoccupare!",
+      "ja": "気にしないで！大丈夫だよ！",
+      "textbook": "Non si preoccupi.",
+      "pronunciationTip": "ノン ティ プレオックパーレ！",
+      "nuance": "温かく相手を安心させるイタリア定番のフォロー。",
+      "casual": 2,
+      "alt": [
+        "Tranquillo! / Tranquilla! (大丈夫だよ！)",
+        "Figurati! (どういたしまして！気にしないで！)"
+      ]
+    },
+    {
+      "id": "it-s1",
+      "scene": "social",
+      "text": "Cosa ti piace fare nel tempo libero?",
+      "ja": "休みの日は何をするのが好き？",
+      "textbook": "Quali sono i suoi hobby?",
+      "pronunciationTip": "コザ ティ ピアーチェ ファーレ ネル テンポ リーベロ？",
+      "nuance": "バールや旅先で仲良くなった人との会話が広がる質問。",
+      "casual": 2,
+      "alt": [
+        "Anche a me! (私も！)",
+        "Di dove sei? (出身はどこ？)"
+      ]
+    },
+    {
+      "id": "it-s2",
+      "scene": "social",
+      "text": "Hai Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "Ha un profilo Instagram?",
+      "pronunciationTip": "アイ インスタグラム？",
+      "nuance": "シンプルにSNSを交換する定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Restiamo in contatto! (また連絡しようね！)",
+        "Ti seguo subito! (すぐフォローするね！)"
+      ]
+    },
+    {
+      "id": "it-s3",
+      "scene": "social",
+      "text": "Mi sono divertito tantissimo oggi!",
+      "ja": "今日めっちゃ楽しかった！",
+      "textbook": "Mi sono divertito molto.",
+      "pronunciationTip": "ミ ソノ ディヴェルティート タンティッシモ オッジ！",
+      "nuance": "楽しい時間を過ごしたあとの最高の一言。",
+      "casual": 2,
+      "alt": [
+        "Grazie di tutto! (いろいろありがとう！)",
+        "Ci vediamo presto! (またすぐね！)"
+      ]
+    },
+    {
+      "id": "it-b1",
+      "scene": "trouble",
+      "text": "Scusi, può ripetere?",
+      "ja": "すみません、もう一度言ってもらえますか？",
+      "textbook": "Potrebbe ripetere, per favore?",
+      "pronunciationTip": "スクージ、プオ リペーテレ？",
+      "nuance": "聞き取れなかったときの丁寧で自然な聞き返し。",
+      "casual": 2,
+      "alt": [
+        "Non ho capito bene. (よく分かりませんでした)",
+        "Come? (えっ、何ですか？)"
+      ]
+    },
+    {
+      "id": "it-b2",
+      "scene": "trouble",
+      "text": "Può parlare un po' più piano?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Parli più lentamente, per favore.",
+      "pronunciationTip": "プオ パルラーレ ウン ポ ピュ ピアーノ？",
+      "nuance": "piano（ゆっくり）を使うのがイタリア語らしい自然な頼み方。",
+      "casual": 2,
+      "alt": [
+        "Cosa significa? (どういう意味ですか？)",
+        "Come si dice in italiano? (イタリア語で何て言うの？)"
+      ]
+    },
+    {
+      "id": "it-b3",
+      "scene": "trouble",
+      "text": "Sto ancora imparando l'italiano.",
+      "ja": "イタリア語はまだ勉強中なんです。",
+      "textbook": "Sto studiando italiano.",
+      "pronunciationTip": "スト アンコーラ インパランド リタリアーノ",
+      "nuance": "これを言うとイタリア人は「Bravo!（すごいね！）」と笑顔で応援してくれる！",
+      "casual": 2,
+      "alt": [
+        "Parlo solo un po' di italiano. (少しだけ話せます)",
+        "Capito! (わかりました！)"
+      ]
+    }
+  ]
+}

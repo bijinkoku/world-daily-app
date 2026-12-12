@@ -1,0 +1,141 @@
+{
+  "dialogues": [
+    {
+      "id": "fil-cafe",
+      "title": "セブ島のカフェで注文＆お会計",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "セブ島の人気カフェでアイスコーヒーを頼み、感想を伝える場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Hello po! Ano po order niyo?",
+          "partnerJa": "こんにちは！ご注文は何になさいますか？",
+          "userJa": "アイスコーヒーを1つください。",
+          "userText": "Pabili po ng iced coffee.",
+          "tip": "パビリ ポ ナン アイスコーヒー",
+          "accept": [
+            "pabili po ng iced coffee",
+            "iced coffee po"
+          ]
+        },
+        {
+          "partnerText": "Here po! Enjoy!",
+          "partnerJa": "はいどうぞ！楽しんでくださいね！",
+          "userJa": "めっちゃ美味しい！ありがとうございます！",
+          "userText": "Ang sarap! Maraming salamat po!",
+          "tip": "アン サラップ！マラミン サラマット ポ！",
+          "accept": [
+            "ang sarap",
+            "maraming salamat po"
+          ]
+        },
+        {
+          "partnerText": "Walang anuman po!",
+          "partnerJa": "どういたしまして！",
+          "userJa": "お会計お願いします！",
+          "userText": "Bill out po!",
+          "tip": "ビル アウト ポ！",
+          "accept": [
+            "bill out po",
+            "bill out"
+          ]
+        }
+      ],
+      "closingText": "Salamat po! Ingat po kayo!",
+      "closingJa": "ありがとうございます！気をつけてね！"
+    },
+    {
+      "id": "fil-friend",
+      "title": "セブ島で友達になってインスタ交換",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "セブ島で仲良くなったフィリピン人の友達とインスタ交換する場面。",
+      "partnerName": "ミカ",
+      "turns": [
+        {
+          "partnerText": "Wow, ang galing mo mag-Tagalog!",
+          "partnerJa": "わあ、タガログ語すごく上手だね！",
+          "userJa": "タガログ語はまだ勉強中なんです。",
+          "userText": "Nag-aaral pa lang ako ng Tagalog.",
+          "tip": "ナグ アアラル パ ラン アコ ナン タガログ",
+          "accept": [
+            "nag aaral pa lang ako ng tagalog"
+          ]
+        },
+        {
+          "partnerText": "Talaga?! Ang galing! May Instagram ka ba?",
+          "partnerJa": "マジで！？すごいね！インスタやってる？",
+          "userJa": "了解です！今日めっちゃ楽しかった！",
+          "userText": "Sige po! Sobrang nag-enjoy ako ngayon!",
+          "tip": "シゲ ポ！ソブラン ナグ エンジョイ アコ ガヨン！",
+          "accept": [
+            "sige po",
+            "sobrang nag enjoy ako ngayon"
+          ]
+        },
+        {
+          "partnerText": "Ako rin! Keep in touch!",
+          "partnerJa": "私も！また連絡しようね！",
+          "userJa": "気をつけてね！またね！",
+          "userText": "Ingat ka! Kita-kits!",
+          "tip": "インガット カ！キタキッツ！",
+          "accept": [
+            "ingat ka",
+            "kita kits"
+          ]
+        }
+      ],
+      "closingText": "Bye, ingat ka rin!",
+      "closingJa": "バイバイ、あなたも気をつけてね！"
+    },
+    {
+      "id": "fil-market",
+      "title": "マーケットでお買い物",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "セブ島のマーケットでお土産の値段を聞いて買う場面。",
+      "partnerName": "お店の人",
+      "turns": [
+        {
+          "partnerText": "Hello po! Tingin lang po kayo!",
+          "partnerJa": "こんにちは！自由に見ていってね！",
+          "userJa": "これいくらですか？",
+          "userText": "Magkano po ito?",
+          "tip": "マグカノ ポ イト？",
+          "accept": [
+            "magkano po ito",
+            "magkano"
+          ]
+        },
+        {
+          "partnerText": "Two hundred pesos po!",
+          "partnerJa": "200ペソですよ！",
+          "userJa": "了解です！ありがとうございます！",
+          "userText": "Sige po! Maraming salamat po!",
+          "tip": "シゲ ポ！マラミン サラマット ポ！",
+          "accept": [
+            "sige po",
+            "maraming salamat po"
+          ]
+        },
+        {
+          "partnerText": "Walang anuman po!",
+          "partnerJa": "どういたしまして！",
+          "userJa": "気をつけてね！",
+          "userText": "Ingat ka!",
+          "tip": "インガット カ！",
+          "accept": [
+            "ingat ka",
+            "salamat po"
+          ]
+        }
+      ],
+      "closingText": "Salamat po, ingat!",
+      "closingJa": "ありがとう、気をつけてね！"
+    }
+  ]
+}
