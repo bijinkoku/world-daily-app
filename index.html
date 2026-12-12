@@ -15,7 +15,7 @@
   <title>World Daily — ちょうどいい世界の日常フレーズ</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <script>if (window.self !== window.top || location.search.includes('embedded=1')) document.body.classList.add('embedded');</script>
@@ -44,7 +44,8 @@
         </div>
       </div>
 
-      <!-- Language Switcher Bar (PC slim scrollbar / Mobile swipe) -->
+      <!-- Area Tabs + Area Languages (2-tier clean navigation) -->
+      <nav id="areaSwitcher" class="area-switcher" role="tablist" aria-label="エリア切り替え"></nav>
       <nav id="langSwitcher" class="lang-switcher" role="tablist" aria-label="言語切り替え"></nav>
 
       <!-- Mode Switch -->
@@ -243,6 +244,6 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

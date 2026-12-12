@@ -16,6 +16,7 @@ const speechSynthOk = typeof window !== 'undefined' && 'speechSynthesis' in wind
 
 const state = {
   areas: [],
+  activeAreaId: '',
   languages: [],
   currentLang: null,
   langCache: {},
@@ -1494,11 +1495,41 @@ function applyLanguageTheme(lang) {
   document.title = `${lang.name} — World Daily`;
 }
 
+function renderAreaSwitcher() {
+  const nav = document.getElementById('areaSwitcher');
+  if (!nav) return;
+  nav.innerHTML = '';
+  state.areas.forEach(area => {
+    const langs = state.languages.filter(l => l.area === area.id);
+    if (!langs.length) return;
+    const isActive = state.activeAreaId === area.id;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.role = 'tab';
+    btn.className = `area-tab${isActive ? ' active' : ''}`;
+    btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+    btn.innerHTML = `<span>${escapeHtml(area.icon || '🌐')} ${escapeHtml(area.title)}</span><span class="area-tab-count">${langs.length}</span>`;
+    btn.addEventListener('click', () => {
+      state.activeAreaId = area.id;
+      renderAreaSwitcher();
+      renderLangSwitcher();
+      // If current language is not in this area, switch to the first language in this area
+      if (!state.currentLang || state.currentLang.area !== area.id) {
+        switchLanguage(langs[0].id, true);
+      }
+    });
+    nav.appendChild(btn);
+  });
+}
+
 function renderLangSwitcher() {
   const nav = document.getElementById('langSwitcher');
   if (!nav) return;
   nav.innerHTML = '';
-  state.languages.forEach(lang => {
+  const visibleLangs = state.activeAreaId
+    ? state.languages.filter(l => l.area === state.activeAreaId)
+    : state.languages;
+  visibleLangs.forEach(lang => {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.role = 'tab';
@@ -1513,11 +1544,6 @@ function renderLangSwitcher() {
     `;
     btn.addEventListener('click', () => switchLanguage(lang.id, true));
     nav.appendChild(btn);
-    if (isActive) {
-      requestAnimationFrame(() => {
-        try { btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch (_) {}
-      });
-    }
   });
 }
 
@@ -1630,12 +1656,14 @@ async function switchLanguage(langId, updateUrl = true) {
   stopQuickTimer();
 
   state.currentLang = lang;
+  state.activeAreaId = lang.area || (state.areas[0] && state.areas[0].id) || '';
   state.selectedScene = 'all';
   state.searchQuery = '';
   const searchEl = document.getElementById('searchInput');
   if (searchEl) searchEl.value = '';
 
   applyLanguageTheme(lang);
+  renderAreaSwitcher();
   renderLangSwitcher();
 
   if (updateUrl) {
@@ -1653,8 +1681,8 @@ async function switchLanguage(langId, updateUrl = true) {
     let cached = state.langCache[lang.id];
     if (!cached) {
       const [phrasesRes, dialoguesRes] = await Promise.all([
-        fetch(`./data/${lang.id}/phrases.json`),
-        fetch(`./data/${lang.id}/dialogues.json`)
+        fetch(`./data/${lang.id}/phrases.json?v=5`, { cache: 'no-cache' }),
+        fetch(`./data/${lang.id}/dialogues.json?v=5`, { cache: 'no-cache' })
       ]);
       const phrasesData = await phrasesRes.json();
       const dialoguesData = await dialoguesRes.json();
@@ -1726,7 +1754,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/languages.json');
+    const res = await fetch('./data/languages.json?v=5', { cache: 'no-cache' });
     const manifest = await res.json();
     state.areas = manifest.areas || [];
     state.languages = manifest.languages || [];
