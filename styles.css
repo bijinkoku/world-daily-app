@@ -1362,3 +1362,45 @@ html, body {
   .hscroll-btn.prev { left: 0; }
   .hscroll-btn.next { right: 0; }
 }
+
+/* Clean PC Slim Scrollbar / Mobile Touch Swipe (Override) */
+.lang-switcher,
+.scene-shelf {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.38) transparent;
+  padding-bottom: 10px;
+}
+
+.lang-switcher::-webkit-scrollbar,
+.scene-shelf::-webkit-scrollbar {
+  display: block;
+  height: 6px;
+}
+
+.lang-switcher::-webkit-scrollbar-track,
+.scene-shelf::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 999px;
+}
+
+.lang-switcher::-webkit-scrollbar-thumb,
+.scene-shelf::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+}
+
+.lang-switcher::-webkit-scrollbar-thumb:hover,
+.scene-shelf::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--accent) 70%, #fff);
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .lang-switcher,
+  .scene-shelf {
+    scrollbar-width: none;
+  }
+  .lang-switcher::-webkit-scrollbar,
+  .scene-shelf::-webkit-scrollbar {
+    display: none;
+  }
+}
