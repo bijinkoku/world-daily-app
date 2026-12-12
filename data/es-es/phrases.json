@@ -1,38 +1,1186 @@
 {
   "scenes": [
-    { "id": "reactions", "title": "相づち・リアクション", "icon": "✨", "color": "#e11d48", "desc": "スペイン本土で1日何回も使う「Vale!」など定番の返し" },
-    { "id": "greetings", "title": "挨拶・雑談スタート", "icon": "👋", "color": "#f59e0b", "desc": "マドリード・バルセロナで自然な挨拶と別れ際" },
-    { "id": "cafe", "title": "バル・カフェ・レストラン", "icon": "🍷", "color": "#f97316", "desc": "バルでのタパス・コーヒー注文からお会計まで" },
-    { "id": "travel", "title": "旅行・お店・移動", "icon": "✈️", "color": "#3b82f6", "desc": "買い物・道案内・写真のお願いなどスペイン旅の必須表現" },
-    { "id": "requests", "title": "お願い・誘い・断り方", "icon": "🤝", "color": "#8b5cf6", "desc": "スペイン本土の自然な誘い方・快諾・やんわり断る表現" },
-    { "id": "feelings", "title": "感情・共感・フォロー", "icon": "🔥", "color": "#ec4899", "desc": "嬉しい・ごめん・大丈夫だよ、を明るく伝える" },
-    { "id": "social", "title": "友達・趣味・SNS交流", "icon": "🎉", "color": "#14b8a6", "desc": "趣味の話、SNS交換、褒め言葉など交流が弾むフレーズ" },
-    { "id": "trouble", "title": "聞き返し・つなぎ言葉", "icon": "💬", "color": "#06b6d4", "desc": "聞き取れなかったときにスマートに会話をつなぐ表現" }
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#e11d48",
+      "desc": "スペイン本土で1日何回も使う「Vale!」など定番の返し"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#f59e0b",
+      "desc": "マドリード・バルセロナで自然な挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "バル・カフェ・レストラン",
+      "icon": "🍷",
+      "color": "#f97316",
+      "desc": "バルでのタパス・コーヒー注文からお会計まで"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "買い物・道案内・写真のお願いなどスペイン旅の必須表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "スペイン本土の自然な誘い方・快諾・やんわり断る表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫だよ、を明るく伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "趣味の話、SNS交換、褒め言葉など交流が弾むフレーズ"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#06b6d4",
+      "desc": "聞き取れなかったときにスマートに会話をつなぐ表現"
+    }
   ],
   "phrases": [
-    { "id": "es-react-01", "scene": "reactions", "text": "¡Vale!", "ja": "了解！いいね！OK！", "textbook": "De acuerdo. (メキシコでは ¡Órale! / ¡Va!)", "pronunciationTip": "バレ！（短く軽快に）", "nuance": "スペイン本土の代名詞！会話の相づちから「了解！」まで1日何十回も聞く最強ワード。", "casual": 2, "alt": ["¡Vale, perfecto! (OK、完璧！)", "¡Genial! (最高！)"] },
-    { "id": "es-react-02", "scene": "reactions", "text": "¡Qué guay!", "ja": "めっちゃいいね！クールじゃん！", "textbook": "¡Qué bien! (メキシコでは ¡Qué padre!)", "pronunciationTip": "ケ グアイ！", "nuance": "スペイン本土ならではの「すごい・おしゃれ・いいね！」。メキシコの ¡Qué padre! に相当。", "casual": 3, "alt": ["¡Mola mucho! (めっちゃいいじゃん！・スペイン口語)", "¡Qué pasada! (やばい、すごすぎ！)"] },
-    { "id": "es-react-03", "scene": "reactions", "text": "¿En serio?", "ja": "マジで！？本当ですか！？", "textbook": "¿De verdad?", "pronunciationTip": "エン セリオ？（語尾を上げて）", "nuance": "驚き・確認の鉄板リアクション。どんな相手にも自然に通じる。", "casual": 2, "alt": ["¡No me digas! (うそでしょ！)", "¡Qué dices! (何言ってるの！マジで！？)"] },
-    { "id": "es-greet-01", "scene": "greetings", "text": "¡Hola! ¿Qué tal?", "ja": "こんにちは！調子どう？", "textbook": "Hola, ¿cómo está?", "pronunciationTip": "オラ！ケ タル？（hは無音）", "nuance": "スペイン本土で一番よく使われる万能挨拶。お店の店員さんにも友達にもOK。", "casual": 2, "alt": ["¿Todo bien? (順調？元気？)", "¡Buenas! (こんにちは！・気軽な万能挨拶)"] },
-    { "id": "es-greet-02", "scene": "greetings", "text": "¡Encantado!", "ja": "はじめまして！お会いできて嬉しいです！", "textbook": "Mucho gusto.", "pronunciationTip": "エンカンタード！（女性は Encantada エンカンターダ）", "nuance": "スペイン本土の初対面では Mucho gusto より Encantado/a が圧倒的に多い！", "casual": 2, "alt": ["¡Encantada! (女性話者)", "¡Un placer! (光栄です)"] },
-    { "id": "es-greet-03", "scene": "greetings", "text": "¡Hasta luego!", "ja": "またね！じゃあまた！", "textbook": "Adiós.", "pronunciationTip": "アスタ ルエゴ！（hは無音）", "nuance": "スペインで別れ際に老若男女が使う温かい挨拶。お店を出るときにもそのまま使える。", "casual": 2, "alt": ["¡Nos vemos! (また会おうね！)", "¡Que tengas buen día! (いい一日を！)"] },
-    { "id": "es-cafe-01", "scene": "cafe", "text": "¿Me pones un café con hielo?", "ja": "アイスコーヒーを1つもらえますか？", "textbook": "Quisiera un café con hielo, por favor.", "pronunciationTip": "メ ポネス ウン カフェ コン イエロ？", "nuance": "スペインのバルやカフェでは「¿Me pones 〜?（〜出してくれる？）」が超ネイティブ！氷入りグラスにエスプレッソを注ぐスタイル。", "casual": 2, "alt": ["Un café con leche, por favor. (カフェラテ1つ)", "Una caña, por favor. (生ビール小1杯)"] },
-    { "id": "es-cafe-02", "scene": "cafe", "text": "Para llevar, por favor.", "ja": "持ち帰りでお願いします。", "textbook": "Lo quiero para llevar.", "pronunciationTip": "パラ ジェバール、ポル ファボール", "nuance": "カフェやパン屋でのテイクアウト定番。店内なら「Para tomar aquí」。", "casual": 2, "alt": ["Para tomar aquí. (店内で)", "La cuenta, por favor. (お会計お願いします)"] },
-    { "id": "es-cafe-03", "scene": "cafe", "text": "¡Está riquísimo!", "ja": "これめっちゃ美味しい！", "textbook": "Está muy bueno.", "pronunciationTip": "エスタ リキシモ！", "nuance": "タパスやパエリアを食べて感動したときの自然な一言。", "casual": 2, "alt": ["¡Buenísimo! (絶品！)", "¡Qué rico! (おいしい！)"] },
-    { "id": "es-travel-01", "scene": "travel", "text": "¿Cuánto cuesta esto?", "ja": "これいくらですか？", "textbook": "¿Cuál es el precio?", "pronunciationTip": "クアント クエスタ エスト？", "nuance": "お店やマーケットで値段を聞く定番フレーズ。", "casual": 2, "alt": ["¿Cuánto es? (合計いくら？)", "¿Puedo pagar con tarjeta? (カードで払えますか？)"] },
-    { "id": "es-travel-02", "scene": "travel", "text": "Solo estoy mirando, gracias.", "ja": "ちょっと見ているだけです、ありがとう。", "textbook": "Solamente estoy echando un vistazo.", "pronunciationTip": "ソロ エストイ ミランド、グラシアス", "nuance": "アパレルや雑貨屋で店員さんに声をかけられたときの優しい返し。", "casual": 2, "alt": ["Estoy echando un vistazo. (ちょっと見てるだけです)", "¿Puedo probármelo? (試着してもいいですか？)"] },
-    { "id": "es-travel-03", "scene": "travel", "text": "¿Me puedes hacer una foto?", "ja": "写真を撮ってもらえますか？", "textbook": "¿Podría hacerme una fotografía?", "pronunciationTip": "メ プエデス アセール ウナ フォト？（スペイン本土では tomar より hacer foto！）", "nuance": "メキシコは tomar una foto、スペイン本土は hacer una foto を使う地域差が面白い！", "casual": 2, "alt": ["¿Nos haces una foto? (私たちの写真撮ってくれる？)", "¡Muchas gracias! (ありがとう！)"] },
-    { "id": "es-req-01", "scene": "requests", "text": "¿Me puedes ayudar un momento?", "ja": "ちょっと手伝ってもらえますか？", "textbook": "¿Podría ayudarme, por favor?", "pronunciationTip": "メ プエデス アユダール ウン モメント？", "nuance": "道に迷ったときや困ったときの丁寧で自然な頼み方。", "casual": 2, "alt": ["Perdona, ¿una pregunta? (すみません、ちょっと質問いいですか？)", "Con permiso. (すみません、通ります)"] },
-    { "id": "es-req-02", "scene": "requests", "text": "¡Sí, claro! Me apunto.", "ja": "もちろん！私も参加するよ！", "textbook": "Sí, por supuesto, voy contigo.", "pronunciationTip": "シ、クラロ！メ アプント", "nuance": "「Me apunto（私も乗った！参加する！）」はスペイン本土でよく使われる素敵な表現。", "casual": 2, "alt": ["¡Vale, vamos! (OK、行こう！)", "¡Cuenta conmigo! (私も入れて！)"] },
-    { "id": "es-req-03", "scene": "requests", "text": "Hoy no puedo, qué pena.", "ja": "今日は行けないんだ、残念。", "textbook": "Lo siento, hoy no me es posible.", "pronunciationTip": "オイ ノ プエド、ケ ペナ", "nuance": "「qué pena（残念！）」を添えて角を立てずに断る表現。", "casual": 2, "alt": ["Otro día seguro. (また別の日必ずね)", "Tengo otro plan hoy. (今日は別の予定があって)"] },
-    { "id": "es-feel-01", "scene": "feelings", "text": "¡Qué ilusión!", "ja": "めっちゃ楽しみ！ワクワクする！", "textbook": "Estoy muy emocionado.", "pronunciationTip": "ケ イルシオン！", "nuance": "スペイン本土ならではの温かい表現。嬉しい誘いやプレゼントにぴったり。", "casual": 2, "alt": ["¡Qué alegría! (嬉しいな！)", "¡Qué bien! (よかったね！)"] },
-    { "id": "es-feel-02", "scene": "feelings", "text": "Perdona, llego tarde.", "ja": "ごめん、遅れちゃった。", "textbook": "Disculpe el retraso.", "pronunciationTip": "ペルドナ、ジェゴ タルデ", "nuance": "待ち合わせに少し遅れたときの自然な謝罪。", "casual": 2, "alt": ["Lo siento mucho. (本当にごめんなさい)", "Siento la espera. (お待たせしてごめん)"] },
-    { "id": "es-feel-03", "scene": "feelings", "text": "¡No pasa nada!", "ja": "全然大丈夫！気にしないで！", "textbook": "No se preocupe.", "pronunciationTip": "ノ パサ ナダ！", "nuance": "スペイン語圏共通の温かいフォローフレーズ。", "casual": 2, "alt": ["¡Tranquilo! / ¡Tranquila! (大丈夫、落ち着いて／気にしないで)", "¡Sin problema! (問題ないよ！)"] },
-    { "id": "es-social-01", "scene": "social", "text": "¿Qué te gusta hacer en tu tiempo libre?", "ja": "休みの日は何をするのが好き？", "textbook": "¿Cuáles son sus pasatiempos?", "pronunciationTip": "ケ テ グスタ アセール エン トゥ ティエンポ リブレ？", "nuance": "バルや旅先で仲良くなった人との会話が広がる質問。", "casual": 2, "alt": ["¿De dónde eres? (出身はどこ？)", "¡A mí también me encanta! (私もそれ大好き！)"] },
-    { "id": "es-social-02", "scene": "social", "text": "¿Tienes Instagram?", "ja": "インスタやってる？", "textbook": "¿Tiene cuenta de Instagram?", "pronunciationTip": "ティエネス インスタグラム？", "nuance": "友達になった相手と気軽にSNS交換する一言。", "casual": 2, "alt": ["¿Me pasas tu Instagram? (インスタ教えてくれる？)", "¡Seguimos en contacto! (また連絡しようね！)"] },
-    { "id": "es-social-03", "scene": "social", "text": "¡Me lo he pasado genial!", "ja": "今日めっちゃ楽しかった！", "textbook": "He disfrutado mucho hoy.", "pronunciationTip": "メ ロ エ パサード ヘニアル！", "nuance": "楽しい時間を過ごしたあとの別れ際に言うと相手も大喜びする定番フレーズ。", "casual": 2, "alt": ["¡Qué buen rato! (楽しい時間だったね！)", "¡Repetimos pronto! (またすぐ集まろう！)"] },
-    { "id": "es-trb-01", "scene": "trouble", "text": "Perdona, ¿puedes repetir?", "ja": "すみません、もう一度言ってもらえますか？", "textbook": "Disculpe, ¿podría repetirlo? (メキシコでは ¿Mande?)", "pronunciationTip": "ペルドナ、プエデス レペティール？", "nuance": "スペイン本土での自然で感じのいい聞き返し。", "casual": 2, "alt": ["¿Cómo? (えっ、何ですか？)", "No te he entendido bien. (よく聞き取れませんでした)"] },
-    { "id": "es-trb-02", "scene": "trouble", "text": "¿Puedes hablar más despacio?", "ja": "もう少しゆっくり話してもらえますか？", "textbook": "¿Podría hablar más lentamente?", "pronunciationTip": "プエデス アブラール マス デスパシオ？", "nuance": "スペイン本土のスペイン語は特に速いので、これを使えるととても楽になる。", "casual": 2, "alt": ["Más despacio, por favor. (ゆっくりお願いします)", "¿Qué significa eso? (それどういう意味？)"] },
-    { "id": "es-trb-03", "scene": "trouble", "text": "Todavía estoy aprendiendo español.", "ja": "スペイン語はまだ勉強中なんです。", "textbook": "Aún soy estudiante de español.", "pronunciationTip": "トダビア エストイ アプレンディエンド エスパニョール", "nuance": "これを伝えるとみんな笑顔で優しく話してくれる。", "casual": 2, "alt": ["Hablo un poco de español. (少しだけ話せます)", "¿Cómo se dice esto? (これ何て言うの？)"] }
+    {
+      "id": "es-r01",
+      "scene": "reactions",
+      "text": "¡Vale!",
+      "ja": "了解！いいね！OK！",
+      "textbook": "De acuerdo. (メキシコでは ¡Órale! / ¡Va!)",
+      "pronunciationTip": "バレ！（短く軽快に）",
+      "nuance": "スペイン本土の代名詞！相づちから「了解！」まで1日何十回も聞く最強ワード。",
+      "casual": 2,
+      "alt": [
+        "¡Vale, perfecto! (OK、完璧！)",
+        "¡Genial! (最高！)"
+      ]
+    },
+    {
+      "id": "es-r02",
+      "scene": "reactions",
+      "text": "¡Qué guay!",
+      "ja": "めっちゃいいね！クールじゃん！",
+      "textbook": "¡Qué bien! (メキシコでは ¡Qué padre!)",
+      "pronunciationTip": "ケ グアイ！",
+      "nuance": "スペイン本土ならではの「すごい・おしゃれ・いいね！」。",
+      "casual": 2,
+      "alt": [
+        "¡Mola mucho! (めっちゃいいじゃん！)",
+        "¡Qué pasada! (やばい、すごすぎ！)"
+      ],
+      "reading": 3
+    },
+    {
+      "id": "es-r03",
+      "scene": "reactions",
+      "text": "¿En serio?",
+      "ja": "マジで！？本当ですか！？",
+      "textbook": "¿De verdad?",
+      "pronunciationTip": "エン セリオ？（語尾を上げて）",
+      "nuance": "驚き・確認の鉄板リアクション。",
+      "casual": 2,
+      "alt": [
+        "¡No me digas! (うそでしょ！)",
+        "¡Qué dices! (何言ってるの！マジで！？)"
+      ]
+    },
+    {
+      "id": "es-r04",
+      "scene": "reactions",
+      "text": "¡Mola mucho!",
+      "ja": "めっちゃいいじゃん！カッコいい！",
+      "textbook": "Me gusta mucho.",
+      "pronunciationTip": "モラ ムーチョ！",
+      "nuance": "スペイン本土の若者〜大人まで愛用する「最高・イケてる！」の口語。",
+      "casual": 2,
+      "alt": [
+        "¡Cómo mola! (すごいじゃん！)",
+        "¡Qué guay! (めっちゃいいね！)"
+      ],
+      "reading": 3
+    },
+    {
+      "id": "es-r05",
+      "scene": "reactions",
+      "text": "¡Qué pasada!",
+      "ja": "うわ、すごすぎ！やばいね！",
+      "textbook": "Es impresionante.",
+      "pronunciationTip": "ケ パサーダ！",
+      "nuance": "絶景や美味しい料理、すごいニュースに対するスペイン流の感嘆。",
+      "casual": 2,
+      "alt": [
+        "¡Increíble! (信じられないほどすごい！)",
+        "¡Brutal! (やばい、最高！)"
+      ],
+      "reading": 3
+    },
+    {
+      "id": "es-r06",
+      "scene": "reactions",
+      "text": "¡Totalmente!",
+      "ja": "ほんとそれ！完全に同意！",
+      "textbook": "Estoy totalmente de acuerdo.",
+      "pronunciationTip": "トタルメンテ！",
+      "nuance": "相手の意見に強くうなずくときの自然な相づち。",
+      "casual": 2,
+      "alt": [
+        "¡Tal cual! (まさにその通り！)",
+        "¡Exacto! (その通り！)"
+      ]
+    },
+    {
+      "id": "es-r07",
+      "scene": "reactions",
+      "text": "¡Hombre, claro!",
+      "ja": "もちろんじゃん！当然だよ！",
+      "textbook": "Por supuesto.",
+      "pronunciationTip": "オンブレ、クラロ！（hは無音）",
+      "nuance": "相手が男性でも女性でも「いやもちろん！」のニュアンスで使うスペイン本土名物表現。",
+      "casual": 2,
+      "alt": [
+        "¡Claro que sí! (もちろんだよ！)",
+        "¡Por supuesto! (もちろん！)"
+      ],
+      "reading": 3
+    },
+    {
+      "id": "es-r08",
+      "scene": "reactions",
+      "text": "Tiene sentido.",
+      "ja": "なるほどね、納得！",
+      "textbook": "Es lógico.",
+      "pronunciationTip": "ティエネ センティード",
+      "nuance": "相手の説明に納得したときのスマートな相づち。",
+      "casual": 2,
+      "alt": [
+        "Claro, lo entiendo. (たしかに、わかるよ)",
+        "Tienes razón. (その通りだね)"
+      ]
+    },
+    {
+      "id": "es-r09",
+      "scene": "reactions",
+      "text": "¡No me digas!",
+      "ja": "うそでしょ！マジか！",
+      "textbook": "No puede ser.",
+      "pronunciationTip": "ノ メ ディガス！",
+      "nuance": "予想外の話を聞いたときの自然な驚きリアクション。",
+      "casual": 2,
+      "alt": [
+        "¡Venga ya! (いやいや、うそでしょ！)",
+        "¿De verdad? (本当に？)"
+      ]
+    },
+    {
+      "id": "es-r10",
+      "scene": "reactions",
+      "text": "¡Qué bien!",
+      "ja": "よかったね！いいね！",
+      "textbook": "Me alegro mucho.",
+      "pronunciationTip": "ケ ビエン！",
+      "nuance": "どんな相手にも明るく返せる万能ポジティブリアクション。",
+      "casual": 2,
+      "alt": [
+        "¡Fenomenal! (素晴らしい！)",
+        "¡Estupendo! (最高だね！)"
+      ]
+    },
+    {
+      "id": "es-g01",
+      "scene": "greetings",
+      "text": "¡Hola! ¿Qué tal?",
+      "ja": "こんにちは！調子どう？",
+      "textbook": "Hola, ¿cómo está?",
+      "pronunciationTip": "オラ！ケ タル？",
+      "nuance": "スペイン本土で一番よく使われる万能挨拶。お店の店員さんにも友達にもOK。",
+      "casual": 2,
+      "alt": [
+        "¿Todo bien? (順調？元気？)",
+        "¡Buenas! (こんにちは！・気軽な万能挨拶)"
+      ]
+    },
+    {
+      "id": "es-g02",
+      "scene": "greetings",
+      "text": "¡Encantado!",
+      "ja": "はじめまして！お会いできて嬉しいです！",
+      "textbook": "Mucho gusto.",
+      "pronunciationTip": "エンカンタード！（女性は Encantada）",
+      "nuance": "スペイン本土の初対面では Mucho gusto より Encantado/a が圧倒的に多い！",
+      "casual": 2,
+      "alt": [
+        "¡Encantada! (女性話者)",
+        "¡Un placer! (光栄です)"
+      ]
+    },
+    {
+      "id": "es-g03",
+      "scene": "greetings",
+      "text": "¡Hasta luego!",
+      "ja": "またね！じゃあまた！",
+      "textbook": "Adiós.",
+      "pronunciationTip": "アスタ ルエゴ！",
+      "nuance": "スペインで別れ際に老若男女が使う温かい挨拶。お店を出るときにもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "¡Nos vemos! (また会おうね！)",
+        "¡Que tengas buen día! (いい一日を！)"
+      ]
+    },
+    {
+      "id": "es-g04",
+      "scene": "greetings",
+      "text": "¡Buenas!",
+      "ja": "こんにちは！（時間帯を問わない気軽な挨拶）",
+      "textbook": "Buenos días / Buenas tardes.",
+      "pronunciationTip": "ブエナス！",
+      "nuance": "バルやお店に入るときにサッと言うだけで一気にスペイン現地人っぽくなる！",
+      "casual": 2,
+      "alt": [
+        "¡Buenos días! (おはようございます)",
+        "¡Buenas tardes! (こんにちは)"
+      ]
+    },
+    {
+      "id": "es-g05",
+      "scene": "greetings",
+      "text": "¡Cuánto tiempo!",
+      "ja": "お久しぶりだね！",
+      "textbook": "Hace mucho tiempo que no nos vemos.",
+      "pronunciationTip": "クアント ティエンポ！",
+      "nuance": "久しぶりに会った相手への明るい第一声。",
+      "casual": 2,
+      "alt": [
+        "¡Qué alegría verte! (会えて嬉しいよ！)",
+        "¿Cómo te va? (最近どう？)"
+      ]
+    },
+    {
+      "id": "es-g06",
+      "scene": "greetings",
+      "text": "¡Qué buen tiempo hace hoy!",
+      "ja": "今日めっちゃいい天気だね！",
+      "textbook": "Hoy hace muy buen tiempo.",
+      "pronunciationTip": "ケ ブエン ティエンポ アセ オイ！",
+      "nuance": "初対面やバルでの雑談スタートに最適な一言。",
+      "casual": 2,
+      "alt": [
+        "Hace calor hoy, ¿eh? (今日暑いね)",
+        "Hace fresquito hoy. (今日ちょっと涼しいね)"
+      ]
+    },
+    {
+      "id": "es-g07",
+      "scene": "greetings",
+      "text": "Me tengo que ir ya.",
+      "ja": "そろそろ行かなきゃ／お先に失礼します。",
+      "textbook": "Debo marcharme.",
+      "pronunciationTip": "メ テンゴ ケ イール ヤ",
+      "nuance": "集まりやカフェから切り上げるときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Me voy ya. (もう行くね)",
+        "Nos vemos pronto. (またすぐね)"
+      ]
+    },
+    {
+      "id": "es-g08",
+      "scene": "greetings",
+      "text": "¡Que vaya bien!",
+      "ja": "うまくいきますように／いい一日を！",
+      "textbook": "Que le vaya bien.",
+      "pronunciationTip": "ケ バヤ ビエン！",
+      "nuance": "別れ際にさらっと添えるスペイン本土の爽やかな一言。",
+      "casual": 2,
+      "alt": [
+        "¡Buen día! (よい一日を！)",
+        "¡Cuídate! (気をつけてね！)"
+      ]
+    },
+    {
+      "id": "es-g09",
+      "scene": "greetings",
+      "text": "¡Buen viaje!",
+      "ja": "よい旅を！",
+      "textbook": "Que tenga un buen viaje.",
+      "pronunciationTip": "ブエン ビアヘ！",
+      "nuance": "旅先で出会った人や出発する人へ贈る温かい挨拶。",
+      "casual": 2,
+      "alt": [
+        "¡Que disfrutes mucho! (思いっきり楽しんでね！)",
+        "¡Buen provecho! (召し上がれ！)"
+      ]
+    },
+    {
+      "id": "es-g10",
+      "scene": "greetings",
+      "text": "¡Te escribo luego!",
+      "ja": "あとで連絡するね！",
+      "textbook": "Te escribiré más tarde.",
+      "pronunciationTip": "テ エスクリボ ルエゴ！",
+      "nuance": "別れ際やSNS交換のあとに添える自然な結び。",
+      "casual": 2,
+      "alt": [
+        "Seguimos en contacto. (また連絡しようね)",
+        "¡Un abrazo! (じゃあね、ハグを！)"
+      ]
+    },
+    {
+      "id": "es-c01",
+      "scene": "cafe",
+      "text": "¿Me pones un café con hielo?",
+      "ja": "アイスコーヒーを1つもらえますか？",
+      "textbook": "Quisiera un café con hielo, por favor.",
+      "pronunciationTip": "メ ポネス ウン カフェ コン イエロ？",
+      "nuance": "スペインのバルやカフェでは「¿Me pones 〜?」が超ネイティブ！氷入りグラスにエスプレッソを注ぐスタイル。",
+      "casual": 2,
+      "alt": [
+        "Un café con leche, por favor. (カフェラテ1つ)",
+        "Un cortado, por favor. (エスプレッソ少なめミルク)"
+      ]
+    },
+    {
+      "id": "es-c02",
+      "scene": "cafe",
+      "text": "Para llevar, por favor.",
+      "ja": "持ち帰りでお願いします。",
+      "textbook": "Lo quiero para llevar.",
+      "pronunciationTip": "パラ ジェバール、ポル ファボール",
+      "nuance": "カフェやパン屋でのテイクアウト定番。店内なら「Para tomar aquí」。",
+      "casual": 2,
+      "alt": [
+        "Para tomar aquí. (店内で)",
+        "Aquí mismo. (ここで食べます)"
+      ]
+    },
+    {
+      "id": "es-c03",
+      "scene": "cafe",
+      "text": "¡Está riquísimo!",
+      "ja": "これめっちゃ美味しい！",
+      "textbook": "Está muy bueno.",
+      "pronunciationTip": "エスタ リキシモ！",
+      "nuance": "タパスやパエリアを食べて感動したときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "¡Buenísimo! (絶品！)",
+        "¡Qué rico! (おいしい！)"
+      ]
+    },
+    {
+      "id": "es-c04",
+      "scene": "cafe",
+      "text": "Una caña, por favor.",
+      "ja": "生ビール（小グラス）を1杯お願いします。",
+      "textbook": "Quisiera una cerveza de barril.",
+      "pronunciationTip": "ウナ カーニャ、ポル ファボール",
+      "nuance": "スペインのバル文化の象徴！昼間からタパスと一緒に頼むのが現地流。",
+      "casual": 2,
+      "alt": [
+        "Una copa de vino tinto, por favor. (赤ワイン1杯)",
+        "Una clara, por favor. (ビール＋レモネード)"
+      ]
+    },
+    {
+      "id": "es-c05",
+      "scene": "cafe",
+      "text": "¿Qué me recomiendas?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "¿Qué plato recomienda?",
+      "pronunciationTip": "ケ メ レコミエンダス？",
+      "nuance": "バルの店員さんに今日の美味しいタパスを聞く鉄板フレーズ。",
+      "casual": 2,
+      "alt": [
+        "¿Cuál es la especialidad? (名物は何ですか？)",
+        "¿Qué tapas tenéis hoy? (今日のタパスは何がありますか？)"
+      ]
+    },
+    {
+      "id": "es-c06",
+      "scene": "cafe",
+      "text": "¿Me traes un vaso de agua?",
+      "ja": "お水を1杯もらえますか？",
+      "textbook": "¿Podría traerme un vaso de agua?",
+      "pronunciationTip": "メ トラエス ウン バソ デ アグア？",
+      "nuance": "食事中にお水を頼む自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Agua sin gas, por favor. (ガスなしの水)",
+        "Agua con gas, por favor. (炭酸水)"
+      ]
+    },
+    {
+      "id": "es-c07",
+      "scene": "cafe",
+      "text": "La cuenta, por favor.",
+      "ja": "お会計お願いします。",
+      "textbook": "¿Nos puede traer la cuenta?",
+      "pronunciationTip": "ラ クエンタ、ポル ファボール",
+      "nuance": "バルでもレストランでも一発で通じる定番お会計。",
+      "casual": 2,
+      "alt": [
+        "¿Me cobras, por favor? (お会計お願いします・カウンターで)",
+        "¿Podemos pagar por separado? (別会計できますか？)"
+      ]
+    },
+    {
+      "id": "es-c08",
+      "scene": "cafe",
+      "text": "¿Puedo pagar con tarjeta?",
+      "ja": "カードで払えますか？",
+      "textbook": "¿Aceptan tarjeta de crédito?",
+      "pronunciationTip": "プエド パガール コン タルヘタ？",
+      "nuance": "スペインはほぼどこでもタッチ決済OKだが、念のため確認するとスマート。",
+      "casual": 2,
+      "alt": [
+        "Con tarjeta, por favor. (カードでお願いします)",
+        "En efectivo. (現金で)"
+      ]
+    },
+    {
+      "id": "es-c09",
+      "scene": "cafe",
+      "text": "¿Tenéis mesa para dos?",
+      "ja": "2名ですが席はありますか？",
+      "textbook": "¿Tienen mesa disponible para dos personas?",
+      "pronunciationTip": "テネイス メサ パラ ドス？",
+      "nuance": "スペイン本土ならではの複数2人称「tenéis」を使うと一気に現地通！",
+      "casual": 2,
+      "alt": [
+        "En la terraza, por favor. (テラス席でお願いします)",
+        "Inside / Dentro, por favor. (店内で)"
+      ]
+    },
+    {
+      "id": "es-c10",
+      "scene": "cafe",
+      "text": "No necesito bolsa, gracias.",
+      "ja": "袋は大丈夫です、ありがとう。",
+      "textbook": "No hace falta bolsa.",
+      "pronunciationTip": "ノ ネセシト ボルサ、グラシアス",
+      "nuance": "パン屋やスーパーでスマートに伝えられる一言。",
+      "casual": 2,
+      "alt": [
+        "Sin ticket, gracias. (レシート不要です)",
+        "¡Gracias, hasta luego! (ありがとう、またね！)"
+      ]
+    },
+    {
+      "id": "es-t01",
+      "scene": "travel",
+      "text": "¿Cuánto cuesta esto?",
+      "ja": "これいくらですか？",
+      "textbook": "¿Cuál es el precio?",
+      "pronunciationTip": "クアント クエスタ エスト？",
+      "nuance": "お店やマーケットで値段を聞く定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "¿Cuánto es? (合計いくら？)",
+        "¿Cuánto vale? (これいくらですか？・スペイン本土で超頻出)"
+      ]
+    },
+    {
+      "id": "es-t02",
+      "scene": "travel",
+      "text": "Solo estoy mirando, gracias.",
+      "ja": "ちょっと見ているだけです、ありがとう。",
+      "textbook": "Solamente estoy echando un vistazo.",
+      "pronunciationTip": "ソロ エストイ ミランド、グラシアス",
+      "nuance": "アパレルや雑貨屋で店員さんに声をかけられたときの優しい返し。",
+      "casual": 2,
+      "alt": [
+        "Estoy echando un vistazo. (ちょっと見てるだけです)",
+        "¡Gracias! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "es-t03",
+      "scene": "travel",
+      "text": "¿Me puedes hacer una foto?",
+      "ja": "写真を撮ってもらえますか？",
+      "textbook": "¿Podría hacerme una fotografía?",
+      "pronunciationTip": "メ プエデス アセール ウナ フォト？（スペイン本土では hacer foto！）",
+      "nuance": "メキシコは tomar una foto、スペイン本土は hacer una foto を使う地域差が面白い！",
+      "casual": 2,
+      "alt": [
+        "¿Nos haces una foto? (私たちの写真撮ってくれる？)",
+        "¡Muchas gracias! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "es-t04",
+      "scene": "travel",
+      "text": "¿Me lo puedo probar?",
+      "ja": "これ試着してもいいですか？",
+      "textbook": "¿Puedo probármelo?",
+      "pronunciationTip": "メ ロ プエド プロバール？",
+      "nuance": "マドリードやバルセロナのショップで試着をお願いする定番。",
+      "casual": 2,
+      "alt": [
+        "¿Tenéis otra talla? (他のサイズはありますか？)",
+        "¿Dónde están los probadores? (試着室はどこですか？)"
+      ]
+    },
+    {
+      "id": "es-t05",
+      "scene": "travel",
+      "text": "¿Cómo llego hasta aquí?",
+      "ja": "ここはどうやって行きますか？（地図を見せて）",
+      "textbook": "¿Cómo puedo llegar a esta dirección?",
+      "pronunciationTip": "コモ ジェゴ アスタ アキ？",
+      "nuance": "スマホの地図を見せながら尋ねる最短フレーズ。",
+      "casual": 2,
+      "alt": [
+        "¿Está lejos andando? (歩いて遠いですか？)",
+        "¿Dónde está el metro? (地下鉄はどこですか？)"
+      ]
+    },
+    {
+      "id": "es-t06",
+      "scene": "travel",
+      "text": "¿Cuánto se tarda andando?",
+      "ja": "歩いてどれくらいかかりますか？",
+      "textbook": "¿Cuánto tiempo se tarda a pie?",
+      "pronunciationTip": "クアント セ タルダ アンダンド？",
+      "nuance": "「andando（歩いて）」はスペイン本土で一番よく使う自然な言い方！",
+      "casual": 2,
+      "alt": [
+        "¿Está cerquita? (すぐ近くですか？)",
+        "Diez minutos andando. (歩いて10分)"
+      ]
+    },
+    {
+      "id": "es-t07",
+      "scene": "travel",
+      "text": "Aquí está bien, gracias.",
+      "ja": "ここで降ろしてください、ありがとう。",
+      "textbook": "Puede parar aquí, gracias.",
+      "pronunciationTip": "アキ エスタ ビエン、グラシアス",
+      "nuance": "タクシーで目的地の近くに着いたときに伝える一言。",
+      "casual": 2,
+      "alt": [
+        "En la próxima esquina, por favor. (次の角でお願いします)",
+        "¡Muchas gracias! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "es-t08",
+      "scene": "travel",
+      "text": "¿Cuál es la contraseña del wifi?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "¿Podría darme la clave de wifi?",
+      "pronunciationTip": "クアル エス ラ コントラセーニャ デル ワイファイ？",
+      "nuance": "カフェやホテルで作業したいときにすぐ使える表現。",
+      "casual": 2,
+      "alt": [
+        "¿Tenéis wifi? (Wi-Fiありますか？)",
+        "¿Hay enchufe? (コンセントありますか？)"
+      ]
+    },
+    {
+      "id": "es-t09",
+      "scene": "travel",
+      "text": "¿Dónde está el servicio, por favor?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "¿Dónde está el baño?",
+      "pronunciationTip": "ドンデ エスタ エル セルビシオ、ポル ファボール？",
+      "nuance": "スペイン本土では baño だけでなく「servicio」や「aseo」もとてもよく使われる！",
+      "casual": 2,
+      "alt": [
+        "¿Dónde está el aseo? (お手洗いはどこですか？)",
+        "Al fondo a la derecha. (突き当たり右です)"
+      ]
+    },
+    {
+      "id": "es-t10",
+      "scene": "travel",
+      "text": "¿Hacéis tax free?",
+      "ja": "免税（タックスフリー）できますか？",
+      "textbook": "¿Ofrecen devolución de impuestos?",
+      "pronunciationTip": "アセイス タックス フリー？",
+      "nuance": "スペインはEU圏内での免税手続きがとても簡単。ショッピングの必須フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Aquí tienes mi pasaporte. (こちらパスポートです)",
+        "Me llevo este. (これにします)"
+      ]
+    },
+    {
+      "id": "es-q01",
+      "scene": "requests",
+      "text": "¿Me puedes ayudar un momento?",
+      "ja": "ちょっと手伝ってもらえますか？",
+      "textbook": "¿Podría ayudarme, por favor?",
+      "pronunciationTip": "メ プエデス アユダール ウン モメント？",
+      "nuance": "道に迷ったときや困ったときの丁寧で自然な頼み方。",
+      "casual": 2,
+      "alt": [
+        "Perdona, ¿una pregunta? (すみません、ちょっと質問いいですか？)",
+        "¡Mil gracias! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "es-q02",
+      "scene": "requests",
+      "text": "¡Sí, claro! Me apunto.",
+      "ja": "もちろん！私も参加するよ！",
+      "textbook": "Sí, por supuesto, voy contigo.",
+      "pronunciationTip": "シ、クラロ！メ アプント",
+      "nuance": "「Me apunto（私も乗った！参加する！）」はスペイン本土でよく使われる素敵な表現。",
+      "casual": 2,
+      "alt": [
+        "¡Vale, vamos! (OK、行こう！)",
+        "¡Cuenta conmigo! (私も入れて！)"
+      ]
+    },
+    {
+      "id": "es-q03",
+      "scene": "requests",
+      "text": "Hoy no puedo, qué pena.",
+      "ja": "今日は行けないんだ、残念。",
+      "textbook": "Lo siento, hoy no me es posible.",
+      "pronunciationTip": "オイ ノ プエド、ケ ペナ",
+      "nuance": "「qué pena（残念！）」を添えて角を立てずに断る表現。",
+      "casual": 2,
+      "alt": [
+        "Otro día seguro. (また別の日必ずね)",
+        "Tengo otro plan hoy. (今日は別の予定があって)"
+      ]
+    },
+    {
+      "id": "es-q04",
+      "scene": "requests",
+      "text": "¿Te apetece tomar algo?",
+      "ja": "何か飲みに行かない？（気分どう？）",
+      "textbook": "¿Le gustaría tomar algo?",
+      "pronunciationTip": "テ アペテセ トマール アルゴ？",
+      "nuance": "「¿Te apetece 〜?（〜したい気分？）」はスペイン本土ならではの超おしゃれな誘い方！",
+      "casual": 2,
+      "alt": [
+        "¿Vamos a tomar unas tapas? (タパス食べに行かない？)",
+        "¿Quedamos mañana? (明日会わない？)"
+      ]
+    },
+    {
+      "id": "es-q05",
+      "scene": "requests",
+      "text": "¡Con mucho gusto!",
+      "ja": "喜んで！ぜひ！",
+      "textbook": "Encantado de hacerlo.",
+      "pronunciationTip": "コン ムーチョ グスト！",
+      "nuance": "頼まれごとや誘いに温かく応じる丁寧な一言。",
+      "casual": 2,
+      "alt": [
+        "¡Faltaría más! (もちろんです、お安い御用！)",
+        "¡Claro que sí! (もちろん！)"
+      ]
+    },
+    {
+      "id": "es-q06",
+      "scene": "requests",
+      "text": "Sin prisa, tranquilo.",
+      "ja": "急がなくていいよ、ゆっくりで大丈夫。",
+      "textbook": "No hay ninguna prisa.",
+      "pronunciationTip": "シン プリサ、トランキーロ（女性には tranquila）",
+      "nuance": "相手を気遣って「焦らないでね」と伝える優しいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Cuando puedas. (できるときでいいよ)",
+        "Tómate tu tiempo. (ゆっくりしてね)"
+      ]
+    },
+    {
+      "id": "es-q07",
+      "scene": "requests",
+      "text": "Perdona, ¿puedo pasar?",
+      "ja": "すみません、通ってもいいですか？",
+      "textbook": "Con permiso.",
+      "pronunciationTip": "ペルドナ、プエド パサール？",
+      "nuance": "混雑したバルや地下鉄でスマートに通るときの必須表現。",
+      "casual": 2,
+      "alt": [
+        "Con permiso. (失礼します)",
+        "Perdona. (すみません)"
+      ]
+    },
+    {
+      "id": "es-q08",
+      "scene": "requests",
+      "text": "Invito yo hoy.",
+      "ja": "今日は私のおごりだよ！",
+      "textbook": "Hoy pago yo.",
+      "pronunciationTip": "インビト ヨ オイ",
+      "nuance": "カフェやバルでごちそうしたいときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Esta ronda la pago yo. (この1杯は私が払うよ)",
+        "Pagamos a medias. (割り勘にしよう)"
+      ]
+    },
+    {
+      "id": "es-q09",
+      "scene": "requests",
+      "text": "¡No hace falta, en serio!",
+      "ja": "いや本当に大丈夫だよ、気にしないで！",
+      "textbook": "No es necesario.",
+      "pronunciationTip": "ノ アセ ファルタ、エン セリオ！",
+      "nuance": "相手が気を遣ってくれたときに優しく返す表現。",
+      "casual": 2,
+      "alt": [
+        "¡Qué va, no pasa nada! (いやいや、全然大丈夫！)",
+        "Gracias igualmente. (ありがとうね)"
+      ]
+    },
+    {
+      "id": "es-q10",
+      "scene": "requests",
+      "text": "Espera un segundito.",
+      "ja": "ちょっと1秒待ってね。",
+      "textbook": "Espere un momento, por favor.",
+      "pronunciationTip": "エスペラ ウン セグンディト",
+      "nuance": "買い物の途中や待ち合わせで気軽に使える一言。",
+      "casual": 2,
+      "alt": [
+        "Ahora vuelvo. (すぐ戻るね)",
+        "Ya voy! (今行くよ！)"
+      ]
+    },
+    {
+      "id": "es-f01",
+      "scene": "feelings",
+      "text": "¡Qué ilusión!",
+      "ja": "めっちゃ楽しみ！ワクワクする！",
+      "textbook": "Estoy muy emocionado.",
+      "pronunciationTip": "ケ イルシオン！",
+      "nuance": "スペイン本土ならではの温かい表現。嬉しい誘いやプレゼントにぴったり。",
+      "casual": 2,
+      "alt": [
+        "¡Qué alegría! (嬉しいな！)",
+        "¡Tengo muchas ganas! (めっちゃ楽しみ！)"
+      ]
+    },
+    {
+      "id": "es-f02",
+      "scene": "feelings",
+      "text": "Perdona, llego tarde.",
+      "ja": "ごめん、遅れちゃった。",
+      "textbook": "Disculpe el retraso.",
+      "pronunciationTip": "ペルドナ、ジェゴ タルデ",
+      "nuance": "待ち合わせに少し遅れたときの自然な謝罪。",
+      "casual": 2,
+      "alt": [
+        "Lo siento mucho. (本当にごめんなさい)",
+        "Siento la espera. (お待たせしてごめん)"
+      ]
+    },
+    {
+      "id": "es-f03",
+      "scene": "feelings",
+      "text": "¡No pasa nada!",
+      "ja": "全然大丈夫！気にしないで！",
+      "textbook": "No se preocupe.",
+      "pronunciationTip": "ノ パサ ナダ！",
+      "nuance": "スペイン語圏共通の温かいフォローフレーズ。",
+      "casual": 2,
+      "alt": [
+        "¡Tranquilo! / ¡Tranquila! (大丈夫、気にしないで)",
+        "¡Sin problema! (問題ないよ！)"
+      ]
+    },
+    {
+      "id": "es-f04",
+      "scene": "feelings",
+      "text": "Hoy estoy agotado.",
+      "ja": "今日めっちゃ疲れたよ。",
+      "textbook": "Hoy estoy muy cansado.",
+      "pronunciationTip": "オイ エストイ アゴタード（女性は agotada）",
+      "nuance": "たくさん観光した日や仕事終わりのリアルな本音。",
+      "casual": 2,
+      "alt": [
+        "Necesito un descanso. (ちょっと休憩が必要だ)",
+        "Estoy hecho polvo. (くたくただよ・スペイン口語)"
+      ]
+    },
+    {
+      "id": "es-f05",
+      "scene": "feelings",
+      "text": "¡Menos mal!",
+      "ja": "よかったー！助かった！",
+      "textbook": "Qué alivio.",
+      "pronunciationTip": "メノス マル！",
+      "nuance": "トラブルが解決したときやホッとしたときのスペイン定番一言。",
+      "casual": 2,
+      "alt": [
+        "¡Qué alivio! (安心した！)",
+        "¡Qué suerte! (ラッキーだったね！)"
+      ]
+    },
+    {
+      "id": "es-f06",
+      "scene": "feelings",
+      "text": "¡Mucho ánimo!",
+      "ja": "頑張って！応援してるよ！",
+      "textbook": "¡Ánimo!",
+      "pronunciationTip": "ムーチョ アニモ！",
+      "nuance": "頑張っている人や落ち込んでいる人への温かいエール。",
+      "casual": 2,
+      "alt": [
+        "¡Tú puedes! (君ならできるよ！)",
+        "¡Suerte! (頑張ってね！)"
+      ]
+    },
+    {
+      "id": "es-f07",
+      "scene": "feelings",
+      "text": "¡Qué maravilla!",
+      "ja": "なんて素晴らしいんだ！最高！",
+      "textbook": "Es maravilloso.",
+      "pronunciationTip": "ケ マラビージャ！",
+      "nuance": "サグラダ・ファミリアや美しい景色を見たときに思わず出る感嘆。",
+      "casual": 2,
+      "alt": [
+        "¡Qué preciosidad! (なんて綺麗なの！)",
+        "¡Espectacular! (圧巻だね！)"
+      ]
+    },
+    {
+      "id": "es-f08",
+      "scene": "feelings",
+      "text": "Estoy súper a gusto aquí.",
+      "ja": "ここすごく居心地がいいなあ。",
+      "textbook": "Me siento muy cómodo aquí.",
+      "pronunciationTip": "エストイ スーペル ア グスト アキ",
+      "nuance": "バルやテラス席でくつろいでいるときの最高の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Qué buen ambiente hay aquí. (ここすごくいい雰囲気だね)",
+        "Me encanta esta ciudad. (この街大好き)"
+      ]
+    },
+    {
+      "id": "es-f09",
+      "scene": "feelings",
+      "text": "¡Qué detallazo!",
+      "ja": "なんて素敵な心遣い！ありがとう！",
+      "textbook": "Qué amable de tu parte.",
+      "pronunciationTip": "ケ デタジャッソ！",
+      "nuance": "スペイン本土でちょっとしたプレゼントや親切をもらったときの最高の喜び表現。",
+      "casual": 2,
+      "alt": [
+        "¡Muchas gracias, de verdad! (本当にありがとう！)",
+        "¡Eres un sol! (あなた本当に優しいね！)"
+      ]
+    },
+    {
+      "id": "es-f10",
+      "scene": "feelings",
+      "text": "Estoy un poco nervioso.",
+      "ja": "ちょっと緊張してるんだ。",
+      "textbook": "Me siento un poco nervioso.",
+      "pronunciationTip": "エストイ ウン ポコ ネルビオソ（女性は nerviosa）",
+      "nuance": "素直な気持ちを伝えて場を和ませる表現。",
+      "casual": 2,
+      "alt": [
+        "Pero con muchas ganas. (でもすごく楽しみ！)",
+        "Todo saldrá bien. (きっとうまくいくよ)"
+      ]
+    },
+    {
+      "id": "es-s01",
+      "scene": "social",
+      "text": "¿Qué te gusta hacer en tu tiempo libre?",
+      "ja": "休みの日は何をするのが好き？",
+      "textbook": "¿Cuáles son sus pasatiempos?",
+      "pronunciationTip": "ケ テ グスタ アセール エン トゥ ティエンポ リブレ？",
+      "nuance": "バルや旅先で仲良くなった人との会話が広がる質問。",
+      "casual": 2,
+      "alt": [
+        "¿De dónde eres? (出身はどこ？)",
+        "¡A mí también me encanta! (私もそれ大好き！)"
+      ]
+    },
+    {
+      "id": "es-s02",
+      "scene": "social",
+      "text": "¿Tienes Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "¿Tiene cuenta de Instagram?",
+      "pronunciationTip": "ティエネス インスタグラム？",
+      "nuance": "友達になった相手と気軽にSNS交換する一言。",
+      "casual": 2,
+      "alt": [
+        "¿Me pasas tu Instagram? (インスタ教えてくれる？)",
+        "¡Seguimos en contacto! (また連絡しようね！)"
+      ]
+    },
+    {
+      "id": "es-s03",
+      "scene": "social",
+      "text": "¡Me lo he pasado genial!",
+      "ja": "今日めっちゃ楽しかった！",
+      "textbook": "He disfrutado mucho hoy.",
+      "pronunciationTip": "メ ロ エ パサード ヘニアル！",
+      "nuance": "楽しい時間を過ごしたあとの別れ際に言うと相手も大喜びする定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "¡Qué buen rato! (楽しい時間だったね！)",
+        "¡Repetimos pronto! (またすぐ集まろう！)"
+      ]
+    },
+    {
+      "id": "es-s04",
+      "scene": "social",
+      "text": "¡Me encanta tu estilo!",
+      "ja": "あなたのスタイルすごく好き！",
+      "textbook": "Tienes muy buen estilo.",
+      "pronunciationTip": "メ エンカンタ トゥ エスティーロ！",
+      "nuance": "ファッションやセンスを自然に褒める万能表現。",
+      "casual": 2,
+      "alt": [
+        "¡Qué chula tu chaqueta! (そのジャケットめっちゃいいね！・スペイン口語)",
+        "¡Tienes muy buen gusto! (センスいいね！)"
+      ]
+    },
+    {
+      "id": "es-s05",
+      "scene": "social",
+      "text": "¿Usas WhatsApp?",
+      "ja": "WhatsApp使ってる？",
+      "textbook": "¿Tienes WhatsApp?",
+      "pronunciationTip": "ウサス ワッツアップ？",
+      "nuance": "スペインでも日常の連絡は100% WhatsApp！",
+      "casual": 2,
+      "alt": [
+        "Te mando un mensaje luego. (あとでメッセージ送るね)",
+        "Aquí tienes mi número. (これが私の番号だよ)"
+      ]
+    },
+    {
+      "id": "es-s06",
+      "scene": "social",
+      "text": "¡Me encanta España!",
+      "ja": "スペインが大好きです！",
+      "textbook": "Me gusta mucho España.",
+      "pronunciationTip": "メ エンカンタ エスパーニャ！",
+      "nuance": "これを言うとスペインの人は満面の笑みで地元の魅力を語ってくれる！",
+      "casual": 2,
+      "alt": [
+        "La comida aquí es increíble. (ここのご飯最高だね)",
+        "La gente es muy maja. (みんなすごく気さくで優しいね※majo＝スペイン口語)"
+      ]
+    },
+    {
+      "id": "es-s07",
+      "scene": "social",
+      "text": "¿Qué sitios me recomiendas?",
+      "ja": "おすすめのスポットってどこ？",
+      "textbook": "¿Qué lugares recomienda visitar?",
+      "pronunciationTip": "ケ シティオス メ レコミエンダス？",
+      "nuance": "地元の人しか知らない美味しいバルや街角を聞き出せる質問。",
+      "casual": 2,
+      "alt": [
+        "¿Algún bar local que recomiendes? (おすすめのローカルバルある？)",
+        "¡Me lo apunto! (メモしとくね！)"
+      ]
+    },
+    {
+      "id": "es-s08",
+      "scene": "social",
+      "text": "¿Te gusta el cine o la música?",
+      "ja": "映画とか音楽は好き？",
+      "textbook": "¿Le gusta el cine?",
+      "pronunciationTip": "テ グスタ エル シネ オ ラ ムシカ？",
+      "nuance": "カルチャーの話で一気に距離が縮まる定番トーク。",
+      "casual": 2,
+      "alt": [
+        "A mí me encanta viajar. (私は旅行が大好きなんだ)",
+        "¿Qué me recomiendas? (おすすめある？)"
+      ]
+    },
+    {
+      "id": "es-s09",
+      "scene": "social",
+      "text": "¡Qué majo eres!",
+      "ja": "あなた本当に気さくでいい人だね！",
+      "textbook": "Eres muy simpático.",
+      "pronunciationTip": "ケ マホ エレス！（女性には maja マハ）",
+      "nuance": "スペイン本土ならではの「感じがいい・優しい・ナイス！」という最高の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Ha sido un placer charlar contigo. (話せてすごく楽しかったよ)",
+        "¡Qué buena conversación! (いい会話だったね！)"
+      ]
+    },
+    {
+      "id": "es-s10",
+      "scene": "social",
+      "text": "Si vienes a Japón, ¡avísame!",
+      "ja": "日本に来たら絶対連絡してね！",
+      "textbook": "Si visita Japón, avíseme.",
+      "pronunciationTip": "シ ビエネス ア ハポン、アビサメ！",
+      "nuance": "再会を約束する最高に温かい結びの一言。",
+      "casual": 2,
+      "alt": [
+        "Te enseño los mejores sitios. (一番いい場所案内するよ！)",
+        "¡Un abrazo fuerte! (じゃあね、またね！)"
+      ]
+    },
+    {
+      "id": "es-b01",
+      "scene": "trouble",
+      "text": "Perdona, ¿puedes repetir?",
+      "ja": "すみません、もう一度言ってもらえますか？",
+      "textbook": "Disculpe, ¿podría repetirlo? (メキシコでは ¿Mande?)",
+      "pronunciationTip": "ペルドナ、プエデス レペティール？",
+      "nuance": "スペイン本土での自然で感じのいい聞き返し。",
+      "casual": 2,
+      "alt": [
+        "¿Cómo? (えっ、何ですか？)",
+        "No te he entendido bien. (よく聞き取れませんでした)"
+      ]
+    },
+    {
+      "id": "es-b02",
+      "scene": "trouble",
+      "text": "¿Puedes hablar más despacio?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "¿Podría hablar más lentamente?",
+      "pronunciationTip": "プエデス アブラール マス デスパシオ？",
+      "nuance": "スペイン本土のスペイン語は特に速いので、これを使えるととても楽になる。",
+      "casual": 2,
+      "alt": [
+        "Más despacio, por favor. (ゆっくりお願いします)",
+        "Un poco más lento, por favor. (もう少しゆっくりお願い)"
+      ]
+    },
+    {
+      "id": "es-b03",
+      "scene": "trouble",
+      "text": "Todavía estoy aprendiendo español.",
+      "ja": "スペイン語はまだ勉強中なんです。",
+      "textbook": "Aún soy estudiante de español.",
+      "pronunciationTip": "トダビア エストイ アプレンディエンド エスパニョール",
+      "nuance": "これを伝えるとみんな笑顔で優しく話してくれる。",
+      "casual": 2,
+      "alt": [
+        "Hablo un poco de español. (少しだけ話せます)",
+        "Gracias por tu paciencia. (ゆっくり聞いてくれてありがとう)"
+      ]
+    },
+    {
+      "id": "es-b04",
+      "scene": "trouble",
+      "text": "¿Cómo se dice esto en español?",
+      "ja": "これはスペイン語で何と言いますか？",
+      "textbook": "¿Cuál es la palabra para esto?",
+      "pronunciationTip": "コモ セ ディセ エスト エン エスパニョール？",
+      "nuance": "会話しながら生きた語彙を覚えられる最強の質問。",
+      "casual": 2,
+      "alt": [
+        "¿Cómo se pronuncia? (どう発音するの？)",
+        "¿Qué significa eso? (それどういう意味？)"
+      ]
+    },
+    {
+      "id": "es-b05",
+      "scene": "trouble",
+      "text": "¿Qué significa esa palabra?",
+      "ja": "その言葉はどういう意味ですか？",
+      "textbook": "¿Cuál es el significado?",
+      "pronunciationTip": "ケ シグニフィカ エサ パラブラ？",
+      "nuance": "スペイン独自のスラングを聞いたときにすぐ意味を聞ける便利な一言。",
+      "casual": 2,
+      "alt": [
+        "¡Qué curioso! (面白いね！)",
+        "¡Me lo apunto! (覚えとくね！)"
+      ]
+    },
+    {
+      "id": "es-b06",
+      "scene": "trouble",
+      "text": "Espera un momento, déjame pensar.",
+      "ja": "ちょっと待って、考えさせて。",
+      "textbook": "Espere un instante.",
+      "pronunciationTip": "エスペラ ウン モメント、デハメ ペンサール",
+      "nuance": "無言にならずに考える時間をスマートに稼げるつなぎフレーズ。",
+      "casual": 2,
+      "alt": [
+        "A ver... (ええと…)",
+        "Un segundo... (ちょっと待って…)"
+      ]
+    },
+    {
+      "id": "es-b07",
+      "scene": "trouble",
+      "text": "Ay, ¿cómo se llamaba...?",
+      "ja": "あー、あれ名前何だっけ…",
+      "textbook": "No recuerdo el nombre.",
+      "pronunciationTip": "アイ、コモ セ ジャマバ…",
+      "nuance": "単語や地名が喉まで出かかっているときのネイティブらしいひとり言。",
+      "casual": 2,
+      "alt": [
+        "Lo tengo en la punta de la lengua. (喉まで出かかってるのに)",
+        "Ahora mismo no me sale. (今出てこないなあ)"
+      ]
+    },
+    {
+      "id": "es-b08",
+      "scene": "trouble",
+      "text": "O sea... / Bueno...",
+      "ja": "つまり…／えっとね…",
+      "textbook": "Es decir...",
+      "pronunciationTip": "オ セア…／ブエノ…",
+      "nuance": "スペイン本土でもネイティブが一番よく使う自然なつなぎ言葉。",
+      "casual": 2,
+      "alt": [
+        "Pues nada... (まあそんな感じで…)",
+        "Es que... (実はね…)"
+      ]
+    },
+    {
+      "id": "es-b09",
+      "scene": "trouble",
+      "text": "¡Ah, vale, ahora entiendo!",
+      "ja": "あ、なるほど、今わかりました！",
+      "textbook": "Ahora lo comprendo.",
+      "pronunciationTip": "ア、バレ、アオラ エンティエンド！",
+      "nuance": "理解できたときに明るく返す定番表現。",
+      "casual": 2,
+      "alt": [
+        "¡Clarísimo! (めちゃくちゃ分かりやすい！)",
+        "¡Perfecto, gracias! (完璧、ありがとう！)"
+      ]
+    },
+    {
+      "id": "es-b10",
+      "scene": "trouble",
+      "text": "¿Me lo puedes escribir aquí?",
+      "ja": "ここに書いてもらえますか？",
+      "textbook": "¿Podría escribirlo aquí?",
+      "pronunciationTip": "メ ロ プエデス エスクリビール アキ？",
+      "nuance": "聞き取れない地名や単語をスマホに打ってもらうときの救世主フレーズ。",
+      "casual": 2,
+      "alt": [
+        "¿Me lo deletreas? (スペル教えてくれる？)",
+        "¡Mil gracias! (本当にありがとう！)"
+      ]
+    }
   ]
 }

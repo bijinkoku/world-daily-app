@@ -1,38 +1,1262 @@
 {
   "scenes": [
-    { "id": "reactions", "title": "相づち・リアクション", "icon": "✨", "color": "#ef4444", "desc": "中国本土のネイティブが会話で毎日使うテンポのいい返し" },
-    { "id": "greetings", "title": "挨拶・雑談スタート", "icon": "👋", "color": "#f59e0b", "desc": "你好の先へ！自然な挨拶と別れ際の定番表現" },
-    { "id": "cafe", "title": "カフェ・レストラン", "icon": "🍜", "color": "#f97316", "desc": "注文・おすすめ・スマホQR決済まで中国旅の必須フレーズ" },
-    { "id": "travel", "title": "旅行・お店・移動", "icon": "✈️", "color": "#3b82f6", "desc": "買い物・道案内・写真のお願いなど街歩きでパッと出る表現" },
-    { "id": "requests", "title": "お願い・誘い・断り方", "icon": "🤝", "color": "#8b5cf6", "desc": "角を立てずに頼む・乗る・やんわり断る自然な表現" },
-    { "id": "feelings", "title": "感情・共感・フォロー", "icon": "🔥", "color": "#ec4899", "desc": "嬉しい・疲れた・ごめん・大丈夫、をストレートに伝える" },
-    { "id": "social", "title": "友達・趣味・SNS交流", "icon": "🎉", "color": "#14b8a6", "desc": "趣味の話、WeChat交換、褒め言葉など距離が縮まる表現" },
-    { "id": "trouble", "title": "聞き返し・つなぎ言葉", "icon": "💬", "color": "#06b6d4", "desc": "聞き取れなかったときに会話をつなぐ安心フレーズ" }
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#ef4444",
+      "desc": "中国本土のネイティブが会話で毎日使うテンポのいい返し"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#f59e0b",
+      "desc": "你好の先へ！自然な挨拶と別れ際の定番表現"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "🍜",
+      "color": "#f97316",
+      "desc": "注文・おすすめ・スマホQR決済まで中国旅の必須フレーズ"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "買い物・道案内・写真のお願いなど街歩きでパッと出る表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "角を立てずに頼む・乗る・やんわり断る自然な表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・疲れた・ごめん・大丈夫、をストレートに伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "趣味の話、WeChat交換、褒め言葉など距離が縮まる表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#06b6d4",
+      "desc": "聞き取れなかったときに会話をつなぐ安心フレーズ"
+    }
   ],
   "phrases": [
-    { "id": "cn-react-01", "scene": "reactions", "text": "太好了！", "reading": "tài hǎo le!", "ja": "最高！よかったね！", "textbook": "非常好。", "pronunciationTip": "タイ ハオ ラ！", "nuance": "賛成や喜びを表す一番身近なネイティブ表現。", "casual": 2, "alt": ["太棒了！ (すごいね！)", "可以啊！ (いいね！ありだね！)"] },
-    { "id": "cn-react-02", "scene": "reactions", "text": "真的吗？！", "reading": "zhēn de ma?!", "ja": "本当に！？マジで！？", "textbook": "这是真的吗？", "pronunciationTip": "ジェンダ マ？！（語尾を上げて）", "nuance": "驚いたときの定番。友達同士なら「真的假的？」。", "casual": 2, "alt": ["真的假的？ (マジで？)", "不会吧！ (うそでしょ！)"] },
-    { "id": "cn-react-03", "scene": "reactions", "text": "没问题！", "reading": "méi wèn tí!", "ja": "問題ないよ！了解！", "textbook": "没有问题。", "pronunciationTip": "メイ ウェン ティー！", "nuance": "頼みごとや約束に快く応じる定番フレーズ。", "casual": 2, "alt": ["好的！ (わかりました)", "行，没问题！ (OK、問題ないよ)"] },
-    { "id": "cn-greet-01", "scene": "greetings", "text": "最近怎么样？", "reading": "zuì jìn zěn me yàng?", "ja": "最近どう？元気？", "textbook": "您最近好吗？", "pronunciationTip": "ズイ ジン ゼン マ ヤン？", "nuance": "久しぶりの相手や友達への自然な近況伺い。", "casual": 2, "alt": ["最近忙吗？ (最近忙しい？)", "好久不见！ (お久しぶり！)"] },
-    { "id": "cn-greet-02", "scene": "greetings", "text": "好久不见！", "reading": "hǎo jiǔ bú jiàn!", "ja": "お久しぶりです！", "textbook": "很久没见了。", "pronunciationTip": "ハオ ジウ ブー ジエン！", "nuance": "再会した瞬間にパッと出る定番挨拶。", "casual": 2, "alt": ["真巧啊！ (奇遇だね！)", "很高兴见到你！ (会えて嬉しい！)"] },
-    { "id": "cn-greet-03", "scene": "greetings", "text": "路上小心！", "reading": "lù shàng xiǎo xīn!", "ja": "気をつけて帰ってね！", "textbook": "请一路顺风。", "pronunciationTip": "ルー シャン シャオ シン！", "nuance": "別れ際に相手を気遣う温かい一言。", "casual": 2, "alt": ["回见！ (またね！)", "拜拜！ (バイバイ！)"] },
-    { "id": "cn-cafe-01", "scene": "cafe", "text": "来一杯冰美式。", "reading": "lái yì bēi bīng měi shì.", "ja": "アイスアメリカーノ1つください。", "textbook": "请给我一杯冰美式咖啡。", "pronunciationTip": "ライ イー ベイ ビン メイシー", "nuance": "中国本土のカフェや食堂では「来一个 / 来一杯（〜を1つ）」が超ネイティブ！", "casual": 2, "alt": ["少冰少糖 (氷少なめ・甘さ控えめ)", "打包，谢谢 (持ち帰りでお願いします)"] },
-    { "id": "cn-cafe-02", "scene": "cafe", "text": "可以扫码支付吗？", "reading": "kě yǐ sǎo mǎ zhī fù ma?", "ja": "QR決済できますか？", "textbook": "请问支持移动支付吗？", "pronunciationTip": "クー イー サオ マー ジー フー マ？", "nuance": "中国本土はAlipay/WeChat PayのQR決済が主流。これを知っていると超安心。", "casual": 2, "alt": ["买单！ (お会計お願いします！)", "我扫你还是你扫我？ (私がスキャン？そちらがスキャン？)"] },
-    { "id": "cn-cafe-03", "scene": "cafe", "text": "这个太好吃了！", "reading": "zhè ge tài hǎo chī le!", "ja": "これめっちゃ美味しい！", "textbook": "这道菜非常好吃。", "pronunciationTip": "ジェガ タイ ハオ チー ラ！", "nuance": "食事の感想を率直に伝える最高の褒め言葉。", "casual": 2, "alt": ["真香！ (いい香り／めっちゃ美味い！)", "很地道！ (本格的な味だね！)"] },
-    { "id": "cn-travel-01", "scene": "travel", "text": "请问这个多少钱？", "reading": "qǐng wèn zhè ge duō shǎo qián?", "ja": "すみません、これいくらですか？", "textbook": "请问这个价格是多少？", "pronunciationTip": "チン ウェン ジェガ ドゥオ シャオ チエン？", "nuance": "お店や市場で値段を聞くときの基本。", "casual": 2, "alt": ["一共多少钱？ (全部でいくら？)", "能便宜一点吗？ (少し安くなりますか？)"] },
-    { "id": "cn-travel-02", "scene": "travel", "text": "我先看看，谢谢。", "reading": "wǒ xiān kàn kan, xiè xie.", "ja": "ちょっと見ているだけです、ありがとう。", "textbook": "我只是随便看看。", "pronunciationTip": "ウォ シエン カンカン、シエシエ", "nuance": "店員さんに声をかけられたときの自然な返し。", "casual": 2, "alt": ["不需要袋子，谢谢 (袋は大丈夫です)", "可以试穿吗？ (試着できますか？)"] },
-    { "id": "cn-travel-03", "scene": "travel", "text": "能帮我拍张照吗？", "reading": "néng bāng wǒ pāi zhāng zhào ma?", "ja": "写真を撮ってもらえますか？", "textbook": "请问可以帮我拍一张照片吗？", "pronunciationTip": "ノン バン ウォ パイ ジャン ジャオ マ？", "nuance": "観光地で写真をお願いするときの定番フレーズ。", "casual": 2, "alt": ["谢谢帮忙！ (助かりました！)", "这里怎么走？ (ここは道どう行きますか？)"] },
-    { "id": "cn-req-01", "scene": "requests", "text": "能帮我一下吗？", "reading": "néng bāng wǒ yí xià ma?", "ja": "ちょっと手伝ってもらえますか？", "textbook": "请问可以帮我一个忙吗？", "pronunciationTip": "ノン バン ウォ イー シャー マ？", "nuance": "道や荷物などで助けを求めるときの柔らかい一言。", "casual": 2, "alt": ["麻烦你了！ (お手数おかけします)", "借过一下 (すみません、通ります)"] },
-    { "id": "cn-req-02", "scene": "requests", "text": "好呀，一起去吧！", "reading": "hǎo ya, yì qǐ qù ba!", "ja": "いいね、一緒に行こう！", "textbook": "好的，我们一起去吧。", "pronunciationTip": "ハオ ヤ、イー チー チュー バ！", "nuance": "誘いに明るく乗るときの自然な返事。", "casual": 2, "alt": ["走吧！ (行こう！)", "没问题，算我一个！ (OK、私も参加する！)"] },
-    { "id": "cn-req-03", "scene": "requests", "text": "不好意思，今天不太方便。", "reading": "bù hǎo yì si, jīn tiān bú tài fāng biàn.", "ja": "ごめんなさい、今日はちょっと都合が悪くて。", "textbook": "很抱歉，今天我无法参加。", "pronunciationTip": "ブー ハオ イース、ジン ティエン ブー タイ ファン ビエン", "nuance": "「不太方便（あまり都合が良くない）」は角を立てずに断る大人の表現。", "casual": 2, "alt": ["下次一定去！ (次は絶対行くね！)", "今天有点事 (今日ちょっと用事があって)"] },
-    { "id": "cn-feel-01", "scene": "feelings", "text": "太开心了！", "reading": "tài kāi xīn le!", "ja": "めっちゃ嬉しい！楽しい！", "textbook": "我非常高兴。", "pronunciationTip": "タイ カイ シン ラ！", "nuance": "喜びや楽しさをストレートに伝える定番。", "casual": 2, "alt": ["好期待！ (すごく楽しみ！)", "太感动了！ (すごく感動した！)"] },
-    { "id": "cn-feel-02", "scene": "feelings", "text": "不好意思，我迟到了。", "reading": "bù hǎo yì si, wǒ chí dào le.", "ja": "ごめんなさい、遅れました。", "textbook": "对不起，我来晚了。", "pronunciationTip": "ブー ハオ イース、ウォ チー ダオ ラ", "nuance": "少し遅刻したときの自然な謝罪。", "casual": 2, "alt": ["久等了！ (お待たせ！)", "抱歉抱歉！ (ごめんごめん！)"] },
-    { "id": "cn-feel-03", "scene": "feelings", "text": "没关系！", "reading": "méi guān xi!", "ja": "大丈夫だよ！気にしないで！", "textbook": "没有关系。", "pronunciationTip": "メイ グァン シー！", "nuance": "相手が謝ったときの温かいフォロー。", "casual": 2, "alt": ["没事儿！ (平気だよ！※北京風の儿化)", "别客气！ (どういたしまして！)"] },
-    { "id": "cn-social-01", "scene": "social", "text": "你平时有什么爱好？", "reading": "nǐ píng shí yǒu shén me ài hào?", "ja": "普段どんな趣味がありますか？", "textbook": "请问您的兴趣爱好是什么？", "pronunciationTip": "ニィ ピン シー ヨウ シェン マ アイ ハオ？", "nuance": "初対面や友達づくりで会話が広がる鉄板の質問。", "casual": 2, "alt": ["周末一般做什么？ (週末は普段何してる？)", "我也喜欢！ (私も好きです！)"] },
-    { "id": "cn-social-02", "scene": "social", "text": "可以加个微信吗？", "reading": "kě yǐ jiā ge wēi xìn ma?", "ja": "WeChat（微信）交換してもいいですか？", "textbook": "请问可以交换联系方式吗？", "pronunciationTip": "クー イー ジャー ガ ウェイシン マ？", "nuance": "中国本土では連絡先交換＝100%「加微信（WeChat追加）」。旅でも仕事でも必須！", "casual": 2, "alt": ["我扫你吧 (私がQR読み取りますね)", "保持联系！ (また連絡しようね！)"] },
-    { "id": "cn-social-03", "scene": "social", "text": "你太厉害了！", "reading": "nǐ tài lì hài le!", "ja": "あなた本当にすごいね！", "textbook": "您非常优秀。", "pronunciationTip": "ニィ タイ リー ハイ ラ！", "nuance": "相手の特技やセンスを素直に褒めるときの最強ワード。", "casual": 2, "alt": ["很有品位！ (すごくセンスいいね！)", "今天玩得很开心！ (今日はすごく楽しかった！)"] },
-    { "id": "cn-trb-01", "scene": "trouble", "text": "不好意思，能再说一遍吗？", "reading": "bù hǎo yì si, néng zài shuō yí biàn ma?", "ja": "すみません、もう一度言ってもらえますか？", "textbook": "对不起，请再说一次。", "pronunciationTip": "ブー ハオ イース、ノン ザイ シュオ イー ビエン マ？", "nuance": "聞き取れなかったときの丁寧で自然な聞き返し。", "casual": 2, "alt": ["没听清，不好意思 (よく聞こえませんでした)", "能说慢一点吗？ (ゆっくり話してもらえますか？)"] },
-    { "id": "cn-trb-02", "scene": "trouble", "text": "能说慢一点吗？", "reading": "néng shuō màn yì diǎn ma?", "ja": "もう少しゆっくり話してもらえますか？", "textbook": "请您说慢一点。", "pronunciationTip": "ノン シュオ マン イー ディエン マ？", "nuance": "相手の話すスピードが速いときに笑顔で使える安心フレーズ。", "casual": 2, "alt": ["这个中文怎么说？ (これ中国語で何て言うの？)", "什么意思？ (どういう意味ですか？)"] },
-    { "id": "cn-trb-03", "scene": "trouble", "text": "我的中文还在学。", "reading": "wǒ de zhōng wén hái zài xué.", "ja": "中国語はまだ勉強中なんです。", "textbook": "我还在学习中文。", "pronunciationTip": "ウォ ダ ジョン ウェン ハイ ザイ シュエ", "nuance": "これを言うと相手がわかりやすく簡単な言葉に言い換えてくれる。", "casual": 2, "alt": ["只会一点点中文 (ちょっとだけ話せます)", "谢谢理解！ (ありがとう！)"] }
+    {
+      "id": "cn-r01",
+      "scene": "reactions",
+      "text": "太好了！",
+      "reading": "tài hǎo le!",
+      "ja": "最高！よかったね！",
+      "textbook": "非常好。",
+      "pronunciationTip": "タイ ハオ ラ！",
+      "nuance": "賛成や喜びを表す一番身近なネイティブ表現。",
+      "casual": 2,
+      "alt": [
+        "太棒了！ (すごいね！)",
+        "可以啊！ (いいね！ありだね！)"
+      ]
+    },
+    {
+      "id": "cn-r02",
+      "scene": "reactions",
+      "text": "真的吗？！",
+      "reading": "zhēn de ma?!",
+      "ja": "本当に！？マジで！？",
+      "textbook": "这是真的吗？",
+      "pronunciationTip": "ジェンダ マ？！",
+      "nuance": "驚いたときの定番。友達同士なら「真的假的？」。",
+      "casual": 2,
+      "alt": [
+        "真的假的？ (マジで？)",
+        "不会吧！ (うそでしょ！)"
+      ]
+    },
+    {
+      "id": "cn-r03",
+      "scene": "reactions",
+      "text": "没问题！",
+      "reading": "méi wèn tí!",
+      "ja": "問題ないよ！了解！",
+      "textbook": "没有问题。",
+      "pronunciationTip": "メイ ウェン ティー！",
+      "nuance": "頼みごとや約束に快く応じる定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "好的！ (わかりました)",
+        "行，没问题！ (OK、問題ないよ)"
+      ]
+    },
+    {
+      "id": "cn-r04",
+      "scene": "reactions",
+      "text": "太牛了！",
+      "reading": "tài niú le!",
+      "ja": "やばい、すごすぎ！",
+      "textbook": "非常厉害。",
+      "pronunciationTip": "タイ ニウ ラ！",
+      "nuance": "中国本土で相手を大絶賛するときに1日何回も聞く超ネイティブ口語！",
+      "casual": 3,
+      "alt": [
+        "太厉害了！ (すごすぎる！)",
+        "真棒！ (素晴らしい！)"
+      ]
+    },
+    {
+      "id": "cn-r05",
+      "scene": "reactions",
+      "text": "原来如此！",
+      "reading": "yuán lái rú cǐ!",
+      "ja": "なるほどね！そういうことか！",
+      "textbook": "我明白了。",
+      "pronunciationTip": "ユエン ライ ルー ツー！",
+      "nuance": "説明を聞いて納得したときの自然な相づち。",
+      "casual": 2,
+      "alt": [
+        "原来是这样！ (なるほどそういうこと！)",
+        "懂了！ (わかった！)"
+      ]
+    },
+    {
+      "id": "cn-r06",
+      "scene": "reactions",
+      "text": "没错！",
+      "reading": "méi cuò!",
+      "ja": "その通り！まさにそれ！",
+      "textbook": "是的，完全正确。",
+      "pronunciationTip": "メイ ツオ！",
+      "nuance": "相手の意見に強く同意するときの歯切れのいい相づち。",
+      "casual": 2,
+      "alt": [
+        "对对对！ (そうそうそう！)",
+        "确实！ (たしかに！)"
+      ]
+    },
+    {
+      "id": "cn-r07",
+      "scene": "reactions",
+      "text": "可以啊！",
+      "reading": "kě yǐ a!",
+      "ja": "いいね！ありじゃん！",
+      "textbook": "很不错。",
+      "pronunciationTip": "クー イー ア！",
+      "nuance": "提案やアイデアに軽快に賛成するときの口語表現。",
+      "casual": 3,
+      "alt": [
+        "行啊！ (いいよ！)",
+        "好主意！ (いいアイデア！)"
+      ]
+    },
+    {
+      "id": "cn-r08",
+      "scene": "reactions",
+      "text": "不会吧！",
+      "reading": "bú huì ba!",
+      "ja": "まさか！うそでしょ！",
+      "textbook": "不可能吧。",
+      "pronunciationTip": "ブー ホイ バ！",
+      "nuance": "信じられない話を聞いたときのツッコミ・驚き。",
+      "casual": 3,
+      "alt": [
+        "开玩笑吧！ (冗談でしょ！)",
+        "太夸张了！ (やばすぎ！)"
+      ]
+    },
+    {
+      "id": "cn-r09",
+      "scene": "reactions",
+      "text": "有道理！",
+      "reading": "yǒu dào lǐ!",
+      "ja": "たしかに一理あるね！",
+      "textbook": "说得很有道理。",
+      "pronunciationTip": "ヨウ ダオ リー！",
+      "nuance": "「なるほど筋が通ってるね」と返す大人っぽい相づち。",
+      "casual": 2,
+      "alt": [
+        "说得对！ (その通りだね！)",
+        "我同意！ (賛成！)"
+      ]
+    },
+    {
+      "id": "cn-r10",
+      "scene": "reactions",
+      "text": "挺好的！",
+      "reading": "tǐng hǎo de!",
+      "ja": "すごくいいね！なかなかいいよ！",
+      "textbook": "非常好。",
+      "pronunciationTip": "ティン ハオ ダ！",
+      "nuance": "中国本土で「すごく〜」を柔らかく言う「挺〜的」の定番表現。",
+      "casual": 2,
+      "alt": [
+        "还不错！ (なかなかいいよ！)",
+        "挺有意思的！ (けっこう面白いね！)"
+      ]
+    },
+    {
+      "id": "cn-g01",
+      "scene": "greetings",
+      "text": "最近怎么样？",
+      "reading": "zuì jìn zěn me yàng?",
+      "ja": "最近どう？元気？",
+      "textbook": "您最近好吗？",
+      "pronunciationTip": "ズイ ジン ゼン マ ヤン？",
+      "nuance": "久しぶりの相手や友達への自然な近況伺い。",
+      "casual": 2,
+      "alt": [
+        "最近忙吗？ (最近忙しい？)",
+        "一切顺利吗？ (順調？)"
+      ]
+    },
+    {
+      "id": "cn-g02",
+      "scene": "greetings",
+      "text": "好久不见！",
+      "reading": "hǎo jiǔ bú jiàn!",
+      "ja": "お久しぶりです！",
+      "textbook": "很久没见了。",
+      "pronunciationTip": "ハオ ジウ ブー ジエン！",
+      "nuance": "再会した瞬間にパッと出る定番挨拶。",
+      "casual": 2,
+      "alt": [
+        "真巧啊！ (奇遇だね！)",
+        "很高兴见到你！ (会えて嬉しい！)"
+      ]
+    },
+    {
+      "id": "cn-g03",
+      "scene": "greetings",
+      "text": "路上小心！",
+      "reading": "lù shàng xiǎo xīn!",
+      "ja": "気をつけて帰ってね！",
+      "textbook": "请一路顺风。",
+      "pronunciationTip": "ルー シャン シャオ シン！",
+      "nuance": "別れ際に相手を気遣う温かい一言。",
+      "casual": 2,
+      "alt": [
+        "到家告诉我！ (家に着いたら連絡してね！)",
+        "慢走！ (気をつけてね！)"
+      ]
+    },
+    {
+      "id": "cn-g04",
+      "scene": "greetings",
+      "text": "早上好！",
+      "reading": "zǎo shang hǎo!",
+      "ja": "おはようございます！",
+      "textbook": "早安。",
+      "pronunciationTip": "ザオ シャン ハオ！",
+      "nuance": "中国本土の朝の定番挨拶。親しい間柄なら短く「早！（ザオ！）」だけでもOK。",
+      "casual": 2,
+      "alt": [
+        "早！ (おはよ！)",
+        "晚上好！ (こんばんは！)"
+      ]
+    },
+    {
+      "id": "cn-g05",
+      "scene": "greetings",
+      "text": "吃了吗？",
+      "reading": "chī le ma?",
+      "ja": "ご飯食べた？（元気？）",
+      "textbook": "你好吗？",
+      "pronunciationTip": "チー ラ マ？",
+      "nuance": "北京をはじめ中国本土で親しまれる伝統的＆温かい挨拶。",
+      "casual": 2,
+      "alt": [
+        "吃了！ (食べたよ！)",
+        "还没呢，一起吃吧！ (まだだよ、一緒に食べよう！)"
+      ]
+    },
+    {
+      "id": "cn-g06",
+      "scene": "greetings",
+      "text": "今天天气真好！",
+      "reading": "jīn tiān tiān qì zhēn hǎo!",
+      "ja": "今日めっちゃ天気いいですね！",
+      "textbook": "今天天气非常好。",
+      "pronunciationTip": "ジン ティエン ティエン チー ジェン ハオ！",
+      "nuance": "雑談の入り口に最適なアイスブレイク。",
+      "casual": 2,
+      "alt": [
+        "今天好冷啊！ (今日めっちゃ寒いね！)",
+        "今天挺暖和的 (今日けっこう暖かいね)"
+      ]
+    },
+    {
+      "id": "cn-g07",
+      "scene": "greetings",
+      "text": "很高兴认识你！",
+      "reading": "hěn gāo xìng rèn shi nǐ!",
+      "ja": "はじめまして！お会いできて嬉しいです！",
+      "textbook": "初次见面，请多关照。",
+      "pronunciationTip": "ヘン ガオ シン レン シー ニィ！",
+      "nuance": "初対面の相手に笑顔で伝える定番挨拶。",
+      "casual": 2,
+      "alt": [
+        "请多关照！ (よろしくお願いします！)",
+        "叫我〇〇就行 (〇〇って呼んでね)"
+      ]
+    },
+    {
+      "id": "cn-g08",
+      "scene": "greetings",
+      "text": "我先走了！",
+      "reading": "wǒ xiān zǒu le!",
+      "ja": "お先に失礼します！／先に行くね！",
+      "textbook": "我先告辞了。",
+      "pronunciationTip": "ウォ シエン ゾウ ラ！",
+      "nuance": "集まりや職場から先に抜けるときの軽やかな挨拶。",
+      "casual": 2,
+      "alt": [
+        "那我先回去了 (じゃあ先に帰るね)",
+        "明天见！ (また明日！)"
+      ]
+    },
+    {
+      "id": "cn-g09",
+      "scene": "greetings",
+      "text": "回见！",
+      "reading": "huí jiàn!",
+      "ja": "またね！じゃあまた！",
+      "textbook": "回头见。",
+      "pronunciationTip": "ホイ ジエン！",
+      "nuance": "中国本土（特に北方）でよく使われる軽快な「またね！」。",
+      "casual": 3,
+      "alt": [
+        "下次见！ (また今度ね！)",
+        "拜拜！ (バイバイ！)"
+      ]
+    },
+    {
+      "id": "cn-g10",
+      "scene": "greetings",
+      "text": "回头联系！",
+      "reading": "huí tóu lián xì!",
+      "ja": "またあとで連絡するね！",
+      "textbook": "以后保持联系。",
+      "pronunciationTip": "ホイ トウ リエン シー！",
+      "nuance": "WeChat交換のあとや別れ際に添える自然な結び。",
+      "casual": 2,
+      "alt": [
+        "微信联系！ (WeChatで連絡しよう！)",
+        "有空再聚！ (時間あるときまた集まろう！)"
+      ]
+    },
+    {
+      "id": "cn-c01",
+      "scene": "cafe",
+      "text": "来一杯冰美式。",
+      "reading": "lái yì bēi bīng měi shì.",
+      "ja": "アイスアメリカーノ1つください。",
+      "textbook": "请给我一杯冰美式咖啡。",
+      "pronunciationTip": "ライ イー ベイ ビン メイシー",
+      "nuance": "中国本土のカフェや食堂では「来一个 / 来一杯（〜を1つ）」が超ネイティブ！",
+      "casual": 2,
+      "alt": [
+        "少冰少糖 (氷少なめ・甘さ控えめ)",
+        "来一杯拿铁 (ラテ1つください)"
+      ]
+    },
+    {
+      "id": "cn-c02",
+      "scene": "cafe",
+      "text": "可以扫码支付吗？",
+      "reading": "kě yǐ sǎo mǎ zhī fù ma?",
+      "ja": "QR決済できますか？",
+      "textbook": "请问支持移动支付吗？",
+      "pronunciationTip": "クー イー サオ マー ジー フー マ？",
+      "nuance": "中国本土はAlipay/WeChat PayのQR決済が主流。これを知っていると超安心。",
+      "casual": 2,
+      "alt": [
+        "可以用支付宝吗？ (Alipay使えますか？)",
+        "可以用微信支付吗？ (WeChat Pay使えますか？)"
+      ]
+    },
+    {
+      "id": "cn-c03",
+      "scene": "cafe",
+      "text": "这个太好吃了！",
+      "reading": "zhè ge tài hǎo chī le!",
+      "ja": "これめっちゃ美味しい！",
+      "textbook": "这道菜非常好吃。",
+      "pronunciationTip": "ジェガ タイ ハオ チー ラ！",
+      "nuance": "食事の感想を率直に伝える最高の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "真香！ (いい香り／めっちゃ美味い！)",
+        "很地道！ (本格的な味だね！)"
+      ]
+    },
+    {
+      "id": "cn-c04",
+      "scene": "cafe",
+      "text": "打包，谢谢！",
+      "reading": "dǎ bāo, xiè xie!",
+      "ja": "持ち帰りでお願いします！",
+      "textbook": "请帮我打包。",
+      "pronunciationTip": "ダー バオ、シエシエ！",
+      "nuance": "カフェでもレストランの食べ残し持ち帰りでも使える必須ワード。",
+      "casual": 2,
+      "alt": [
+        "在这里吃 (店内で食べます)",
+        "请给我菜单 (メニューをください)"
+      ]
+    },
+    {
+      "id": "cn-c05",
+      "scene": "cafe",
+      "text": "有什么推荐的吗？",
+      "reading": "yǒu shén me tuī jiàn de ma?",
+      "ja": "何かおすすめはありますか？",
+      "textbook": "请问招牌菜是什么？",
+      "pronunciationTip": "ヨウ シェン マ トゥイ ジエン ダ マ？",
+      "nuance": "メニューに迷ったときに店員さんと会話が弾む一言。",
+      "casual": 2,
+      "alt": [
+        "哪个最受欢迎？ (どれが一番人気？)",
+        "这个辣吗？ (これ辛いですか？)"
+      ]
+    },
+    {
+      "id": "cn-c06",
+      "scene": "cafe",
+      "text": "不要太辣，谢谢。",
+      "reading": "bú yào tài là, xiè xie.",
+      "ja": "あまり辛くしないでください。",
+      "textbook": "请不要放太多辣椒。",
+      "pronunciationTip": "ブー ヤオ タイ ラー、シエシエ",
+      "nuance": "四川料理や火鍋など辛い料理が多い中国で必須の調整フレーズ！",
+      "casual": 2,
+      "alt": [
+        "微辣就行 (小辛で大丈夫です)",
+        "不要香菜 (パクチー抜きで)"
+      ]
+    },
+    {
+      "id": "cn-c07",
+      "scene": "cafe",
+      "text": "服务员，买单！",
+      "reading": "fú wù yuán, mǎi dān!",
+      "ja": "すみません、お会計お願いします！",
+      "textbook": "请结账。",
+      "pronunciationTip": "フー ウー ユエン、マイ ダーン！",
+      "nuance": "中国本土では店員さんを「服务员！（フーウーユエン）」と呼ぶのが一般的。",
+      "casual": 2,
+      "alt": [
+        "结账，谢谢！ (お会計お願いします！)",
+        "扫码点餐吗？ (QRコードで注文ですか？)"
+      ]
+    },
+    {
+      "id": "cn-c08",
+      "scene": "cafe",
+      "text": "请问有位子吗？",
+      "reading": "qǐng wèn yǒu wèi zi ma?",
+      "ja": "すみません、席ありますか？",
+      "textbook": "请问有空位吗？",
+      "pronunciationTip": "チン ウェン ヨウ ウェイ ズ マ？",
+      "nuance": "人気店に入ったときの第一声。",
+      "casual": 2,
+      "alt": [
+        "我们两位 (2名です)",
+        "需要排队吗？ (並ぶ必要がありますか？)"
+      ]
+    },
+    {
+      "id": "cn-c09",
+      "scene": "cafe",
+      "text": "麻烦给我一杯水。",
+      "reading": "má fan gěi wǒ yì bēi shuǐ.",
+      "ja": "すみません、お水を1杯いただけますか？",
+      "textbook": "请给我一杯水。",
+      "pronunciationTip": "マー ファン ゲイ ウォ イー ベイ シュイ",
+      "nuance": "「麻烦（お手数ですが）」を頭に置くととても丁寧で感じがいい。",
+      "casual": 2,
+      "alt": [
+        "要温水，谢谢 (ぬるま湯をお願いします)",
+        "麻烦给我纸巾 (ティッシュいただけますか？)"
+      ]
+    },
+    {
+      "id": "cn-c10",
+      "scene": "cafe",
+      "text": "不用袋子，谢谢。",
+      "reading": "bú yòng dài zi, xiè xie.",
+      "ja": "袋はいらないです、ありがとう。",
+      "textbook": "我不需要袋子。",
+      "pronunciationTip": "ブー ヨン ダイ ズ、シエシエ",
+      "nuance": "コンビニやカフェでスマートに伝えられる一言。",
+      "casual": 2,
+      "alt": [
+        "不用吸管 (ストロー不要です)",
+        "谢谢，辛苦了！ (ありがとう、お疲れさま！)"
+      ]
+    },
+    {
+      "id": "cn-t01",
+      "scene": "travel",
+      "text": "请问这个多少钱？",
+      "reading": "qǐng wèn zhè ge duō shǎo qián?",
+      "ja": "すみません、これいくらですか？",
+      "textbook": "请问这个价格是多少？",
+      "pronunciationTip": "チン ウェン ジェガ ドゥオ シャオ チエン？",
+      "nuance": "お店や市場で値段を聞くときの基本。",
+      "casual": 2,
+      "alt": [
+        "一共多少钱？ (全部でいくら？)",
+        "能便宜一点吗？ (少し安くなりますか？)"
+      ]
+    },
+    {
+      "id": "cn-t02",
+      "scene": "travel",
+      "text": "我先看看，谢谢。",
+      "reading": "wǒ xiān kàn kan, xiè xie.",
+      "ja": "ちょっと見ているだけです、ありがとう。",
+      "textbook": "我只是随便看看。",
+      "pronunciationTip": "ウォ シエン カンカン、シエシエ",
+      "nuance": "店員さんに声をかけられたときの自然な返し。",
+      "casual": 2,
+      "alt": [
+        "可以试穿吗？ (試着できますか？)",
+        "有其他颜色吗？ (他の色はありますか？)"
+      ]
+    },
+    {
+      "id": "cn-t03",
+      "scene": "travel",
+      "text": "能帮我拍张照吗？",
+      "reading": "néng bāng wǒ pāi zhāng zhào ma?",
+      "ja": "写真を撮ってもらえますか？",
+      "textbook": "请问可以帮我拍一张照片吗？",
+      "pronunciationTip": "ノン バン ウォ パイ ジャン ジャオ マ？",
+      "nuance": "観光地で写真をお願いするときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "能帮我们拍张照吗？ (私たちの写真撮ってもらえますか？)",
+        "拍得真好看！ (すごく上手に撮れてる！)"
+      ]
+    },
+    {
+      "id": "cn-t04",
+      "scene": "travel",
+      "text": "请问这里怎么走？",
+      "reading": "qǐng wèn zhè lǐ zěn me zǒu?",
+      "ja": "すみません、ここはどう行きますか？",
+      "textbook": "请问去这里怎么走？",
+      "pronunciationTip": "チン ウェン ジェ リー ゼン マ ゾウ？",
+      "nuance": "スマホの地図を見せながら聞けば一発で伝わる最短フレーズ。",
+      "casual": 2,
+      "alt": [
+        "地铁站在哪儿？ (地下鉄駅はどこですか？)",
+        "离这里远吗？ (ここから遠いですか？)"
+      ]
+    },
+    {
+      "id": "cn-t05",
+      "scene": "travel",
+      "text": "走路大概要多久？",
+      "reading": "zǒu lù dà gài yào duō jiǔ?",
+      "ja": "歩いてどれくらいかかりますか？",
+      "textbook": "步行需要多长时间？",
+      "pronunciationTip": "ゾウ ルー ダー ガイ ヤオ ドゥオ ジウ？",
+      "nuance": "歩くか配車アプリ（DiDi）を使うか迷ったときに便利。",
+      "casual": 2,
+      "alt": [
+        "打车大概要多久？ (タクシーだとどのくらい？)",
+        "走过去就行 (歩いて行けますよ)"
+      ]
+    },
+    {
+      "id": "cn-t06",
+      "scene": "travel",
+      "text": "请问洗手间在哪儿？",
+      "reading": "qǐng wèn xǐ shǒu jiān zài nǎr?",
+      "ja": "すみません、お手洗いはどこですか？",
+      "textbook": "请问厕所在哪里？",
+      "pronunciationTip": "チン ウェン シー ショウ ジエン ザイ ナール？",
+      "nuance": "丁寧でどこでも通じる安心の旅フレーズ。",
+      "casual": 2,
+      "alt": [
+        "厕所在哪儿？ (トイレどこ？)",
+        "一直往前走 (まっすぐ前へ)"
+      ]
+    },
+    {
+      "id": "cn-t07",
+      "scene": "travel",
+      "text": "在这里停就行，谢谢。",
+      "reading": "zài zhè lǐ tíng jiù xíng, xiè xie.",
+      "ja": "ここで止めて大丈夫です、ありがとう。",
+      "textbook": "请在这里停车。",
+      "pronunciationTip": "ザイ ジェ リー ティン ジウ シン、シエシエ",
+      "nuance": "タクシーやDiDiで目的地の近くに着いたときに伝える一言。",
+      "casual": 2,
+      "alt": [
+        "前面路口停一下 (前の交差点で止めてください)",
+        "辛苦了，谢谢师傅！ (運転手さんありがとう！)"
+      ]
+    },
+    {
+      "id": "cn-t08",
+      "scene": "travel",
+      "text": "请问有Wi-Fi吗？",
+      "reading": "qǐng wèn yǒu Wi-Fi ma?",
+      "ja": "すみません、Wi-Fiありますか？",
+      "textbook": "请问这里有无线网络吗？",
+      "pronunciationTip": "チン ウェン ヨウ ワイファイ マ？",
+      "nuance": "カフェやホテルで作業したいときにすぐ使える表現。",
+      "casual": 2,
+      "alt": [
+        "Wi-Fi密码是多少？ (パスワードは何ですか？)",
+        "有插座吗？ (コンセントありますか？)"
+      ]
+    },
+    {
+      "id": "cn-t09",
+      "scene": "travel",
+      "text": "有大一号的吗？",
+      "reading": "yǒu dà yí hào de ma?",
+      "ja": "もうワンサイズ大きいのはありますか？",
+      "textbook": "请问有更大尺码的吗？",
+      "pronunciationTip": "ヨウ ダー イー ハオ ダ マ？",
+      "nuance": "服や靴のショッピングでサイズを聞く定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "有小一号的吗？ (ワンサイズ小さいのは？)",
+        "我就买这个 (これにします)"
+      ]
+    },
+    {
+      "id": "cn-t10",
+      "scene": "travel",
+      "text": "请问可以退税吗？",
+      "reading": "qǐng wèn kě yǐ tuì shuì ma?",
+      "ja": "すみません、免税できますか？",
+      "textbook": "请问支持离境退税吗？",
+      "pronunciationTip": "チン ウェン クー イー トゥイ シュイ マ？",
+      "nuance": "ショッピングモールやデパートで役立つ表現。",
+      "casual": 2,
+      "alt": [
+        "这是我的护照 (これが私のパスポートです)",
+        "请问可以刷国际卡吗？ (海外カード使えますか？)"
+      ]
+    },
+    {
+      "id": "cn-q01",
+      "scene": "requests",
+      "text": "能帮我一下吗？",
+      "reading": "néng bāng wǒ yí xià ma?",
+      "ja": "ちょっと手伝ってもらえますか？",
+      "textbook": "请问可以帮我一个忙吗？",
+      "pronunciationTip": "ノン バン ウォ イー シャー マ？",
+      "nuance": "道や荷物などで助けを求めるときの柔らかい一言。",
+      "casual": 2,
+      "alt": [
+        "麻烦你了！ (お手数おかけします)",
+        "借过一下 (すみません、通ります)"
+      ]
+    },
+    {
+      "id": "cn-q02",
+      "scene": "requests",
+      "text": "好呀，一起去吧！",
+      "reading": "hǎo ya, yì qǐ qù ba!",
+      "ja": "いいね、一緒に行こう！",
+      "textbook": "好的，我们一起去吧。",
+      "pronunciationTip": "ハオ ヤ、イー チー チュー バ！",
+      "nuance": "誘いに明るく乗るときの自然な返事。",
+      "casual": 2,
+      "alt": [
+        "走吧！ (行こう！)",
+        "没问题，算我一个！ (OK、私も参加する！)"
+      ]
+    },
+    {
+      "id": "cn-q03",
+      "scene": "requests",
+      "text": "不好意思，今天不太方便。",
+      "reading": "bù hǎo yì si, jīn tiān bú tài fāng biàn.",
+      "ja": "ごめんなさい、今日はちょっと都合が悪くて。",
+      "textbook": "很抱歉，今天我无法参加。",
+      "pronunciationTip": "ブー ハオ イース、ジン ティエン ブー タイ ファン ビエン",
+      "nuance": "「不太方便（あまり都合が良くない）」は角を立てずに断る大人の表現。",
+      "casual": 2,
+      "alt": [
+        "下次一定去！ (次は絶対行くね！)",
+        "今天有点事 (今日ちょっと用事があって)"
+      ]
+    },
+    {
+      "id": "cn-q04",
+      "scene": "requests",
+      "text": "有空一起吃个饭吧？",
+      "reading": "yǒu kòng yì qǐ chī ge fàn ba?",
+      "ja": "時間あるとき一緒にご飯食べない？",
+      "textbook": "有时间一起吃顿饭吗？",
+      "pronunciationTip": "ヨウ コン イー チー チー ガ ファン バ？",
+      "nuance": "気軽に相手を誘う中国本土の定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "一起去喝杯咖啡吧？ (一緒にコーヒー飲みに行かない？)",
+        "周末有安排吗？ (週末予定ある？)"
+      ]
+    },
+    {
+      "id": "cn-q05",
+      "scene": "requests",
+      "text": "麻烦你了！",
+      "reading": "má fan nǐ le!",
+      "ja": "よろしくお願いします！／助かります！",
+      "textbook": "有劳您了。",
+      "pronunciationTip": "マー ファン ニィ ラ！",
+      "nuance": "何か頼んだときや手伝ってもらったときに添える丁寧な気遣い。",
+      "casual": 2,
+      "alt": [
+        "太感谢了！ (本当にありがとう！)",
+        "多亏有你！ (あなたのおかげだよ！)"
+      ]
+    },
+    {
+      "id": "cn-q06",
+      "scene": "requests",
+      "text": "慢慢来，不着急。",
+      "reading": "màn màn lái, bù zháo jí.",
+      "ja": "ゆっくりでいいよ、急がないから。",
+      "textbook": "请不要着急。",
+      "pronunciationTip": "マン マン ライ、ブー ジャオ ジー",
+      "nuance": "相手を気遣って「焦らなくて大丈夫」と伝える優しい表現。",
+      "casual": 2,
+      "alt": [
+        "随时都行 (いつでも大丈夫だよ)",
+        "你先忙 (自分の用事を優先してね)"
+      ]
+    },
+    {
+      "id": "cn-q07",
+      "scene": "requests",
+      "text": "借过一下，谢谢！",
+      "reading": "jiè guò yí xià, xiè xie!",
+      "ja": "すみません、ちょっと通ります！",
+      "textbook": "请让一下。",
+      "pronunciationTip": "ジエ グオ イー シャー、シエシエ！",
+      "nuance": "駅や人混みで毎日使う必須の旅マナー表現。",
+      "casual": 2,
+      "alt": [
+        "不好意思，借过！ (すみません、通ります！)",
+        "谢谢！ (ありがとう！)"
+      ]
+    },
+    {
+      "id": "cn-q08",
+      "scene": "requests",
+      "text": "今天我请客！",
+      "reading": "jīn tiān wǒ qǐng kè!",
+      "ja": "今日は私のおごりだよ！",
+      "textbook": "今天由我来买单。",
+      "pronunciationTip": "ジン ティエン ウォ チン クー！",
+      "nuance": "中国ではごちそう文化が盛ん。サラッと言うとすごくカッコいい！",
+      "casual": 2,
+      "alt": [
+        "这次我来！ (今回は私が払うよ！)",
+        "咱们AA吧 (割り勘にしよう！)"
+      ]
+    },
+    {
+      "id": "cn-q09",
+      "scene": "requests",
+      "text": "别客气！",
+      "reading": "bié kè qì!",
+      "ja": "遠慮しないで！／どういたしまして！",
+      "textbook": "不用客气。",
+      "pronunciationTip": "ビエ クー チー！",
+      "nuance": "お礼を言われたときや遠慮している相手に明るく返す定番。",
+      "casual": 2,
+      "alt": [
+        "不客气！ (どういたしまして！)",
+        "应该的！ (当然のことだよ！)"
+      ]
+    },
+    {
+      "id": "cn-q10",
+      "scene": "requests",
+      "text": "等我一下！",
+      "reading": "děng wǒ yí xià!",
+      "ja": "ちょっと待ってね！",
+      "textbook": "请稍等一下。",
+      "pronunciationTip": "ダン ウォ イー シャー！",
+      "nuance": "買い物の途中や待ち合わせで気軽に使える一言。",
+      "casual": 2,
+      "alt": [
+        "马上就好！ (すぐ終わるよ！)",
+        "稍等片刻 (少々お待ちください)"
+      ]
+    },
+    {
+      "id": "cn-f01",
+      "scene": "feelings",
+      "text": "太开心了！",
+      "reading": "tài kāi xīn le!",
+      "ja": "めっちゃ嬉しい！楽しい！",
+      "textbook": "我非常高兴。",
+      "pronunciationTip": "タイ カイ シン ラ！",
+      "nuance": "喜びや楽しさをストレートに伝える定番。",
+      "casual": 2,
+      "alt": [
+        "好期待！ (すごく楽しみ！)",
+        "太棒了！ (最高！)"
+      ]
+    },
+    {
+      "id": "cn-f02",
+      "scene": "feelings",
+      "text": "不好意思，我迟到了。",
+      "reading": "bù hǎo yì si, wǒ chí dào le.",
+      "ja": "ごめんなさい、遅れました。",
+      "textbook": "对不起，我来晚了。",
+      "pronunciationTip": "ブー ハオ イース、ウォ チー ダオ ラ",
+      "nuance": "少し遅刻したときの自然な謝罪。",
+      "casual": 2,
+      "alt": [
+        "久等了！ (お待たせ！)",
+        "抱歉抱歉！ (ごめんごめん！)"
+      ]
+    },
+    {
+      "id": "cn-f03",
+      "scene": "feelings",
+      "text": "没关系！",
+      "reading": "méi guān xi!",
+      "ja": "大丈夫だよ！気にしないで！",
+      "textbook": "没有关系。",
+      "pronunciationTip": "メイ グァン シー！",
+      "nuance": "相手が謝ったときの温かいフォロー。",
+      "casual": 2,
+      "alt": [
+        "没事儿！ (平気だよ！※北京風の儿化)",
+        "小事一桩！ (大したことないよ！)"
+      ]
+    },
+    {
+      "id": "cn-f04",
+      "scene": "feelings",
+      "text": "今天太累了。",
+      "reading": "jīn tiān tài lèi le.",
+      "ja": "今日めっちゃ疲れたよ。",
+      "textbook": "今天非常疲惫。",
+      "pronunciationTip": "ジン ティエン タイ レイ ラ",
+      "nuance": "たくさん歩いた日や仕事終わりのリアルな本音。",
+      "casual": 2,
+      "alt": [
+        "我想休息一下 (ちょっと休みたいな)",
+        "累坏了 (くたくただよ)"
+      ]
+    },
+    {
+      "id": "cn-f05",
+      "scene": "feelings",
+      "text": "太感动了！",
+      "reading": "tài gǎn dòng le!",
+      "ja": "めっちゃ感動した！",
+      "textbook": "我非常感动。",
+      "pronunciationTip": "タイ ガン ドン ラ！",
+      "nuance": "親切やサプライズに素直に感謝と感動を伝える一言。",
+      "casual": 2,
+      "alt": [
+        "谢谢你这么贴心！ (こんなに気遣ってくれてありがとう！)",
+        "真暖心！ (心温まるね！)"
+      ]
+    },
+    {
+      "id": "cn-f06",
+      "scene": "feelings",
+      "text": "还好没事！",
+      "reading": "hái hǎo méi shì!",
+      "ja": "無事でよかった！安心した！",
+      "textbook": "幸好没有发生什么事。",
+      "pronunciationTip": "ハイ ハオ メイ シー！",
+      "nuance": "トラブルが解決したときやホッとしたときの自然な表現。",
+      "casual": 2,
+      "alt": [
+        "松了一口气！ (ホッとした！)",
+        "太幸运了！ (ラッキーだったね！)"
+      ]
+    },
+    {
+      "id": "cn-f07",
+      "scene": "feelings",
+      "text": "辛苦了！",
+      "reading": "xīn kǔ le!",
+      "ja": "お疲れさま！大変だったね！",
+      "textbook": "您辛苦了。",
+      "pronunciationTip": "シン クー ラ！",
+      "nuance": "仕事終わりや案内してくれた相手を労う温かい一言。",
+      "casual": 2,
+      "alt": [
+        "今天辛苦了！ (今日はお疲れさま！)",
+        "好好休息！ (ゆっくり休んでね！)"
+      ]
+    },
+    {
+      "id": "cn-f08",
+      "scene": "feelings",
+      "text": "加油！",
+      "reading": "jiā yóu!",
+      "ja": "頑張って！応援してるよ！",
+      "textbook": "请加油。",
+      "pronunciationTip": "ジャー ヨウ！",
+      "nuance": "中国語圏で一番愛される応援フレーズ。",
+      "casual": 2,
+      "alt": [
+        "你可以的！ (あなたならできるよ！)",
+        "支持你！ (応援してるよ！)"
+      ]
+    },
+    {
+      "id": "cn-f09",
+      "scene": "feelings",
+      "text": "有点紧张。",
+      "reading": "yǒu diǎn jǐn zhāng.",
+      "ja": "ちょっと緊張するなあ。",
+      "textbook": "我稍微有些紧张。",
+      "pronunciationTip": "ヨウ ディエン ジン ジャン",
+      "nuance": "初対面やイベント前など、素直な気持ちを伝えて場を和ませる。",
+      "casual": 2,
+      "alt": [
+        "不过很期待！ (でもすごく楽しみ！)",
+        "没关系的，放松！ (大丈夫、リラックスして！)"
+      ]
+    },
+    {
+      "id": "cn-f10",
+      "scene": "feelings",
+      "text": "这里氛围真好！",
+      "reading": "zhè lǐ fēn wéi zhēn hǎo!",
+      "ja": "ここ雰囲気すごくいいね！",
+      "textbook": "这里的环境非常好。",
+      "pronunciationTip": "ジェ リー フェン ウェイ ジェン ハオ！",
+      "nuance": "カフェや街並みを褒める自然な一言。",
+      "casual": 2,
+      "alt": [
+        "很舒服！ (すごく居心地いい！)",
+        "我很喜欢这里！ (ここすごく好き！)"
+      ]
+    },
+    {
+      "id": "cn-s01",
+      "scene": "social",
+      "text": "你平时有什么爱好？",
+      "reading": "nǐ píng shí yǒu shén me ài hào?",
+      "ja": "普段どんな趣味がありますか？",
+      "textbook": "请问您的兴趣爱好是什么？",
+      "pronunciationTip": "ニィ ピン シー ヨウ シェン マ アイ ハオ？",
+      "nuance": "初対面や友達づくりで会話が広がる鉄板の質問。",
+      "casual": 2,
+      "alt": [
+        "周末一般做什么？ (週末は普段何してる？)",
+        "我也喜欢！ (私も好きです！)"
+      ]
+    },
+    {
+      "id": "cn-s02",
+      "scene": "social",
+      "text": "可以加个微信吗？",
+      "reading": "kě yǐ jiā ge wēi xìn ma?",
+      "ja": "WeChat（微信）交換してもいいですか？",
+      "textbook": "请问可以交换联系方式吗？",
+      "pronunciationTip": "クー イー ジャー ガ ウェイシン マ？",
+      "nuance": "中国本土では連絡先交換＝100%「加微信（WeChat追加）」。必須！",
+      "casual": 2,
+      "alt": [
+        "我扫你吧 (私がQR読み取りますね)",
+        "保持联系！ (また連絡しようね！)"
+      ]
+    },
+    {
+      "id": "cn-s03",
+      "scene": "social",
+      "text": "你太厉害了！",
+      "reading": "nǐ tài lì hài le!",
+      "ja": "あなた本当にすごいね！",
+      "textbook": "您非常优秀。",
+      "pronunciationTip": "ニィ タイ リー ハイ ラ！",
+      "nuance": "相手の特技やセンスを素直に褒めるときの最強ワード。",
+      "casual": 2,
+      "alt": [
+        "很有品位！ (すごくセンスいいね！)",
+        "今天玩得很开心！ (今日はすごく楽しかった！)"
+      ]
+    },
+    {
+      "id": "cn-s04",
+      "scene": "social",
+      "text": "你的穿搭真好看！",
+      "reading": "nǐ de chuān dā zhēn hǎo kàn!",
+      "ja": "そのコーデすごくおしゃれだね！",
+      "textbook": "你的穿着很时尚。",
+      "pronunciationTip": "ニィ ダ チュアン ダー ジェン ハオ カン！",
+      "nuance": "ファッションや持ち物を褒めて距離を縮める一言。",
+      "casual": 2,
+      "alt": [
+        "真有范儿！ (めっちゃカッコいいね！)",
+        "这个颜色很适合你！ (この色すごく似合ってる！)"
+      ]
+    },
+    {
+      "id": "cn-s05",
+      "scene": "social",
+      "text": "今天玩得太开心了！",
+      "reading": "jīn tiān wán de tài kāi xīn le!",
+      "ja": "今日めっちゃ楽しかった！",
+      "textbook": "今天我非常愉快。",
+      "pronunciationTip": "ジン ティエン ワン ダ タイ カイ シン ラ！",
+      "nuance": "楽しい一日の終わりに笑顔で伝える最高の一言。",
+      "casual": 2,
+      "alt": [
+        "谢谢你今天陪我！ (今日は付き合ってくれてありがとう！)",
+        "下次再一起玩！ (また今度一緒に遊ぼう！)"
+      ]
+    },
+    {
+      "id": "cn-s06",
+      "scene": "social",
+      "text": "你平时看小红书吗？",
+      "reading": "nǐ píng shí kàn xiǎo hóng shū ma?",
+      "ja": "普段RED（小紅書）見る？",
+      "textbook": "您使用小红书吗？",
+      "pronunciationTip": "ニィ ピン シー カン シャオ ホン シュー マ？",
+      "nuance": "中国本土のトレンド・グルメ検索は小紅書（RED）！話題が一気に弾む。",
+      "casual": 2,
+      "alt": [
+        "我也用小红书！ (私もRED使ってるよ！)",
+        "有什么好店推荐吗？ (おすすめのお店ある？)"
+      ]
+    },
+    {
+      "id": "cn-s07",
+      "scene": "social",
+      "text": "你有什么推荐的地方吗？",
+      "reading": "nǐ yǒu shén me tuī jiàn de dì fāng ma?",
+      "ja": "どこかおすすめの場所ある？",
+      "textbook": "请问有推荐的景点吗？",
+      "pronunciationTip": "ニィ ヨウ シェン マ トゥイ ジエン ダ ディー ファン マ？",
+      "nuance": "ローカルな名店や穴場スポットを聞き出せる便利な質問。",
+      "casual": 2,
+      "alt": [
+        "附近有什么好吃的？ (近くに美味しいものある？)",
+        "一定要去看看！ (絶対行ってみるね！)"
+      ]
+    },
+    {
+      "id": "cn-s08",
+      "scene": "social",
+      "text": "我也超喜欢旅行！",
+      "reading": "wǒ yě chāo xǐ huān lǚ xíng!",
+      "ja": "私も旅行めっちゃ好きです！",
+      "textbook": "我也非常喜欢旅游。",
+      "pronunciationTip": "ウォ イェ チャオ シー ファン リュー シン！",
+      "nuance": "共通の趣味を見つけたときに盛り上がる定番返し。",
+      "casual": 2,
+      "alt": [
+        "你去过日本吗？ (日本に行ったことある？)",
+        "我也很喜欢看电影！ (私も映画好き！)"
+      ]
+    },
+    {
+      "id": "cn-s09",
+      "scene": "social",
+      "text": "跟你聊天很开心！",
+      "reading": "gēn nǐ liáo tiān hěn kāi xīn!",
+      "ja": "あなたとお話しできてすごく楽しい！",
+      "textbook": "与您交谈很愉快。",
+      "pronunciationTip": "ゲン ニィ リャオ ティエン ヘン カイ シン！",
+      "nuance": "会話が弾んだ相手に素直な好意を伝える温かい一言。",
+      "casual": 2,
+      "alt": [
+        "我们很聊得来！ (私たちすごく話が合うね！)",
+        "谢谢你的分享！ (いろいろ教えてくれてありがとう！)"
+      ]
+    },
+    {
+      "id": "cn-s10",
+      "scene": "social",
+      "text": "来日本一定要告诉我！",
+      "reading": "lái rì běn yí dìng yào gào su wǒ!",
+      "ja": "日本に来たら絶対連絡してね！",
+      "textbook": "如果来日本请一定联系我。",
+      "pronunciationTip": "ライ リー ベン イー ディン ヤオ ガオ スー ウォ！",
+      "nuance": "旅先で仲良くなった友達との再会を約束する素敵な一言。",
+      "casual": 2,
+      "alt": [
+        "到时候我带你玩！ (そのときは私が案内するね！)",
+        "欢迎来日本玩！ (ぜひ日本に遊びに来てね！)"
+      ]
+    },
+    {
+      "id": "cn-b01",
+      "scene": "trouble",
+      "text": "不好意思，能再说一遍吗？",
+      "reading": "bù hǎo yì si, néng zài shuō yí biàn ma?",
+      "ja": "すみません、もう一度言ってもらえますか？",
+      "textbook": "对不起，请再说一次。",
+      "pronunciationTip": "ブー ハオ イース、ノン ザイ シュオ イー ビエン マ？",
+      "nuance": "聞き取れなかったときの丁寧で自然な聞き返し。",
+      "casual": 2,
+      "alt": [
+        "没听清，不好意思 (よく聞こえませんでした)",
+        "能说慢一点吗？ (ゆっくり話してもらえますか？)"
+      ]
+    },
+    {
+      "id": "cn-b02",
+      "scene": "trouble",
+      "text": "能说慢一点吗？",
+      "reading": "néng shuō màn yì diǎn ma?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "请您说慢一点。",
+      "pronunciationTip": "ノン シュオ マン イー ディエン マ？",
+      "nuance": "相手の話すスピードが速いときに笑顔で使える安心フレーズ。",
+      "casual": 2,
+      "alt": [
+        "这个中文怎么说？ (これ中国語で何て言うの？)",
+        "什么意思？ (どういう意味ですか？)"
+      ]
+    },
+    {
+      "id": "cn-b03",
+      "scene": "trouble",
+      "text": "我的中文还在学。",
+      "reading": "wǒ de zhōng wén hái zài xué.",
+      "ja": "中国語はまだ勉強中なんです。",
+      "textbook": "我还在学习中文。",
+      "pronunciationTip": "ウォ ダ ジョン ウェン ハイ ザイ シュエ",
+      "nuance": "これを言うと相手がわかりやすく簡単な言葉に言い換えてくれる。",
+      "casual": 2,
+      "alt": [
+        "只会一点点中文 (ちょっとだけ話せます)",
+        "谢谢理解！ (ありがとう！)"
+      ]
+    },
+    {
+      "id": "cn-b04",
+      "scene": "trouble",
+      "text": "这个用中文怎么说？",
+      "reading": "zhè ge yòng zhōng wén zěn me shuō?",
+      "ja": "これは中国語で何と言いますか？",
+      "textbook": "请问这个中文怎么表达？",
+      "pronunciationTip": "ジェガ ヨン ジョン ウェン ゼン マ シュオ？",
+      "nuance": "目の前のものを指さしながら語彙を吸収できる最強の質問。",
+      "casual": 2,
+      "alt": [
+        "这个怎么读？ (これどう読みますか？)",
+        "能教我吗？ (教えてもらえますか？)"
+      ]
+    },
+    {
+      "id": "cn-b05",
+      "scene": "trouble",
+      "text": "这是什么意思？",
+      "reading": "zhè shì shén me yì si?",
+      "ja": "これはどういう意味ですか？",
+      "textbook": "请问这是什么含义？",
+      "pronunciationTip": "ジェ シー シェン マ イース？",
+      "nuance": "知らない単語やメニューに出会ったときにすぐ聞ける一言。",
+      "casual": 2,
+      "alt": [
+        "原来是这个意思！ (なるほどそういう意味か！)",
+        "学到了！ (勉強になった！)"
+      ]
+    },
+    {
+      "id": "cn-b06",
+      "scene": "trouble",
+      "text": "等一下，我想想…",
+      "reading": "děng yí xià, wǒ xiǎng xiang...",
+      "ja": "ちょっと待って、考えさせて…",
+      "textbook": "请稍等，让我思考一下。",
+      "pronunciationTip": "ダン イー シャー、ウォ シャン シャン…",
+      "nuance": "無言にならずに考える時間をスマートに稼げるつなぎフレーズ。",
+      "casual": 2,
+      "alt": [
+        "嗯…怎么说呢… (うーん、なんて言ったらいいかな…)",
+        "让我想一下 (ちょっと考えさせて)"
+      ]
+    },
+    {
+      "id": "cn-b07",
+      "scene": "trouble",
+      "text": "哎呀，那个叫什么来着…",
+      "reading": "āi ya, nà ge jiào shén me lái zhe...",
+      "ja": "あー、あれ何て名前だっけ…",
+      "textbook": "我一时想不起来了。",
+      "pronunciationTip": "アイヤ、ナーガ ジャオ シェン マ ライ ジャ…",
+      "nuance": "言葉が喉まで出かかっているときの超ネイティブらしいひとり言。",
+      "casual": 3,
+      "alt": [
+        "突然忘了怎么说 (急に忘れちゃった)",
+        "嘴边忘了 (喉まで出かかってるのに)"
+      ]
+    },
+    {
+      "id": "cn-b08",
+      "scene": "trouble",
+      "text": "就是说…",
+      "reading": "jiù shì shuō...",
+      "ja": "つまりね…／なんというか…",
+      "textbook": "换句话说…",
+      "pronunciationTip": "ジウ シー シュオ…",
+      "nuance": "会話をつないだり言い直したりするときの鉄板つなぎ言葉。",
+      "casual": 2,
+      "alt": [
+        "然后呢… (それでね…)",
+        "其实… (実はね…)"
+      ]
+    },
+    {
+      "id": "cn-b09",
+      "scene": "trouble",
+      "text": "我听懂了，谢谢！",
+      "reading": "wǒ tīng dǒng le, xiè xie!",
+      "ja": "聞き取れました（わかりました）、ありがとう！",
+      "textbook": "我明白了，谢谢。",
+      "pronunciationTip": "ウォ ティン ドン ラ、シエシエ！",
+      "nuance": "理解できたときに明るく返す定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "明白了！ (わかりました！)",
+        "原来如此！ (なるほど！)"
+      ]
+    },
+    {
+      "id": "cn-b10",
+      "scene": "trouble",
+      "text": "能帮我写下来吗？",
+      "reading": "néng bāng wǒ xiě xià lái ma?",
+      "ja": "書いてもらえますか？",
+      "textbook": "请问可以写下来吗？",
+      "pronunciationTip": "ノン バン ウォ シエ シャー ライ マ？",
+      "nuance": "漢字を見れば日本人なら意味が通じる最強のコミュニケーション技！",
+      "casual": 2,
+      "alt": [
+        "能打在手机上吗？ (スマホに打ってもらえますか？)",
+        "看汉字就懂了！ (漢字を見ればわかります！)"
+      ]
+    }
   ]
 }
