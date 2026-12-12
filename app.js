@@ -1681,8 +1681,8 @@ async function switchLanguage(langId, updateUrl = true) {
     let cached = state.langCache[lang.id];
     if (!cached) {
       const [phrasesRes, dialoguesRes] = await Promise.all([
-        fetch(`./data/${lang.id}/phrases.json?v=5`, { cache: 'no-cache' }),
-        fetch(`./data/${lang.id}/dialogues.json?v=5`, { cache: 'no-cache' })
+        fetch(`./data/${lang.id}/phrases.json?v=6`, { cache: 'no-cache' }),
+        fetch(`./data/${lang.id}/dialogues.json?v=6`, { cache: 'no-cache' })
       ]);
       const phrasesData = await phrasesRes.json();
       const dialoguesData = await dialoguesRes.json();
@@ -1754,7 +1754,7 @@ async function init() {
   bindEvents();
 
   try {
-    const res = await fetch('./data/languages.json?v=5', { cache: 'no-cache' });
+    const res = await fetch('./data/languages.json?v=6', { cache: 'no-cache' });
     const manifest = await res.json();
     state.areas = manifest.areas || [];
     state.languages = manifest.languages || [];

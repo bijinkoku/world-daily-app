@@ -65,7 +65,7 @@
       "ja": "めっちゃいいね！最高じゃん！",
       "textbook": "¡Qué bien! / ¡Genial!",
       "pronunciationTip": "ケ パドレ！（paを強く明るく）",
-      "nuance": "メキシコを代表する超定番の褒め言葉。スペイン本土では使われず、メキシコで言うと一気に現地感が出る！",
+      "nuance": "メキシコを代表する超定番の褒め言葉。スペイン本土では使われず、現地で言うと一気に距離が縮まる。",
       "casual": 3,
       "alt": [
         "¡Qué chido! (さらにカジュアル・超クール)",
@@ -79,7 +79,7 @@
       "ja": "うそでしょ！マジで！？",
       "textbook": "¡No puede ser!",
       "pronunciationTip": "ノ マンチェス！（驚きのイントネーションで）",
-      "nuance": "驚き・信じられないときにメキシコ人が1日何回も使う表現。スラングだが下品すぎず幅広く使える。",
+      "nuance": "驚き・信じられないときにメキシコ人が1日何回も使う定番表現。下品すぎず幅広く使える。",
       "casual": 3,
       "alt": [
         "¿En serio? (本当に？)",
@@ -93,11 +93,109 @@
       "ja": "了解！／おおっ、いいね！／マジか！",
       "textbook": "De acuerdo. / ¡Qué bien!",
       "pronunciationTip": "オラレ！（最初の「オ」にアクセント）",
-      "nuance": "賛成・驚き・掛け声まで何でもこなすメキシコ最強の万能ワード。イントネーション次第で意味が変わる。",
+      "nuance": "賛成・驚き・掛け声まで何でもこなすメキシコ最強の万能ワード。",
       "casual": 3,
       "alt": [
         "¡Va! (了解！それでいこう！)",
         "¡Sale! (OK、了解！)"
+      ]
+    },
+    {
+      "id": "mx-react-04",
+      "scene": "reactions",
+      "text": "¡Ándale!",
+      "ja": "そうそう！まさにそれ！／ほら行くよ！",
+      "textbook": "Exacto. / Vamos.",
+      "pronunciationTip": "アンダレ！（最初の「ア」を強調）",
+      "nuance": "相手の言葉に「まさにそれ！」と同意するときや背中を押すときのメキシコ名物ワード。",
+      "casual": 3,
+      "alt": [
+        "¡Exacto! (まさにその通り！)",
+        "¡Ándale pues! (よし、じゃあそれで！)"
+      ]
+    },
+    {
+      "id": "mx-react-05",
+      "scene": "reactions",
+      "text": "¡Qué chido!",
+      "ja": "めっちゃクールじゃん！最高！",
+      "textbook": "¡Qué genial!",
+      "pronunciationTip": "ケ チード！",
+      "nuance": "メキシコシティを中心に若者〜大人まで広く使われる「かっこいい・最高！」の口語。",
+      "casual": 3,
+      "alt": [
+        "¡Qué padre! (めっちゃいいね！)",
+        "¡Está increíble! (すごいね！)"
+      ]
+    },
+    {
+      "id": "mx-react-06",
+      "scene": "reactions",
+      "text": "¡Sale y vale!",
+      "ja": "了解だよ！バッチリ！",
+      "textbook": "De acuerdo, perfecto.",
+      "pronunciationTip": "サレ イ バレ！",
+      "nuance": "韻を踏んだメキシコ流の明るい「OK、了解！」。短く「¡Sale!」だけでも超頻出。",
+      "casual": 3,
+      "alt": [
+        "¡Sale! (了解！)",
+        "¡Va que va! (OK、決まり！)"
+      ]
+    },
+    {
+      "id": "mx-react-07",
+      "scene": "reactions",
+      "text": "¿En serio?",
+      "ja": "マジで？本当に？",
+      "textbook": "¿De verdad?",
+      "pronunciationTip": "エン セリオ？（語尾を上げて）",
+      "nuance": "年齢や相手を問わず使える万能な驚きの相づち。",
+      "casual": 2,
+      "alt": [
+        "¿Neta? (メキシコ若者スラング：マジで？)",
+        "¿De veras? (本当に？)"
+      ]
+    },
+    {
+      "id": "mx-react-08",
+      "scene": "reactions",
+      "text": "¡Ni modo!",
+      "ja": "しょうがないよ！まあいいか！",
+      "textbook": "No importa / Qué se le va a hacer.",
+      "pronunciationTip": "ニ モード！",
+      "nuance": "思い通りにいかないときに「まあ仕方ない！」と前向きに切り替えるメキシコ定番表現。",
+      "casual": 2,
+      "alt": [
+        "Así pasa. (そういうこともあるよ)",
+        "Ya ni modo. (もう仕方ないね)"
+      ]
+    },
+    {
+      "id": "mx-react-09",
+      "scene": "reactions",
+      "text": "Tiene sentido.",
+      "ja": "なるほどね、納得！",
+      "textbook": "Es lógico.",
+      "pronunciationTip": "ティエネ センティード",
+      "nuance": "相手の説明を聞いて「たしかに筋が通ってるね」と自然に返す一言。",
+      "casual": 2,
+      "alt": [
+        "Claro, te entiendo. (たしかに、わかるよ)",
+        "Tienes razón. (その通りだね)"
+      ]
+    },
+    {
+      "id": "mx-react-10",
+      "scene": "reactions",
+      "text": "¡Qué buena onda!",
+      "ja": "めっちゃいいね！親切だね！",
+      "textbook": "¡Qué amable! / ¡Qué bien!",
+      "pronunciationTip": "ケ ブエナ オンダ！",
+      "nuance": "良いニュースにも親切な人にも使えるメキシコ人の大好きなポジティブ表現。",
+      "casual": 3,
+      "alt": [
+        "¡Súper buena onda! (めっちゃいい人／最高！)",
+        "¡Qué cool! (クールだね！)"
       ]
     },
     {
@@ -121,7 +219,7 @@
       "ja": "はじめまして！お会いできて嬉しいです！",
       "textbook": "Encantado de conocerte.",
       "pronunciationTip": "ムーチョ グスト！（明るく笑顔で）",
-      "nuance": "初対面の鉄板挨拶。メキシコの人はとてもフレンドリーなので笑顔で言うとすぐ打ち解けられる。",
+      "nuance": "初対面の鉄板挨拶。メキシコの人はとてもフレンドリーなので笑顔で言うとすぐ打ち解ける。",
       "casual": 2,
       "alt": [
         "¡Qué gusto conocerte! (会えて嬉しいよ)",
@@ -131,6 +229,90 @@
     {
       "id": "mx-greet-03",
       "scene": "greetings",
+      "text": "¿Cómo has estado?",
+      "ja": "最近どうしてた？元気だった？",
+      "textbook": "¿Cómo ha estado usted?",
+      "pronunciationTip": "コモ アス エスタード？（hは無音）",
+      "nuance": "久しぶりに会った人や連絡した人への自然な近況伺い。",
+      "casual": 2,
+      "alt": [
+        "¿Todo bien? (全部順調？)",
+        "¿Qué hay de nuevo? (何か新しいことあった？)"
+      ]
+    },
+    {
+      "id": "mx-greet-04",
+      "scene": "greetings",
+      "text": "¡Qué milagro!",
+      "ja": "うわあ、お久しぶり！（奇跡だね！）",
+      "textbook": "¡Cuánto tiempo sin verte!",
+      "pronunciationTip": "ケ ミラグロ！",
+      "nuance": "久しぶりに会った人に「会えるなんて奇跡じゃん！」とユーモアたっぷりに喜ぶメキシコ定番。",
+      "casual": 3,
+      "alt": [
+        "¡Tanto tiempo! (久しぶり！)",
+        "¡Qué gusto verte! (会えて嬉しいよ！)"
+      ]
+    },
+    {
+      "id": "mx-greet-05",
+      "scene": "greetings",
+      "text": "¡Buenos días!",
+      "ja": "おはようございます！",
+      "textbook": "Buenos días.",
+      "pronunciationTip": "ブエノス ディアス！",
+      "nuance": "メキシコではすれ違う人やエレベーターでも挨拶する文化。笑顔で言うと最高。",
+      "casual": 2,
+      "alt": [
+        "¡Buenas tardes! (こんにちは)",
+        "¡Buenas! (気軽な万能挨拶)"
+      ]
+    },
+    {
+      "id": "mx-greet-06",
+      "scene": "greetings",
+      "text": "¡Provecho!",
+      "ja": "美味しく召し上がれ！（食事中の人へ）",
+      "textbook": "Buen provecho.",
+      "pronunciationTip": "プロベチョ！",
+      "nuance": "メキシコの素敵な文化！食堂で食べている人の横を通るときに一言かけると現地通。",
+      "casual": 2,
+      "alt": [
+        "¡Buen provecho! (より丁寧)",
+        "¡Gracias, igualmente! (ありがとう、あなたも！)"
+      ]
+    },
+    {
+      "id": "mx-greet-07",
+      "scene": "greetings",
+      "text": "Ya me voy.",
+      "ja": "そろそろ行くね／お先に失礼します。",
+      "textbook": "Me tengo que ir.",
+      "pronunciationTip": "ヤ メ ボイ",
+      "nuance": "集まりやカフェから切り上げるときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Me tengo que ir ya. (もう行かなきゃ)",
+        "Ahí nos vemos. (じゃあまたね)"
+      ]
+    },
+    {
+      "id": "mx-greet-08",
+      "scene": "greetings",
+      "text": "¡Cuídate mucho!",
+      "ja": "気をつけてね！体大事にしてね！",
+      "textbook": "Cuídese mucho.",
+      "pronunciationTip": "クイダテ ムーチョ！",
+      "nuance": "別れ際にメキシコの人が必ずと言っていいほど添える温かい一言。",
+      "casual": 2,
+      "alt": [
+        "¡Que llegues bien! (無事着いてね！)",
+        "¡Avísame cuando llegues! (着いたら連絡してね)"
+      ]
+    },
+    {
+      "id": "mx-greet-09",
+      "scene": "greetings",
       "text": "¡Nos vemos luego!",
       "ja": "またね！じゃあまた今度！",
       "textbook": "Hasta pronto.",
@@ -138,8 +320,22 @@
       "nuance": "別れ際の自然で温かい定番フレーズ。短く「¡Nos vemos!」だけでもよく使う。",
       "casual": 2,
       "alt": [
-        "¡Cuídate mucho! (気をつけてね！)",
+        "¡Nos vemos! (またね！)",
         "¡Que te vaya súper bien! (いい一日を！)"
+      ]
+    },
+    {
+      "id": "mx-greet-10",
+      "scene": "greetings",
+      "text": "¡Ahí te escribo!",
+      "ja": "あとで連絡（メッセージ）するね！",
+      "textbook": "Te escribiré pronto.",
+      "pronunciationTip": "アイ テ エスクリボ！",
+      "nuance": "メキシコ流の「Ahí（じゃあね・そのうち）」をつけた自然な結びの一言。",
+      "casual": 2,
+      "alt": [
+        "Te mando un mensaje. (メッセージ送るね)",
+        "Seguimos en contacto. (また連絡しようね)"
       ]
     },
     {
@@ -148,12 +344,12 @@
       "text": "¿Me das un café helado, por favor?",
       "ja": "アイスコーヒーを1つもらえますか？",
       "textbook": "Quisiera un café frío, por favor.",
-      "pronunciationTip": "メ ダス ウン カフェ エラード、ポル ファボール？（hは発音しない）",
-      "nuance": "「¿Me das 〜?（〜くれる？）」はメキシコのカフェや屋台で一番自然でよく使われる注文フレーズ。",
+      "pronunciationTip": "メ ダス ウン カフェ エラード、ポル ファボール？",
+      "nuance": "「¿Me das 〜?（〜くれる？）」はメキシコのカフェや屋台で一番自然でよく使われる注文。",
       "casual": 2,
       "alt": [
         "¿Me regalas un café? (メキシコ流の丁寧な「いただけますか？」)",
-        "Dos tacos al pastor, por favor. (アルパストール2つください)"
+        "Un café americano, por favor."
       ]
     },
     {
@@ -162,12 +358,12 @@
       "text": "Para llevar, por favor.",
       "ja": "持ち帰りでお願いします。",
       "textbook": "Lo quiero para llevar.",
-      "pronunciationTip": "パラ ジェバール、ポル ファボール（llは「ジェ」）",
-      "nuance": "カフェでもタコス屋でも大活躍。店内なら「Para comer aquí（ここで食べます）」。",
+      "pronunciationTip": "パラ ジェバール、ポル ファボール",
+      "nuance": "カフェでもタコス屋でも大活躍。店内なら「Para comer aquí」。",
       "casual": 2,
       "alt": [
-        "Para aquí, por favor. (店内で)",
-        "La cuenta, por favor. (お会計お願いします)"
+        "Para comer aquí, por favor. (店内で食べます)",
+        "Para aquí. (店内で)"
       ]
     },
     {
@@ -176,12 +372,110 @@
       "text": "¡Está buenísimo!",
       "ja": "これめっちゃ美味しい！最高！",
       "textbook": "Está muy delicioso.",
-      "pronunciationTip": "エスタ ブエニシモ！（ニを強く伸ばし気味に）",
+      "pronunciationTip": "エスタ ブエニシモ！",
       "nuance": "タコスやカフェの料理を食べて感動したときに言うと、お店の人が満面の笑みになる。",
       "casual": 2,
       "alt": [
         "¡Qué rico! (おいしい！)",
         "¡Delicioso! (絶品！)"
+      ]
+    },
+    {
+      "id": "mx-cafe-04",
+      "scene": "cafe",
+      "text": "Dos tacos al pastor, por favor.",
+      "ja": "アルパストール（豚のタコス）を2つください。",
+      "textbook": "Quisiera dos tacos al pastor.",
+      "pronunciationTip": "ドス タコス アル パストール、ポル ファボール",
+      "nuance": "メキシコ旅の主役！「Con todo（全部のせ：玉ねぎ・パクチー入り）」で頼むと最高。",
+      "casual": 2,
+      "alt": [
+        "Con todo, por favor. (玉ねぎ・パクチー全部のせで)",
+        "Sin cilantro, por favor. (パクチー抜きで)"
+      ]
+    },
+    {
+      "id": "mx-cafe-05",
+      "scene": "cafe",
+      "text": "¿Qué me recomienda?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "¿Cuál es la especialidad de la casa?",
+      "pronunciationTip": "ケ メ レコミエンダ？",
+      "nuance": "タコス屋やレストランで迷ったときに店員さんと会話が弾む一言。",
+      "casual": 2,
+      "alt": [
+        "¿Cuál es el más popular? (一番人気はどれですか？)",
+        "¿Qué tiene hoy? (今日のおすすめは？)"
+      ]
+    },
+    {
+      "id": "mx-cafe-06",
+      "scene": "cafe",
+      "text": "¿Pica mucho?",
+      "ja": "これすごく辛いですか？",
+      "textbook": "¿Es muy picante?",
+      "pronunciationTip": "ピカ ムーチョ？",
+      "nuance": "メキシコのサルサは本気で辛いものもあるので、事前に聞く必須フレーズ！",
+      "casual": 2,
+      "alt": [
+        "Sin picante, por favor. (辛くないものでお願いします)",
+        "Un poquito nada más. (ほんの少しだけで)"
+      ]
+    },
+    {
+      "id": "mx-cafe-07",
+      "scene": "cafe",
+      "text": "¿Me regala un vaso de agua?",
+      "ja": "お水を1杯いただけますか？",
+      "textbook": "¿Me podría traer un vaso de agua?",
+      "pronunciationTip": "メ レガラ ウン バソ デ アグア？",
+      "nuance": "メキシコでは「regalar（贈る）」を丁寧な「〜いただけますか？」に使う独特で素敵な表現！",
+      "casual": 2,
+      "alt": [
+        "Agua natural, por favor. (常温の水をお願いします)",
+        "Agua mineral, por favor. (炭酸水をお願いします)"
+      ]
+    },
+    {
+      "id": "mx-cafe-08",
+      "scene": "cafe",
+      "text": "La cuenta, por favor.",
+      "ja": "お会計お願いします。",
+      "textbook": "¿Me puede traer la cuenta?",
+      "pronunciationTip": "ラ クエンタ、ポル ファボール",
+      "nuance": "レストランでもカフェでも一発で通じる定番お会計。",
+      "casual": 2,
+      "alt": [
+        "¿Me cobra, por favor? (お会計お願いします・レジや屋台で)",
+        "Todo junto / Por separado. (まとめて／別々で)"
+      ]
+    },
+    {
+      "id": "mx-cafe-09",
+      "scene": "cafe",
+      "text": "¿Aceptan tarjeta?",
+      "ja": "カード使えますか？",
+      "textbook": "¿Puedo pagar con tarjeta de crédito?",
+      "pronunciationTip": "アセプタン タルヘタ？",
+      "nuance": "おしゃれカフェはカードOKだが、ローカル屋台は現金のみも多いので確認に必須。",
+      "casual": 2,
+      "alt": [
+        "Solo efectivo, ¿verdad? (現金のみですよね？)",
+        "Con tarjeta, por favor. (カードでお願いします)"
+      ]
+    },
+    {
+      "id": "mx-cafe-10",
+      "scene": "cafe",
+      "text": "¿Está incluida la propina?",
+      "ja": "チップは含まれていますか？",
+      "textbook": "¿El servicio está incluido?",
+      "pronunciationTip": "エスタ インクルイダ ラ プロピナ？",
+      "nuance": "メキシコのレストランは10〜15%のチップ文化。カード決済時に確認するとスマート。",
+      "casual": 2,
+      "alt": [
+        "Con el diez por ciento, por favor. (チップ10%込みでお願いします)",
+        "Quédese con el cambio. (お釣りは取っておいてください)"
       ]
     },
     {
@@ -191,11 +485,11 @@
       "ja": "これいくらですか？",
       "textbook": "¿Cuál es el precio de esto?",
       "pronunciationTip": "クアント クエスタ エスト？",
-      "nuance": "メルカド（市場）や雑貨屋で値段を聞くときの基本。もっと短く「¿Cuánto es?（いくら？）」も超頻出。",
+      "nuance": "メルカド（市場）や雑貨屋で値段を聞くときの基本。短く「¿Cuánto es?」も超頻出。",
       "casual": 2,
       "alt": [
-        "¿Cuánto es? (合計いくらですか？)",
-        "¿Aceptan tarjeta? (カード使えますか？)"
+        "¿Cuánto es? (合計いくら？)",
+        "¿Cuánto sale? (これいくらになる？・口語)"
       ]
     },
     {
@@ -227,6 +521,104 @@
       ]
     },
     {
+      "id": "mx-travel-04",
+      "scene": "travel",
+      "text": "¿Me lo puedo probar?",
+      "ja": "これ試着してもいいですか？",
+      "textbook": "¿Puedo probármelo?",
+      "pronunciationTip": "メ ロ プエド プロバール？",
+      "nuance": "洋服屋やマーケットで試着をお願いする定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "¿Tiene otra talla? (他のサイズはありますか？)",
+        "¿Tiene otro color? (他の色はありますか？)"
+      ]
+    },
+    {
+      "id": "mx-travel-05",
+      "scene": "travel",
+      "text": "¿Cómo llego aquí?",
+      "ja": "ここはどうやって行きますか？（地図を見せて）",
+      "textbook": "¿Cómo puedo llegar a este lugar?",
+      "pronunciationTip": "コモ ジェゴ アキ？",
+      "nuance": "スマホの地図を見せながら聞けば一発で伝わる最短フレーズ。",
+      "casual": 2,
+      "alt": [
+        "¿Está lejos caminando? (歩いて遠いですか？)",
+        "¿Dónde está el metro? (地下鉄はどこですか？)"
+      ]
+    },
+    {
+      "id": "mx-travel-06",
+      "scene": "travel",
+      "text": "¿Cuánto se hace caminando?",
+      "ja": "歩いてどれくらいかかりますか？",
+      "textbook": "¿Cuánto tiempo se tarda a pie?",
+      "pronunciationTip": "クアント セ アセ カミナンド？",
+      "nuance": "「hacer（時間がかかる）」を使うのがメキシコ現地の超自然な言い回し！",
+      "casual": 2,
+      "alt": [
+        "¿Está cerquita? (すぐ近くですか？)",
+        "Mejor tomo un Uber. (Uber乗った方がいいかな)"
+      ]
+    },
+    {
+      "id": "mx-travel-07",
+      "scene": "travel",
+      "text": "Aquí mero, por favor.",
+      "ja": "ちょうどここで降ろしてください！",
+      "textbook": "Aquí mismo, por favor.",
+      "pronunciationTip": "アキ メロ、ポル ファボール",
+      "nuance": "「mero（まさにここ！）」は超メキシコらしいローカル表現！タクシーやUberで使うと現地感MAX。",
+      "casual": 3,
+      "alt": [
+        "Aquí está perfecto, gracias. (ここで完璧です、ありがとう)",
+        "En la esquina, por favor. (角でお願いします)"
+      ]
+    },
+    {
+      "id": "mx-travel-08",
+      "scene": "travel",
+      "text": "¿Cuál es la contraseña del wifi?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "¿Me podría dar la clave de wifi?",
+      "pronunciationTip": "クアル エス ラ コントラセーニャ デル ワイファイ？",
+      "nuance": "メキシコのカフェやホテルで作業するときにすぐ使える表現。",
+      "casual": 2,
+      "alt": [
+        "¿Tienen wifi aquí? (ここにWi-Fiありますか？)",
+        "¿Hay enchufe? (コンセントありますか？)"
+      ]
+    },
+    {
+      "id": "mx-travel-09",
+      "scene": "travel",
+      "text": "¿Dónde está el baño, por favor?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "¿Podría indicarme dónde está el sanitario?",
+      "pronunciationTip": "ドンデ エスタ エル バーニョ、ポル ファボール？",
+      "nuance": "旅先で絶対に覚えておきたい基本の安心フレーズ。",
+      "casual": 2,
+      "alt": [
+        "¿Tiene cambio? (細かいお金ありますか？)",
+        "Con permiso. (すみません、通ります)"
+      ]
+    },
+    {
+      "id": "mx-travel-10",
+      "scene": "travel",
+      "text": "¿Me hace un descuentito?",
+      "ja": "少しお安くなりますか？",
+      "textbook": "¿Me puede hacer un descuento?",
+      "pronunciationTip": "メ アセ ウン デスクエンティト？",
+      "nuance": "市場で「descuentito（ちょっとした割引）」と縮小辞を使うと笑顔で応じてもらいやすい！",
+      "casual": 3,
+      "alt": [
+        "¿Es lo menos? (これが一番安い値段ですか？)",
+        "Me llevo este. (これにします)"
+      ]
+    },
+    {
       "id": "mx-req-01",
       "scene": "requests",
       "text": "¿Me echas la mano tantito?",
@@ -237,7 +629,7 @@
       "casual": 3,
       "alt": [
         "¿Me puedes ayudar tantito? (少し手伝ってくれる？)",
-        "Con permiso. (すみません、通ります)"
+        "¡Gracias por el paro! (助けてくれてありがとう！・口語)"
       ]
     },
     {
@@ -261,7 +653,7 @@
       "ja": "すぐ戻ります／ちょっと待ってね。",
       "textbook": "Vuelvo enseguida.",
       "pronunciationTip": "アオリタ ベンゴ（hは無音）",
-      "nuance": "メキシコ文化の象徴ワード「Ahorita」。「今すぐ」〜「ちょっと後で」まで幅広く使われる超頻出表現。",
+      "nuance": "メキシコ文化の象徴ワード「Ahorita」。「今すぐ」〜「ちょっと後で」まで幅広く使われる。",
       "casual": 2,
       "alt": [
         "Dame un segundito. (ちょっと1秒待ってね)",
@@ -269,17 +661,115 @@
       ]
     },
     {
-      "id": "mx-feel-01",
-      "scene": "feelings",
-      "text": "¡Qué buena onda!",
-      "ja": "めっちゃ親切！／いい感じだね！",
-      "textbook": "¡Qué amable eres!",
-      "pronunciationTip": "ケ ブエナ オンダ！",
-      "nuance": "親切な人や居心地のいい場所を褒めるメキシコ定番の褒め言葉。「いいバイブス！」のニュアンス。",
+      "id": "mx-req-04",
+      "scene": "requests",
+      "text": "¿Te late si vamos a comer?",
+      "ja": "ご飯食べに行くのどう？（気が乗る？）",
+      "textbook": "¿Te gustaría ir a comer?",
+      "pronunciationTip": "テ ラテ シ バモス ア コメール？",
+      "nuance": "「¿Te late?（ピンとくる？どう思う？）」はメキシコで友達を誘うときの超おしゃれ定番！",
       "casual": 3,
       "alt": [
-        "¡Qué amable! (ご親切に！)",
-        "¡Me cae súper bien! (あの人すごく感じいいね)"
+        "¿Vamos por unos tacos? (タコス食べに行かない？)",
+        "¿Jalas? (行く？乗る？)"
+      ]
+    },
+    {
+      "id": "mx-req-05",
+      "scene": "requests",
+      "text": "Híjole, hoy no puedo.",
+      "ja": "うーん残念、今日は行けないんだ。",
+      "textbook": "Lo siento, hoy no puedo.",
+      "pronunciationTip": "イホレ、オイ ノ プエド",
+      "nuance": "「Híjole!（うわー・困ったな）」を頭に置くだけで、メキシコ流の角が立たない柔らかい断り方になる！",
+      "casual": 3,
+      "alt": [
+        "Qué pena, hoy tengo compromiso. (残念、今日予定があって)",
+        "Otro día sin falta. (また別の日必ずね！)"
+      ]
+    },
+    {
+      "id": "mx-req-06",
+      "scene": "requests",
+      "text": "La próxima sí voy sin falta.",
+      "ja": "次は絶対行くからね！",
+      "textbook": "La próxima vez iré seguro.",
+      "pronunciationTip": "ラ プロキシマ シ ボイ シン ファルタ",
+      "nuance": "断ったあとのフォローに添えると関係がグッと良くなる一言。",
+      "casual": 2,
+      "alt": [
+        "Ahí nos ponemos de acuerdo. (また予定合わせようね)",
+        "¡Gracias por invitarme! (誘ってくれてありがとう！)"
+      ]
+    },
+    {
+      "id": "mx-req-07",
+      "scene": "requests",
+      "text": "Tómatelo con calma.",
+      "ja": "焦らなくていいよ、ゆっくりで大丈夫。",
+      "textbook": "No hay prisa.",
+      "pronunciationTip": "トマテロ コン カルマ",
+      "nuance": "相手を気遣って「急がなくていいよ」と伝える温かいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Sin prisa. (急ぎじゃないよ)",
+        "Cuando puedas, no te preocupes. (できるときで大丈夫だよ)"
+      ]
+    },
+    {
+      "id": "mx-req-08",
+      "scene": "requests",
+      "text": "Con permiso.",
+      "ja": "すみません、失礼します（通ります）。",
+      "textbook": "Disculpe, permítame pasar.",
+      "pronunciationTip": "コン ペルミソ",
+      "nuance": "メキシコでは人の前を通るとき・席を立つときに必ず言う超大切なマナー表現。",
+      "casual": 2,
+      "alt": [
+        "Pase usted. (どうぞお先に)",
+        "Disculpa la molestia. (お手数おかけします)"
+      ]
+    },
+    {
+      "id": "mx-req-09",
+      "scene": "requests",
+      "text": "Yo invito hoy.",
+      "ja": "今日は私のおごりだよ！",
+      "textbook": "Hoy pago yo.",
+      "pronunciationTip": "ヨ インビト オイ",
+      "nuance": "カフェやタコスをごちそうしたいときのスマートな一言。",
+      "casual": 2,
+      "alt": [
+        "Esta ronda va por mi cuenta. (この1杯は私が出すよ)",
+        "Nos vamos a michas. (割り勘にしよう！※メキシコ口語)"
+      ]
+    },
+    {
+      "id": "mx-req-10",
+      "scene": "requests",
+      "text": "No te apures.",
+      "ja": "急がなくていいよ／気にしないでね。",
+      "textbook": "No te preocupes.",
+      "pronunciationTip": "ノ テ アプレス",
+      "nuance": "メキシコで「焦らなくていいよ・大丈夫だよ」と相手を安心させる優しい表現。",
+      "casual": 2,
+      "alt": [
+        "Tranqui, no pasa nada. (気楽に、大丈夫だよ)",
+        "Tómate tu tiempo. (ゆっくりしてね)"
+      ]
+    },
+    {
+      "id": "mx-feel-01",
+      "scene": "feelings",
+      "text": "¡Qué emoción!",
+      "ja": "めっちゃワクワクする！楽しみ！",
+      "textbook": "Estoy muy emocionado.",
+      "pronunciationTip": "ケ エモシオン！",
+      "nuance": "旅行やイベント前の高揚感をストレートに伝える明るいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "¡Qué alegría! (嬉しいな！)",
+        "¡Ya quiero que llegue! (待ちきれない！)"
       ]
     },
     {
@@ -303,7 +793,7 @@
       "ja": "全然大丈夫！気にしないで！",
       "textbook": "No se preocupe.",
       "pronunciationTip": "ノ パサ ナダ！",
-      "nuance": "相手が謝ったときに明るく返す鉄板フォロー。メキシコでは「¡No te preocupes!」もよく使う。",
+      "nuance": "相手が謝ったときに明るく返す鉄板フォロー。",
       "casual": 2,
       "alt": [
         "¡No te preocupes! (気にしないで！)",
@@ -311,45 +801,241 @@
       ]
     },
     {
-      "id": "mx-create-01",
-      "scene": "social",
-      "text": "¡Me encanta la vibra de tu obra!",
-      "ja": "あなたの作品の雰囲気すごく好きです！",
-      "textbook": "Me gusta mucho el estilo de su obra.",
-      "pronunciationTip": "メ エンカンタ ラ ビブラ デ トゥ オブラ！",
-      "nuance": "メキシコはアート・イラスト文化が非常に熱い国。「vibra（雰囲気・バイブス）」を使うと自然。",
-      "casual": 2,
+      "id": "mx-feel-04",
+      "scene": "feelings",
+      "text": "Hoy ando súper cansado.",
+      "ja": "今日めっちゃ疲れてるんだよね。",
+      "textbook": "Hoy estoy muy cansado.",
+      "pronunciationTip": "オイ アンド スーペル カンサード（女性は cansada）",
+      "nuance": "メキシコでは estar の代わりに andar（〜な状態でいる）を使うと超ネイティブっぽい！",
+      "casual": 3,
       "alt": [
-        "¡Qué padre tu arte! (あなたのアート最高！)",
-        "¡Los colores están increíbles! (色使いがすごい！)"
+        "Necesito un cafecito. (コーヒー1杯必要だわ)",
+        "Ya me hace falta descansar. (そろそろ休まないと)"
       ]
     },
     {
-      "id": "mx-create-02",
-      "scene": "social",
-      "text": "¡Muchas gracias, qué lindo detalle!",
-      "ja": "本当にありがとう、すごく嬉しいです！",
-      "textbook": "Muchas gracias por sus palabras.",
-      "pronunciationTip": "ムーチャス グラシアス、ケ リンド デタジェ！",
-      "nuance": "褒められたときやちょっとした贈り物をもらったときの、心温まるメキシコ流のお礼。",
+      "id": "mx-feel-05",
+      "scene": "feelings",
+      "text": "¡Qué alivio!",
+      "ja": "よかったー！安心した！",
+      "textbook": "Menos mal.",
+      "pronunciationTip": "ケ アリビオ！",
+      "nuance": "トラブルが解決したときや無事だったときのホッとした一言。",
       "casual": 2,
       "alt": [
-        "¡Mil gracias, me anima muchísimo! (すごく励みになるよ！)",
-        "¡Qué buena onda, gracias!"
+        "¡Menos mal! (ほんとよかった！)",
+        "¡Qué bueno! (よかったね！)"
       ]
     },
     {
-      "id": "mx-create-03",
+      "id": "mx-feel-06",
+      "scene": "feelings",
+      "text": "¡Mucho ánimo!",
+      "ja": "頑張って！元気出してね！",
+      "textbook": "¡Ánimo!",
+      "pronunciationTip": "ムーチョ アニモ！",
+      "nuance": "頑張っている人や落ち込んでいる人への温かいエール。",
+      "casual": 2,
+      "alt": [
+        "¡Tú puedes! (君ならできるよ！)",
+        "¡Échale ganas! (メキシコ定番：気合入れて頑張れ！)"
+      ]
+    },
+    {
+      "id": "mx-feel-07",
+      "scene": "feelings",
+      "text": "¡Échale ganas!",
+      "ja": "頑張ってね！（応援してるよ！）",
+      "textbook": "Esfuérzate mucho.",
+      "pronunciationTip": "エチャレ ガナス！",
+      "nuance": "メキシコ人が老若男女みんなに贈る、一番温かくて有名な応援フレーズ！",
+      "casual": 3,
+      "alt": [
+        "¡Con todo! (全力でいこう！)",
+        "¡Ánimo! (ファイト！)"
+      ]
+    },
+    {
+      "id": "mx-feel-08",
+      "scene": "feelings",
+      "text": "Me siento súper a gusto aquí.",
+      "ja": "ここすごく居心地がいいなあ。",
+      "textbook": "Me siento muy cómodo aquí.",
+      "pronunciationTip": "メ シエント スーペル ア グスト アキ",
+      "nuance": "カフェや友達の家で「落ち着く・居心地いい」と伝える最高の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Qué bonito lugar. (素敵な場所だね)",
+        "Me encanta el ambiente. (この雰囲気大好き)"
+      ]
+    },
+    {
+      "id": "mx-feel-09",
+      "scene": "feelings",
+      "text": "¡Qué lindo detalle!",
+      "ja": "なんて素敵な心遣い！ありがとう！",
+      "textbook": "Qué amable de tu parte.",
+      "pronunciationTip": "ケ リンド デタジェ！",
+      "nuance": "ちょっとしたお土産や親切をもらったときに笑顔で返すメキシコ流のお礼。",
+      "casual": 2,
+      "alt": [
+        "¡Te pasaste, mil gracias! (そこまでしてくれて本当にありがとう！)",
+        "¡Qué amable! (ご親切に！)"
+      ]
+    },
+    {
+      "id": "mx-feel-10",
+      "scene": "feelings",
+      "text": "Estoy un poquito nervioso.",
+      "ja": "ちょっと緊張してるんだ。",
+      "textbook": "Estoy un poco nervioso.",
+      "pronunciationTip": "エストイ ウン ポキト ネルビオソ（女性は nerviosa）",
+      "nuance": "「un poquito」で可愛く素直な気持ちを伝えて場を和ませる表現。",
+      "casual": 2,
+      "alt": [
+        "Pero muy emocionado. (でもすごく楽しみ！)",
+        "Todo va a salir bien. (きっとうまくいくよ)"
+      ]
+    },
+    {
+      "id": "mx-soc-01",
+      "scene": "social",
+      "text": "¿Qué te gusta hacer en tus ratos libres?",
+      "ja": "休みの日は何をするのが好き？",
+      "textbook": "¿Cuáles son tus pasatiempos?",
+      "pronunciationTip": "ケ テ グスタ アセール エン トゥス ラトス リブレス？",
+      "nuance": "初対面やカフェで会話が広がる鉄板の質問。",
+      "casual": 2,
+      "alt": [
+        "¿De dónde eres? (出身はどこ？)",
+        "¡A mí también me encanta! (私もそれ大好き！)"
+      ]
+    },
+    {
+      "id": "mx-soc-02",
       "scene": "social",
       "text": "¿Tienes Instagram?",
       "ja": "インスタやってますか？",
       "textbook": "¿Tiene cuenta de Instagram?",
       "pronunciationTip": "ティエネス インスタグラム？",
-      "nuance": "メキシコのクリエイターや旅先で仲良くなった人との連絡先交換の鉄板。",
+      "nuance": "旅先やイベントで仲良くなった人との連絡先交換の鉄板。",
       "casual": 2,
       "alt": [
         "¿Me pasas tu Insta? (インスタ教えてくれる？)",
+        "¿Usas WhatsApp? (WhatsApp使ってる？※メキシコ連絡の定番)"
+      ]
+    },
+    {
+      "id": "mx-soc-03",
+      "scene": "social",
+      "text": "¡Me encantó conocerte!",
+      "ja": "会えて本当に嬉しかったよ！",
+      "textbook": "Fue un gusto conocerte.",
+      "pronunciationTip": "メ エンカント コノセルテ！",
+      "nuance": "仲良くなった相手との別れ際に心を込めて伝える素敵な一言。",
+      "casual": 2,
+      "alt": [
+        "¡Me caíste súper bien! (君のことすごく気に入ったよ！)",
         "¡Seguimos en contacto! (また連絡しようね！)"
+      ]
+    },
+    {
+      "id": "mx-soc-04",
+      "scene": "social",
+      "text": "¡Me encanta tu estilo!",
+      "ja": "あなたのスタイル（センス）すごく好き！",
+      "textbook": "Tienes muy buen estilo.",
+      "pronunciationTip": "メ エンカンタ トゥ エスティーロ！",
+      "nuance": "ファッションや持ち物、作品などを自然に褒めるときの万能表現。",
+      "casual": 2,
+      "alt": [
+        "¡Qué padre tu playera! (そのTシャツめっちゃいいね！)",
+        "¡Me encanta la vibra! (この雰囲気大好き！)"
+      ]
+    },
+    {
+      "id": "mx-soc-05",
+      "scene": "social",
+      "text": "¿Me pasas tu WhatsApp?",
+      "ja": "WhatsApp（連絡先）教えてくれる？",
+      "textbook": "¿Me podría dar su número?",
+      "pronunciationTip": "メ パサス トゥ ワッツアップ？",
+      "nuance": "メキシコではLINEではなく100% WhatsApp！友達づくりに必須のフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Te mando un whats. (WhatsApp送るね！)",
+        "Aquí está mi número. (これが私の番号だよ)"
+      ]
+    },
+    {
+      "id": "mx-soc-06",
+      "scene": "social",
+      "text": "¡La pasé increíble hoy!",
+      "ja": "今日めちゃくちゃ楽しかった！",
+      "textbook": "Me divertí mucho hoy.",
+      "pronunciationTip": "ラ パセ インクレイブレ オイ！",
+      "nuance": "楽しい時間を過ごしたあとの別れ際に笑顔で伝える最高の一言。",
+      "casual": 2,
+      "alt": [
+        "¡Gracias por todo hoy! (今日はいろいろありがとう！)",
+        "¡Hay que repetirlo pronto! (またすぐ集まろうね！)"
+      ]
+    },
+    {
+      "id": "mx-soc-07",
+      "scene": "social",
+      "text": "¿Qué música escuchas?",
+      "ja": "普段どんな音楽聴くの？",
+      "textbook": "¿Qué tipo de música te gusta?",
+      "pronunciationTip": "ケ ムシカ エスクーチャス？",
+      "nuance": "音楽大好きなメキシコの人の目が輝く鉄板トークテーマ。",
+      "casual": 2,
+      "alt": [
+        "Me gusta mucho el cine. (映画がすごく好きなんだ)",
+        "¿Qué me recomiendas escuchar? (おすすめ教えて！)"
+      ]
+    },
+    {
+      "id": "mx-soc-08",
+      "scene": "social",
+      "text": "¡Eres súper buena onda!",
+      "ja": "あなた本当にいい人だね！（気さくだね！）",
+      "textbook": "Eres una persona muy amable.",
+      "pronunciationTip": "エレス スーペル ブエナ オンダ！",
+      "nuance": "メキシコで言われて一番嬉しい褒め言葉のひとつ。",
+      "casual": 3,
+      "alt": [
+        "Me caes súper bien. (すごく気が合うね！)",
+        "¡Qué padre platicar contigo! (話せてめっちゃ楽しかった！)"
+      ]
+    },
+    {
+      "id": "mx-soc-09",
+      "scene": "social",
+      "text": "¿Qué lugares me recomiendas visitar?",
+      "ja": "おすすめのスポットってどこ？",
+      "textbook": "¿Qué sitios turísticos recomienda?",
+      "pronunciationTip": "ケ ルガレス メ レコミエンダス ビジタール？",
+      "nuance": "ガイドブックに載っていないローカルな名店や街を聞き出せる魔法の質問。",
+      "casual": 2,
+      "alt": [
+        "¿Dónde están los mejores tacos? (一番美味しいタコス屋どこ？)",
+        "Me encantó México. (メキシコ大好きになった！)"
+      ]
+    },
+    {
+      "id": "mx-soc-10",
+      "scene": "social",
+      "text": "¡Te mando un abrazo!",
+      "ja": "ハグを送るね！（じゃあまたね！）",
+      "textbook": "Saludos cordiales.",
+      "pronunciationTip": "テ マンド ウン アブラソ！",
+      "nuance": "メッセージや別れ際にメキシコの人がよく使う、温かさあふれる結びの表現。",
+      "casual": 2,
+      "alt": [
+        "¡Un abrazo fuerte! (ぎゅっとハグを！)",
+        "¡Nos estamos viendo! (また会おうね！)"
       ]
     },
     {
@@ -359,7 +1045,7 @@
       "ja": "はい？（えっ、もう一度お願いできますか？）",
       "textbook": "¿Perdón? / ¿Cómo dice?",
       "pronunciationTip": "マンデ？（語尾を柔らかく上げて）",
-      "nuance": "これぞメキシコ・スペイン語の象徴！聞き返すとき「¿Qué?（何？）」はぶっきらぼうなので、メキシコでは老若男女みんな丁寧な「¿Mande?」を使う。",
+      "nuance": "これぞメキシコ・スペイン語の象徴！聞き返すとき「¿Qué?」はぶっきらぼうなので、メキシコでは老若男女みんな丁寧な「¿Mande?」を使う。",
       "casual": 2,
       "alt": [
         "¿Perdón? (すみません、もう一度？)",
@@ -377,7 +1063,7 @@
       "casual": 2,
       "alt": [
         "Más despacio, por favor. (ゆっくりお願いします)",
-        "¿Qué significa eso? (それどういう意味ですか？)"
+        "No hablo muy rápido. (あまり速く話せなくて)"
       ]
     },
     {
@@ -391,7 +1077,105 @@
       "casual": 2,
       "alt": [
         "Hablo poquito español. (スペイン語少しだけ話せます)",
-        "¿Cómo se dice esto en español? (これスペイン語で何て言うの？)"
+        "Gracias por tu paciencia. (ゆっくり聞いてくれてありがとう)"
+      ]
+    },
+    {
+      "id": "mx-trb-04",
+      "scene": "trouble",
+      "text": "¿Cómo se dice esto en español?",
+      "ja": "これはスペイン語で何と言いますか？",
+      "textbook": "¿Cuál es la palabra para esto?",
+      "pronunciationTip": "コモ セ ディセ エスト エン エスパニョール？",
+      "nuance": "会話しながら現地の人から生きた語彙を吸収できる最強の質問。",
+      "casual": 2,
+      "alt": [
+        "¿Cómo le dicen aquí? (ここメキシコでは何て呼ぶの？)",
+        "¿Qué significa eso? (それどういう意味？)"
+      ]
+    },
+    {
+      "id": "mx-trb-05",
+      "scene": "trouble",
+      "text": "¿Qué significa esa palabra?",
+      "ja": "その言葉はどういう意味ですか？",
+      "textbook": "¿Cuál es el significado de esa palabra?",
+      "pronunciationTip": "ケ シグニフィカ エサ パラブラ？",
+      "nuance": "メキシコ独自のスラングを聞いたときにすぐ意味を聞ける便利な一言。",
+      "casual": 2,
+      "alt": [
+        "¿Es una expresión mexicana? (それメキシコ特有の表現？)",
+        "¡Qué interesante! (面白いね！)"
+      ]
+    },
+    {
+      "id": "mx-trb-06",
+      "scene": "trouble",
+      "text": "Espérame tantito, déjame pensar.",
+      "ja": "ちょっと待って、考えさせて。",
+      "textbook": "Espera un momento, déjame pensar.",
+      "pronunciationTip": "エスペラメ タンティト、デハメ ペンサール",
+      "nuance": "無言にならずに考える時間をスマートに稼げるつなぎフレーズ。",
+      "casual": 2,
+      "alt": [
+        "A ver... (ええと…)",
+        "Un segundito... (ちょっと1秒待って…)"
+      ]
+    },
+    {
+      "id": "mx-trb-07",
+      "scene": "trouble",
+      "text": "Ay, ¿cómo se llamaba...?",
+      "ja": "あー、あれ名前何だっけ…",
+      "textbook": "No recuerdo cómo se llamaba.",
+      "pronunciationTip": "アイ、コモ セ ジャマバ…",
+      "nuance": "単語やお店の名前が喉まで出かかっているときの超ネイティブらしいひとり言。",
+      "casual": 3,
+      "alt": [
+        "Se me fue la palabra. (言葉がど忘れしちゃった)",
+        "Ahorita me acuerdo. (今思い出すよ)"
+      ]
+    },
+    {
+      "id": "mx-trb-08",
+      "scene": "trouble",
+      "text": "O sea...",
+      "ja": "つまり…／えっとね…",
+      "textbook": "Es decir...",
+      "pronunciationTip": "オ セア…",
+      "nuance": "スペイン語圏でネイティブが1番よく使うつなぎ言葉（英語の I mean / like）。",
+      "casual": 2,
+      "alt": [
+        "Pues... (まあ…／えっと…)",
+        "Bueno... (さて…／そうだね…)"
+      ]
+    },
+    {
+      "id": "mx-trb-09",
+      "scene": "trouble",
+      "text": "Ya entendí, ¡gracias!",
+      "ja": "なるほど、わかりました！ありがとう！",
+      "textbook": "He comprendido, gracias.",
+      "pronunciationTip": "ヤ エンテンディ、グラシアス！",
+      "nuance": "説明してもらって理解できたときに明るく返す定番表現。",
+      "casual": 2,
+      "alt": [
+        "¡Ah, ya veo! (あ、なるほどね！)",
+        "¡Clarísimo! (めちゃくちゃ分かりやすい！)"
+      ]
+    },
+    {
+      "id": "mx-trb-10",
+      "scene": "trouble",
+      "text": "¿Lo puede escribir aquí, por favor?",
+      "ja": "ここに書いてもらえますか？",
+      "textbook": "¿Podría anotarlo aquí?",
+      "pronunciationTip": "ロ プエデ エスクリビール アキ、ポル ファボール？",
+      "nuance": "どうしても聞き取れない地名や単語をスマホに打ってもらうときの救世主フレーズ。",
+      "casual": 2,
+      "alt": [
+        "¿Me lo puede deletrear? (スペルを教えてもらえますか？)",
+        "¡Muchísimas gracias! (本当にありがとう！)"
       ]
     }
   ]
