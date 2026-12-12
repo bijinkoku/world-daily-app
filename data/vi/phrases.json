@@ -1,38 +1,1184 @@
 {
   "scenes": [
-    { "id": "reactions", "title": "相づち・リアクション", "icon": "✨", "color": "#14b8a6", "desc": "ベトナムの街で会話が弾む軽快な相づち・リアクション" },
-    { "id": "greetings", "title": "挨拶・雑談スタート", "icon": "👋", "color": "#22c55e", "desc": "シンチャオの先へ！笑顔が生まれる挨拶と別れ際" },
-    { "id": "cafe", "title": "カフェ・フォー屋・屋台", "icon": "☕", "color": "#f59e0b", "desc": "ベトナムコーヒーやフォーの注文・感想・お会計" },
-    { "id": "travel", "title": "旅行・お店・移動", "icon": "✈️", "color": "#3b82f6", "desc": "市場での買い物・道案内・写真のお願い" },
-    { "id": "requests", "title": "お願い・誘い・断り方", "icon": "🤝", "color": "#8b5cf6", "desc": "気軽に頼む・誘う・やんわり断る自然な表現" },
-    { "id": "feelings", "title": "感情・共感・フォロー", "icon": "🔥", "color": "#ec4899", "desc": "嬉しい・ごめん・大丈夫だよ、を温かく伝える" },
-    { "id": "social", "title": "友達・趣味・SNS交流", "icon": "🎉", "color": "#06b6d4", "desc": "趣味の話・SNS交換・楽しかった気持ちを伝える表現" },
-    { "id": "trouble", "title": "聞き返し・つなぎ言葉", "icon": "💬", "color": "#f97316", "desc": "声調が聞き取れないときに笑顔でつなぐ安心フレーズ" }
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#14b8a6",
+      "desc": "ベトナムの街で会話が弾む軽快な相づち・リアクション"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#22c55e",
+      "desc": "シンチャオの先へ！笑顔が生まれる挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・フォー屋・屋台",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "ベトナムコーヒーやフォーの注文・感想・お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "市場での買い物・道案内・写真のお願い"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "気軽に頼む・誘う・やんわり断る自然な表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫だよ、を温かく伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#06b6d4",
+      "desc": "趣味の話・SNS交換・楽しかった気持ちを伝える表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "声調が聞き取れないときに笑顔でつなぐ安心フレーズ"
+    }
   ],
   "phrases": [
-    { "id": "vi-react-01", "scene": "reactions", "text": "Hay quá!", "ja": "めっちゃいいね！すごいね！", "textbook": "Rất hay!", "pronunciationTip": "ハイ クワー！（quá＝とても、を明るく上げる）", "nuance": "アイデアや話が面白い・素敵だと思ったときのベトナム定番リアクション。", "casual": 2, "alt": ["Tuyệt vời! (トゥイェット ヴォイ！素晴らしい！)", "Được đấy! (ドゥオック デイ！いいね！)"] },
-    { "id": "vi-react-02", "scene": "reactions", "text": "Thật á?!", "ja": "マジで！？本当！？", "textbook": "Thật không ạ?", "pronunciationTip": "タット アー？！（語尾を上げて驚きを出す）", "nuance": "ネイティブが普段の会話でよく使う自然な驚き表現。", "casual": 3, "alt": ["Thật sao? (タット サオ？本当に？)", "Đúng rồi! (ドゥン ゾイ！ほんとそれ！)"] },
-    { "id": "vi-react-03", "scene": "reactions", "text": "Được rồi!", "ja": "OK！それでいいよ！", "textbook": "Được ạ.", "pronunciationTip": "ドゥオック ゾイ！（南部は「ロイ」）", "nuance": "賛成・了解・「もう十分だよ」まで幅広く使える万能フレーズ。", "casual": 2, "alt": ["Không vấn đề gì! (コン ヴァン デー ジー！問題ないよ)", "Ok luôn! (オーケー ルオン！もちろんOK！)"] },
-    { "id": "vi-greet-01", "scene": "greetings", "text": "Xin chào!", "ja": "こんにちは！", "textbook": "Xin chào bạn.", "pronunciationTip": "シン チャオ！（語尾を少し下げて柔らかく）", "nuance": "朝昼晩いつでも誰にでも使えるベトナム語の基本挨拶。", "casual": 2, "alt": ["Chào bạn! (チャオ バン！やあ！)", "Dạo này bạn khỏe không? (最近元気？)"] },
-    { "id": "vi-greet-02", "scene": "greetings", "text": "Rất vui được gặp bạn!", "ja": "はじめまして！会えて嬉しいです！", "textbook": "Rất hân hạnh được gặp bạn.", "pronunciationTip": "ザット ヴイ ドゥオック ガップ バン！", "nuance": "初対面の挨拶の定番。笑顔で言えば好印象間違いなし。", "casual": 2, "alt": ["Lâu rồi không gặp! (ラウ ゾイ コン ガップ！お久しぶり！)", "Bạn khỏe không? (元気ですか？)"] },
-    { "id": "vi-greet-03", "scene": "greetings", "text": "Hẹn gặp lại nhé!", "ja": "また今度会おうね！", "textbook": "Hẹn gặp lại.", "pronunciationTip": "ヘン ガップ ライ ニェ！（語尾の「nhé」で温かく）", "nuance": "別れ際に相手との再会を願う素敵な定番フレーズ。", "casual": 2, "alt": ["Đi cẩn thận nhé! (ディー カン タン ニェ！気をつけて帰ってね)", "Tạm biệt! (タム ビエット！さようなら)"] },
-    { "id": "vi-cafe-01", "scene": "cafe", "text": "Cho tôi một cà phê sữa đá.", "ja": "ベトナム練乳アイスコーヒーを1つください。", "textbook": "Làm ơn cho tôi một ly cà phê sữa đá.", "pronunciationTip": "チョー トイ モット カフェ スア ダー", "nuance": "ベトナム旅の醍醐味！「Cho tôi 〜（〜ください）」はどの飲食店でも通じる最強フレーズ。", "casual": 2, "alt": ["Ít đường nhé (イット ドゥオン ニェ：甘さ控えめで)", "Mang đi nhé (マン ディー ニェ：持ち帰りで)"] },
-    { "id": "vi-cafe-02", "scene": "cafe", "text": "Tính tiền giúp tôi nhé!", "ja": "お会計お願いします！", "textbook": "Làm ơn tính tiền giúp tôi.", "pronunciationTip": "ティン ティエン ズップ トイ ニェ！（短く「Tính tiền! ティン ティエン！」も超頻出）", "nuance": "食堂やカフェで席にいながらお会計を頼む定番表現。", "casual": 2, "alt": ["Tính tiền! (お会計！)", "Có thanh toán thẻ không? (カード使えますか？)"] },
-    { "id": "vi-cafe-03", "scene": "cafe", "text": "Ngon quá!", "ja": "めっちゃ美味しい！", "textbook": "Món này rất ngon!", "pronunciationTip": "ンゴン クワー！（最初の「ン」を鼻に抜く感じで）", "nuance": "フォーやバインミーを食べてこれを言うと、お店の人が最高に喜んでくれる！", "casual": 2, "alt": ["Ngon lắm! (ンゴン ラム！とても美味しい！)", "Cảm ơn nhiều! (カム オン ニエウ！本当にありがとう！)"] },
-    { "id": "vi-travel-01", "scene": "travel", "text": "Cái này bao nhiêu tiền?", "ja": "これいくらですか？", "textbook": "Xin hỏi cái này bao nhiêu tiền ạ?", "pronunciationTip": "カイ ナイ バオ ニエウ ティエン？", "nuance": "市場や雑貨屋で毎日使う旅の必須フレーズ。", "casual": 2, "alt": ["Bao nhiêu tiền? (いくらですか？)", "Bớt chút được không? (少し安くなりますか？)"] },
-    { "id": "vi-travel-02", "scene": "travel", "text": "Tôi chỉ xem thôi, cảm ơn.", "ja": "ちょっと見ているだけです、ありがとう。", "textbook": "Tôi chỉ đi xem thôi ạ.", "pronunciationTip": "トイ チー セム トイ、カム オン", "nuance": "お店や市場で声をかけられたときの感じのいい返し。", "casual": 2, "alt": ["Không cần túi đâu (袋は大丈夫です)", "Tôi thử được không? (試着してもいいですか？)"] },
-    { "id": "vi-travel-03", "scene": "travel", "text": "Chụp giúp tôi một tấm ảnh nhé?", "ja": "写真を撮ってもらえますか？", "textbook": "Bạn có thể chụp giúp tôi một bức ảnh không?", "pronunciationTip": "チュップ ズップ トイ モット タム アン ニェ？", "nuance": "ホイアンやハノイの街並みで写真をお願いするときの自然な一言。", "casual": 2, "alt": ["Cảm ơn bạn nhiều! (本当にありがとう！)", "Đi đường nào? (どの道を行けばいいですか？)"] },
-    { "id": "vi-req-01", "scene": "requests", "text": "Giúp tôi một chút được không?", "ja": "ちょっと手伝ってもらえますか？", "textbook": "Bạn có thể giúp tôi một chút không?", "pronunciationTip": "ズップ トイ モット チュット ドゥオック コン？", "nuance": "困ったときに柔らかく助けを求める表現。", "casual": 2, "alt": ["Cho tôi hỏi chút (ちょっと聞いてもいいですか？)", "Đợi một chút nhé (ちょっと待ってね)"] },
-    { "id": "vi-req-02", "scene": "requests", "text": "Đi cùng nhau nhé!", "ja": "一緒に行こうよ！", "textbook": "Chúng ta cùng đi nhé.", "pronunciationTip": "ディー クン ニャウ ニェ！", "nuance": "友達や旅仲間を気軽に誘うときの明るいフレーズ。", "casual": 2, "alt": ["Đi thôi! (ディー トイ！行こう！)", "Tuyệt quá, đi thôi! (最高、行こう！)"] },
-    { "id": "vi-req-03", "scene": "requests", "text": "Tiếc quá, hôm nay tôi bận rồi.", "ja": "残念だけど、今日は忙しいんだ。", "textbook": "Xin lỗi, hôm nay tôi có việc bận.", "pronunciationTip": "ティエック クワー、ホム ナイ トイ バン ゾイ", "nuance": "「Tiếc quá（すごく残念）」を最初に置いて優しく断る表現。", "casual": 2, "alt": ["Hẹn lần sau nhé! (また次回ね！)", "Lần tới nhất định đi! (次は絶対行くね！)"] },
-    { "id": "vi-feel-01", "scene": "feelings", "text": "Vui quá!", "ja": "めっちゃ楽しい！嬉しい！", "textbook": "Tôi rất vui!", "pronunciationTip": "ヴイ クワー！", "nuance": "楽しさや嬉しさをストレートに伝える一番使いやすい一言。", "casual": 2, "alt": ["Hạnh phúc quá! (幸せすぎる！)", "Háo hức quá! (ワクワクする！)"] },
-    { "id": "vi-feel-02", "scene": "feelings", "text": "Xin lỗi, tôi đến muộn.", "ja": "ごめんなさい、遅れました。", "textbook": "Xin lỗi vì tôi đến muộn.", "pronunciationTip": "シン ロイ、トイ デン ムオン", "nuance": "待ち合わせに遅れたときの自然な謝罪。", "casual": 2, "alt": ["Xin lỗi nhé! (ごめんね！)", "Đợi lâu không? (長く待った？)"] },
-    { "id": "vi-feel-03", "scene": "feelings", "text": "Không sao đâu!", "ja": "大丈夫だよ！気にしないで！", "textbook": "Không có gì đâu.", "pronunciationTip": "コン サオ ダウ！", "nuance": "相手が謝ったときに温かくフォローする定番フレーズ。", "casual": 2, "alt": ["Không có gì! (どういたしまして！)", "Đừng ngại nhé! (遠慮しないでね！)"] },
-    { "id": "vi-social-01", "scene": "social", "text": "Bạn thích làm gì vào cuối tuần?", "ja": "週末は何をするのが好き？", "textbook": "Sở thích của bạn là gì?", "pronunciationTip": "バン ティック ラム ジー ヴァオ クオイ トゥアン？", "nuance": "ベトナムの友達と趣味トークで盛り上がる鉄板質問。", "casual": 2, "alt": ["Tôi cũng thích! (私も好き！)", "Bạn đến từ đâu? (出身はどこ？)"] },
-    { "id": "vi-social-02", "scene": "social", "text": "Bạn có dùng Instagram không?", "ja": "インスタ使ってますか？", "textbook": "Cho tôi xin Instagram của bạn nhé.", "pronunciationTip": "バン コー ズン インスタグラム コン？", "nuance": "ベトナムの若者とはInstagramやFacebook、Zaloで繋がるのが定番。", "casual": 2, "alt": ["Bạn có dùng Zalo không? (Zalo使ってる？)", "Giữ liên lạc nhé! (また連絡しようね！)"] },
-    { "id": "vi-social-03", "scene": "social", "text": "Hôm nay vui lắm!", "ja": "今日すごく楽しかった！", "textbook": "Hôm nay tôi đã rất vui.", "pronunciationTip": "ホム ナイ ヴイ ラム！", "nuance": "一日の終わりに笑顔で伝える最高の一言。", "casual": 2, "alt": ["Cảm ơn vì hôm nay nhé! (今日はありがとう！)", "Hẹn gặp lại sớm! (またすぐ会おうね！)"] },
-    { "id": "vi-trb-01", "scene": "trouble", "text": "Xin lỗi, bạn nói lại được không?", "ja": "すみません、もう一度言ってもらえますか？", "textbook": "Xin lỗi, bạn có thể nhắc lại không?", "pronunciationTip": "シン ロイ、バン ノイ ライ ドゥオック コン？", "nuance": "聞き取れなかったときの丁寧で自然な聞き返し。", "casual": 2, "alt": ["Tôi chưa nghe rõ (よく聞こえませんでした)", "Nói chậm lại chút nhé (もう少しゆっくり話してね)"] },
-    { "id": "vi-trb-02", "scene": "trouble", "text": "Bạn nói chậm hơn chút được không?", "ja": "もう少しゆっくり話してもらえますか？", "textbook": "Làm ơn nói chậm lại một chút.", "pronunciationTip": "バン ノイ チャム ホン チュット ドゥオック コン？", "nuance": "ベトナム語の声調を落ち着いて聞き取りたいときに大活躍。", "casual": 2, "alt": ["Cái này tiếng Việt nói sao? (これベトナム語で何て言うの？)", "Nghĩa là gì? (どういう意味ですか？)"] },
-    { "id": "vi-trb-03", "scene": "trouble", "text": "Tôi đang học tiếng Việt.", "ja": "ベトナム語を勉強中なんです。", "textbook": "Tôi mới bắt đầu học tiếng Việt.", "pronunciationTip": "トイ ダン ホック ティエン ヴィエット", "nuance": "ベトナム語は発音が難しいぶん、勉強中と伝えると現地の人みんな大喜びしてくれる！", "casual": 2, "alt": ["Tôi chỉ nói được một chút (少しだけ話せます)", "Hiểu rồi! (わかりました！)"] }
+    {
+      "id": "vi-r01",
+      "scene": "reactions",
+      "text": "Hay quá!",
+      "ja": "めっちゃいいね！すごいね！",
+      "textbook": "Rất hay!",
+      "pronunciationTip": "ハイ クワー！",
+      "nuance": "アイデアや話が面白い・素敵だと思ったときのベトナム定番リアクション。",
+      "casual": 2,
+      "alt": [
+        "Tuyệt vời! (トゥイェット ヴォイ！素晴らしい！)",
+        "Được đấy! (ドゥオック デイ！いいね！)"
+      ]
+    },
+    {
+      "id": "vi-r02",
+      "scene": "reactions",
+      "text": "Thật á?!",
+      "ja": "マジで！？本当！？",
+      "textbook": "Thật không ạ?",
+      "pronunciationTip": "タット アー？！",
+      "nuance": "ネイティブが普段の会話でよく使う自然な驚き表現。",
+      "casual": 2,
+      "alt": [
+        "Thật sao? (タット サオ？本当に？)",
+        "Đúng rồi! (ドゥン ゾイ！ほんとそれ！)"
+      ],
+      "reading": 3
+    },
+    {
+      "id": "vi-r03",
+      "scene": "reactions",
+      "text": "Được rồi!",
+      "ja": "OK！それでいいよ！",
+      "textbook": "Được ạ.",
+      "pronunciationTip": "ドゥオック ゾイ！（南部はロイ）",
+      "nuance": "賛成・了解・「もう十分だよ」まで幅広く使える万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Không vấn đề gì! (問題ないよ！)",
+        "Ok luôn! (オーケー ルオン！もちろんOK！)"
+      ]
+    },
+    {
+      "id": "vi-r04",
+      "scene": "reactions",
+      "text": "Tuyệt vời!",
+      "ja": "最高！素晴らしい！",
+      "textbook": "Rất tuyệt vời.",
+      "pronunciationTip": "トゥイェット ヴォイ！",
+      "nuance": "絶景や美味しい料理、嬉しいニュースに笑顔で返す定番表現。",
+      "casual": 2,
+      "alt": [
+        "Quá đỉnh! (クワー ディン！すごすぎ！)",
+        "Xịn quá! (シン クワー！めっちゃいい！・口語)"
+      ]
+    },
+    {
+      "id": "vi-r05",
+      "scene": "reactions",
+      "text": "À, ra vậy!",
+      "ja": "あー、なるほどね！そういうことか！",
+      "textbook": "À, tôi hiểu rồi.",
+      "pronunciationTip": "アー、ザー ヴァイ！",
+      "nuance": "説明を聞いてスッキリ納得したときの自然な相づち。",
+      "casual": 2,
+      "alt": [
+        "Hiểu rồi! (ヒエウ ゾイ！わかった！)",
+        "Thì ra là thế! (なるほどそういうこと！)"
+      ]
+    },
+    {
+      "id": "vi-r06",
+      "scene": "reactions",
+      "text": "Đúng rồi!",
+      "ja": "そうそう！その通り！",
+      "textbook": "Chính xác.",
+      "pronunciationTip": "ドゥン ゾイ！",
+      "nuance": "相手の意見に強く同意するときの歯切れのいい相づち。",
+      "casual": 2,
+      "alt": [
+        "Chuẩn luôn! (チュアン ルオン！まさにドンピシャ！)",
+        "Đúng quá đi! (ほんとそれ！)"
+      ]
+    },
+    {
+      "id": "vi-r07",
+      "scene": "reactions",
+      "text": "Dễ thương quá!",
+      "ja": "めっちゃ可愛いね！",
+      "textbook": "Rất dễ thương.",
+      "pronunciationTip": "ゼー トゥオン クワー！",
+      "nuance": "雑貨・カフェ・親切な人に対してパッと出るベトナム定番の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Đẹp quá! (デップ クワー！めっちゃ綺麗！)",
+        "Ngầu quá! (ガウ クワー！めっちゃカッコいい！)"
+      ]
+    },
+    {
+      "id": "vi-r08",
+      "scene": "reactions",
+      "text": "Không thể nào!",
+      "ja": "まさか！うそでしょ！",
+      "textbook": "Không thể tin được.",
+      "pronunciationTip": "コン テー ナオ！",
+      "nuance": "信じられない話を聞いたときの自然な驚き。",
+      "casual": 2,
+      "alt": [
+        "Đùa à?! (ドゥア アー？！冗談でしょ！？)",
+        "Sao có thể?! (どうしてそんなことが！？)"
+      ],
+      "reading": 3
+    },
+    {
+      "id": "vi-r09",
+      "scene": "reactions",
+      "text": "Có lý đấy!",
+      "ja": "たしかに一理あるね！",
+      "textbook": "Rất có lý.",
+      "pronunciationTip": "コー リー デイ！",
+      "nuance": "相手の意見に「なるほど筋が通ってるね」と返す相づち。",
+      "casual": 2,
+      "alt": [
+        "Cũng đúng! (たしかにそうだね！)",
+        "Tôi đồng ý! (賛成！)"
+      ]
+    },
+    {
+      "id": "vi-r10",
+      "scene": "reactions",
+      "text": "Thoải mái đi!",
+      "ja": "気楽にいこうよ！気にしないで！",
+      "textbook": "Cứ tự nhiên nhé.",
+      "pronunciationTip": "トアイ マイ ディー！",
+      "nuance": "「リラックスして自由にどうぞ！」と温かく迎える定番表現。",
+      "casual": 2,
+      "alt": [
+        "Cứ tự nhiên nhé! (遠慮しないでね！)",
+        "Tùy bạn thôi! (お任せするよ！)"
+      ]
+    },
+    {
+      "id": "vi-g01",
+      "scene": "greetings",
+      "text": "Xin chào!",
+      "ja": "こんにちは！",
+      "textbook": "Xin chào bạn.",
+      "pronunciationTip": "シン チャオ！",
+      "nuance": "朝昼晩いつでも誰にでも使えるベトナム語の基本挨拶。",
+      "casual": 2,
+      "alt": [
+        "Chào bạn! (チャオ バン！やあ！)",
+        "Chào anh / chị! (年上の男性・女性へこんにちは)"
+      ]
+    },
+    {
+      "id": "vi-g02",
+      "scene": "greetings",
+      "text": "Rất vui được gặp bạn!",
+      "ja": "はじめまして！会えて嬉しいです！",
+      "textbook": "Rất hân hạnh được gặp bạn.",
+      "pronunciationTip": "ザット ヴイ ドゥオック ガップ バン！",
+      "nuance": "初対面の挨拶の定番。笑顔で言えば好印象間違いなし。",
+      "casual": 2,
+      "alt": [
+        "Lâu rồi không gặp! (お久しぶり！)",
+        "Bạn khỏe không? (元気ですか？)"
+      ]
+    },
+    {
+      "id": "vi-g03",
+      "scene": "greetings",
+      "text": "Hẹn gặp lại nhé!",
+      "ja": "また今度会おうね！",
+      "textbook": "Hẹn gặp lại.",
+      "pronunciationTip": "ヘン ガップ ライ ニェ！",
+      "nuance": "別れ際に相手との再会を願う素敵な定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Đi cẩn thận nhé! (気をつけて帰ってね！)",
+        "Tạm biệt! (さようなら)"
+      ]
+    },
+    {
+      "id": "vi-g04",
+      "scene": "greetings",
+      "text": "Dạo này bạn khỏe không?",
+      "ja": "最近元気にしてる？",
+      "textbook": "Gần đây bạn có khỏe không?",
+      "pronunciationTip": "ザオ ナイ バン クエ コン？",
+      "nuance": "久しぶりの友達や知り合いへの自然な近況伺い。",
+      "casual": 2,
+      "alt": [
+        "Mình khỏe, cảm ơn! (元気だよ、ありがとう！)",
+        "Công việc ổn chứ? (仕事は順調？)"
+      ]
+    },
+    {
+      "id": "vi-g05",
+      "scene": "greetings",
+      "text": "Ăn cơm chưa?",
+      "ja": "ご飯食べた？（元気？）",
+      "textbook": "Bạn đã ăn cơm chưa?",
+      "pronunciationTip": "アン コム チュア？",
+      "nuance": "ベトナムで「元気？」の代わりに親しく挨拶する温かい文化フレーズ！",
+      "casual": 2,
+      "alt": [
+        "Ăn rồi! (食べたよ！)",
+        "Chưa, đi ăn cùng nhé! (まだだよ、一緒に食べよう！)"
+      ]
+    },
+    {
+      "id": "vi-g06",
+      "scene": "greetings",
+      "text": "Hôm nay trời đẹp quá!",
+      "ja": "今日めっちゃ天気いいね！",
+      "textbook": "Thời tiết hôm nay rất đẹp.",
+      "pronunciationTip": "ホム ナイ チョイ デップ クワー！",
+      "nuance": "カフェや街歩きで会話の入り口にぴったりの一言。",
+      "casual": 2,
+      "alt": [
+        "Hôm nay nóng quá! (今日めっちゃ暑いね！)",
+        "Sắp mưa rồi! (もうすぐ雨降りそう！)"
+      ]
+    },
+    {
+      "id": "vi-g07",
+      "scene": "greetings",
+      "text": "Mình về trước nhé!",
+      "ja": "お先に失礼します！／先に行くね！",
+      "textbook": "Tôi xin phép về trước.",
+      "pronunciationTip": "ミン ヴェー チュオック ニェ！",
+      "nuance": "集まりや食事から先に抜けるときの軽やかな一言。",
+      "casual": 2,
+      "alt": [
+        "Mình đi trước nhé! (先に行くね！)",
+        "Mai gặp lại! (また明日！)"
+      ]
+    },
+    {
+      "id": "vi-g08",
+      "scene": "greetings",
+      "text": "Về cẩn thận nhé!",
+      "ja": "気をつけて帰ってね！",
+      "textbook": "Chúc bạn về nhà an toàn.",
+      "pronunciationTip": "ヴェー カン タン ニェ！",
+      "nuance": "別れ際にベトナムの人が必ず添える温かい気遣いのフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Về tới nhà nhắn mình nhé! (家に着いたら連絡してね！)",
+        "Ngủ ngon nhé! (おやすみ！)"
+      ]
+    },
+    {
+      "id": "vi-g09",
+      "scene": "greetings",
+      "text": "Chúc bạn đi chơi vui vẻ!",
+      "ja": "よい旅を！楽しんでね！",
+      "textbook": "Chúc bạn có chuyến đi vui vẻ.",
+      "pronunciationTip": "チュック バン ディー チョイ ヴイ ヴェー！",
+      "nuance": "旅先で出会った人や出発する人へ贈る素敵な挨拶。",
+      "casual": 2,
+      "alt": [
+        "Chúc một ngày tốt lành! (よい一日を！)",
+        "Chúc may mắn! (幸運を！)"
+      ]
+    },
+    {
+      "id": "vi-g10",
+      "scene": "greetings",
+      "text": "Có gì mình nhắn tin nhé!",
+      "ja": "またあとでメッセージするね！",
+      "textbook": "Tôi sẽ liên lạc lại sau.",
+      "pronunciationTip": "コー ジー ミン ニャン ティン ニェ！",
+      "nuance": "SNSやZalo交換のあとに添える自然な結び。",
+      "casual": 2,
+      "alt": [
+        "Giữ liên lạc nhé! (また連絡しようね！)",
+        "Gặp lại sau! (またあとでね！)"
+      ]
+    },
+    {
+      "id": "vi-c01",
+      "scene": "cafe",
+      "text": "Cho tôi một cà phê sữa đá.",
+      "ja": "ベトナム練乳アイスコーヒーを1つください。",
+      "textbook": "Làm ơn cho tôi một ly cà phê sữa đá.",
+      "pronunciationTip": "チョー トイ モット カフェ スア ダー",
+      "nuance": "ベトナム旅の醍醐味！「Cho tôi 〜」はどの飲食店でも通じる最強フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Ít đường nhé (甘さ控えめで)",
+        "Ít đá nhé (氷少なめで)"
+      ]
+    },
+    {
+      "id": "vi-c02",
+      "scene": "cafe",
+      "text": "Tính tiền giúp tôi nhé!",
+      "ja": "お会計お願いします！",
+      "textbook": "Làm ơn tính tiền giúp tôi.",
+      "pronunciationTip": "ティン ティエン ズップ トイ ニェ！",
+      "nuance": "食堂やカフェで席にいながらお会計を頼む定番表現。",
+      "casual": 2,
+      "alt": [
+        "Tính tiền! (お会計！)",
+        "Có thanh toán thẻ không? (カード使えますか？)"
+      ]
+    },
+    {
+      "id": "vi-c03",
+      "scene": "cafe",
+      "text": "Ngon quá!",
+      "ja": "めっちゃ美味しい！",
+      "textbook": "Món này rất ngon!",
+      "pronunciationTip": "ンゴン クワー！",
+      "nuance": "フォーやバインミーを食べてこれを言うと、お店の人が最高に喜んでくれる！",
+      "casual": 2,
+      "alt": [
+        "Ngon lắm! (とても美味しい！)",
+        "Ngon tuyệt! (絶品！)"
+      ]
+    },
+    {
+      "id": "vi-c04",
+      "scene": "cafe",
+      "text": "Cho tôi một tô phở bò.",
+      "ja": "牛肉フォーを1杯ください。",
+      "textbook": "Làm ơn cho tôi một bát phở bò.",
+      "pronunciationTip": "チョー トイ モット トー フォー ボー",
+      "nuance": "ハノイでもホーチミンでも毎日使える名物グルメ注文！",
+      "casual": 2,
+      "alt": [
+        "Một bánh mì nhé! (バインミー1つください！)",
+        "Một bia Sài Gòn! (サイゴンビール1本！)"
+      ]
+    },
+    {
+      "id": "vi-c05",
+      "scene": "cafe",
+      "text": "Món nào ngon nhất ở đây?",
+      "ja": "ここで一番おすすめはどれですか？",
+      "textbook": "Xin hỏi món đặc sản ở đây là gì?",
+      "pronunciationTip": "モン ナオ ンゴン ニャット オー デイ？",
+      "nuance": "メニューに迷ったときに店員さんと会話が弾む一言。",
+      "casual": 2,
+      "alt": [
+        "Bạn gợi ý món nào? (どれがおすすめ？)",
+        "Món này có cay không? (これ辛いですか？)"
+      ]
+    },
+    {
+      "id": "vi-c06",
+      "scene": "cafe",
+      "text": "Không cay nhé.",
+      "ja": "辛くしないでね。",
+      "textbook": "Làm ơn đừng cho ớt.",
+      "pronunciationTip": "コン カイ ニェ",
+      "nuance": "辛い唐辛子やパクチーを抜きたいときの安心フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Không rau mùi nhé (パクチー抜きで・北部)",
+        "Không ngò nhé (パクチー抜きで・南部)"
+      ]
+    },
+    {
+      "id": "vi-c07",
+      "scene": "cafe",
+      "text": "Mang đi nhé.",
+      "ja": "持ち帰りでお願いします。",
+      "textbook": "Cho tôi mang về nhé.",
+      "pronunciationTip": "マン ディー ニェ",
+      "nuance": "カフェやバインミー屋台で超頻出のテイクアウト表現。",
+      "casual": 2,
+      "alt": [
+        "Uống ở đây (ここで飲みます)",
+        "Ăn ở đây (ここで食べます)"
+      ]
+    },
+    {
+      "id": "vi-c08",
+      "scene": "cafe",
+      "text": "Cho tôi một ly nước lọc.",
+      "ja": "お水を1杯ください。",
+      "textbook": "Làm ơn cho tôi một cốc nước.",
+      "pronunciationTip": "チョー トイ モット リー ヌオック ロック",
+      "nuance": "食事中にお水を頼むときの基本フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Cho tôi trà đá! (冷たいベトナム茶ください！)",
+        "Cho tôi ít khăn giấy (ティッシュください)"
+      ]
+    },
+    {
+      "id": "vi-c09",
+      "scene": "cafe",
+      "text": "Còn bàn trống không?",
+      "ja": "空いてる席はありますか？",
+      "textbook": "Xin hỏi còn bàn cho hai người không?",
+      "pronunciationTip": "コン バン チョン コン？",
+      "nuance": "人気カフェやレストランに入ったときの第一声。",
+      "casual": 2,
+      "alt": [
+        "Hai người nhé (2名です)",
+        "Có phải đợi lâu không? (長く待ちますか？)"
+      ]
+    },
+    {
+      "id": "vi-c10",
+      "scene": "cafe",
+      "text": "Không cần túi đâu, cảm ơn.",
+      "ja": "袋はいらないです、ありがとう。",
+      "textbook": "Tôi không cần túi nilon, cảm ơn.",
+      "pronunciationTip": "コン カン トゥイ ダウ、カム オン",
+      "nuance": "コンビニやカフェでスマートに伝えられる一言。",
+      "casual": 2,
+      "alt": [
+        "Không cần ống hút (ストロー不要です)",
+        "Cảm ơn nhiều! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "vi-t01",
+      "scene": "travel",
+      "text": "Cái này bao nhiêu tiền?",
+      "ja": "これいくらですか？",
+      "textbook": "Xin hỏi cái này bao nhiêu tiền ạ?",
+      "pronunciationTip": "カイ ナイ バオ ニエウ ティエン？",
+      "nuance": "市場や雑貨屋で毎日使う旅の必須フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Bao nhiêu tiền? (いくらですか？)",
+        "Tổng cộng bao nhiêu? (全部でいくら？)"
+      ]
+    },
+    {
+      "id": "vi-t02",
+      "scene": "travel",
+      "text": "Tôi chỉ xem thôi, cảm ơn.",
+      "ja": "ちょっと見ているだけです、ありがとう。",
+      "textbook": "Tôi chỉ đi xem thôi ạ.",
+      "pronunciationTip": "トイ チー セム トイ、カム オン",
+      "nuance": "お店や市場で声をかけられたときの感じのいい返し。",
+      "casual": 2,
+      "alt": [
+        "Có màu khác không? (他の色はありますか？)",
+        "Tôi thử được không? (試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "vi-t03",
+      "scene": "travel",
+      "text": "Chụp giúp tôi một tấm ảnh nhé?",
+      "ja": "写真を撮ってもらえますか？",
+      "textbook": "Bạn có thể chụp giúp tôi một bức ảnh không?",
+      "pronunciationTip": "チュップ ズップ トイ モット タム アン ニェ？",
+      "nuance": "ホイアンやハノイの街並みで写真をお願いするときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Chụp giúp chúng tôi nhé? (私たちの写真撮ってくれる？)",
+        "Đẹp quá, cảm ơn! (すごく綺麗、ありがとう！)"
+      ]
+    },
+    {
+      "id": "vi-t04",
+      "scene": "travel",
+      "text": "Đường này đi thế nào?",
+      "ja": "ここはどうやって行きますか？（地図を見せて）",
+      "textbook": "Xin hỏi đến đây đi đường nào?",
+      "pronunciationTip": "ドゥオン ナイ ディー テー ナオ？",
+      "nuance": "スマホの地図を見せながら尋ねる最短フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Đi thẳng nhé (まっすぐ行きます)",
+        "Có xa không? (遠いですか？)"
+      ]
+    },
+    {
+      "id": "vi-t05",
+      "scene": "travel",
+      "text": "Đi bộ mất bao lâu?",
+      "ja": "歩いてどれくらいかかりますか？",
+      "textbook": "Đi bộ khoảng bao nhiêu phút?",
+      "pronunciationTip": "ディー ボー マット バオ ラウ？",
+      "nuance": "歩くかGrabバイクを使うか迷ったときに便利な一言。",
+      "casual": 2,
+      "alt": [
+        "Gần đây thôi (すぐ近くですよ)",
+        "Gọi Grab đi (Grab呼ぼう)"
+      ]
+    },
+    {
+      "id": "vi-t06",
+      "scene": "travel",
+      "text": "Nhà vệ sinh ở đâu ạ?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Xin hỏi nhà vệ sinh ở đâu?",
+      "pronunciationTip": "ニャー ヴェー シン オー ダウ ア？",
+      "nuance": "旅先で絶対に覚えておきたい基本の安心フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Ở đằng kia (あちらです)",
+        "Bên tay phải (右手です)"
+      ]
+    },
+    {
+      "id": "vi-t07",
+      "scene": "travel",
+      "text": "Dừng ở đây giúp tôi nhé!",
+      "ja": "ここで止めてください！",
+      "textbook": "Làm ơn dừng lại ở đây.",
+      "pronunciationTip": "ズン オー デイ ズップ トイ ニェ！",
+      "nuance": "タクシーやGrabで目的地に着いたときに伝える一言。",
+      "casual": 2,
+      "alt": [
+        "Cảm ơn anh nhiều! (運転手さんありがとう！)",
+        "Rẽ trái / Rẽ phải (左折／右折)"
+      ]
+    },
+    {
+      "id": "vi-t08",
+      "scene": "travel",
+      "text": "Mật khẩu wifi là gì ạ?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Xin hỏi mật khẩu wifi là gì?",
+      "pronunciationTip": "マット カウ ワイファイ ラー ジー ア？",
+      "nuance": "カフェ文化の熱いベトナムで作業したいときにすぐ使える表現。",
+      "casual": 2,
+      "alt": [
+        "Ở đây có wifi không? (Wi-Fiありますか？)",
+        "Có ổ cắm điện không? (コンセントありますか？)"
+      ]
+    },
+    {
+      "id": "vi-t09",
+      "scene": "travel",
+      "text": "Bớt chút được không?",
+      "ja": "少しお安くなりますか？",
+      "textbook": "Bạn có thể giảm giá một chút không?",
+      "pronunciationTip": "ボット チュット ドゥオック コン？",
+      "nuance": "ベンタイン市場やナイトマーケットで笑顔でやりとりする定番！",
+      "casual": 2,
+      "alt": [
+        "Lấy cái này nhé (これにします)",
+        "Đắt quá! (ちょっと高いなあ！・笑顔で)"
+      ]
+    },
+    {
+      "id": "vi-t10",
+      "scene": "travel",
+      "text": "Có thanh toán thẻ không?",
+      "ja": "カードで払えますか？",
+      "textbook": "Ở đây có nhận thẻ tín dụng không?",
+      "pronunciationTip": "コー タン トアン テー コン？",
+      "nuance": "ホテルやカフェで確認するときに便利な一言。",
+      "casual": 2,
+      "alt": [
+        "Trả tiền mặt nhé (現金で払います)",
+        "Hộ chiếu của tôi đây (こちらパスポートです)"
+      ]
+    },
+    {
+      "id": "vi-q01",
+      "scene": "requests",
+      "text": "Giúp tôi một chút được không?",
+      "ja": "ちょっと手伝ってもらえますか？",
+      "textbook": "Bạn có thể giúp tôi một chút không?",
+      "pronunciationTip": "ズップ トイ モット チュット ドゥオック コン？",
+      "nuance": "困ったときに柔らかく助けを求める表現。",
+      "casual": 2,
+      "alt": [
+        "Cho tôi hỏi chút (ちょっと聞いてもいいですか？)",
+        "Đợi một chút nhé (ちょっと待ってね)"
+      ]
+    },
+    {
+      "id": "vi-q02",
+      "scene": "requests",
+      "text": "Đi cùng nhau nhé!",
+      "ja": "一緒に行こうよ！",
+      "textbook": "Chúng ta cùng đi nhé.",
+      "pronunciationTip": "ディー クン ニャウ ニェ！",
+      "nuance": "友達や旅仲間を気軽に誘うときの明るいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Đi thôi! (行こう！)",
+        "Tuyệt quá, đi thôi! (最高、行こう！)"
+      ]
+    },
+    {
+      "id": "vi-q03",
+      "scene": "requests",
+      "text": "Tiếc quá, hôm nay tôi bận rồi.",
+      "ja": "残念だけど、今日は忙しいんだ。",
+      "textbook": "Xin lỗi, hôm nay tôi có việc bận.",
+      "pronunciationTip": "ティエック クワー、ホム ナイ トイ バン ゾイ",
+      "nuance": "「Tiếc quá（すごく残念）」を最初に置いて優しく断る表現。",
+      "casual": 2,
+      "alt": [
+        "Hẹn lần sau nhé! (また次回ね！)",
+        "Lần tới nhất định đi! (次は絶対行くね！)"
+      ]
+    },
+    {
+      "id": "vi-q04",
+      "scene": "requests",
+      "text": "Đợi mình một chút nhé!",
+      "ja": "ちょっとだけ待っててね！",
+      "textbook": "Làm ơn đợi tôi một lát.",
+      "pronunciationTip": "ドイ ミン モット チュット ニェ！",
+      "nuance": "買い物の途中や待ち合わせで気軽に使える一言。",
+      "casual": 2,
+      "alt": [
+        "Sắp xong rồi! (もうすぐ終わるよ！)",
+        "Đợi 5 phút nhé! (5分待ってね！)"
+      ]
+    },
+    {
+      "id": "vi-q05",
+      "scene": "requests",
+      "text": "Làm phiền bạn một chút nhé.",
+      "ja": "ちょっとお願いしてもいい？（お手数かけます）",
+      "textbook": "Xin làm phiền bạn một chút.",
+      "pronunciationTip": "ラム フィエン バン モット チュット ニェ",
+      "nuance": "少し丁寧に何かを頼むときのスマートなクッション表現。",
+      "casual": 2,
+      "alt": [
+        "Cảm ơn bạn rất nhiều! (本当にありがとう！)",
+        "Nhờ bạn nhé! (よろしくね！)"
+      ]
+    },
+    {
+      "id": "vi-q06",
+      "scene": "requests",
+      "text": "Cứ từ từ, không vội đâu.",
+      "ja": "ゆっくりでいいよ、急がないから。",
+      "textbook": "Bạn cứ thong thả nhé.",
+      "pronunciationTip": "クー トゥー トゥー、コン ヴォイ ダウ",
+      "nuance": "相手を安心させて「焦らなくて大丈夫」と伝える優しい表現。",
+      "casual": 2,
+      "alt": [
+        "Khi nào rảnh cũng được (空いてるときでいいよ)",
+        "Thoải mái nhé (気楽にね)"
+      ]
+    },
+    {
+      "id": "vi-q07",
+      "scene": "requests",
+      "text": "Cho tôi đi nhờ chút nhé!",
+      "ja": "すみません、ちょっと通ります！",
+      "textbook": "Xin lỗi, cho tôi đi qua.",
+      "pronunciationTip": "チョー トイ ディー ニョー チュット ニェ！",
+      "nuance": "混雑した市場や路地で毎日使う必須のマナー表現。",
+      "casual": 2,
+      "alt": [
+        "Xin lỗi nhé! (すみません！)",
+        "Cảm ơn! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "vi-q08",
+      "scene": "requests",
+      "text": "Hôm nay để mình mời nhé!",
+      "ja": "今日は私におごらせて！",
+      "textbook": "Hôm nay tôi mời bạn.",
+      "pronunciationTip": "ホム ナイ デー ミン モイ ニェ！",
+      "nuance": "カフェやご飯をごちそうしたいときのカッコいい一言。",
+      "casual": 2,
+      "alt": [
+        "Chia đôi nhé (割り勘にしようね)",
+        "Cảm ơn bạn đã mời! (ごちそうさま、ありがとう！)"
+      ]
+    },
+    {
+      "id": "vi-q09",
+      "scene": "requests",
+      "text": "Đừng ngại nhé!",
+      "ja": "遠慮しないでね！",
+      "textbook": "Bạn đừng khách sáo nhé.",
+      "pronunciationTip": "ドゥン ガイ ニェ！",
+      "nuance": "遠慮している相手に明るく返す温かい表現。",
+      "casual": 2,
+      "alt": [
+        "Không có gì đâu! (どういたしまして！)",
+        "Cứ tự nhiên! (自由にどうぞ！)"
+      ]
+    },
+    {
+      "id": "vi-q10",
+      "scene": "requests",
+      "text": "Bạn giới thiệu giúp mình được không?",
+      "ja": "どこかおすすめを教えてもらえる？",
+      "textbook": "Bạn có thể gợi ý cho tôi không?",
+      "pronunciationTip": "バン ゾイ ティエウ ズップ ミン ドゥオック コン？",
+      "nuance": "ローカルな名店やカフェを聞き出すときに万能な一言。",
+      "casual": 2,
+      "alt": [
+        "Quán nào ngon nhất? (どのお店が一番美味しい？)",
+        "Cảm ơn gợi ý của bạn! (おすすめありがとう！)"
+      ]
+    },
+    {
+      "id": "vi-f01",
+      "scene": "feelings",
+      "text": "Vui quá!",
+      "ja": "めっちゃ楽しい！嬉しい！",
+      "textbook": "Tôi rất vui!",
+      "pronunciationTip": "ヴイ クワー！",
+      "nuance": "楽しさや嬉しさをストレートに伝える一番使いやすい一言。",
+      "casual": 2,
+      "alt": [
+        "Hạnh phúc quá! (幸せすぎる！)",
+        "Háo hức quá! (ワクワクする！)"
+      ]
+    },
+    {
+      "id": "vi-f02",
+      "scene": "feelings",
+      "text": "Xin lỗi, tôi đến muộn.",
+      "ja": "ごめんなさい、遅れました。",
+      "textbook": "Xin lỗi vì tôi đến muộn.",
+      "pronunciationTip": "シン ロイ、トイ デン ムオン",
+      "nuance": "待ち合わせに遅れたときの自然な謝罪。",
+      "casual": 2,
+      "alt": [
+        "Xin lỗi nhé! (ごめんね！)",
+        "Đợi lâu không? (長く待った？)"
+      ]
+    },
+    {
+      "id": "vi-f03",
+      "scene": "feelings",
+      "text": "Không sao đâu!",
+      "ja": "大丈夫だよ！気にしないで！",
+      "textbook": "Không có gì đâu.",
+      "pronunciationTip": "コン サオ ダウ！",
+      "nuance": "相手が謝ったときに温かくフォローする定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Không có gì! (どういたしまして！)",
+        "Yên tâm đi! (安心してね！)"
+      ]
+    },
+    {
+      "id": "vi-f04",
+      "scene": "feelings",
+      "text": "Hôm nay mệt quá.",
+      "ja": "今日めっちゃ疲れた〜。",
+      "textbook": "Hôm nay tôi rất mệt.",
+      "pronunciationTip": "ホム ナイ メット クワー",
+      "nuance": "たくさん歩いた日や仕事終わりのリアルな一言。",
+      "casual": 2,
+      "alt": [
+        "Muốn nghỉ một chút (ちょっと休みたいな)",
+        "Buồn ngủ quá (めっちゃ眠い)"
+      ]
+    },
+    {
+      "id": "vi-f05",
+      "scene": "feelings",
+      "text": "Cảm động quá!",
+      "ja": "めっちゃ感動した！",
+      "textbook": "Tôi rất cảm động.",
+      "pronunciationTip": "カム ドン クワー！",
+      "nuance": "親切にされたときや素敵な体験をしたときに素直に伝える表現。",
+      "casual": 2,
+      "alt": [
+        "Cảm ơn từ tận đáy lòng (心からありがとう)",
+        "Ấm áp quá! (心温まるね！)"
+      ]
+    },
+    {
+      "id": "vi-f06",
+      "scene": "feelings",
+      "text": "May quá!",
+      "ja": "よかったー！助かった！",
+      "textbook": "Thật may mắn!",
+      "pronunciationTip": "マイ クワー！",
+      "nuance": "トラブルが解決したときやホッとしたときの定番一言。",
+      "casual": 2,
+      "alt": [
+        "Nhẹ cả người! (ホッとした！)",
+        "Hên quá! (ラッキーだったね！)"
+      ]
+    },
+    {
+      "id": "vi-f07",
+      "scene": "feelings",
+      "text": "Bạn vất vả rồi!",
+      "ja": "お疲れさま！大変だったね！",
+      "textbook": "Cảm ơn bạn đã vất vả.",
+      "pronunciationTip": "バン ヴァット ヴァー ゾイ！",
+      "nuance": "頑張った相手や案内してくれた人を労う温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Nghỉ ngơi nhiều nhé! (ゆっくり休んでね！)",
+        "Cảm ơn nhiều nhé! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "vi-f08",
+      "scene": "feelings",
+      "text": "Cố lên nhé!",
+      "ja": "頑張ってね！応援してるよ！",
+      "textbook": "Chúc bạn thành công.",
+      "pronunciationTip": "コー レン ニェ！",
+      "nuance": "ベトナム人がよく贈る明るくて前向きな応援フレーズ！",
+      "casual": 2,
+      "alt": [
+        "Bạn làm được mà! (君ならできるよ！)",
+        "Mình ủng hộ bạn! (応援してるよ！)"
+      ]
+    },
+    {
+      "id": "vi-f09",
+      "scene": "feelings",
+      "text": "Hơi hồi hộp một chút.",
+      "ja": "ちょっと緊張（ドキドキ）するなあ。",
+      "textbook": "Tôi hơi lo lắng một chút.",
+      "pronunciationTip": "ホイ ホイ ホップ モット チュット",
+      "nuance": "ワクワクと軽い緊張の両方に使える可愛い表現。",
+      "casual": 2,
+      "alt": [
+        "Nhưng mà rất vui! (でもすごく楽しい！)",
+        "Rồi sẽ ổn thôi (きっとうまくいくよ)"
+      ]
+    },
+    {
+      "id": "vi-f10",
+      "scene": "feelings",
+      "text": "Không gian ở đây đẹp quá!",
+      "ja": "ここ雰囲気（空間）めっちゃいいね！",
+      "textbook": "Không gian ở đây rất tuyệt vời.",
+      "pronunciationTip": "コン ザン オー デイ デップ クワー！",
+      "nuance": "ベトナムの絶景カフェや隠れ家バーで感動したときの最高の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Thoải mái quá! (すごく居心地いいね！)",
+        "Rất thích chỗ này! (ここ大好き！)"
+      ]
+    },
+    {
+      "id": "vi-s01",
+      "scene": "social",
+      "text": "Bạn thích làm gì vào cuối tuần?",
+      "ja": "週末は何をするのが好き？",
+      "textbook": "Sở thích của bạn là gì?",
+      "pronunciationTip": "バン ティック ラム ジー ヴァオ クオイ トゥアン？",
+      "nuance": "ベトナムの友達と趣味トークで盛り上がる鉄板質問。",
+      "casual": 2,
+      "alt": [
+        "Tôi cũng thích! (私も好き！)",
+        "Bạn đến từ đâu? (出身はどこ？)"
+      ]
+    },
+    {
+      "id": "vi-s02",
+      "scene": "social",
+      "text": "Bạn có dùng Instagram không?",
+      "ja": "インスタ使ってますか？",
+      "textbook": "Cho tôi xin Instagram của bạn nhé.",
+      "pronunciationTip": "バン コー ズン インスタグラム コン？",
+      "nuance": "ベトナムの若者とはInstagramやFacebook、Zaloで繋がるのが定番。",
+      "casual": 2,
+      "alt": [
+        "Bạn có dùng Zalo không? (Zalo使ってる？)",
+        "Giữ liên lạc nhé! (また連絡しようね！)"
+      ]
+    },
+    {
+      "id": "vi-s03",
+      "scene": "social",
+      "text": "Hôm nay vui lắm!",
+      "ja": "今日すごく楽しかった！",
+      "textbook": "Hôm nay tôi đã rất vui.",
+      "pronunciationTip": "ホム ナイ ヴイ ラム！",
+      "nuance": "一日の終わりに笑顔で伝える最高の一言。",
+      "casual": 2,
+      "alt": [
+        "Cảm ơn vì hôm nay nhé! (今日はありがとう！)",
+        "Hẹn gặp lại sớm! (またすぐ会おうね！)"
+      ]
+    },
+    {
+      "id": "vi-s04",
+      "scene": "social",
+      "text": "Phong cách của bạn đẹp quá!",
+      "ja": "あなたのスタイルすごくおしゃれだね！",
+      "textbook": "Gu thời trang của bạn rất đẹp.",
+      "pronunciationTip": "フォン カック クア バン デップ クワー！",
+      "nuance": "ファッションやセンスを自然に褒める万能表現。",
+      "casual": 2,
+      "alt": [
+        "Màu này rất hợp với bạn! (この色すごく似合ってる！)",
+        "Nhìn chất quá! (めっちゃイケてるね！)"
+      ]
+    },
+    {
+      "id": "vi-s05",
+      "scene": "social",
+      "text": "Mình rất thích Việt Nam!",
+      "ja": "私、ベトナムがすごく好きです！",
+      "textbook": "Tôi rất yêu mến Việt Nam.",
+      "pronunciationTip": "ミン ザット ティック ヴィエット ナム！",
+      "nuance": "これを言うとベトナムの人は本当に嬉しそうに笑顔になってくれる！",
+      "casual": 2,
+      "alt": [
+        "Người Việt Nam rất thân thiện! (ベトナムの人すごく親切だね！)",
+        "Đồ ăn Việt Nam ngon quá! (ベトナム料理めっちゃ美味しい！)"
+      ]
+    },
+    {
+      "id": "vi-s06",
+      "scene": "social",
+      "text": "Ở đây có chỗ nào hay không?",
+      "ja": "この辺におすすめの面白い場所ある？",
+      "textbook": "Có địa điểm nào đáng đi không?",
+      "pronunciationTip": "オー デイ コー チョー ナオ ハイ コン？",
+      "nuance": "地元の人しか知らない名店やカフェを聞き出せる質問。",
+      "casual": 2,
+      "alt": [
+        "Quán cà phê nào đẹp nhất? (一番素敵なカフェどこ？)",
+        "Nhất định sẽ đi thử! (絶対行ってみるね！)"
+      ]
+    },
+    {
+      "id": "vi-s07",
+      "scene": "social",
+      "text": "Bạn thích nghe nhạc gì?",
+      "ja": "どんな音楽聴くのが好き？",
+      "textbook": "Thể loại nhạc yêu thích của bạn là gì?",
+      "pronunciationTip": "バン ティック ゲー ニャック ジー？",
+      "nuance": "音楽や映画の話で一気に距離が縮まる定番トーク。",
+      "casual": 2,
+      "alt": [
+        "Bạn có thích xem phim không? (映画観るの好き？)",
+        "Mình thích chụp ảnh lắm! (写真撮るのが大好きなんだ)"
+      ]
+    },
+    {
+      "id": "vi-s08",
+      "scene": "social",
+      "text": "Nói chuyện với bạn vui quá!",
+      "ja": "あなたと話すのめっちゃ楽しい！",
+      "textbook": "Trò chuyện với bạn rất thú vị.",
+      "pronunciationTip": "ノイ チュイエン ヴォイ バン ヴイ クワー！",
+      "nuance": "会話が弾んだ相手に素直な好意を伝える温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Bạn tốt bụng quá! (本当に優しいね！)",
+        "Hợp nhau quá! (私たち気が合うね！)"
+      ]
+    },
+    {
+      "id": "vi-s09",
+      "scene": "social",
+      "text": "Bạn đã từng đến Nhật Bản chưa?",
+      "ja": "日本に行ったことある？",
+      "textbook": "Bạn có muốn đến Nhật Bản không?",
+      "pronunciationTip": "バン ダー トゥン デン ニャット バン チュア？",
+      "nuance": "親日家の多いベトナムで必ず盛り上がる鉄板トピック！",
+      "casual": 2,
+      "alt": [
+        "Bạn thích thành phố nào ở Nhật? (日本のどの街が好き？)",
+        "Nếu đến Nhật nhớ nhắn mình nhé! (日本に来たら連絡してね！)"
+      ]
+    },
+    {
+      "id": "vi-s10",
+      "scene": "social",
+      "text": "Nếu đến Nhật nhớ báo mình nhé!",
+      "ja": "日本に来たら絶対連絡してね！",
+      "textbook": "Khi nào sang Nhật hãy liên lạc với tôi nhé.",
+      "pronunciationTip": "ネウ デン ニャット ニョー バオ ミン ニェ！",
+      "nuance": "再会を約束する最高に温かい結びの一言。",
+      "casual": 2,
+      "alt": [
+        "Mình sẽ dẫn bạn đi chơi! (案内するからね！)",
+        "Luôn chào đón bạn! (いつでも歓迎するよ！)"
+      ]
+    },
+    {
+      "id": "vi-b01",
+      "scene": "trouble",
+      "text": "Xin lỗi, bạn nói lại được không?",
+      "ja": "すみません、もう一度言ってもらえますか？",
+      "textbook": "Xin lỗi, bạn có thể nhắc lại không?",
+      "pronunciationTip": "シン ロイ、バン ノイ ライ ドゥオック コン？",
+      "nuance": "聞き取れなかったときの丁寧で自然な聞き返し。",
+      "casual": 2,
+      "alt": [
+        "Tôi chưa nghe rõ (よく聞こえませんでした)",
+        "Nói lại lần nữa nhé (もう一回言ってね)"
+      ]
+    },
+    {
+      "id": "vi-b02",
+      "scene": "trouble",
+      "text": "Bạn nói chậm hơn chút được không?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Làm ơn nói chậm lại một chút.",
+      "pronunciationTip": "バン ノイ チャム ホン チュット ドゥオック コン？",
+      "nuance": "ベトナム語の声調を落ち着いて聞き取りたいときに大活躍。",
+      "casual": 2,
+      "alt": [
+        "Chậm lại chút nhé (もう少しゆっくりね)",
+        "Tôi chưa hiểu lắm (あまり分かりませんでした)"
+      ]
+    },
+    {
+      "id": "vi-b03",
+      "scene": "trouble",
+      "text": "Tôi đang học tiếng Việt.",
+      "ja": "ベトナム語を勉強中なんです。",
+      "textbook": "Tôi mới bắt đầu học tiếng Việt.",
+      "pronunciationTip": "トイ ダン ホック ティエン ヴィエット",
+      "nuance": "ベトナム語は発音が難しいぶん、勉強中と伝えると現地の人みんな大喜びしてくれる！",
+      "casual": 2,
+      "alt": [
+        "Tôi chỉ nói được một chút (少しだけ話せます)",
+        "Cảm ơn đã thông cảm! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "vi-b04",
+      "scene": "trouble",
+      "text": "Cái này tiếng Việt nói sao?",
+      "ja": "これはベトナム語で何と言いますか？",
+      "textbook": "Cái này trong tiếng Việt gọi là gì?",
+      "pronunciationTip": "カイ ナイ ティエン ヴィエット ノイ サオ？",
+      "nuance": "目の前のものを指さしながら生きた語彙を吸収できる最強の質問。",
+      "casual": 2,
+      "alt": [
+        "Phát âm thế nào? (どう発音するの？)",
+        "Dạy mình với nhé! (教えてね！)"
+      ]
+    },
+    {
+      "id": "vi-b05",
+      "scene": "trouble",
+      "text": "Từ này nghĩa là gì?",
+      "ja": "この言葉はどういう意味ですか？",
+      "textbook": "Xin hỏi từ này có nghĩa là gì?",
+      "pronunciationTip": "トゥー ナイ ギア ラー ジー？",
+      "nuance": "知らない単語やメニューに出会ったときにすぐ聞ける便利な一言。",
+      "casual": 2,
+      "alt": [
+        "À, ra là vậy! (なるほどそういう意味か！)",
+        "Thú vị thật! (面白いね！)"
+      ]
+    },
+    {
+      "id": "vi-b06",
+      "scene": "trouble",
+      "text": "Đợi chút nhé, để mình nghĩ xem.",
+      "ja": "ちょっと待って、考えさせてね。",
+      "textbook": "Đợi tôi suy nghĩ một chút.",
+      "pronunciationTip": "ドイ チュット ニェ、デー ミン ギー セム",
+      "nuance": "無言にならずに考える時間をスマートに稼げるつなぎフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Ừm... (うーん…)",
+        "Nói thế nào nhỉ... (なんて言おうかな…)"
+      ]
+    },
+    {
+      "id": "vi-b07",
+      "scene": "trouble",
+      "text": "Ơ, tên là gì nhỉ...",
+      "ja": "あれっ、名前何だっけ…",
+      "textbook": "Tôi quên mất tên rồi.",
+      "pronunciationTip": "オー、テン ラー ジー ニー…",
+      "nuance": "単語やお店の名前が喉まで出かかっているときのネイティブらしいひとり言。",
+      "casual": 2,
+      "alt": [
+        "Quên mất tiêu rồi! (すっかり忘れちゃった！)",
+        "Sắp nhớ ra rồi (もうすぐ思い出すよ)"
+      ]
+    },
+    {
+      "id": "vi-b08",
+      "scene": "trouble",
+      "text": "Ý mình là...",
+      "ja": "つまりね…／言いたいのは…",
+      "textbook": "Ý tôi muốn nói là...",
+      "pronunciationTip": "イー ミン ラー…",
+      "nuance": "言い直したり話をまとめたりするときの鉄板つなぎ言葉。",
+      "casual": 2,
+      "alt": [
+        "Thật ra thì... (実はね…)",
+        "Rồi sao nữa... (それでね…)"
+      ]
+    },
+    {
+      "id": "vi-b09",
+      "scene": "trouble",
+      "text": "Mình hiểu rồi, cảm ơn nhé!",
+      "ja": "わかりました！ありがとう！",
+      "textbook": "Tôi đã hiểu rồi, cảm ơn bạn.",
+      "pronunciationTip": "ミン ヒエウ ゾイ、カム オン ニェ！",
+      "nuance": "説明してもらって理解できたときに明るく返す定番表現。",
+      "casual": 2,
+      "alt": [
+        "Rõ ràng rồi! (すごく分かりやすい！)",
+        "Cảm ơn nhiều! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "vi-b10",
+      "scene": "trouble",
+      "text": "Bạn viết ra đây giúp mình được không?",
+      "ja": "ここに書いてもらえますか？",
+      "textbook": "Bạn có thể gõ vào điện thoại giúp tôi không?",
+      "pronunciationTip": "バン ヴィエット ザー デイ ズップ ミン ドゥオック コン？",
+      "nuance": "アルファベット表記なので、スマホに打ってもらえれば一発で調べられる救世主フレーズ！",
+      "casual": 2,
+      "alt": [
+        "Gõ vào đây nhé (ここに打ってね)",
+        "Cảm ơn nhiều lắm! (本当にありがとう！)"
+      ]
+    }
   ]
 }

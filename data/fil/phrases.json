@@ -59,7 +59,7 @@
   ],
   "phrases": [
     {
-      "id": "fil-r1",
+      "id": "fil-r01",
       "scene": "reactions",
       "text": "Ang galing!",
       "ja": "すごいね！最高じゃん！",
@@ -73,21 +73,21 @@
       ]
     },
     {
-      "id": "fil-r2",
+      "id": "fil-r02",
       "scene": "reactions",
       "text": "Talaga?!",
       "ja": "マジで！？本当！？",
       "textbook": "Totoo po ba?",
       "pronunciationTip": "タラガ？！（語尾を上げて）",
       "nuance": "日常会話で1日何回も聞こえてくる定番リアクション。",
-      "casual": 2,
+      "casual": 3,
       "alt": [
         "Weh? (ウェー？うそでしょ？・カジュアル)",
         "Oo nga! (オオ ガ！ほんとそれ！)"
       ]
     },
     {
-      "id": "fil-r3",
+      "id": "fil-r03",
       "scene": "reactions",
       "text": "Sige po!",
       "ja": "了解です！いいですよ！",
@@ -101,7 +101,105 @@
       ]
     },
     {
-      "id": "fil-g1",
+      "id": "fil-r04",
+      "scene": "reactions",
+      "text": "Ang ganda!",
+      "ja": "めっちゃ綺麗！素敵だね！",
+      "textbook": "Napakaganda!",
+      "pronunciationTip": "アン ガンダ！",
+      "nuance": "セブの海・夕日・雑貨・服を褒めるときに毎日使える万能ワード！",
+      "casual": 2,
+      "alt": [
+        "Ang cute! (めっちゃ可愛い！)",
+        "Ang astig! (めっちゃカッコいい！)"
+      ]
+    },
+    {
+      "id": "fil-r05",
+      "scene": "reactions",
+      "text": "Ah, ganoon pala!",
+      "ja": "あー、なるほど！そういうことか！",
+      "textbook": "Ngayon ko lang nalaman.",
+      "pronunciationTip": "アー、ガノオン パラ！",
+      "nuance": "相手の説明を聞いてスッキリ納得したときの自然な相づち。",
+      "casual": 2,
+      "alt": [
+        "Gets ko na! (ゲッツ コ ナ！わかった！)",
+        "Oo nga no! (たしかにそうだね！)"
+      ]
+    },
+    {
+      "id": "fil-r06",
+      "scene": "reactions",
+      "text": "Oo nga!",
+      "ja": "そうそう！ほんとそれ！",
+      "textbook": "Tama ka diyan.",
+      "pronunciationTip": "オオ ガ！",
+      "nuance": "相手の意見に強く同意するときの歯切れのいい相づち。",
+      "casual": 2,
+      "alt": [
+        "Tama! (タマ！その通り！)",
+        "Totoo! (本当にそう！)"
+      ]
+    },
+    {
+      "id": "fil-r07",
+      "scene": "reactions",
+      "text": "Ayos!",
+      "ja": "いいね！バッチリ！",
+      "textbook": "Ayos lang!",
+      "pronunciationTip": "アヨス！",
+      "nuance": "賛成・OK・順調だよ、まで幅広く使える軽快な一言。",
+      "casual": 2,
+      "alt": [
+        "Perfect! (完璧！)",
+        "Swak! (ドンピシャ！・口語)"
+      ]
+    },
+    {
+      "id": "fil-r08",
+      "scene": "reactions",
+      "text": "Weh, totoo ba?!",
+      "ja": "まさか！うそでしょ！？",
+      "textbook": "Hindi nga?!",
+      "pronunciationTip": "ウェー、トトオ バ？！",
+      "nuance": "信じられない話を聞いたときの自然なツッコミ・驚き。",
+      "casual": 3,
+      "alt": [
+        "Joke lang ba yan? (冗談でしょ？)",
+        "Grabe! (グラベ！やばすぎ！)"
+      ]
+    },
+    {
+      "id": "fil-r09",
+      "scene": "reactions",
+      "text": "May punto ka!",
+      "ja": "たしかに一理あるね！",
+      "textbook": "Tama ang punto mo.",
+      "pronunciationTip": "マイ プント カ！",
+      "nuance": "相手の意見に「なるほどね」とうなずく表現。",
+      "casual": 2,
+      "alt": [
+        "Tama ka! (その通りだね！)",
+        "Agree ako! (賛成！)"
+      ]
+    },
+    {
+      "id": "fil-r10",
+      "scene": "reactions",
+      "text": "Chill lang!",
+      "ja": "気楽にいこうよ！落ち着いて！",
+      "textbook": "Relax lang po.",
+      "pronunciationTip": "チル ラン！",
+      "nuance": "タグリッシュ（タガログ＋英語）ならではの自然で優しい一言。",
+      "casual": 2,
+      "alt": [
+        "Okay lang yan! (大丈夫だよ！)",
+        "Bahala ka! (お任せするよ！)"
+      ]
+    },
+    {
+      "id": "fil-g01",
       "scene": "greetings",
       "text": "Kumusta ka?",
       "ja": "元気ですか？調子どう？",
@@ -110,18 +208,18 @@
       "nuance": "タガログ語の基本挨拶。返しは「Mabuti naman!（元気だよ！）」。",
       "casual": 2,
       "alt": [
-        "Magandang umaga! (おはようございます)",
-        "Okay naman! (元気だよ！)"
+        "Okay naman! (元気だよ！)",
+        "Ikaw, kumusta? (そっちは元気？)"
       ]
     },
     {
-      "id": "fil-g2",
+      "id": "fil-g02",
       "scene": "greetings",
       "text": "Ikinagagalak kitang makilala!",
       "ja": "はじめまして！お会いできて嬉しいです！",
       "textbook": "Nice to meet you po!",
-      "pronunciationTip": "イキナガガラック キタン マキララ！（日常では英語交じりも超自然）",
-      "nuance": "フィリピンはタグリッシュ（タガログ＋英語）が普通なので気楽に使える。",
+      "pronunciationTip": "イキナガガラック キタン マキララ！",
+      "nuance": "丁寧な初対面の挨拶。日常では「Nice to meet you po!」も超自然。",
       "casual": 2,
       "alt": [
         "Nice to meet you po! (超自然)",
@@ -129,7 +227,7 @@
       ]
     },
     {
-      "id": "fil-g3",
+      "id": "fil-g03",
       "scene": "greetings",
       "text": "Ingat ka!",
       "ja": "気をつけてね！",
@@ -143,7 +241,105 @@
       ]
     },
     {
-      "id": "fil-c1",
+      "id": "fil-g04",
+      "scene": "greetings",
+      "text": "Magandang umaga po!",
+      "ja": "おはようございます！",
+      "textbook": "Magandang umaga po.",
+      "pronunciationTip": "マガンダン ウマガ ポ！",
+      "nuance": "朝の丁寧で明るい挨拶。昼は「Magandang hapon」、夜は「Magandang gabi」。",
+      "casual": 2,
+      "alt": [
+        "Magandang hapon po! (こんにちは・午後)",
+        "Magandang gabi po! (こんばんは！)"
+      ]
+    },
+    {
+      "id": "fil-g05",
+      "scene": "greetings",
+      "text": "Kumain ka na?",
+      "ja": "ご飯食べた？（元気？）",
+      "textbook": "Kumain na po ba kayo?",
+      "pronunciationTip": "クマイン カ ナ？",
+      "nuance": "フィリピンで「元気？」の代わりに親しく挨拶する温かい文化フレーズ！",
+      "casual": 2,
+      "alt": [
+        "Oo, kumain na! (うん、食べたよ！)",
+        "Hindi pa, tara kain! (まだだよ、一緒に食べよう！)"
+      ]
+    },
+    {
+      "id": "fil-g06",
+      "scene": "greetings",
+      "text": "Ang ganda ng panahon ngayon!",
+      "ja": "今日めっちゃ天気いいね！",
+      "textbook": "Maganda ang panahon ngayon.",
+      "pronunciationTip": "アン ガンダ ナン パナホン ガヨン！",
+      "nuance": "ビーチやカフェで会話の入り口にぴったりの一言。",
+      "casual": 2,
+      "alt": [
+        "Ang init ngayon! (今日めっちゃ暑いね！)",
+        "Parang uulan. (雨降りそうだね)"
+      ]
+    },
+    {
+      "id": "fil-g07",
+      "scene": "greetings",
+      "text": "Mauna na po ako!",
+      "ja": "お先に失礼します！／先に行くね！",
+      "textbook": "Paalam na po, mauna na ako.",
+      "pronunciationTip": "マウナ ナ ポ アコ！",
+      "nuance": "集まりや食事から先に抜けるときの丁寧で自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Alis na ako! (そろそろ行くね！)",
+        "Kita tayo bukas! (また明日！)"
+      ]
+    },
+    {
+      "id": "fil-g08",
+      "scene": "greetings",
+      "text": "Ingat sa pag-uwi!",
+      "ja": "気をつけて帰ってね！",
+      "textbook": "Mag-ingat po kayo pauwi.",
+      "pronunciationTip": "インガット サ パグ ウウィ！",
+      "nuance": "別れ際にフィリピンの人が必ず添える温かい気遣いのフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Text mo ako pag nakauwi ka na! (家に着いたら連絡してね！)",
+        "Good night! (おやすみ！)"
+      ]
+    },
+    {
+      "id": "fil-g09",
+      "scene": "greetings",
+      "text": "Enjoy sa trip mo!",
+      "ja": "よい旅を！楽しんでね！",
+      "textbook": "Maligayang paglalakbay!",
+      "pronunciationTip": "エンジョイ サ トリップ モ！",
+      "nuance": "旅先で出会った人や出発する人へ贈る明るいタグリッシュ挨拶。",
+      "casual": 2,
+      "alt": [
+        "Good luck! (頑張ってね！)",
+        "Ingat lagi! (いつも気をつけてね！)"
+      ]
+    },
+    {
+      "id": "fil-g10",
+      "scene": "greetings",
+      "text": "Message kita mamaya!",
+      "ja": "またあとでメッセージするね！",
+      "textbook": "Makikipag-ugnayan ako mamaya.",
+      "pronunciationTip": "メッセージ キタ ママヤ！",
+      "nuance": "SNSや連絡先交換のあとに添える超自然な結び。",
+      "casual": 2,
+      "alt": [
+        "Keep in touch! (また連絡しようね！)",
+        "Kita-kits soon! (またすぐ会おうね！)"
+      ]
+    },
+    {
+      "id": "fil-c01",
       "scene": "cafe",
       "text": "Pabili po ng iced coffee.",
       "ja": "アイスコーヒーを1つください。",
@@ -152,12 +348,12 @@
       "nuance": "「Pabili po 〜（〜ください）」はカフェでも屋台でもサリサリストアでも万能！",
       "casual": 2,
       "alt": [
-        "Take out po. (持ち帰りでお願いします)",
-        "Tubig po, please. (お水ください)"
+        "Less sugar po. (甘さ控えめで)",
+        "Take out po. (持ち帰りでお願いします)"
       ]
     },
     {
-      "id": "fil-c2",
+      "id": "fil-c02",
       "scene": "cafe",
       "text": "Bill out po!",
       "ja": "お会計お願いします！",
@@ -167,11 +363,11 @@
       "casual": 2,
       "alt": [
         "Pwede po ba card? (カード使えますか？)",
-        "Salamat po! (ありがとうございます！)"
+        "Keep the change po. (お釣りは取っておいてください)"
       ]
     },
     {
-      "id": "fil-c3",
+      "id": "fil-c03",
       "scene": "cafe",
       "text": "Ang sarap!",
       "ja": "めっちゃ美味しい！",
@@ -180,12 +376,110 @@
       "nuance": "アドボやレチョン、マンゴーを食べてこれを言うと現地の人みんな満面の笑みに！",
       "casual": 2,
       "alt": [
-        "Sobrang sarap! (ソブラン サラップ！超絶美味しい！)",
+        "Sobrang sarap! (超絶美味しい！)",
         "Gustong-gusto ko ito! (これ大好き！)"
       ]
     },
     {
-      "id": "fil-t1",
+      "id": "fil-c04",
+      "scene": "cafe",
+      "text": "Isa pong mango shake.",
+      "ja": "マンゴーシェイクを1つください。",
+      "textbook": "Pahingi po ng isang mango shake.",
+      "pronunciationTip": "イサ ポン マンゴーシェイク",
+      "nuance": "セブ島旅の主役！フィリピンのマンゴーシェイクは絶品。",
+      "casual": 2,
+      "alt": [
+        "Isa pong Halo-Halo. (ハロハロ1つください)",
+        "Isa pong San Miguel! (サンミゲルビール1本！)"
+      ]
+    },
+    {
+      "id": "fil-c05",
+      "scene": "cafe",
+      "text": "Ano po ang best seller niyo?",
+      "ja": "おすすめ（一番人気）は何ですか？",
+      "textbook": "Ano po ang inirerekomenda niyo?",
+      "pronunciationTip": "アノ ポ アン ベストセラー ニョ？",
+      "nuance": "レストランやカフェで迷ったときに店員さんと会話が弾む一言。",
+      "casual": 2,
+      "alt": [
+        "Ano po ito? (これ何ですか？)",
+        "Maanghang po ba ito? (これ辛いですか？)"
+      ]
+    },
+    {
+      "id": "fil-c06",
+      "scene": "cafe",
+      "text": "Huwag pong masyadong matamis.",
+      "ja": "あまり甘くしないでください。",
+      "textbook": "Less sugar po, please.",
+      "pronunciationTip": "ワグ ポン マシャードン マタミス",
+      "nuance": "フィリピンのドリンクや料理は甘めが多いので、知っておくと超便利！",
+      "casual": 2,
+      "alt": [
+        "Hindi po maanghang. (辛くないもので)",
+        "Walang yelo po. (氷なしで)"
+      ]
+    },
+    {
+      "id": "fil-c07",
+      "scene": "cafe",
+      "text": "Take out po, salamat.",
+      "ja": "持ち帰りでお願いします、ありがとう。",
+      "textbook": "Pabalot po, salamat.",
+      "pronunciationTip": "テイク アウト ポ、サラマット",
+      "nuance": "カフェでもファストフードでも一発で通じる。「Dine in po（店内で）」。",
+      "casual": 2,
+      "alt": [
+        "Dine in po. (店内で)",
+        "Pahingi po ng menu. (メニューください)"
+      ]
+    },
+    {
+      "id": "fil-c08",
+      "scene": "cafe",
+      "text": "Pahingi po ng tubig.",
+      "ja": "お水をいただけますか？",
+      "textbook": "Pwede po bang makahingi ng tubig?",
+      "pronunciationTip": "パヒンギ ポ ナン トゥビグ",
+      "nuance": "食事中にお水を頼むときの丁寧な定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Pahingi po ng tissue. (ティッシュいただけますか？)",
+        "Pahingi po ng kutsara. (スプーンいただけますか？)"
+      ]
+    },
+    {
+      "id": "fil-c09",
+      "scene": "cafe",
+      "text": "May available pa po bang table?",
+      "ja": "空いてる席はありますか？",
+      "textbook": "May bakanteng mesa pa po ba?",
+      "pronunciationTip": "マイ アヴェイラブル パ ポ バン テーブル？",
+      "nuance": "人気レストランに入ったときの第一声。",
+      "casual": 2,
+      "alt": [
+        "Dalawa po kami. (2名です)",
+        "Matagal pa po ba? (けっこう待ちますか？)"
+      ]
+    },
+    {
+      "id": "fil-c10",
+      "scene": "cafe",
+      "text": "Okay na po, walang plastic.",
+      "ja": "袋はいらないです、ありがとう。",
+      "textbook": "Hindi na po kailangan ng plastic.",
+      "pronunciationTip": "オーケー ナ ポ、ワラン プラスティック",
+      "nuance": "スーパーやカフェでスマートに伝えられる一言。",
+      "casual": 2,
+      "alt": [
+        "Walang straw po. (ストロー不要です)",
+        "Salamat po! (ありがとうございます！)"
+      ]
+    },
+    {
+      "id": "fil-t01",
       "scene": "travel",
       "text": "Magkano po ito?",
       "ja": "これいくらですか？",
@@ -199,7 +493,7 @@
       ]
     },
     {
-      "id": "fil-t2",
+      "id": "fil-t02",
       "scene": "travel",
       "text": "Titingin-tingin lang po, salamat.",
       "ja": "ちょっと見ているだけです、ありがとう。",
@@ -208,12 +502,12 @@
       "nuance": "お店で笑顔で返せる優しい一言。",
       "casual": 2,
       "alt": [
-        "Okay na po, walang bag. (袋は大丈夫です)",
+        "May ibang kulay po ba? (他の色はありますか？)",
         "Pwede po bang isukat? (試着してもいいですか？)"
       ]
     },
     {
-      "id": "fil-t3",
+      "id": "fil-t03",
       "scene": "travel",
       "text": "Pwede po bang magpa-picture?",
       "ja": "写真を撮ってもらえますか？",
@@ -223,11 +517,109 @@
       "casual": 2,
       "alt": [
         "Maraming salamat po! (本当にありがとうございます！)",
-        "Saan po papunta dito? (ここへはどう行きますか？)"
+        "Ang ganda ng kuha! (めっちゃ綺麗に撮れてる！)"
       ]
     },
     {
-      "id": "fil-q1",
+      "id": "fil-t04",
+      "scene": "travel",
+      "text": "Saan po papunta dito?",
+      "ja": "ここはどうやって行きますか？（地図を見せて）",
+      "textbook": "Paano po pumunta dito?",
+      "pronunciationTip": "サアン ポ パプンタ ディト？",
+      "nuance": "スマホの地図を見せながら尋ねる最短フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Diretso lang po ba? (まっすぐですか？)",
+        "Malayo po ba? (遠いですか？)"
+      ]
+    },
+    {
+      "id": "fil-t05",
+      "scene": "travel",
+      "text": "Malayo po ba lakarin?",
+      "ja": "歩いて遠いですか？",
+      "textbook": "Ilang minuto po kung lalakarin?",
+      "pronunciationTip": "マラヨ ポ バ ラカリン？",
+      "nuance": "歩くかGrab/トライシクルを使うか迷ったときに便利な一言。",
+      "casual": 2,
+      "alt": [
+        "Malapit lang po! (すぐ近くですよ！)",
+        "Mag-Grab na lang tayo. (Grab呼ぼう)"
+      ]
+    },
+    {
+      "id": "fil-t06",
+      "scene": "travel",
+      "text": "Saan po ang CR?",
+      "ja": "トイレはどこですか？",
+      "textbook": "Saan po ang comfort room?",
+      "pronunciationTip": "サアン ポ アン シーアール？",
+      "nuance": "フィリピンではトイレ＝100%「CR（シーアール：Comfort Room）」！超重要現地語！",
+      "casual": 2,
+      "alt": [
+        "Nasa kanan po (右にあります)",
+        "Nasa kaliwa po (左にあります)"
+      ]
+    },
+    {
+      "id": "fil-t07",
+      "scene": "travel",
+      "text": "Para po! Dito na lang, salamat!",
+      "ja": "降ります！ここで大丈夫です、ありがとう！",
+      "textbook": "Dito na lang po, maraming salamat.",
+      "pronunciationTip": "パラ ポ！ディト ナ ラン、サラマット！",
+      "nuance": "ジプニーやトライシクル、タクシーで止めてもらうときのフィリピン名物「Para po!」。",
+      "casual": 2,
+      "alt": [
+        "Kaliwa / Kanan (左／右)",
+        "Salamat po, Kuya! (運転手さんありがとう！※Kuya＝お兄さん)"
+      ]
+    },
+    {
+      "id": "fil-t08",
+      "scene": "travel",
+      "text": "Ano po ang wifi password?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "May wifi po ba dito?",
+      "pronunciationTip": "アノ ポ アン ワイファイ パスワード？",
+      "nuance": "セブやマニラのカフェで作業したいときにすぐ使える表現。",
+      "casual": 2,
+      "alt": [
+        "May wifi po ba? (Wi-Fiありますか？)",
+        "May saksakan po ba? (コンセントありますか？)"
+      ]
+    },
+    {
+      "id": "fil-t09",
+      "scene": "travel",
+      "text": "Pwede po bang may discount?",
+      "ja": "少しお安くなりますか？",
+      "textbook": "Pwede po bang tumawad?",
+      "pronunciationTip": "プウェデ ポ バン マイ ディスカウント？",
+      "nuance": "マーケットで笑顔でやりとりすると旅の楽しい思い出になる定番！",
+      "casual": 2,
+      "alt": [
+        "Kukunin ko po ito. (これにします)",
+        "Ang mahal naman! (ちょっと高いよ〜・笑顔で)"
+      ]
+    },
+    {
+      "id": "fil-t10",
+      "scene": "travel",
+      "text": "Pwede po ba GCash o card?",
+      "ja": "GCashかカード使えますか？",
+      "textbook": "Tumatanggap po ba kayo ng card?",
+      "pronunciationTip": "プウェデ ポ バ ジーキャッシュ オ カード？",
+      "nuance": "フィリピンではGCashとカード決済が普及。確認に便利！",
+      "casual": 2,
+      "alt": [
+        "Cash po. (現金で払います)",
+        "May barya po ba kayo? (細かいお金ありますか？)"
+      ]
+    },
+    {
+      "id": "fil-q01",
       "scene": "requests",
       "text": "Pwede po bang patulong saglit?",
       "ja": "ちょっと手伝ってもらえますか？",
@@ -241,7 +633,7 @@
       ]
     },
     {
-      "id": "fil-q2",
+      "id": "fil-q02",
       "scene": "requests",
       "text": "Tara na!",
       "ja": "さあ行こう！一緒に行こう！",
@@ -251,11 +643,11 @@
       "casual": 2,
       "alt": [
         "Sige, tara! (いいよ、行こう！)",
-        "Game ako! (ゲーム アコ！乗った！)"
+        "Game ako! (乗った！)"
       ]
     },
     {
-      "id": "fil-q3",
+      "id": "fil-q03",
       "scene": "requests",
       "text": "Sayang, hindi ako pwede ngayon.",
       "ja": "残念、今日は行けないんだ。",
@@ -269,7 +661,105 @@
       ]
     },
     {
-      "id": "fil-f1",
+      "id": "fil-q04",
+      "scene": "requests",
+      "text": "Wait lang po, sandali lang!",
+      "ja": "ちょっと待ってください、すぐです！",
+      "textbook": "Maghintay po nang sandali.",
+      "pronunciationTip": "ウェイト ラン ポ、サンダリ ラン！",
+      "nuance": "買い物の途中や待ち合わせで気軽に使える一言。",
+      "casual": 2,
+      "alt": [
+        "Malapit na! (もうすぐだよ！)",
+        "Five minutes na lang! (あと5分ね！)"
+      ]
+    },
+    {
+      "id": "fil-q05",
+      "scene": "requests",
+      "text": "Pasensya na sa abala po.",
+      "ja": "お手数おかけしてすみません。",
+      "textbook": "Paumanhin po sa abala.",
+      "pronunciationTip": "パセンシャ ナ サ アバラ ポ",
+      "nuance": "丁寧に何かを頼んだときや助けてもらったときの気遣い表現。",
+      "casual": 2,
+      "alt": [
+        "Maraming salamat po! (本当にありがとう！)",
+        "Ang bait niyo po! (本当に優しいですね！)"
+      ]
+    },
+    {
+      "id": "fil-q06",
+      "scene": "requests",
+      "text": "Take your time, hindi nagmamadali.",
+      "ja": "ゆっくりでいいよ、急がないから。",
+      "textbook": "Huwag po kayong magmadali.",
+      "pronunciationTip": "テイク ユア タイム、ヒンディ ナグママダリ",
+      "nuance": "相手を安心させて「焦らなくて大丈夫」と伝える優しい表現。",
+      "casual": 2,
+      "alt": [
+        "Okay lang kahit kailan. (いつでもいいよ)",
+        "Relax lang! (気楽にね)"
+      ]
+    },
+    {
+      "id": "fil-q07",
+      "scene": "requests",
+      "text": "Makikiraan po!",
+      "ja": "すみません、ちょっと通ります！",
+      "textbook": "Excuse me po, makikiraan.",
+      "pronunciationTip": "マキキラアン ポ！",
+      "nuance": "混雑した市場やジプニーで毎日使う必須のマナー表現。",
+      "casual": 2,
+      "alt": [
+        "Excuse me po! (すみません！)",
+        "Salamat po! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "fil-q08",
+      "scene": "requests",
+      "text": "Libre ko ngayon!",
+      "ja": "今日は私のおごりだよ！",
+      "textbook": "Ako na ang magbabayad ngayon.",
+      "pronunciationTip": "リブレ コ ガヨン！",
+      "nuance": "「Libre（無料・おごり）」はフィリピン人が大好きな明るいワード！",
+      "casual": 2,
+      "alt": [
+        "Hati tayo! (割り勘にしよう！)",
+        "Salamat sa libre! (ごちそうさま、ありがとう！)"
+      ]
+    },
+    {
+      "id": "fil-q09",
+      "scene": "requests",
+      "text": "Huwag kang mahiya!",
+      "ja": "遠慮しないでね！恥ずかしがらないで！",
+      "textbook": "Feel at home po!",
+      "pronunciationTip": "ワグ カン マヒヤ！",
+      "nuance": "遠慮している相手に明るく返す温かい表現。",
+      "casual": 2,
+      "alt": [
+        "Walang anuman! (どういたしまして！)",
+        "Feel at home! (くつろいでね！)"
+      ]
+    },
+    {
+      "id": "fil-q10",
+      "scene": "requests",
+      "text": "May mare-recommend ka bang place?",
+      "ja": "どこかおすすめの場所ある？",
+      "textbook": "Saan po magandang pumunta?",
+      "pronunciationTip": "マイ マレレコメンド カ バン プレイス？",
+      "nuance": "ローカルな名店や隠れ家ビーチを聞き出すときに万能な一言。",
+      "casual": 2,
+      "alt": [
+        "Saan masarap kumain? (どこで食べるのが美味しい？)",
+        "Salamat sa tip! (おすすめありがとう！)"
+      ]
+    },
+    {
+      "id": "fil-f01",
       "scene": "feelings",
       "text": "Ang saya!",
       "ja": "めっちゃ楽しい！嬉しい！",
@@ -283,7 +773,7 @@
       ]
     },
     {
-      "id": "fil-f2",
+      "id": "fil-f02",
       "scene": "feelings",
       "text": "Pasensya na, na-late ako.",
       "ja": "ごめんね、遅れちゃった。",
@@ -297,7 +787,7 @@
       ]
     },
     {
-      "id": "fil-f3",
+      "id": "fil-f03",
       "scene": "feelings",
       "text": "Walang anuman!",
       "ja": "どういたしまして！気にしないで！",
@@ -311,7 +801,105 @@
       ]
     },
     {
-      "id": "fil-s1",
+      "id": "fil-f04",
+      "scene": "feelings",
+      "text": "Pagod na pagod ako ngayon.",
+      "ja": "今日めっちゃ疲れた〜。",
+      "textbook": "Napapagod po ako ngayon.",
+      "pronunciationTip": "パゴッド ナ パゴッド アコ ガヨン",
+      "nuance": "たくさん歩いた日やアイランドホッピング終わりのリアルな一言。",
+      "casual": 2,
+      "alt": [
+        "Gusto kong magpahinga. (ちょっと休みたいな)",
+        "Inaantok na ako. (めっちゃ眠い)"
+      ]
+    },
+    {
+      "id": "fil-f05",
+      "scene": "feelings",
+      "text": "Na-touch talaga ako!",
+      "ja": "めっちゃ感動した！心に響いたよ！",
+      "textbook": "Labis akong naantig.",
+      "pronunciationTip": "ナ タッチ タラガ アコ！",
+      "nuance": "親切にされたときに素直な感動を伝える自然なタグリッシュ表現。",
+      "casual": 2,
+      "alt": [
+        "Salamat nang marami! (本当にありがとう！)",
+        "Ang bait mo talaga! (あなた本当に優しいね！)"
+      ]
+    },
+    {
+      "id": "fil-f06",
+      "scene": "feelings",
+      "text": "Buti na lang!",
+      "ja": "よかったー！助かった！",
+      "textbook": "Mabuti na lamang!",
+      "pronunciationTip": "ブティ ナ ラン！",
+      "nuance": "トラブルが解決したときやホッとしたときの定番一言。",
+      "casual": 2,
+      "alt": [
+        "Nakahinga ako nang maluwag! (ホッとした！)",
+        "Ang swerte! (ラッキーだったね！)"
+      ]
+    },
+    {
+      "id": "fil-f07",
+      "scene": "feelings",
+      "text": "Good job, pahinga ka na!",
+      "ja": "お疲れさま！ゆっくり休んでね！",
+      "textbook": "Magpahinga po kayo.",
+      "pronunciationTip": "グッジョブ、パヒンガ カ ナ！",
+      "nuance": "頑張った友達やガイドさんを労う温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Salamat sa pagtulong! (助けてくれてありがとう！)",
+        "Ingat ka! (気をつけてね！)"
+      ]
+    },
+    {
+      "id": "fil-f08",
+      "scene": "feelings",
+      "text": "Kaya mo yan!",
+      "ja": "君ならできるよ！頑張って！",
+      "textbook": "Kaya mo po yan!",
+      "pronunciationTip": "カヤ モ ヤン！",
+      "nuance": "フィリピン人が友達を励ますときに贈る一番温かくて有名な応援フレーズ！",
+      "casual": 2,
+      "alt": [
+        "Laban lang! (ラバン ラン！ファイト！)",
+        "Support kita! (応援してるよ！)"
+      ]
+    },
+    {
+      "id": "fil-f09",
+      "scene": "feelings",
+      "text": "Medyo kinakabahan ako.",
+      "ja": "ちょっと緊張（ドキドキ）するなあ。",
+      "textbook": "Kinakabahan po ako nang kaunti.",
+      "pronunciationTip": "メジョ キナカバハン アコ",
+      "nuance": "素直な気持ちを言って場を和ませる可愛い表現。",
+      "casual": 2,
+      "alt": [
+        "Pero excited din! (でも楽しみ！)",
+        "Kaya yan! (きっと大丈夫！)"
+      ]
+    },
+    {
+      "id": "fil-f10",
+      "scene": "feelings",
+      "text": "Ang ganda ng vibe dito!",
+      "ja": "ここ雰囲気めっちゃいいね！",
+      "textbook": "Maganda ang atmospera dito.",
+      "pronunciationTip": "アン ガンダ ナン ヴァイブ ディト！",
+      "nuance": "セブのリゾートやおしゃれカフェで感動したときの最高の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Ang cozy dito! (すごく居心地いいね！)",
+        "Gustong-gusto ko dito! (ここ大好き！)"
+      ]
+    },
+    {
+      "id": "fil-s01",
       "scene": "social",
       "text": "Ano ang hilig mong gawin?",
       "ja": "普段何をするのが好き？",
@@ -325,7 +913,7 @@
       ]
     },
     {
-      "id": "fil-s2",
+      "id": "fil-s02",
       "scene": "social",
       "text": "May Instagram ka ba?",
       "ja": "インスタやってる？",
@@ -339,7 +927,7 @@
       ]
     },
     {
-      "id": "fil-s3",
+      "id": "fil-s03",
       "scene": "social",
       "text": "Sobrang nag-enjoy ako ngayon!",
       "ja": "今日めっちゃ楽しかった！",
@@ -353,7 +941,105 @@
       ]
     },
     {
-      "id": "fil-b1",
+      "id": "fil-s04",
+      "scene": "social",
+      "text": "Ang ganda ng outfit mo!",
+      "ja": "そのコーデめっちゃおしゃれだね！",
+      "textbook": "Bagay na bagay sa iyo.",
+      "pronunciationTip": "アン ガンダ ナン アウトフィット モ！",
+      "nuance": "ファッションや持ち物を自然に褒めて距離を縮める一言。",
+      "casual": 2,
+      "alt": [
+        "Bagay sa'yo! (バガイ サヨ！めっちゃ似合ってる！)",
+        "Ang cool ng style mo! (スタイルめっちゃカッコいい！)"
+      ]
+    },
+    {
+      "id": "fil-s05",
+      "scene": "social",
+      "text": "Love na love ko ang Philippines!",
+      "ja": "私、フィリピンが大好きです！",
+      "textbook": "Mahal ko po ang Pilipinas!",
+      "pronunciationTip": "ラブ ナ ラブ コ アン フィリピンズ！",
+      "nuance": "これを言うとフィリピンの人は満面の笑みになってくれる魔法の一言！",
+      "casual": 2,
+      "alt": [
+        "Ang babait ng mga tao dito! (ここの人みんなすごく優しいね！)",
+        "Ang sarap ng pagkain dito! (ここのご飯めっちゃ美味しい！)"
+      ]
+    },
+    {
+      "id": "fil-s06",
+      "scene": "social",
+      "text": "May magandang cafe ba malapit dito?",
+      "ja": "この近くにいいカフェある？",
+      "textbook": "Saan po may magandang kapehan?",
+      "pronunciationTip": "マイ マガンダン カフェ バ マラピット ディト？",
+      "nuance": "ローカルな名店や穴場スポットを聞き出せる質問。",
+      "casual": 2,
+      "alt": [
+        "Saan magandang beach? (綺麗なビーチどこ？)",
+        "Pupuntahan ko yan! (絶対行ってみるね！)"
+      ]
+    },
+    {
+      "id": "fil-s07",
+      "scene": "social",
+      "text": "Anong music ang pinapakinggan mo?",
+      "ja": "普段どんな音楽聴くの？",
+      "textbook": "Anong genre ng musika ang gusto mo?",
+      "pronunciationTip": "アノン ミュージック アン ピナパキンガン モ？",
+      "nuance": "音楽とカラオケが大好きなフィリピンの人と盛り上がる定番トーク！",
+      "casual": 2,
+      "alt": [
+        "Mahilig ka bang kumanta? (歌うの好き？)",
+        "Mahilig din ako sa movies! (私も映画好きなんだ)"
+      ]
+    },
+    {
+      "id": "fil-s08",
+      "scene": "social",
+      "text": "Ang saya mong kausap!",
+      "ja": "あなたと話すのめっちゃ楽しい！",
+      "textbook": "Masaya po akong kausap kayo.",
+      "pronunciationTip": "アン サヤ モン カウサップ！",
+      "nuance": "会話が弾んだ相手に素直な好意を伝える温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Ang bait mo! (本当に優しいね！)",
+        "Vibe tayo! (私たち気が合うね！)"
+      ]
+    },
+    {
+      "id": "fil-s09",
+      "scene": "social",
+      "text": "Nakapunta ka na ba sa Japan?",
+      "ja": "日本に行ったことある？",
+      "textbook": "Gusto mo bang pumunta sa Japan?",
+      "pronunciationTip": "ナカプンタ カ ナ バ サ ジャパン？",
+      "nuance": "日本大好きなフィリピンの人と必ず盛り上がる鉄板トピック！",
+      "casual": 2,
+      "alt": [
+        "Saan mo gusto pumunta sa Japan? (日本のどこに行きたい？)",
+        "Sabihan mo ako pag pumunta ka! (日本に来たら教えてね！)"
+      ]
+    },
+    {
+      "id": "fil-s10",
+      "scene": "social",
+      "text": "Pag pumunta ka sa Japan, sabihan mo ako!",
+      "ja": "日本に来たら絶対連絡してね！",
+      "textbook": "Makipag-ugnayan ka kapag pumunta ka sa Japan.",
+      "pronunciationTip": "パグ プンタ カ サ ジャパン、サビハン モ アコ！",
+      "nuance": "再会を約束する最高に温かい結びの一言。",
+      "casual": 2,
+      "alt": [
+        "Ito-tour kita! (案内するからね！)",
+        "Welcome ka anytime! (いつでも歓迎するよ！)"
+      ]
+    },
+    {
+      "id": "fil-b01",
       "scene": "trouble",
       "text": "Pasensya na po, pwede po bang pakiulit?",
       "ja": "すみません、もう一度言ってもらえますか？",
@@ -367,7 +1053,7 @@
       ]
     },
     {
-      "id": "fil-b2",
+      "id": "fil-b02",
       "scene": "trouble",
       "text": "Pwede po bang mas mabagal nang konti?",
       "ja": "もう少しゆっくり話してもらえますか？",
@@ -376,12 +1062,12 @@
       "nuance": "konti（少し）を入れると柔らかい頼み方になる。",
       "casual": 2,
       "alt": [
-        "Ano po ibig sabihin niyan? (それどういう意味？)",
-        "Paano sabihin sa Tagalog? (タガログ語で何て言うの？)"
+        "Dahan-dahan lang po. (ゆっくりお願いします)",
+        "Hindi ko po narinig. (よく聞こえませんでした)"
       ]
     },
     {
-      "id": "fil-b3",
+      "id": "fil-b03",
       "scene": "trouble",
       "text": "Nag-aaral pa lang ako ng Tagalog.",
       "ja": "タガログ語はまだ勉強中なんです。",
@@ -391,7 +1077,105 @@
       "casual": 2,
       "alt": [
         "Konti lang po. (少しだけです)",
-        "Gets ko na! (わかりました！)"
+        "Salamat sa pasensya! (ゆっくり聞いてくれてありがとう！)"
+      ]
+    },
+    {
+      "id": "fil-b04",
+      "scene": "trouble",
+      "text": "Paano sabihin ito sa Tagalog?",
+      "ja": "これはタガログ語で何と言いますか？",
+      "textbook": "Ano po ito sa Tagalog?",
+      "pronunciationTip": "パアノ サビヒン イト サ タガログ？",
+      "nuance": "目の前のものを指さしながら生きた語彙を吸収できる最強の質問。",
+      "casual": 2,
+      "alt": [
+        "Paano bigkasin? (どう発音するの？)",
+        "Turuan mo ako! (教えてよ！)"
+      ]
+    },
+    {
+      "id": "fil-b05",
+      "scene": "trouble",
+      "text": "Ano po ibig sabihin niyan?",
+      "ja": "それはどういう意味ですか？",
+      "textbook": "Ano ang kahulugan nito?",
+      "pronunciationTip": "アノ ポ イビグ サビヒン ニャン？",
+      "nuance": "知らない単語に出会ったときにすぐ聞ける便利な一言。",
+      "casual": 2,
+      "alt": [
+        "Ah, yun pala ibig sabihin! (なるほどそういう意味か！)",
+        "Ang cool! (面白いね！)"
+      ]
+    },
+    {
+      "id": "fil-b06",
+      "scene": "trouble",
+      "text": "Wait lang, mag-iisip muna ako.",
+      "ja": "ちょっと待って、考えさせてね。",
+      "textbook": "Sandali lang, iisipin ko muna.",
+      "pronunciationTip": "ウェイト ラン、マグ イイシップ ムナ アコ",
+      "nuance": "無言にならずに考える時間をスマートに稼げるつなぎフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Uhm... (うーん…)",
+        "Paano ko ba sasabihin... (なんて言おうかな…)"
+      ]
+    },
+    {
+      "id": "fil-b07",
+      "scene": "trouble",
+      "text": "Ay, ano nga bang pangalan nun...",
+      "ja": "あれっ、名前何だっけ…",
+      "textbook": "Nakalimutan ko ang pangalan.",
+      "pronunciationTip": "アイ、アノ ガ バン パンガラン ヌン…",
+      "nuance": "単語や地名が喉まで出かかっているときのネイティブらしいひとり言。",
+      "casual": 2,
+      "alt": [
+        "Nakalimutan ko! (ど忘れしちゃった！)",
+        "Nasa dulo na ng dila ko! (喉まで出かかってるのに！)"
+      ]
+    },
+    {
+      "id": "fil-b08",
+      "scene": "trouble",
+      "text": "Ibig kong sabihin...",
+      "ja": "つまりね…／言いたいのは…",
+      "textbook": "Ang ibig kong sabihin ay...",
+      "pronunciationTip": "イビグ コン サビヒン…",
+      "nuance": "言い直したり話をまとめたりするときの鉄板つなぎ言葉。",
+      "casual": 2,
+      "alt": [
+        "Tapos... (それでね…)",
+        "Actually... (実はね…)"
+      ]
+    },
+    {
+      "id": "fil-b09",
+      "scene": "trouble",
+      "text": "Gets ko na, salamat po!",
+      "ja": "わかりました！ありがとうございます！",
+      "textbook": "Naintindihan ko na po, salamat.",
+      "pronunciationTip": "ゲッツ コ ナ、サラマット ポ！",
+      "nuance": "説明してもらって理解できたときに明るく返す定番表現。",
+      "casual": 2,
+      "alt": [
+        "Malinaw na! (すごく分かりやすい！)",
+        "Salamat! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "fil-b10",
+      "scene": "trouble",
+      "text": "Pwede po bang pakisulat dito?",
+      "ja": "ここに書いてもらえますか？",
+      "textbook": "Pakisulat po sa phone ko.",
+      "pronunciationTip": "プウェデ ポ バン パキスラット ディト？",
+      "nuance": "アルファベット表記なので、スマホに打ってもらえれば一発で調べられる救世主フレーズ！",
+      "casual": 2,
+      "alt": [
+        "Paki-type na lang po. (打ってもらえますか？)",
+        "Maraming salamat po! (本当にありがとう！)"
       ]
     }
   ]

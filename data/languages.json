@@ -295,7 +295,7 @@
       "tagline": "カフェ・フォー屋・街歩きでパッと出る日常ベトナム語",
       "textbookLabel": "丁寧表現 / 補足",
       "searchPlaceholder": "ベトナム語・日本語で検索（例：シンチャオ、コーヒー、いくら）",
-      "statusLabel": "24選"
+      "statusLabel": "80選"
     },
     {
       "id": "id",
@@ -314,7 +314,7 @@
       "tagline": "バリ島旅行で現地の人と一気に仲良くなる日常インドネシア語",
       "textbookLabel": "丁寧表現 / 補足",
       "searchPlaceholder": "インドネシア語・日本語で検索（例：ありがとう、おいしい、いくら）",
-      "statusLabel": "24選"
+      "statusLabel": "80選"
     },
     {
       "id": "fil",
@@ -333,7 +333,7 @@
       "tagline": "セブ島・マニラ旅で笑顔が返ってくる温かいタガログ語",
       "textbookLabel": "丁寧表現 (po) / 補足",
       "searchPlaceholder": "タガログ語・日本語で検索（例：サラマット、おいしい、いくら）",
-      "statusLabel": "24選"
+      "statusLabel": "80選"
     },
     {
       "id": "km",
@@ -352,7 +352,7 @@
       "tagline": "シェムリアップ・プノンペン旅で現地の人と仲良くなるクメール語",
       "textbookLabel": "丁寧表現 / 補足",
       "searchPlaceholder": "クメール語・読み・日本語で検索（例：オークン、おいしい、いくら）",
-      "statusLabel": "24選"
+      "statusLabel": "80選"
     }
   ]
 }
