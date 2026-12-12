@@ -1,0 +1,1182 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#10b981",
+      "desc": "会話のテンポが一気にネイティブっぽくなる短い返しフレーズ"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#06b6d4",
+      "desc": "How are you? の先へ！自然な挨拶と別れ際の定番表現"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "注文・おすすめ・お会計までスムーズにこなすフレーズ"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "買い物・道案内・写真のお願いなど旅先でパッと出る英語"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "角を立てずに頼む・乗る・やんわり断るカジュアル表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・疲れた・ごめん・気にしないで、を自然に伝える"
+    },
+    {
+      "id": "creators",
+      "title": "海外クリエイター＆ファン交流",
+      "icon": "🎨",
+      "color": "#14b8a6",
+      "desc": "作品を褒められた返し、SNS交換、展示会やコラボの雑談表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "言葉に詰まったとき・聞き取れなかったときに会話をつなぐ魔法の表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "react-01",
+      "scene": "reactions",
+      "ja": "いいね！それでいこう！",
+      "textbook": "That is a good idea.",
+      "pronunciationTip": "サウンズ グッ（dの音を軽く止める）",
+      "nuance": "提案や予定に同意するときの鉄板。友達にも仕事相手にも使える超万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Sounds great!",
+        "Works for me!"
+      ],
+      "text": "Sounds good!"
+    },
+    {
+      "id": "react-02",
+      "scene": "reactions",
+      "ja": "うそでしょ！マジで！？",
+      "textbook": "I cannot believe it.",
+      "pronunciationTip": "ノー ウェイ！（語尾を上げて驚きを出す）",
+      "nuance": "驚き・信じられない気持ちを一瞬で出す定番リアクション。良い驚きにも悪い驚きにも。",
+      "casual": 3,
+      "alt": [
+        "Are you serious?",
+        "Shut up! (親しい間柄)"
+      ],
+      "text": "No way!"
+    },
+    {
+      "id": "react-03",
+      "scene": "reactions",
+      "ja": "なるほどね、納得！",
+      "textbook": "I understand your explanation.",
+      "pronunciationTip": "メイクス センス（It makes senseのItを省いて軽快に）",
+      "nuance": "相手の説明を聞いて「たしかに筋が通ってるね」と納得したときの自然な相づち。",
+      "casual": 2,
+      "alt": [
+        "That makes total sense.",
+        "Gotcha."
+      ],
+      "text": "Makes sense."
+    },
+    {
+      "id": "react-04",
+      "scene": "reactions",
+      "ja": "たしかにね／まあそうだね",
+      "textbook": "That is reasonable.",
+      "pronunciationTip": "フェア リナフ（rとeがつながってリナフに近い音）",
+      "nuance": "相手の意見や理由を「一理あるね」「わかったよ」とフラットに受け入れる大人カジュアル表現。",
+      "casual": 2,
+      "alt": [
+        "Good point.",
+        "Can't argue with that."
+      ],
+      "text": "Fair enough."
+    },
+    {
+      "id": "react-05",
+      "scene": "reactions",
+      "ja": "わかるよ、言いたいことすごくわかる",
+      "textbook": "I understand how you feel.",
+      "pronunciationTip": "アイ ヒア ユー（やさしくうなずきながら）",
+      "nuance": "「声が聞こえる」ではなく「気持ち・意見に共感するよ」という意味のネイティブ定番。",
+      "casual": 2,
+      "alt": [
+        "I feel you.",
+        "Totally."
+      ],
+      "text": "I hear you."
+    },
+    {
+      "id": "react-06",
+      "scene": "reactions",
+      "ja": "ほんとそれ！（めちゃくちゃ同意）",
+      "textbook": "I completely agree with you.",
+      "pronunciationTip": "テル ミー アバウリッ（about itがつながってアバウリッ）",
+      "nuance": "「それについて教えて」ではなく「私も同じ苦労してるよ、ほんとそうだよね！」の強い共感。",
+      "casual": 3,
+      "alt": [
+        "I know, right?",
+        "You're telling me!"
+      ],
+      "text": "Tell me about it."
+    },
+    {
+      "id": "react-07",
+      "scene": "reactions",
+      "ja": "それ最高だね！すごいじゃん！",
+      "textbook": "That is wonderful.",
+      "pronunciationTip": "ザッツ オーサム（awesomeの最初のオーを強調）",
+      "nuance": "褒めるとき・喜ぶときのアメリカ英語ド定番。日常会話で1日何回も出てきます。",
+      "casual": 2,
+      "alt": [
+        "That's amazing!",
+        "So cool!"
+      ],
+      "text": "That's awesome!"
+    },
+    {
+      "id": "react-08",
+      "scene": "reactions",
+      "ja": "マジで？本当に？",
+      "textbook": "Is that really true?",
+      "pronunciationTip": "フォ リアル？（語尾を上げる）",
+      "nuance": "Really? よりもカジュアルでこなれた聞き返し。親しい友達との雑談にぴったり。",
+      "casual": 3,
+      "alt": [
+        "Seriously?",
+        "Wait, really?"
+      ],
+      "text": "For real?"
+    },
+    {
+      "id": "react-09",
+      "scene": "reactions",
+      "ja": "いいとこ突くね／たしかに！",
+      "textbook": "That is a good opinion.",
+      "pronunciationTip": "グッ ポイン（dとtを飲み込むように軽く）",
+      "nuance": "相手が鋭い指摘やアイデアを出したときにパッと返せるスマートな相づち。",
+      "casual": 2,
+      "alt": [
+        "True.",
+        "I hadn't thought of that."
+      ],
+      "text": "Good point."
+    },
+    {
+      "id": "react-10",
+      "scene": "reactions",
+      "ja": "了解！おまかせあれ！",
+      "textbook": "Certainly. I will do it.",
+      "pronunciationTip": "ユー ガリッ（got itがフラップTでガリッになる）",
+      "nuance": "頼みごとを引き受けるときや、店員さんが注文を受けるときに使う明るく頼もしい返し。",
+      "casual": 2,
+      "alt": [
+        "Sure thing!",
+        "No problem!"
+      ],
+      "text": "You got it!"
+    },
+    {
+      "id": "greet-01",
+      "scene": "greetings",
+      "ja": "調子どう？元気？",
+      "textbook": "How are you?",
+      "pronunciationTip": "ハウジッ ゴーイン？（How's itがつながってハウジッ）",
+      "nuance": "ネイティブが最もよく使う挨拶。返事は Good! / Pretty good! / Not bad! でOK。",
+      "casual": 2,
+      "alt": [
+        "How are you doing?",
+        "What's up?"
+      ],
+      "text": "How's it going?"
+    },
+    {
+      "id": "greet-02",
+      "scene": "greetings",
+      "ja": "久しぶり！元気だった？",
+      "textbook": "I have not seen you for a long time.",
+      "pronunciationTip": "ロン タイム ノー シー（リズムよく4拍子で）",
+      "nuance": "しばらく会っていなかった友達や知人に会った瞬間にパッと出る定番挨拶。",
+      "casual": 2,
+      "alt": [
+        "It's been a while!",
+        "Good to see you again!"
+      ],
+      "text": "Long time no see!"
+    },
+    {
+      "id": "greet-03",
+      "scene": "greetings",
+      "ja": "最近なにしてたの？どうしてた？",
+      "textbook": "What have you been doing recently?",
+      "pronunciationTip": "ワラヴ ユー ビン ナップ トゥ？（What haveがワラヴに短縮）",
+      "nuance": "久しぶりの相手との雑談を広げる最強の質問フレーズ。",
+      "casual": 2,
+      "alt": [
+        "What's new?",
+        "How have you been?"
+      ],
+      "text": "What have you been up to?"
+    },
+    {
+      "id": "greet-04",
+      "scene": "greetings",
+      "ja": "べつに変わりないよ、のんびりしてる",
+      "textbook": "Nothing special. I am relaxing.",
+      "pronunciationTip": "ナッ マッチ、ジャス チリン（gを落としてチリン）",
+      "nuance": "What's up? や What have you been up to? への最高に自然な返し方。",
+      "casual": 3,
+      "alt": [
+        "Same old, same old.",
+        "Just taking it easy."
+      ],
+      "text": "Not much, just chilling."
+    },
+    {
+      "id": "greet-05",
+      "scene": "greetings",
+      "ja": "いつも通りだよ",
+      "textbook": "It is the same as always.",
+      "pronunciationTip": "セイ マズ ユージュアル（Same asがつながる）",
+      "nuance": "特に大きなニュースがないときの定番の返し。シンプルで使いやすい。",
+      "casual": 2,
+      "alt": [
+        "Nothing much.",
+        "Can't complain."
+      ],
+      "text": "Same as usual."
+    },
+    {
+      "id": "greet-06",
+      "scene": "greetings",
+      "ja": "今日はいい一日？どんな感じ？",
+      "textbook": "How is your day today?",
+      "pronunciationTip": "ハウズ ユア デイ ゴーイン？",
+      "nuance": "カフェの店員さんや同僚、友達に気軽にかけられる温かい挨拶。",
+      "casual": 1,
+      "alt": [
+        "How's your week going?",
+        "Having a good day?"
+      ],
+      "text": "How's your day going?"
+    },
+    {
+      "id": "greet-07",
+      "scene": "greetings",
+      "ja": "会えて嬉しいよ！",
+      "textbook": "I am glad to see you.",
+      "pronunciationTip": "グッ トゥ シー ユー（Goodのdは軽く止める）",
+      "nuance": "一度会ったことのある人に再会したとき（初対面は Nice to meet you）。",
+      "casual": 1,
+      "alt": [
+        "Great seeing you!",
+        "So good to see you!"
+      ],
+      "text": "Good to see you!"
+    },
+    {
+      "id": "greet-08",
+      "scene": "greetings",
+      "ja": "またあとでね！じゃあね！",
+      "textbook": "I will see you later.",
+      "pronunciationTip": "キャッチャ レイラー（Catch youがキャッチャに変化）",
+      "nuance": "Bye! よりもフレンドリーで軽やかな別れ際の挨拶。",
+      "casual": 3,
+      "alt": [
+        "See ya!",
+        "Talk soon!"
+      ],
+      "text": "Catch you later!"
+    },
+    {
+      "id": "greet-09",
+      "scene": "greetings",
+      "ja": "じゃあね、無理しないでね！",
+      "textbook": "Please relax and take care.",
+      "pronunciationTip": "テイ キッ イージー（Take itがつながってテイキッ）",
+      "nuance": "別れ際に「ゆっくりしてね／またね」と声をかけるネイティブ頻出フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Take care!",
+        "Have a good rest!"
+      ],
+      "text": "Take it easy!"
+    },
+    {
+      "id": "greet-10",
+      "scene": "greetings",
+      "ja": "いい一日を！（またね！）",
+      "textbook": "Have a nice day.",
+      "pronunciationTip": "ハヴァ グッ ワン（Have aがつながってハヴァ）",
+      "nuance": "朝・昼・夜いつでも使える万能な別れの挨拶。店員さんにも友達にも使える！",
+      "casual": 2,
+      "alt": [
+        "Have a great day!",
+        "Enjoy your day!"
+      ],
+      "text": "Have a good one!"
+    },
+    {
+      "id": "cafe-01",
+      "scene": "cafe",
+      "ja": "アイスラテを1つもらえますか？",
+      "textbook": "I would like to order an iced latte.",
+      "pronunciationTip": "キャナイ ゲラン アイス ラテ？（Can I get anがつながる）",
+      "nuance": "ネイティブがカフェで最も使う自然な注文表現。末尾に please を足すとさらに丁寧。",
+      "casual": 2,
+      "alt": [
+        "I'll have an iced latte, please.",
+        "Could I grab an iced latte?"
+      ],
+      "text": "Can I get an iced latte?"
+    },
+    {
+      "id": "cafe-02",
+      "scene": "cafe",
+      "ja": "テイクアウトでお願いします",
+      "textbook": "I would like to take it out.",
+      "pronunciationTip": "トゥ ゴー、プリーズ（シンプルにはっきり）",
+      "nuance": "For here or to go?（店内ですか？持ち帰りですか？）への即答フレーズ。",
+      "casual": 1,
+      "alt": [
+        "For here, please. (店内)",
+        "Takeaway, please. (英・豪)"
+      ],
+      "text": "To go, please."
+    },
+    {
+      "id": "cafe-03",
+      "scene": "cafe",
+      "ja": "おすすめはどれですか？",
+      "textbook": "Which dish is recommended here?",
+      "pronunciationTip": "ワドゥユ レコメン？（What do youがワドゥユに短縮）",
+      "nuance": "メニューに迷ったときに店員さんと会話が弾む鉄板フレーズ。",
+      "casual": 1,
+      "alt": [
+        "What's popular here?",
+        "What's your favorite?"
+      ],
+      "text": "What do you recommend?"
+    },
+    {
+      "id": "cafe-04",
+      "scene": "cafe",
+      "ja": "まだ迷ってるんです（もう少し待ってください）",
+      "textbook": "I have not decided my order yet.",
+      "pronunciationTip": "アイム スティル ディサイディン",
+      "nuance": "注文を聞きに来た店員さんに「もう少し見させて」と自然に伝える表現。",
+      "casual": 1,
+      "alt": [
+        "Could I have another minute?",
+        "Just a second, please."
+      ],
+      "text": "I'm still deciding."
+    },
+    {
+      "id": "cafe-05",
+      "scene": "cafe",
+      "ja": "お会計をお願いできますか？",
+      "textbook": "Please bring me the bill.",
+      "pronunciationTip": "クダイ ゲッ ザ チェック？（Could Iがつながってクダイ）",
+      "nuance": "レストランでお会計を頼むときの丁寧かつ自然な表現。イギリスでは the bill が一般的。",
+      "casual": 1,
+      "alt": [
+        "Check, please.",
+        "Can we get the bill?"
+      ],
+      "text": "Could I get the check?"
+    },
+    {
+      "id": "cafe-06",
+      "scene": "cafe",
+      "ja": "割り勘（別会計）にできますか？",
+      "textbook": "Can we pay separately?",
+      "pronunciationTip": "キャン ウィー スプリッ ザ ビル？",
+      "nuance": "友達と食事したあとに別々で払いたいときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Can we pay separately?",
+        "Let's go half and half."
+      ],
+      "text": "Can we split the bill?"
+    },
+    {
+      "id": "cafe-07",
+      "scene": "cafe",
+      "ja": "あー、これ最高！体に染みる！",
+      "textbook": "This food is very delicious and satisfying.",
+      "pronunciationTip": "ディス ヒッツ ザ スポッ！",
+      "nuance": "暑い日の冷たい飲み物や、お腹ペコペコで食べた料理が「まさに欲しかったやつ！」のとき。",
+      "casual": 3,
+      "alt": [
+        "This is so good!",
+        "It's delicious!"
+      ],
+      "text": "This hits the spot!"
+    },
+    {
+      "id": "cafe-08",
+      "scene": "cafe",
+      "ja": "お腹パンパン！満腹！",
+      "textbook": "I am very full.",
+      "pronunciationTip": "アイム スタッフト（語尾のtは軽く）",
+      "nuance": "I'm full. よりも「もう入らないくらい満腹！」というカジュアルなニュアンス。",
+      "casual": 3,
+      "alt": [
+        "I'm completely full.",
+        "I couldn't eat another bite."
+      ],
+      "text": "I'm stuffed."
+    },
+    {
+      "id": "cafe-09",
+      "scene": "cafe",
+      "ja": "カードは使えますか？",
+      "textbook": "Can I pay by credit card?",
+      "pronunciationTip": "ドゥ ユ テイク カーズ？",
+      "nuance": "レジでパッと聞ける短いネイティブ表現。Apple Payなら Do you take Apple Pay? でOK。",
+      "casual": 1,
+      "alt": [
+        "Can I pay by card?",
+        "Is Apple Pay okay?"
+      ],
+      "text": "Do you take cards?"
+    },
+    {
+      "id": "cafe-10",
+      "scene": "cafe",
+      "ja": "お釣りは取っておいてください",
+      "textbook": "You do not need to give me the change.",
+      "pronunciationTip": "キープ ザ チェインジ",
+      "nuance": "現金払いのカフェやタクシーでチップとしてお釣りを渡すときのスマートな一言。",
+      "casual": 2,
+      "alt": [
+        "You can keep the change.",
+        "We're all set, thanks."
+      ],
+      "text": "Keep the change."
+    },
+    {
+      "id": "travel-01",
+      "scene": "travel",
+      "ja": "見てるだけです、ありがとう",
+      "textbook": "I am only looking at the items.",
+      "pronunciationTip": "ジャス ルッキン、サンクス（Justのtを弱く）",
+      "nuance": "お店の店員さんに声をかけられたときの最強の返し。笑顔で言えば感じが良い。",
+      "casual": 2,
+      "alt": [
+        "Just browsing, thanks.",
+        "I'm good for now, thanks."
+      ],
+      "text": "Just looking, thanks."
+    },
+    {
+      "id": "travel-02",
+      "scene": "travel",
+      "ja": "これのMサイズはありますか？",
+      "textbook": "Is there a medium size of this shirt?",
+      "pronunciationTip": "ドゥユ ハヴ ディス イナ ミディアム？（in aがつながってイナ）",
+      "nuance": "サイズ違い・色違い（in black など）を聞くときの定番パターン。",
+      "casual": 1,
+      "alt": [
+        "Do you have this in another color?",
+        "Can I try this on?"
+      ],
+      "text": "Do you have this in a medium?"
+    },
+    {
+      "id": "travel-03",
+      "scene": "travel",
+      "ja": "これにします（これ買います）",
+      "textbook": "I will buy this product.",
+      "pronunciationTip": "アイル テイク ディス ワン",
+      "nuance": "I will buy this よりも圧倒的に自然。お店で決めた瞬間にパッと言える。",
+      "casual": 1,
+      "alt": [
+        "I'll grab this one.",
+        "Let me get this."
+      ],
+      "text": "I'll take this one."
+    },
+    {
+      "id": "travel-04",
+      "scene": "travel",
+      "ja": "一番近い駅はどこですか？",
+      "textbook": "Could you tell me where the closest station is?",
+      "pronunciationTip": "ウェアズ ザ ニアレス ステイション？",
+      "nuance": "冒頭に Excuse me, を添えれば道行く人にもすぐ聞けるシンプル表現。",
+      "casual": 1,
+      "alt": [
+        "How do I get to the station?",
+        "Is the station close by?"
+      ],
+      "text": "Where's the nearest station?"
+    },
+    {
+      "id": "travel-05",
+      "scene": "travel",
+      "ja": "写真を撮ってもらえますか？",
+      "textbook": "Would you mind taking a picture of us?",
+      "pronunciationTip": "クジュ テイカ フォト フォー ラス？（Could youがクジュ、take aがテイカ）",
+      "nuance": "旅先で頼む定番。1人なら for me に変えるだけ！",
+      "casual": 1,
+      "alt": [
+        "Mind grabbing a quick photo of us?",
+        "Can you snap a pic for me?"
+      ],
+      "text": "Could you take a photo for us?"
+    },
+    {
+      "id": "travel-06",
+      "scene": "travel",
+      "ja": "ちょっと道に迷っちゃって…",
+      "textbook": "I have lost my way.",
+      "pronunciationTip": "アイム カインダ ロスト（kind ofがカインダに変化）",
+      "nuance": "kinda（ちょっと）を入れることで、深刻すぎず気軽に助けを求めやすくなる。",
+      "casual": 2,
+      "alt": [
+        "I think I'm lost.",
+        "I'm trying to find this place."
+      ],
+      "text": "I'm kinda lost."
+    },
+    {
+      "id": "travel-07",
+      "scene": "travel",
+      "ja": "この席、空いてますか？",
+      "textbook": "Is anyone sitting in this seat?",
+      "pronunciationTip": "イズ ディス シート テイクン？",
+      "nuance": "カフェ・電車・会場で空席を確認するときの定番。相手が No, go ahead! と言えば座ってOK。",
+      "casual": 1,
+      "alt": [
+        "Is anyone sitting here?",
+        "Mind if I take this seat?"
+      ],
+      "text": "Is this seat taken?"
+    },
+    {
+      "id": "travel-08",
+      "scene": "travel",
+      "ja": "どれくらい時間かかりますか？",
+      "textbook": "How much time is needed to get there?",
+      "pronunciationTip": "ハウ ロン ダジッ テイク？（does itがつながってダジッ）",
+      "nuance": "移動時間にも、待ち時間にも、料理の提供時間にも使える超便利フレーズ。",
+      "casual": 1,
+      "alt": [
+        "How far is it from here?",
+        "About how long is the wait?"
+      ],
+      "text": "How long does it take?"
+    },
+    {
+      "id": "travel-09",
+      "scene": "travel",
+      "ja": "タッチ決済で払えますか？",
+      "textbook": "Can I use contactless payment?",
+      "pronunciationTip": "キャナイ ペイ バイ タップ？",
+      "nuance": "海外のレジでスマホやカードのタッチ決済を使いたいときに一言で通じる表現。",
+      "casual": 2,
+      "alt": [
+        "Do you take contactless?",
+        "Can I tap?"
+      ],
+      "text": "Can I pay by tap?"
+    },
+    {
+      "id": "travel-10",
+      "scene": "travel",
+      "ja": "これいくらですか？",
+      "textbook": "What is the price of this item?",
+      "pronunciationTip": "ハウ マッチ イズ ディス？（much isがつながってマッチズ）",
+      "nuance": "値札が見当たらないときに指さしながらパッと聞ける基本のひと言。",
+      "casual": 1,
+      "alt": [
+        "How much does this go for?",
+        "What's the price on this?"
+      ],
+      "text": "How much is this?"
+    },
+    {
+      "id": "req-01",
+      "scene": "requests",
+      "ja": "ここに座ってもいいですか？",
+      "textbook": "May I sit in this chair?",
+      "pronunciationTip": "ドゥユ マインディファイ シッ ヒア？（mind if Iがつながる）",
+      "nuance": "相手を気遣う丁寧カジュアル表現。「いいよ！」の返事は No, not at all! / Go ahead!。",
+      "casual": 1,
+      "alt": [
+        "Is it okay if I sit here?",
+        "Mind if I join you?"
+      ],
+      "text": "Do you mind if I sit here?"
+    },
+    {
+      "id": "req-02",
+      "scene": "requests",
+      "ja": "ちょっとお願いがあるんだけど…",
+      "textbook": "I have a request for you.",
+      "pronunciationTip": "クジュ ドゥ ミー ア フェイヴァー？",
+      "nuance": "何か頼みごとを切り出す前のクッション言葉として最強。",
+      "casual": 1,
+      "alt": [
+        "Can I ask you a quick favor?",
+        "Got a quick favor to ask."
+      ],
+      "text": "Could you do me a favor?"
+    },
+    {
+      "id": "req-03",
+      "scene": "requests",
+      "ja": "ちょっと待ってて（1秒だけ！）",
+      "textbook": "Please wait a moment.",
+      "pronunciationTip": "ギミ ア セック（Give meがギミに短縮）",
+      "nuance": "Wait a minute! よりも柔らかくネイティブらしい表現。sec = second の略。",
+      "casual": 3,
+      "alt": [
+        "Just a sec!",
+        "Hang on a second."
+      ],
+      "text": "Give me a sec."
+    },
+    {
+      "id": "req-04",
+      "scene": "requests",
+      "ja": "ちょっと考えさせてね",
+      "textbook": "Please give me time to consider it.",
+      "pronunciationTip": "レミ シンカバウリッ（Let meがレミ、think about itがつながる）",
+      "nuance": "即答できない誘いや買い物をいったん保留にしたいときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Let me sleep on it. (一晩考えさせて)",
+        "I'll get back to you."
+      ],
+      "text": "Let me think about it."
+    },
+    {
+      "id": "req-05",
+      "scene": "requests",
+      "ja": "また今度にしようかな（今回はパスで）",
+      "textbook": "I cannot join this time, maybe later.",
+      "pronunciationTip": "メイビー ネクス タイム",
+      "nuance": "相手の誘いを傷つけずにやんわり断る王道フレーズ。頭に Thanks, を付けるとさらに優しい。",
+      "casual": 2,
+      "alt": [
+        "Rain check? (また今度にしていい？)",
+        "I'll catch you next time!"
+      ],
+      "text": "Maybe next time."
+    },
+    {
+      "id": "req-06",
+      "scene": "requests",
+      "ja": "私はやめとくね、ありがとう",
+      "textbook": "No thank you, I do not want it.",
+      "pronunciationTip": "アイル パス、サンクス",
+      "nuance": "食べ物・飲み物や誘いを軽くサラッと断りたいときのこなれた表現。",
+      "casual": 2,
+      "alt": [
+        "I'm good, thanks.",
+        "Not for me, thanks."
+      ],
+      "text": "I'll pass, thanks."
+    },
+    {
+      "id": "req-07",
+      "scene": "requests",
+      "ja": "いいね、行く行く！乗った！",
+      "textbook": "I would love to join.",
+      "pronunciationTip": "アイム ダウン！（明るく弾むトーンで）",
+      "nuance": "「落ち込む」ではなく、誘いに対して「ノリノリで賛成！」を表す超ネイティブスラング。",
+      "casual": 3,
+      "alt": [
+        "I'm in!",
+        "Count me in!"
+      ],
+      "text": "I'm down!"
+    },
+    {
+      "id": "req-08",
+      "scene": "requests",
+      "ja": "私も入れて！参加する！",
+      "textbook": "Please include me in the plan.",
+      "pronunciationTip": "カウン ミー イン！（Countのtを飲み込む）",
+      "nuance": "イベントや食事の予定に「ぜひ参加したい！」と元気よく乗るときの定番。",
+      "casual": 2,
+      "alt": [
+        "I'm totally in!",
+        "Sign me up!"
+      ],
+      "text": "Count me in!"
+    },
+    {
+      "id": "req-09",
+      "scene": "requests",
+      "ja": "任せるよ！どっちでもいいよ",
+      "textbook": "You can decide whatever you want.",
+      "pronunciationTip": "アップ トゥ ユー（It's up to youの短縮）",
+      "nuance": "店選びや時間決めで相手に決定権を委ねるときの軽い表現。",
+      "casual": 2,
+      "alt": [
+        "Whatever works for you.",
+        "I'm fine with either."
+      ],
+      "text": "Up to you."
+    },
+    {
+      "id": "req-10",
+      "scene": "requests",
+      "ja": "全然急がないから大丈夫だよ",
+      "textbook": "You do not need to hurry at all.",
+      "pronunciationTip": "ノー ラッシャ トール（rush at allがつながる）",
+      "nuance": "相手が焦っていたり、返信や作業を待つときに「ゆっくりでいいよ」と安心させる一言。",
+      "casual": 2,
+      "alt": [
+        "Take your time!",
+        "Whenever you're ready."
+      ],
+      "text": "No rush at all."
+    },
+    {
+      "id": "feel-01",
+      "scene": "feelings",
+      "ja": "あ、ごめん！私のミス！",
+      "textbook": "I am sorry, it was my mistake.",
+      "pronunciationTip": "マイ バッ！（軽く素早く）",
+      "nuance": "ちょっとしたミスや勘違いを軽く謝るときのネイティブ超定番。深刻な謝罪には I'm really sorry。",
+      "casual": 3,
+      "alt": [
+        "Oops, sorry!",
+        "That's on me."
+      ],
+      "text": "My bad!"
+    },
+    {
+      "id": "feel-02",
+      "scene": "feelings",
+      "ja": "気にしないで！全然大丈夫！",
+      "textbook": "Do not worry about it.",
+      "pronunciationTip": "ノー ウォリーズ！",
+      "nuance": "謝られたときにも、お礼（Thanks!）への返しにも使える最強の万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "All good!",
+        "Don't worry about it."
+      ],
+      "text": "No worries!"
+    },
+    {
+      "id": "feel-03",
+      "scene": "feelings",
+      "ja": "あ、なんでもない！気にしないで",
+      "textbook": "Please forget what I just said.",
+      "pronunciationTip": "ネヴァー マイン（dを弱く）",
+      "nuance": "言いかけたことを引っ込めるときや、探し物が見つかって「あ、もう大丈夫！」のとき。",
+      "casual": 2,
+      "alt": [
+        "Forget it.",
+        "Actually, I got it."
+      ],
+      "text": "Never mind."
+    },
+    {
+      "id": "feel-04",
+      "scene": "feelings",
+      "ja": "めっちゃ楽しみ！テンション上がる！",
+      "textbook": "I am very excited about it.",
+      "pronunciationTip": "アイム ソー ハイプト！",
+      "nuance": "I'm excited! よりもSNSや日常会話っぽいワクワク感が出る今どき表現。",
+      "casual": 3,
+      "alt": [
+        "I'm so pumped!",
+        "Can't wait!"
+      ],
+      "text": "I'm so hyped!"
+    },
+    {
+      "id": "feel-05",
+      "scene": "feelings",
+      "ja": "おかげで最高の一日になったよ！",
+      "textbook": "That made me very happy today.",
+      "pronunciationTip": "ザッ メイド マイ デイ",
+      "nuance": "嬉しい言葉をもらったとき、褒められたときに心からの感謝を伝える素敵な表現。",
+      "casual": 2,
+      "alt": [
+        "You just made my day!",
+        "I'm so glad to hear that."
+      ],
+      "text": "That made my day."
+    },
+    {
+      "id": "feel-06",
+      "scene": "feelings",
+      "ja": "今日はちょっとヘトヘトだよ",
+      "textbook": "I am very tired today.",
+      "pronunciationTip": "アイム カインダ ビート",
+      "nuance": "I'm tired のネイティブ言い換え。仕事や制作をやり切ったあとの心地よい疲労感にも。",
+      "casual": 3,
+      "alt": [
+        "I'm exhausted.",
+        "I'm wiped out."
+      ],
+      "text": "I'm kinda beat."
+    },
+    {
+      "id": "feel-07",
+      "scene": "feelings",
+      "ja": "そういうこともあるよ（気にすんな）",
+      "textbook": "Mistakes can happen to anyone.",
+      "pronunciationTip": "イッ ハプンズ",
+      "nuance": "相手がちょっとした失敗をして落ち込んでいるときにサラッと励ます一言。",
+      "casual": 2,
+      "alt": [
+        "Happens to the best of us.",
+        "Don't sweat it."
+      ],
+      "text": "It happens."
+    },
+    {
+      "id": "feel-08",
+      "scene": "feelings",
+      "ja": "気に病まないで、大したことないよ",
+      "textbook": "Please do not stress about it.",
+      "pronunciationTip": "ドン スウェリッ（sweat itがつながってスウェリッ）",
+      "nuance": "直訳は「汗をかくな」＝「そんなに焦らなくて大丈夫だよ」。こなれたフォロー表現。",
+      "casual": 3,
+      "alt": [
+        "No big deal.",
+        "It's all good."
+      ],
+      "text": "Don't sweat it."
+    },
+    {
+      "id": "feel-09",
+      "scene": "feelings",
+      "ja": "あーよかった！ホッとした！",
+      "textbook": "I am very relieved to hear that.",
+      "pronunciationTip": "ワラ リリーフ！（What aがワラになる）",
+      "nuance": "心配していたことが無事解決した瞬間に口から出る感情表現。",
+      "casual": 2,
+      "alt": [
+        "Thank goodness!",
+        "Phew, that's a relief."
+      ],
+      "text": "What a relief!"
+    },
+    {
+      "id": "feel-10",
+      "scene": "feelings",
+      "ja": "完璧じゃん！バッチリ決めたね！",
+      "textbook": "You did an excellent job.",
+      "pronunciationTip": "ユー ネイルディッ！（nailed itがつながる）",
+      "nuance": "作品・プレゼン・発音・料理など、何かを見事にやり遂げた人を絶賛する定番。",
+      "casual": 3,
+      "alt": [
+        "You crushed it!",
+        "Spot on!"
+      ],
+      "text": "You nailed it!"
+    },
+    {
+      "id": "cre-01",
+      "scene": "creators",
+      "ja": "本当にありがとう、すごく励みになります！",
+      "textbook": "Thank you very much. I appreciate your compliment.",
+      "pronunciationTip": "センキュー ソー マッチ、ザッ ミーンズ ア ロッ！",
+      "nuance": "海外ファンや仲間から作品を褒められたときの最高の返し。温かくて謙虚さも伝わる。",
+      "casual": 1,
+      "alt": [
+        "Appreciate it so much!",
+        "That really means a lot to me!"
+      ],
+      "text": "Thank you so much, that means a lot!"
+    },
+    {
+      "id": "cre-02",
+      "scene": "creators",
+      "ja": "あなたの作品の大ファンなんです！",
+      "textbook": "I like your artwork very much.",
+      "pronunciationTip": "アイマ ヒュージ ファン ノヴ ユア ワーク！",
+      "nuance": "海外クリエイターに話しかけるときの鉄板オープナー。work（不可算）で「作品全般」。",
+      "casual": 2,
+      "alt": [
+        "I love everything you make!",
+        "I've been following your stuff!"
+      ],
+      "text": "I'm a huge fan of your work!"
+    },
+    {
+      "id": "cre-03",
+      "scene": "creators",
+      "ja": "この作品の雰囲気、すごく好きです",
+      "textbook": "I like the atmosphere of this artwork.",
+      "pronunciationTip": "アイ ラヴ ザ ヴァイブ オヴ ディス ピース",
+      "nuance": "vibe（雰囲気・世界観）と piece（1点の作品）はアート・デザイン界隈の頻出ワード！",
+      "casual": 2,
+      "alt": [
+        "The colors on this are insane!",
+        "Love the mood here."
+      ],
+      "text": "I love the vibe of this piece."
+    },
+    {
+      "id": "cre-04",
+      "scene": "creators",
+      "ja": "これ作るのにどれくらいかかりました？",
+      "textbook": "How many hours did you spend making this?",
+      "pronunciationTip": "ハウ ロン ディッ ディス テイク ユー？",
+      "nuance": "クリエイター同士の会話が一気に盛り上がる自然な質問。",
+      "casual": 2,
+      "alt": [
+        "What's your process like?",
+        "How did you make this?"
+      ],
+      "text": "How long did this take you?"
+    },
+    {
+      "id": "cre-05",
+      "scene": "creators",
+      "ja": "普段どんなツール使ってるんですか？",
+      "textbook": "Which software or tools do you use?",
+      "pronunciationTip": "ワッ ツールズ ドゥユ ユージュアリー ユーズ？",
+      "nuance": "ソフト・画材・カメラなど制作環境の話題を広げる定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "What software do you use?",
+        "What's your setup?"
+      ],
+      "text": "What tools do you usually use?"
+    },
+    {
+      "id": "cre-06",
+      "scene": "creators",
+      "ja": "ぜひ気軽にシェアしてください！",
+      "textbook": "You may share this if you want.",
+      "pronunciationTip": "フィール フリー トゥ シェアリッ！（share itがつながる）",
+      "nuance": "SNS投稿や写真撮影を「遠慮なくどうぞ！」と歓迎するときのスマートな一言。",
+      "casual": 2,
+      "alt": [
+        "Go right ahead and post it!",
+        "Tag me if you post it!"
+      ],
+      "text": "Feel free to share it!"
+    },
+    {
+      "id": "cre-07",
+      "scene": "creators",
+      "ja": "インスタかXやってますか？",
+      "textbook": "Do you have an Instagram or X account?",
+      "pronunciationTip": "アー ユー オン インスタグラム オア エックス？",
+      "nuance": "SNSを聞くときは on + サービス名 を使うのがネイティブ流！",
+      "casual": 2,
+      "alt": [
+        "What's your handle? (ID何？)",
+        "Can I follow you on Insta?"
+      ],
+      "text": "Are you on Instagram or X?"
+    },
+    {
+      "id": "cre-08",
+      "scene": "creators",
+      "ja": "また連絡取り合いましょう！",
+      "textbook": "Let us keep communicating in the future.",
+      "pronunciationTip": "レッツ ステイ イン タッチ！",
+      "nuance": "展示会やイベント、オンライン交流の別れ際に縁をつなぐ温かい定番表現。",
+      "casual": 1,
+      "alt": [
+        "Keep in touch!",
+        "Hit me up anytime!"
+      ],
+      "text": "Let's stay in touch!"
+    },
+    {
+      "id": "cre-09",
+      "scene": "creators",
+      "ja": "いつかぜひコラボしたいです！",
+      "textbook": "I would like to collaborate with you in the future.",
+      "pronunciationTip": "アイド ラヴ トゥ コラブ サムタイム！",
+      "nuance": "collaborate を collab と略すのが海外クリエイター界隈の自然なスタイル。",
+      "casual": 2,
+      "alt": [
+        "We should do a project together!",
+        "Let's work on something sometime!"
+      ],
+      "text": "I'd love to collab sometime!"
+    },
+    {
+      "id": "cre-10",
+      "scene": "creators",
+      "ja": "立ち寄ってくれてありがとう！",
+      "textbook": "Thank you for visiting my booth.",
+      "pronunciationTip": "サンクス フォー ストッピン バイ！",
+      "nuance": "展示会ブース、ギャラリー、配信、SNSコメントなど来てくれた人へのお礼に万能。",
+      "casual": 2,
+      "alt": [
+        "So glad you came by!",
+        "Thanks for checking out my work!"
+      ],
+      "text": "Thanks for stopping by!"
+    },
+    {
+      "id": "trb-01",
+      "scene": "trouble",
+      "ja": "ごめん、もう一回言ってもらえる？",
+      "textbook": "I beg your pardon?",
+      "pronunciationTip": "ソーリー、クジュ セイ ザッ アゲン？",
+      "nuance": "聞き取れなかったときに Pardon? よりずっと自然で丁寧なネイティブ表現。",
+      "casual": 1,
+      "alt": [
+        "Sorry, I missed that.",
+        "Come again? (カジュアル)"
+      ],
+      "text": "Sorry, could you say that again?"
+    },
+    {
+      "id": "trb-02",
+      "scene": "trouble",
+      "ja": "それってどういう意味？",
+      "textbook": "Could you explain what that means?",
+      "pronunciationTip": "ワドゥユ ミーン バイ ザッ？",
+      "nuance": "相手の言葉の意味や意図を確認するときの定番。きつくならないよう語尾はやわらかく。",
+      "casual": 2,
+      "alt": [
+        "What do you mean?",
+        "Wait, how so?"
+      ],
+      "text": "What do you mean by that?"
+    },
+    {
+      "id": "trb-03",
+      "scene": "trouble",
+      "ja": "えーっとね、ちょっと待ってね…",
+      "textbook": "Let me think for a moment.",
+      "pronunciationTip": "レミ シー…（考えながらゆっくり）",
+      "nuance": "日本語の「えーっと」の代わりにこれを使うだけで、会話の沈黙が自然につながる！",
+      "casual": 2,
+      "alt": [
+        "Hmm, let's see...",
+        "Well, you know..."
+      ],
+      "text": "Let me see..."
+    },
+    {
+      "id": "trb-04",
+      "scene": "trouble",
+      "ja": "なんて言ったらいいかな…",
+      "textbook": "How should I express this in English?",
+      "pronunciationTip": "ハウ ドゥ アイ プッ ディス…",
+      "nuance": "ぴったりの表現を探しているときのつなぎフレーズ。ネイティブもよく使う！",
+      "casual": 2,
+      "alt": [
+        "How should I say this...",
+        "What's the word..."
+      ],
+      "text": "How do I put this..."
+    },
+    {
+      "id": "trb-05",
+      "scene": "trouble",
+      "ja": "あ、完全にド忘れしちゃった！",
+      "textbook": "I completely forgot what I wanted to say.",
+      "pronunciationTip": "アイ トータリー ブランクト",
+      "nuance": "単語や名前がパッと出てこないときに笑いに変えられる便利なネイティブ表現。",
+      "casual": 3,
+      "alt": [
+        "My mind went blank.",
+        "It's on the tip of my tongue! (喉まで出かかってる)"
+      ],
+      "text": "I totally blanked."
+    },
+    {
+      "id": "trb-06",
+      "scene": "trouble",
+      "ja": "これ伝わるかな？わかる？",
+      "textbook": "Do you understand what I am saying?",
+      "pronunciationTip": "ダズ ザッ メイク センス？",
+      "nuance": "自分の英語や説明が相手に伝わったか確認する優しい表現。Do you understand? より断然おすすめ！",
+      "casual": 1,
+      "alt": [
+        "Hope that makes sense.",
+        "Know what I mean?"
+      ],
+      "text": "Does that make sense?"
+    },
+    {
+      "id": "trb-07",
+      "scene": "trouble",
+      "ja": "ちょっと待ってね！",
+      "textbook": "Please wait for a second.",
+      "pronunciationTip": "ハン ゴン ナ セカン（Hang on aがつながる）",
+      "nuance": "スマホを調べたり、何かを確認したいときに会話を一時停止する定番。",
+      "casual": 2,
+      "alt": [
+        "Hold on a sec.",
+        "One second!"
+      ],
+      "text": "Hang on a second."
+    },
+    {
+      "id": "trb-08",
+      "scene": "trouble",
+      "ja": "正直、ちょっとわからないんだよね",
+      "textbook": "To be honest, I do not know.",
+      "pronunciationTip": "アイム ナッ シュア、オネスリー",
+      "nuance": "I don't know. だけだとそっけないので、not sure + honestly で柔らかく自然に。",
+      "casual": 2,
+      "alt": [
+        "Hard to say.",
+        "No idea, honestly."
+      ],
+      "text": "I'm not sure, honestly."
+    },
+    {
+      "id": "trb-09",
+      "scene": "trouble",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Please speak more slowly.",
+      "pronunciationTip": "クジュ スピーク ア ビッ スロワー？",
+      "nuance": "ネイティブが早口なときに笑顔で頼める表現。a bit を入れるとすごく柔らかくなる。",
+      "casual": 1,
+      "alt": [
+        "A little slower, please?",
+        "Sorry, that was a bit fast for me."
+      ],
+      "text": "Could you speak a bit slower?"
+    },
+    {
+      "id": "trb-10",
+      "scene": "trouble",
+      "ja": "わかる？言いたいこと伝わる？",
+      "textbook": "Do you understand what I mean?",
+      "pronunciationTip": "ユ ノウ ワライ ミーン？（what Iがワライに変化）",
+      "nuance": "カジュアルな雑談の語尾に添えるネイティブの口癖。リズムよく言うと一気にこなれる。",
+      "casual": 3,
+      "alt": [
+        "Right?",
+        "If you know what I mean."
+      ],
+      "text": "You know what I mean?"
+    }
+  ]
+}

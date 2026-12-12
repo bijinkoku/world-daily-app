@@ -1,0 +1,600 @@
+{
+  "dialogues": [
+    {
+      "id": "cafe-order",
+      "title": "カフェでアイスラテを注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "おしゃれなローカルカフェのカウンター。バリスタとサクッと注文のやりとり。",
+      "partnerName": "Barista",
+      "turns": [
+        {
+          "partnerJa": "こんにちは！調子どう？今日は何にしましょうか？",
+          "userJa": "元気だよ！アイスラテを1つもらえる？",
+          "tip": "プリティ グッ！キャナイ ゲラン アイス ラテ？",
+          "accept": [
+            "can i get an iced latte",
+            "iced latte please",
+            "good can i get an iced latte",
+            "i'll have an iced latte"
+          ],
+          "partnerText": "Hey there! How's it going? What can I get for you today?",
+          "userText": "Pretty good! Can I get an iced latte?"
+        },
+        {
+          "partnerJa": "了解です！店内でお召し上がりですか、持ち帰りですか？",
+          "userJa": "持ち帰りでお願いします。",
+          "tip": "トゥ ゴー、プリーズ",
+          "accept": [
+            "to go please",
+            "to go",
+            "takeaway please"
+          ],
+          "partnerText": "Sure thing! For here or to go?",
+          "userText": "To go, please."
+        },
+        {
+          "partnerJa": "かしこまりました、5ドル50セントです。ほかに何かありますか？",
+          "userJa": "それで大丈夫です。カード使えますか？",
+          "tip": "アイム グッ、サンクス。ドゥユ テイク カーズ？",
+          "accept": [
+            "do you take cards",
+            "can i pay by card",
+            "no thanks do you take cards",
+            "i'm good thanks do you take cards"
+          ],
+          "partnerText": "Awesome, that'll be five fifty. Anything else?",
+          "userText": "I'm good, thanks. Do you take cards?"
+        }
+      ],
+      "closingJa": "はい、ここにタッチしてくださいね。いい一日を！",
+      "closingText": "Yep, just tap right here. Have a good one!"
+    },
+    {
+      "id": "fan-compliment",
+      "title": "海外ファンに作品を褒められた！",
+      "scene": "creators",
+      "icon": "🎨",
+      "level": "初級〜中級",
+      "setting": "展示会やイベント会場で、海外のファンがあなたの作品を見て声をかけてくれた場面。",
+      "partnerName": "Visitor",
+      "turns": [
+        {
+          "partnerJa": "わあ、すみません！あなたの作品の雰囲気すごく好きです。最高ですね！",
+          "userJa": "本当にありがとう、すごく励みになります！",
+          "tip": "センキュー ソー マッチ、ザッ ミーンズ ア ロッ！",
+          "accept": [
+            "thank you so much that means a lot",
+            "thanks so much that means a lot",
+            "that means a lot",
+            "thank you that means a lot"
+          ],
+          "partnerText": "Whoa, excuse me! I love the vibe of your work. It's amazing!",
+          "userText": "Thank you so much, that means a lot!"
+        },
+        {
+          "partnerJa": "ちょっと写真撮ってSNSに載せてもいいですか？",
+          "userJa": "全然いいよ！気軽にシェアしてね！",
+          "tip": "ノー ウォリーズ！フィール フリー トゥ シェアリッ！",
+          "accept": [
+            "feel free to share it",
+            "no worries feel free to share it",
+            "sure feel free to share it",
+            "go ahead"
+          ],
+          "partnerText": "Do you mind if I take a quick photo and post it?",
+          "userText": "No worries! Feel free to share it!"
+        },
+        {
+          "partnerJa": "最高、絶対タグ付けしますね！お話できてよかったです。",
+          "userJa": "立ち寄ってくれてありがとう！いい一日を！",
+          "tip": "サンクス フォー ストッピン バイ！ハヴァ グッ ワン！",
+          "accept": [
+            "thanks for stopping by have a good one",
+            "thanks for stopping by",
+            "thank you for stopping by"
+          ],
+          "partnerText": "Awesome, I'll definitely tag you! Thanks for chatting with me.",
+          "userText": "Thanks for stopping by! Have a good one!"
+        }
+      ],
+      "closingJa": "あなたもね！これからも素敵な作品を楽しみにしています！",
+      "closingText": "You too! Keep up the awesome work!"
+    },
+    {
+      "id": "creator-chat",
+      "title": "海外クリエイターに話しかける",
+      "scene": "creators",
+      "icon": "✨",
+      "level": "中級",
+      "setting": "クリエイター交流イベントで、気になっていた海外アーティストに話しかける場面。",
+      "partnerName": "Alex",
+      "turns": [
+        {
+          "partnerJa": "やあ！作品を見に来てくれてありがとう。",
+          "userJa": "あなたの大ファンなんです！この作品の雰囲気すごく好き！",
+          "tip": "アイマ ヒュージ ファン ノヴ ユア ワーク！アイ ラヴ ザ ヴァイブ オヴ ディス ピース",
+          "accept": [
+            "i'm a huge fan of your work",
+            "i love the vibe of this piece",
+            "huge fan of your work"
+          ],
+          "partnerText": "Hey! Thanks for coming over to check out my stuff.",
+          "userText": "I'm a huge fan of your work! I love the vibe of this piece."
+        },
+        {
+          "partnerJa": "うわあ、最高に嬉しいよ！あなたも作品作ってるの？",
+          "userJa": "うん！普段どんなツール使ってるんですか？",
+          "tip": "イェア！ワッ ツールズ ドゥユ ユージュアリー ユーズ？",
+          "accept": [
+            "what tools do you usually use",
+            "yeah what tools do you usually use",
+            "what tools do you use"
+          ],
+          "partnerText": "Oh wow, that made my day! Do you make art too?",
+          "userText": "Yeah! What tools do you usually use?"
+        },
+        {
+          "partnerJa": "だいたいProcreateとBlenderかな。あなたの作品もぜひ見たいな！",
+          "userJa": "インスタかXやってますか？また連絡取り合いましょう！",
+          "tip": "アー ユー オン インスタグラム オア エックス？レッツ ステイ イン タッチ！",
+          "accept": [
+            "are you on instagram or x",
+            "let's stay in touch",
+            "are you on instagram"
+          ],
+          "partnerText": "Mostly Procreate and Blender. I'd love to check out your stuff too!",
+          "userText": "Are you on Instagram or X? Let's stay in touch!"
+        }
+      ],
+      "closingJa": "もちろん！これが僕のQRコードだよ。ぜひまた連絡しよう！",
+      "closingText": "For sure! Here's my QR code. Let's definitely stay in touch!"
+    },
+    {
+      "id": "catch-up",
+      "title": "友達と久しぶりにバッタリ再会",
+      "scene": "greetings",
+      "icon": "👋",
+      "level": "初級",
+      "setting": "街角でしばらく会っていなかった友達に偶然出会った場面。",
+      "partnerName": "Sam",
+      "turns": [
+        {
+          "partnerJa": "おーい！久しぶり！最近なにしてたの？",
+          "userJa": "会えて嬉しいよ！いつも通り、のんびりしてるよ。",
+          "tip": "グッ トゥ シー ユー！ナッ マッチ、ジャス チリン",
+          "accept": [
+            "good to see you not much just chilling",
+            "not much just chilling",
+            "same as usual"
+          ],
+          "partnerText": "Hey! Long time no see! What have you been up to?",
+          "userText": "Good to see you! Not much, just chilling."
+        },
+        {
+          "partnerJa": "いいね！実は先週から新しいプロジェクト始めたんだ。",
+          "userJa": "マジで！？それ最高じゃん！",
+          "tip": "フォ リアル？ザッツ オーサム！",
+          "accept": [
+            "for real that's awesome",
+            "no way that's awesome",
+            "that's awesome"
+          ],
+          "partnerText": "Nice! I actually just started a new project last week.",
+          "userText": "For real? That's awesome!"
+        },
+        {
+          "partnerJa": "ありがとう！近いうちにコーヒーでも飲もうよ。",
+          "userJa": "いいね、行く行く！またあとでね！",
+          "tip": "アイム ダウン！キャッチャ レイラー！",
+          "accept": [
+            "i'm down catch you later",
+            "sounds good catch you later",
+            "i'm down",
+            "sounds good"
+          ],
+          "partnerText": "Thanks! We should grab coffee sometime soon.",
+          "userText": "I'm down! Catch you later!"
+        }
+      ],
+      "closingJa": "いいね！じゃあまたね！",
+      "closingText": "Sounds good! Take it easy!"
+    },
+    {
+      "id": "weekend-plans",
+      "title": "週末の予定に誘われる・乗る",
+      "scene": "requests",
+      "icon": "🤝",
+      "level": "初級",
+      "setting": "友達から週末のランチやイベントに誘われたときのやりとり。",
+      "partnerName": "Mia",
+      "turns": [
+        {
+          "partnerJa": "ねえ、土曜にみんなで新しいラーメン屋行くんだけど、一緒に来ない？",
+          "userJa": "私も入れて！めっちゃ楽しみ！",
+          "tip": "カウン ミー イン！アイム ソー ハイプト！",
+          "accept": [
+            "count me in i'm so hyped",
+            "i'm down",
+            "count me in",
+            "sounds good"
+          ],
+          "partnerText": "Hey, a few of us are going to that new ramen spot on Saturday. Wanna join?",
+          "userText": "Count me in! I'm so hyped!"
+        },
+        {
+          "partnerJa": "やった！12時で大丈夫？それとも1時がいい？",
+          "userJa": "任せるよ！どっちでもいいよ。",
+          "tip": "アップ トゥ ユー",
+          "accept": [
+            "up to you",
+            "it's up to you",
+            "either works"
+          ],
+          "partnerText": "Awesome! Does noon work for you, or is one o'clock better?",
+          "userText": "Up to you."
+        },
+        {
+          "partnerJa": "オッケー、じゃあ12時半にしよう！",
+          "userJa": "いいね！それでいこう！",
+          "tip": "サウンズ グッ！",
+          "accept": [
+            "sounds good",
+            "sounds great",
+            "you got it"
+          ],
+          "partnerText": "Cool, let's say twelve thirty then!",
+          "userText": "Sounds good!"
+        }
+      ],
+      "closingJa": "やったね！土曜日に会おうね！",
+      "closingText": "Sweet! See you Saturday!"
+    },
+    {
+      "id": "shopping-size",
+      "title": "お店でショッピング＆サイズを聞く",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "海外のセレクトショップで気になるジャケットを見つけた場面。",
+      "partnerName": "Staff",
+      "turns": [
+        {
+          "partnerJa": "いらっしゃいませ！何かあれば声かけてくださいね。",
+          "userJa": "見てるだけです、ありがとう。",
+          "tip": "ジャス ルッキン、サンクス",
+          "accept": [
+            "just looking thanks",
+            "just browsing thanks",
+            "just looking"
+          ],
+          "partnerText": "Hey, welcome in! Let me know if you need help with anything.",
+          "userText": "Just looking, thanks."
+        },
+        {
+          "partnerJa": "ごゆっくりどうぞ！あ、そのジャケット今すごく人気ですよ。",
+          "userJa": "これのMサイズはありますか？",
+          "tip": "ドゥユ ハヴ ディス イナ ミディアム？",
+          "accept": [
+            "do you have this in a medium",
+            "do you have this in medium",
+            "have this in a medium"
+          ],
+          "partnerText": "No problem! Oh, that jacket is super popular right now.",
+          "userText": "Do you have this in a medium?"
+        },
+        {
+          "partnerJa": "はい、こちらです！すごく似合いますね。いかがですか？",
+          "userJa": "これにします！タッチ決済で払えますか？",
+          "tip": "アイル テイク ディス ワン。キャナイ ペイ バイ タップ？",
+          "accept": [
+            "i'll take this one can i pay by tap",
+            "i'll take this one",
+            "can i pay by tap"
+          ],
+          "partnerText": "Yep, right here! Looks great on you. How do you like it?",
+          "userText": "I'll take this one. Can I pay by tap?"
+        }
+      ],
+      "closingJa": "もちろんです！レジへご案内しますね。",
+      "closingText": "Of course! Follow me to the register."
+    },
+    {
+      "id": "restaurant-check",
+      "title": "レストランでおすすめを聞いてお会計",
+      "scene": "cafe",
+      "icon": "🍽️",
+      "level": "初級〜中級",
+      "setting": "カジュアルなビストロで注文して、食後にお会計する流れ。",
+      "partnerName": "Server",
+      "turns": [
+        {
+          "partnerJa": "こんにちは！ご注文はお決まりですか、もう少しお待ちしましょうか？",
+          "userJa": "まだ迷ってるんです。おすすめはどれですか？",
+          "tip": "アイム スティル ディサイディン。ワドゥユ レコメン？",
+          "accept": [
+            "i'm still deciding what do you recommend",
+            "what do you recommend",
+            "still deciding"
+          ],
+          "partnerText": "Hi! Are you ready to order, or do you need a few more minutes?",
+          "userText": "I'm still deciding. What do you recommend?"
+        },
+        {
+          "partnerJa": "グリルサーモンが絶品ですよ！…お待たせしました、ごゆっくり！",
+          "userJa": "あー、これ最高！お腹パンパンだよ。",
+          "tip": "ディス ヒッツ ザ スポッ！アイム スタッフト",
+          "accept": [
+            "this hits the spot i'm stuffed",
+            "this hits the spot",
+            "i'm stuffed"
+          ],
+          "partnerText": "Our grilled salmon is amazing! ...Here you go, enjoy your meal!",
+          "userText": "This hits the spot! I'm stuffed."
+        },
+        {
+          "partnerJa": "気に入っていただけて嬉しいです！デザートメニューはいかがですか？",
+          "userJa": "私はやめとくね、ありがとう。お会計をお願いできますか？",
+          "tip": "アイル パス、サンクス。クダイ ゲッ ザ チェック？",
+          "accept": [
+            "i'll pass thanks could i get the check",
+            "could i get the check",
+            "check please"
+          ],
+          "partnerText": "Glad you liked it! Would you like to see the dessert menu?",
+          "userText": "I'll pass, thanks. Could I get the check?"
+        }
+      ],
+      "closingJa": "かしこまりました！すぐにお持ちしますね。",
+      "closingText": "You got it! I'll bring that right over."
+    },
+    {
+      "id": "ask-again",
+      "title": "早口で聞き取れなかったときの自然な対応",
+      "scene": "trouble",
+      "icon": "💬",
+      "level": "初級〜中級",
+      "setting": "相手が少し早口で話しかけてきて、聞き返しながら会話をつなぐ実践練習。",
+      "partnerName": "Jordan",
+      "turns": [
+        {
+          "partnerJa": "ねえ、ギャラリーのオープニング木曜の6時に変更になったの聞いた？",
+          "userJa": "ごめん、もう一回言ってもらえる？もう少しゆっくり話してもらえますか？",
+          "tip": "ソーリー、クジュ セイ ザッ アゲン？クジュ スピーク ア ビッ スロワー？",
+          "accept": [
+            "sorry could you say that again",
+            "could you speak a bit slower",
+            "say that again"
+          ],
+          "partnerText": "Hey, did you hear they moved the gallery opening to Thursday at six?",
+          "userText": "Sorry, could you say that again? Could you speak a bit slower?"
+        },
+        {
+          "partnerJa": "あ、ごめんごめん！ギャラリーのオープニングが木曜の夕方になったんだって。",
+          "userJa": "なるほどね、納得！ちょっと考えさせてね。",
+          "tip": "メイクス センス。レミ シンカバウリッ",
+          "accept": [
+            "makes sense let me think about it",
+            "makes sense",
+            "let me think about it"
+          ],
+          "partnerText": "Oh, my bad! They moved the gallery opening to Thursday evening.",
+          "userText": "Makes sense. Let me think about it."
+        },
+        {
+          "partnerJa": "全然急がないから大丈夫だよ！来れそうならメッセージしてね。",
+          "userJa": "了解！ありがとう！",
+          "tip": "ユー ガリッ！サンクス！",
+          "accept": [
+            "you got it thanks",
+            "you got it",
+            "sounds good thanks"
+          ],
+          "partnerText": "No rush at all! Just text me if you can make it.",
+          "userText": "You got it! Thanks!"
+        }
+      ],
+      "closingJa": "気にしないで！またすぐ話そうね！",
+      "closingText": "No worries! Talk soon!"
+    },
+    {
+      "id": "running-late",
+      "title": "ちょっと遅刻＆やさしくフォロー",
+      "scene": "feelings",
+      "icon": "⏱️",
+      "level": "初級",
+      "setting": "待ち合わせに少し遅れてしまったときの謝り方と、その後のほっこり雑談。",
+      "partnerName": "Chris",
+      "turns": [
+        {
+          "partnerJa": "おー、来たね！大丈夫だった？",
+          "userJa": "あ、ごめん！私のミス！ちょっと道に迷っちゃって…",
+          "tip": "マイ バッ！アイム カインダ ロスト",
+          "accept": [
+            "my bad i'm kinda lost",
+            "my bad",
+            "sorry i got lost",
+            "i'm kinda lost"
+          ],
+          "partnerText": "Hey! There you are. Everything okay?",
+          "userText": "My bad! I'm kinda lost."
+        },
+        {
+          "partnerJa": "はは、気にすんなよ！この辺ほんと分かりにくいもんね。",
+          "userJa": "あーよかった、ホッとした！",
+          "tip": "ワラ リリーフ！",
+          "accept": [
+            "what a relief",
+            "that's a relief",
+            "thank goodness"
+          ],
+          "partnerText": "Haha, don't sweat it! This neighborhood is super confusing.",
+          "userText": "What a relief!"
+        },
+        {
+          "partnerJa": "そういえばさっき新しい投稿見たよ。完璧じゃん！",
+          "userJa": "おかげで最高の一日になったよ！",
+          "tip": "ザッ メイド マイ デイ",
+          "accept": [
+            "that made my day",
+            "you made my day",
+            "thank you so much"
+          ],
+          "partnerText": "By the way, I saw your new post earlier. You nailed it!",
+          "userText": "That made my day."
+        }
+      ],
+      "closingJa": "マジですごかったよ！さあ、何か食べに行こう！",
+      "closingText": "Seriously, it looked amazing! Come on, let's grab a bite."
+    },
+    {
+      "id": "travel-help",
+      "title": "旅先で写真をお願い＆駅を聞く",
+      "scene": "travel",
+      "icon": "✈️",
+      "level": "初級",
+      "setting": "観光スポットで親切そうな地元の人に話しかける場面。",
+      "partnerName": "Local",
+      "turns": [
+        {
+          "partnerJa": "こんにちは！今日は景色がきれいですね。",
+          "userJa": "ほんとそれ！写真を撮ってもらえますか？",
+          "tip": "テル ミー アバウリッ。クジュ テイカ フォト フォー ラス？",
+          "accept": [
+            "could you take a photo for us",
+            "could you take a photo for me",
+            "take a photo for us"
+          ],
+          "partnerText": "Hey there! Beautiful view today, isn't it?",
+          "userText": "Tell me about it. Could you take a photo for us?"
+        },
+        {
+          "partnerJa": "もちろんです！はいチーズ…撮れましたよ！どうぞ。",
+          "userJa": "すごいじゃん！一番近い駅はどこですか？",
+          "tip": "ザッツ オーサム！ウェアズ ザ ニアレス ステイション？",
+          "accept": [
+            "where's the nearest station",
+            "that's awesome where's the nearest station",
+            "where is the nearest station"
+          ],
+          "partnerText": "Of course! Say cheese... Got it! Here you go.",
+          "userText": "That's awesome! Where's the nearest station?"
+        },
+        {
+          "partnerJa": "まっすぐ2ブロック行って左折ですよ。すぐわかります！",
+          "userJa": "どれくらい時間かかりますか？",
+          "tip": "ハウ ロン ダジッ テイク？",
+          "accept": [
+            "how long does it take",
+            "how long will it take",
+            "how far is it"
+          ],
+          "partnerText": "Just go straight two blocks and turn left. You can't miss it!",
+          "userText": "How long does it take?"
+        }
+      ],
+      "closingJa": "歩いて5分くらいですよ。いい旅を！",
+      "closingText": "About five minutes on foot. Enjoy your trip!"
+    },
+    {
+      "id": "creator-collab",
+      "title": "海外クリエイターとコラボのきっかけ作り",
+      "scene": "creators",
+      "icon": "🚀",
+      "level": "中級",
+      "setting": "オンラインやイベントで意気投合したクリエイターと次の展開につなげる会話。",
+      "partnerName": "Taylor",
+      "turns": [
+        {
+          "partnerJa": "あなたの作風すごく好き！最新の作品ってどれくらいかかったの？",
+          "userJa": "えーっとね…だいたい3日かな。伝わるかな？",
+          "tip": "レミ シー…アバウト スリー デイズ。ダズ ザッ メイク センス？",
+          "accept": [
+            "let me see",
+            "about three days",
+            "does that make sense"
+          ],
+          "partnerText": "I really like your style! How long did your latest piece take you?",
+          "userText": "Let me see... about three days. Does that make sense?"
+        },
+        {
+          "partnerJa": "めっちゃわかる！あの描き込み量ですごく早いね。",
+          "userJa": "本当にありがとう！いつかぜひコラボしたいです！",
+          "tip": "センキュー ソー マッチ！アイド ラヴ トゥ コラブ サムタイム！",
+          "accept": [
+            "i'd love to collab sometime",
+            "thank you so much i'd love to collab sometime",
+            "love to collab"
+          ],
+          "partnerText": "Totally! That's super fast for that level of detail.",
+          "userText": "Thank you so much! I'd love to collab sometime!"
+        },
+        {
+          "partnerJa": "ぜひぜひ！アイデア浮かんだらいつでもDMしてね。",
+          "userJa": "いいね！それでいこう！また連絡取り合いましょう！",
+          "tip": "サウンズ グッ！レッツ ステイ イン タッチ！",
+          "accept": [
+            "sounds good let's stay in touch",
+            "let's stay in touch",
+            "sounds good"
+          ],
+          "partnerText": "I'm totally down! Shoot me a DM whenever you have an idea.",
+          "userText": "Sounds good! Let's stay in touch!"
+        }
+      ],
+      "closingJa": "楽しみにしてるよ！じゃあまたね！",
+      "closingText": "Can't wait! Catch you later!"
+    },
+    {
+      "id": "tough-day",
+      "title": "疲れた日の雑談＆共感トーク",
+      "scene": "feelings",
+      "icon": "🌙",
+      "level": "初級〜中級",
+      "setting": "仕事や制作でくたくたの夜、友達と軽く近況を話し合う場面。",
+      "partnerName": "Jamie",
+      "turns": [
+        {
+          "partnerJa": "やあ！今日はどんな一日だった？",
+          "userJa": "今日はちょっとヘトヘトだよ。",
+          "tip": "アイム カインダ ビート",
+          "accept": [
+            "i'm kinda beat",
+            "i am kinda beat",
+            "kinda beat",
+            "i'm tired"
+          ],
+          "partnerText": "Hey! How's your day going?",
+          "userText": "I'm kinda beat."
+        },
+        {
+          "partnerJa": "わかるよ。僕も今日は仕事がバタバタだったんだ。",
+          "userJa": "ほんとそれ！そういうこともあるよね。",
+          "tip": "テル ミー アバウリッ。イッ ハプンズ",
+          "accept": [
+            "tell me about it it happens",
+            "tell me about it",
+            "it happens"
+          ],
+          "partnerText": "I hear you. Work was crazy for me today too.",
+          "userText": "Tell me about it. It happens."
+        },
+        {
+          "partnerJa": "あとで軽く飲みに行く？それとも今日はもう休む？",
+          "userJa": "また今度にしようかな。無理しないでね！",
+          "tip": "メイビー ネクス タイム。テイ キッ イージー！",
+          "accept": [
+            "maybe next time take it easy",
+            "maybe next time",
+            "take it easy"
+          ],
+          "partnerText": "Wanna grab a drink later, or are you gonna call it a night?",
+          "userText": "Maybe next time. Take it easy!"
+        }
+      ],
+      "closingJa": "たしかにね！今夜はゆっくり休んでね。",
+      "closingText": "Fair enough! Get some good rest tonight."
+    }
+  ]
+}

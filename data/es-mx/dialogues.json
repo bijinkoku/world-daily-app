@@ -1,0 +1,115 @@
+{
+  "dialogues": [
+    {
+      "id": "mx-cafe-order",
+      "title": "メキシコシティのカフェで注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "ローマ地区（Roma Norte）のおしゃれなカフェでアイスコーヒーを注文する場面。",
+      "partnerName": "バリスタ",
+      "turns": [
+        {
+          "partnerText": "¡Hola! ¿Qué onda? ¿Qué te preparo hoy?",
+          "partnerJa": "こんにちは！調子どう？今日は何を作りましょうか？",
+          "userJa": "アイスコーヒーを1つもらえますか？",
+          "userText": "¿Me das un café helado, por favor?",
+          "tip": "メ ダス ウン カフェ エラード、ポル ファボール？",
+          "accept": ["me das un cafe helado por favor", "un cafe helado por favor"]
+        },
+        {
+          "partnerText": "¡Claro que sí! ¿Para aquí o para llevar?",
+          "partnerJa": "もちろんです！店内ですか、持ち帰りですか？",
+          "userJa": "持ち帰りでお願いします。",
+          "userText": "Para llevar, por favor.",
+          "tip": "パラ ジェバール、ポル ファボール",
+          "accept": ["para llevar por favor", "para llevar"]
+        },
+        {
+          "partnerText": "Listo, aquí tienes tu café. ¡Disfrútalo!",
+          "partnerJa": "お待たせ、コーヒーどうぞ。楽しんでね！",
+          "userJa": "これめっちゃ美味しい！最高！",
+          "userText": "¡Está buenísimo!",
+          "tip": "エスタ ブエニシモ！",
+          "accept": ["esta buenisimo", "que rico"]
+        }
+      ],
+      "closingText": "¡Qué buena onda! ¡Nos vemos luego!",
+      "closingJa": "嬉しいな！またね！"
+    },
+    {
+      "id": "mx-creator-chat",
+      "title": "メキシコのアーティストと交流",
+      "scene": "creators",
+      "icon": "🎨",
+      "level": "初級〜中級",
+      "setting": "メキシコシティのアートマーケットで、素敵なイラストを描く現地作家に話しかける場面。",
+      "partnerName": "ディエゴ",
+      "turns": [
+        {
+          "partnerText": "¡Hola! Bienvenido, pasa a ver mis ilustraciones.",
+          "partnerJa": "やあ！ようこそ、よかったらイラスト見ていってね。",
+          "userJa": "あなたの作品の雰囲気すごく好きです！めっちゃいいね！",
+          "userText": "¡Me encanta la vibra de tu obra! ¡Qué padre!",
+          "tip": "メ エンカンタ ラ ビブラ デ トゥ オブラ！ケ パドレ！",
+          "accept": ["me encanta la vibra de tu obra", "que padre"]
+        },
+        {
+          "partnerText": "¡Órale, mil gracias! ¿Tú también dibujas?",
+          "partnerJa": "おおっ、本当にありがとう！君も絵を描くの？",
+          "userJa": "もちろん！インスタやってますか？",
+          "userText": "¡Claro que sí! ¿Tienes Instagram?",
+          "tip": "クラロ ケ シ！ティエネス インスタグラム？",
+          "accept": ["claro que si tienes instagram", "tienes instagram"]
+        },
+        {
+          "partnerText": "¡Sí, claro! Aquí está mi cuenta. Seguimos en contacto.",
+          "partnerJa": "もちろん！これが僕のアカウントだよ。また連絡しよう！",
+          "userJa": "めっちゃ親切！またね！",
+          "userText": "¡Qué buena onda! ¡Nos vemos luego!",
+          "tip": "ケ ブエナ オンダ！ノス ベモス ルエゴ！",
+          "accept": ["que buena onda nos vemos luego", "nos vemos luego"]
+        }
+      ],
+      "closingText": "¡Órale! ¡Cuídate mucho!",
+      "closingJa": "よし！気をつけてね！"
+    },
+    {
+      "id": "mx-mande-trouble",
+      "title": "メキシコ流「¿Mande?」で聞き返す",
+      "scene": "trouble",
+      "icon": "💬",
+      "level": "初級",
+      "setting": "市場で店員さんのスペイン語が速くて聞き取れず、メキシコ流に可愛く聞き返す場面。",
+      "partnerName": "お店の人",
+      "turns": [
+        {
+          "partnerText": "¿Va a querer salsa verde o roja en sus tacos?",
+          "partnerJa": "タコスのサルサは緑と赤どっちにしますか？",
+          "userJa": "はい？（もう一度お願いできますか？）",
+          "userText": "¿Mande?",
+          "tip": "マンデ？",
+          "accept": ["mande", "perdon"]
+        },
+        {
+          "partnerText": "Que si quiere salsa verde o roja, güero.",
+          "partnerJa": "サルサは緑か赤か聞いてるんですよ。",
+          "userJa": "もう少しゆっくり話してもらえますか？スペイン語はまだ勉強中なんです。",
+          "userText": "¿Puede hablar un poquito más despacio? Estoy aprendiendo español todavía.",
+          "tip": "プエデ アブラール ウン ポキト マス デスパシオ？エストイ アプレンディエンド エスパニョール トダビア",
+          "accept": ["puede hablar un poquito mas despacio", "estoy aprendiendo espanol todavia"]
+        },
+        {
+          "partnerText": "¡No pasa nada! Salsa verde o roja, ¿cuál prefiere?",
+          "partnerJa": "全然大丈夫！緑のサルサか赤のサルサ、どっちがいい？",
+          "userJa": "了解！ありがとう！",
+          "userText": "¡Órale! ¡Muchas gracias!",
+          "tip": "オラレ！ムーチャス グラシアス！",
+          "accept": ["orale muchas gracias", "muchas gracias"]
+        }
+      ],
+      "closingText": "¡Con mucho gusto! ¡Buen provecho!",
+      "closingJa": "喜んで！召し上がれ！"
+    }
+  ]
+}

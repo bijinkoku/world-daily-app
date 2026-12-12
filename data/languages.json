@@ -1,0 +1,73 @@
+{
+  "defaultLang": "en",
+  "languages": [
+    {
+      "id": "en",
+      "name": "英語",
+      "nativeName": "English",
+      "region": "US / Global",
+      "flag": "🇺🇸",
+      "speechLang": "en-US",
+      "preferredVoices": ["Samantha", "Google US English", "Alex", "Karen", "Daniel"],
+      "accent": "#10b981",
+      "accent2": "#06b6d4",
+      "scriptType": "latin",
+      "tagline": "ちょうどいい英語 × 瞬発力 × 発音チェック",
+      "textbookLabel": "教科書英語",
+      "altLabel": "別の言い方",
+      "searchPlaceholder": "英語・日本語で検索（例：ラテ、すごい、コラボ）",
+      "statusLabel": "80フレーズ"
+    },
+    {
+      "id": "ko",
+      "name": "韓国語",
+      "nativeName": "한국어",
+      "region": "Seoul / Korea",
+      "flag": "🇰🇷",
+      "speechLang": "ko-KR",
+      "preferredVoices": ["Yuna", "Google 한국의", "Sora", "Minji", "SunHi"],
+      "accent": "#38bdf8",
+      "accent2": "#f472b6",
+      "scriptType": "hangul",
+      "tagline": "ちょうどいい韓国語 × 連音のコツ × パンマル",
+      "textbookLabel": "フォーマル表現",
+      "altLabel": "別の言い方・パンマル",
+      "searchPlaceholder": "韓国語・日本語で検索（例：アメリカーノ、すごい、コラボ）",
+      "statusLabel": "80フレーズ"
+    },
+    {
+      "id": "es-mx",
+      "name": "メキシコスペイン語",
+      "nativeName": "Español (MX)",
+      "region": "Mexico Local",
+      "flag": "🇲🇽",
+      "speechLang": "es-MX",
+      "preferredVoices": ["Paulina", "Juan", "Google español de Estados Unidos", "Monica", "Dalia"],
+      "accent": "#f97316",
+      "accent2": "#14b8a6",
+      "scriptType": "latin",
+      "tagline": "メキシコ現地ネイティブのリアル日常会話",
+      "textbookLabel": "標準スペイン語 / 丁寧表現",
+      "altLabel": "現地スラング・別の言い方",
+      "searchPlaceholder": "スペイン語・日本語で検索（例：タコス、いいね、ちょっと）",
+      "statusLabel": "24フレーズ (試作)"
+    },
+    {
+      "id": "zh-tw",
+      "name": "台湾華語",
+      "nativeName": "繁體中文 (台灣)",
+      "region": "Taiwan Local",
+      "flag": "🇹🇼",
+      "speechLang": "zh-TW",
+      "preferredVoices": ["Meijia", "Google 國語（臺灣）", "HsiaoChen", "Tingting"],
+      "accent": "#eab308",
+      "accent2": "#22c55e",
+      "scriptType": "cjk",
+      "tagline": "台湾でそのまま通じる日常フレーズ＆繁体字",
+      "textbookLabel": "フォーマル / 中国本土との違い",
+      "altLabel": "台湾らしい言い換え",
+      "searchPlaceholder": "台湾華語・ピンイン・日本語で検索（例：タピオカ、大丈夫、夜市）",
+      "statusLabel": "24フレーズ (試作)"
+    }
+  ]
+}
