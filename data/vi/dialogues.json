@@ -1,0 +1,52 @@
+{
+  "dialogues": [
+    {
+      "id": "vi-cafe-order",
+      "title": "ホーチミンのカフェで練乳コーヒー注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "ホーチミンのローカルカフェで定番のベトナムコーヒーを注文する場面。",
+      "partnerName": "店員",
+      "turns": [
+        { "partnerText": "Xin chào! Bạn dùng gì ạ?", "partnerJa": "こんにちは！何になさいますか？", "userJa": "ベトナム練乳アイスコーヒーを1つください。", "userText": "Cho tôi một cà phê sữa đá.", "tip": "チョー トイ モット カフェ スア ダー", "accept": ["cho toi mot ca phe sua da", "ca phe sua da"] },
+        { "partnerText": "Vâng, cà phê của bạn đây ạ!", "partnerJa": "はい、コーヒーお待たせしました！", "userJa": "めっちゃ美味しい！", "userText": "Ngon quá!", "tip": "ンゴン クワー！", "accept": ["ngon qua", "ngon lam"] },
+        { "partnerText": "Cảm ơn bạn nhiều nhé!", "partnerJa": "ありがとうございます！", "userJa": "お会計お願いします！", "userText": "Tính tiền giúp tôi nhé!", "tip": "ティン ティエン ズップ トイ ニェ！", "accept": ["tinh tien giup toi nhe", "tinh tien"] }
+      ],
+      "closingText": "Cảm ơn bạn, hẹn gặp lại nhé!",
+      "closingJa": "ありがとうございました、またお越しくださいね！"
+    },
+    {
+      "id": "vi-market-shop",
+      "title": "ハノイ旧市街でお買い物＆写真",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "ハノイの雑貨屋で値段を聞き、お店の前で写真をお願いする場面。",
+      "partnerName": "お店の人",
+      "turns": [
+        { "partnerText": "Xin chào! Xem thoải mái nhé!", "partnerJa": "こんにちは！自由に見ていってね！", "userJa": "これいくらですか？", "userText": "Cái này bao nhiêu tiền?", "tip": "カイ ナイ バオ ニエウ ティエン？", "accept": ["cai nay bao nhieu tien", "bao nhieu tien"] },
+        { "partnerText": "Một trăm nghìn đồng nhé!", "partnerJa": "10万ドンだよ！", "userJa": "OK！それでいいよ！", "userText": "Được rồi!", "tip": "ドゥオック ゾイ！", "accept": ["duoc roi", "ok"] },
+        { "partnerText": "Cảm ơn bạn! Chúc bạn du lịch vui vẻ!", "partnerJa": "ありがとう！楽しい旅をね！", "userJa": "また今度会おうね！", "userText": "Hẹn gặp lại nhé!", "tip": "ヘン ガップ ライ ニェ！", "accept": ["hen gap lai nhe", "tam biet"] }
+      ],
+      "closingText": "Tạm biệt, đi cẩn thận nhé!",
+      "closingJa": "バイバイ、気をつけてね！"
+    },
+    {
+      "id": "vi-friend-chat",
+      "title": "旅先で友達になってインスタ交換",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "ダナンのカフェで話が弾んだベトナムの友達とSNS交換する場面。",
+      "partnerName": "ラン",
+      "turns": [
+        { "partnerText": "Ồ, bạn nói tiếng Việt giỏi quá!", "partnerJa": "わあ、ベトナム語すごく上手だね！", "userJa": "ベトナム語を勉強中なんです。", "userText": "Tôi đang học tiếng Việt.", "tip": "トイ ダン ホック ティエン ヴィエット", "accept": ["toi dang hoc tieng viet"] },
+        { "partnerText": "Hay quá! Bạn thấy Việt Nam thế nào?", "partnerJa": "いいね！ベトナムはどう？", "userJa": "今日すごく楽しかった！インスタ使ってますか？", "userText": "Hôm nay vui lắm! Bạn có dùng Instagram không?", "tip": "ホム ナイ ヴイ ラム！バン コー ズン インスタグラム コン？", "accept": ["ban co dung instagram khong", "hom nay vui lam"] },
+        { "partnerText": "Có chứ! Đây là Instagram của mình.", "partnerJa": "もちろん！これが私のインスタだよ。", "userJa": "めっちゃ嬉しい！また今度会おうね！", "userText": "Vui quá! Hẹn gặp lại nhé!", "tip": "ヴイ クワー！ヘン ガップ ライ ニェ！", "accept": ["vui qua hen gap lai nhe", "hen gap lai nhe"] }
+      ],
+      "closingText": "Giữ liên lạc nhé, tạm biệt!",
+      "closingJa": "また連絡しようね、バイバイ！"
+    }
+  ]
+}

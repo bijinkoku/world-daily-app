@@ -54,7 +54,7 @@
     {
       "id": "fan-compliment",
       "title": "海外ファンに作品を褒められた！",
-      "scene": "creators",
+      "scene": "social",
       "icon": "🎨",
       "level": "初級〜中級",
       "setting": "展示会やイベント会場で、海外のファンがあなたの作品を見て声をかけてくれた場面。",
@@ -105,7 +105,7 @@
     {
       "id": "creator-chat",
       "title": "海外クリエイターに話しかける",
-      "scene": "creators",
+      "scene": "social",
       "icon": "✨",
       "level": "中級",
       "setting": "クリエイター交流イベントで、気になっていた海外アーティストに話しかける場面。",
@@ -500,7 +500,7 @@
     {
       "id": "creator-collab",
       "title": "海外クリエイターとコラボのきっかけ作り",
-      "scene": "creators",
+      "scene": "social",
       "icon": "🚀",
       "level": "中級",
       "setting": "オンラインやイベントで意気投合したクリエイターと次の展開につなげる会話。",

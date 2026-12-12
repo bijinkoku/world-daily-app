@@ -15,7 +15,10 @@
           "userJa": "アイスコーヒーを1つもらえますか？",
           "userText": "¿Me das un café helado, por favor?",
           "tip": "メ ダス ウン カフェ エラード、ポル ファボール？",
-          "accept": ["me das un cafe helado por favor", "un cafe helado por favor"]
+          "accept": [
+            "me das un cafe helado por favor",
+            "un cafe helado por favor"
+          ]
         },
         {
           "partnerText": "¡Claro que sí! ¿Para aquí o para llevar?",
@@ -23,7 +26,10 @@
           "userJa": "持ち帰りでお願いします。",
           "userText": "Para llevar, por favor.",
           "tip": "パラ ジェバール、ポル ファボール",
-          "accept": ["para llevar por favor", "para llevar"]
+          "accept": [
+            "para llevar por favor",
+            "para llevar"
+          ]
         },
         {
           "partnerText": "Listo, aquí tienes tu café. ¡Disfrútalo!",
@@ -31,7 +37,10 @@
           "userJa": "これめっちゃ美味しい！最高！",
           "userText": "¡Está buenísimo!",
           "tip": "エスタ ブエニシモ！",
-          "accept": ["esta buenisimo", "que rico"]
+          "accept": [
+            "esta buenisimo",
+            "que rico"
+          ]
         }
       ],
       "closingText": "¡Qué buena onda! ¡Nos vemos luego!",
@@ -40,7 +49,7 @@
     {
       "id": "mx-creator-chat",
       "title": "メキシコのアーティストと交流",
-      "scene": "creators",
+      "scene": "social",
       "icon": "🎨",
       "level": "初級〜中級",
       "setting": "メキシコシティのアートマーケットで、素敵なイラストを描く現地作家に話しかける場面。",
@@ -52,7 +61,10 @@
           "userJa": "あなたの作品の雰囲気すごく好きです！めっちゃいいね！",
           "userText": "¡Me encanta la vibra de tu obra! ¡Qué padre!",
           "tip": "メ エンカンタ ラ ビブラ デ トゥ オブラ！ケ パドレ！",
-          "accept": ["me encanta la vibra de tu obra", "que padre"]
+          "accept": [
+            "me encanta la vibra de tu obra",
+            "que padre"
+          ]
         },
         {
           "partnerText": "¡Órale, mil gracias! ¿Tú también dibujas?",
@@ -60,7 +72,10 @@
           "userJa": "もちろん！インスタやってますか？",
           "userText": "¡Claro que sí! ¿Tienes Instagram?",
           "tip": "クラロ ケ シ！ティエネス インスタグラム？",
-          "accept": ["claro que si tienes instagram", "tienes instagram"]
+          "accept": [
+            "claro que si tienes instagram",
+            "tienes instagram"
+          ]
         },
         {
           "partnerText": "¡Sí, claro! Aquí está mi cuenta. Seguimos en contacto.",
@@ -68,7 +83,10 @@
           "userJa": "めっちゃ親切！またね！",
           "userText": "¡Qué buena onda! ¡Nos vemos luego!",
           "tip": "ケ ブエナ オンダ！ノス ベモス ルエゴ！",
-          "accept": ["que buena onda nos vemos luego", "nos vemos luego"]
+          "accept": [
+            "que buena onda nos vemos luego",
+            "nos vemos luego"
+          ]
         }
       ],
       "closingText": "¡Órale! ¡Cuídate mucho!",
@@ -89,7 +107,10 @@
           "userJa": "はい？（もう一度お願いできますか？）",
           "userText": "¿Mande?",
           "tip": "マンデ？",
-          "accept": ["mande", "perdon"]
+          "accept": [
+            "mande",
+            "perdon"
+          ]
         },
         {
           "partnerText": "Que si quiere salsa verde o roja, güero.",
@@ -97,7 +118,10 @@
           "userJa": "もう少しゆっくり話してもらえますか？スペイン語はまだ勉強中なんです。",
           "userText": "¿Puede hablar un poquito más despacio? Estoy aprendiendo español todavía.",
           "tip": "プエデ アブラール ウン ポキト マス デスパシオ？エストイ アプレンディエンド エスパニョール トダビア",
-          "accept": ["puede hablar un poquito mas despacio", "estoy aprendiendo espanol todavia"]
+          "accept": [
+            "puede hablar un poquito mas despacio",
+            "estoy aprendiendo espanol todavia"
+          ]
         },
         {
           "partnerText": "¡No pasa nada! Salsa verde o roja, ¿cuál prefiere?",
@@ -105,7 +129,10 @@
           "userJa": "了解！ありがとう！",
           "userText": "¡Órale! ¡Muchas gracias!",
           "tip": "オラレ！ムーチャス グラシアス！",
-          "accept": ["orale muchas gracias", "muchas gracias"]
+          "accept": [
+            "orale muchas gracias",
+            "muchas gracias"
+          ]
         }
       ],
       "closingText": "¡Con mucho gusto! ¡Buen provecho!",

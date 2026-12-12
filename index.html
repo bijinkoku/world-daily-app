@@ -15,7 +15,7 @@
   <title>World Daily — ちょうどいい世界の日常フレーズ</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
-  <link rel="stylesheet" href="styles.css?v=1" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
   <script>if (window.self !== window.top || location.search.includes('embedded=1')) document.body.classList.add('embedded');</script>
@@ -34,6 +34,9 @@
           </div>
         </div>
         <div class="header-stats">
+          <button id="openLangModalBtn" type="button" class="all-langs-btn" aria-label="すべての言語をエリア別に選ぶ">
+            🌐 言語一覧
+          </button>
           <button id="copyLangLinkBtn" type="button" class="link-copy-btn" title="この言語の直リンクをコピー">🔗</button>
           <div class="progress-pill" aria-label="習得進捗">
             習得 <strong id="masteredCount">0</strong> / <span id="totalCount">0</span>
@@ -223,9 +226,23 @@
     </main>
   </div>
 
+  <!-- All Languages Area Modal -->
+  <div id="langModal" class="lang-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
+    <div class="lang-modal-card">
+      <div class="lang-modal-head">
+        <div>
+          <h2 id="langModalTitle" class="lang-modal-title">🌐 言語・地域を選ぶ</h2>
+          <p class="lang-modal-sub">選んだ言語のデータだけを読み込むので、何言語増えても軽快に動きます</p>
+        </div>
+        <button id="closeLangModalBtn" type="button" class="lang-modal-close" aria-label="閉じる">✕</button>
+      </div>
+      <div id="langModalBody" class="lang-modal-body"></div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=1"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>

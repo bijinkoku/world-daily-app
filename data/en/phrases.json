@@ -43,11 +43,11 @@
       "desc": "嬉しい・疲れた・ごめん・気にしないで、を自然に伝える"
     },
     {
-      "id": "creators",
-      "title": "海外クリエイター＆ファン交流",
-      "icon": "🎨",
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
       "color": "#14b8a6",
-      "desc": "作品を褒められた返し、SNS交換、展示会やコラボの雑談表現"
+      "desc": "趣味トーク、褒め言葉、SNS交換など友達づくりに役立つ表現"
     },
     {
       "id": "trouble",
@@ -900,7 +900,7 @@
     },
     {
       "id": "cre-01",
-      "scene": "creators",
+      "scene": "social",
       "ja": "本当にありがとう、すごく励みになります！",
       "textbook": "Thank you very much. I appreciate your compliment.",
       "pronunciationTip": "センキュー ソー マッチ、ザッ ミーンズ ア ロッ！",
@@ -914,7 +914,7 @@
     },
     {
       "id": "cre-02",
-      "scene": "creators",
+      "scene": "social",
       "ja": "あなたの作品の大ファンなんです！",
       "textbook": "I like your artwork very much.",
       "pronunciationTip": "アイマ ヒュージ ファン ノヴ ユア ワーク！",
@@ -928,7 +928,7 @@
     },
     {
       "id": "cre-03",
-      "scene": "creators",
+      "scene": "social",
       "ja": "この作品の雰囲気、すごく好きです",
       "textbook": "I like the atmosphere of this artwork.",
       "pronunciationTip": "アイ ラヴ ザ ヴァイブ オヴ ディス ピース",
@@ -942,7 +942,7 @@
     },
     {
       "id": "cre-04",
-      "scene": "creators",
+      "scene": "social",
       "ja": "これ作るのにどれくらいかかりました？",
       "textbook": "How many hours did you spend making this?",
       "pronunciationTip": "ハウ ロン ディッ ディス テイク ユー？",
@@ -956,7 +956,7 @@
     },
     {
       "id": "cre-05",
-      "scene": "creators",
+      "scene": "social",
       "ja": "普段どんなツール使ってるんですか？",
       "textbook": "Which software or tools do you use?",
       "pronunciationTip": "ワッ ツールズ ドゥユ ユージュアリー ユーズ？",
@@ -970,7 +970,7 @@
     },
     {
       "id": "cre-06",
-      "scene": "creators",
+      "scene": "social",
       "ja": "ぜひ気軽にシェアしてください！",
       "textbook": "You may share this if you want.",
       "pronunciationTip": "フィール フリー トゥ シェアリッ！（share itがつながる）",
@@ -984,7 +984,7 @@
     },
     {
       "id": "cre-07",
-      "scene": "creators",
+      "scene": "social",
       "ja": "インスタかXやってますか？",
       "textbook": "Do you have an Instagram or X account?",
       "pronunciationTip": "アー ユー オン インスタグラム オア エックス？",
@@ -998,7 +998,7 @@
     },
     {
       "id": "cre-08",
-      "scene": "creators",
+      "scene": "social",
       "ja": "また連絡取り合いましょう！",
       "textbook": "Let us keep communicating in the future.",
       "pronunciationTip": "レッツ ステイ イン タッチ！",
@@ -1012,7 +1012,7 @@
     },
     {
       "id": "cre-09",
-      "scene": "creators",
+      "scene": "social",
       "ja": "いつかぜひコラボしたいです！",
       "textbook": "I would like to collaborate with you in the future.",
       "pronunciationTip": "アイド ラヴ トゥ コラブ サムタイム！",
@@ -1026,7 +1026,7 @@
     },
     {
       "id": "cre-10",
-      "scene": "creators",
+      "scene": "social",
       "ja": "立ち寄ってくれてありがとう！",
       "textbook": "Thank you for visiting my booth.",
       "pronunciationTip": "サンクス フォー ストッピン バイ！",

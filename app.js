@@ -15,6 +15,7 @@ const SpeechRec = typeof window !== 'undefined'
 const speechSynthOk = typeof window !== 'undefined' && 'speechSynthesis' in window;
 
 const state = {
+  areas: [],
   languages: [],
   currentLang: null,
   langCache: {},
@@ -1507,12 +1508,71 @@ function renderLangSwitcher() {
     btn.style.setProperty('--pill-accent', lang.accent);
     btn.innerHTML = `
       <span class="lang-dot"></span>
-      <span>${escapeHtml(lang.flag)} ${escapeHtml(lang.name)}</span>
+      <span>${escapeHtml(lang.flag)} ${escapeHtml(lang.shortName || lang.name)}</span>
       <span class="lang-pill-meta">${escapeHtml(lang.statusLabel || '')}</span>
     `;
     btn.addEventListener('click', () => switchLanguage(lang.id, true));
     nav.appendChild(btn);
+    if (isActive) {
+      requestAnimationFrame(() => {
+        try { btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch (_) {}
+      });
+    }
   });
+}
+
+function renderLangModal() {
+  const body = document.getElementById('langModalBody');
+  if (!body) return;
+  body.innerHTML = '';
+
+  const areas = state.areas.length ? state.areas : [{ id: 'all', title: 'すべての言語', icon: '🌐', desc: '' }];
+  areas.forEach(area => {
+    const langs = area.id === 'all'
+      ? state.languages
+      : state.languages.filter(l => l.area === area.id);
+    if (!langs.length) return;
+
+    const section = document.createElement('div');
+    section.className = 'area-group';
+    section.innerHTML = `
+      <div class="area-group-head">
+        <span class="area-group-title">${escapeHtml(area.icon || '🌐')} ${escapeHtml(area.title)}</span>
+        <span class="area-group-desc">${escapeHtml(area.desc || '')}</span>
+      </div>
+      <div class="area-lang-grid"></div>
+    `;
+    const grid = section.querySelector('.area-lang-grid');
+    langs.forEach(lang => {
+      const card = document.createElement('button');
+      card.type = 'button';
+      const isActive = state.currentLang && state.currentLang.id === lang.id;
+      card.className = `area-lang-card${isActive ? ' active' : ''}`;
+      card.style.setProperty('--card-accent', lang.accent);
+      card.innerHTML = `
+        <div class="area-lang-top">
+          <span class="area-lang-name">${escapeHtml(lang.flag)} ${escapeHtml(lang.name)}</span>
+          <span class="area-lang-count">${escapeHtml(lang.statusLabel || '')}</span>
+        </div>
+        <div class="area-lang-native">${escapeHtml(lang.nativeName)} · ${escapeHtml(lang.region || '')}</div>
+      `;
+      card.addEventListener('click', () => {
+        closeLangModal();
+        switchLanguage(lang.id, true);
+      });
+      grid.appendChild(card);
+    });
+    body.appendChild(section);
+  });
+}
+
+function openLangModal() {
+  renderLangModal();
+  document.getElementById('langModal')?.classList.remove('hidden');
+}
+
+function closeLangModal() {
+  document.getElementById('langModal')?.classList.add('hidden');
 }
 
 async function switchLanguage(langId, updateUrl = true) {
@@ -1606,12 +1666,24 @@ async function init() {
     }
   });
 
+  document.getElementById('openLangModalBtn')?.addEventListener('click', openLangModal);
+  document.getElementById('closeLangModalBtn')?.addEventListener('click', closeLangModal);
+  document.getElementById('langModal')?.addEventListener('click', e => {
+    if (e.target && e.target.id === 'langModal') closeLangModal();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLangModal();
+  });
+
   bindEvents();
 
   try {
     const res = await fetch('./data/languages.json');
     const manifest = await res.json();
+    state.areas = manifest.areas || [];
     state.languages = manifest.languages || [];
+    const openBtn = document.getElementById('openLangModalBtn');
+    if (openBtn) openBtn.textContent = `🌐 全${state.languages.length}言語`;
 
     const params = new URLSearchParams(window.location.search);
     const paramLang = params.get('lang');

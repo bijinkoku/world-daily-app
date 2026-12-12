@@ -43,11 +43,11 @@
       "desc": "嬉しい・疲れた・ごめん・気にしないで、を自然に伝える"
     },
     {
-      "id": "creators",
-      "title": "韓国クリエイター＆ファン交流",
-      "icon": "🎨",
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
       "color": "#14b8a6",
-      "desc": "作品を褒められた返し、SNS交換、展示会やコラボの雑談表現"
+      "desc": "趣味トーク、褒め言葉、インスタ交換など距離が縮まる表現"
     },
     {
       "id": "trouble",
@@ -900,7 +900,7 @@
     },
     {
       "id": "create-01",
-      "scene": "creators",
+      "scene": "social",
       "ja": "作品の雰囲気がすごく好きです！",
       "textbook": "작품의 분위기가 매우 훌륭합니다.",
       "pronunciationTip": "チャクプム プニギガ ノム チョアヨ！（분위기は「プニギ」）",
@@ -914,7 +914,7 @@
     },
     {
       "id": "create-02",
-      "scene": "creators",
+      "scene": "social",
       "ja": "大ファンなんです！",
       "textbook": "당신의 열렬한 팬입니다.",
       "pronunciationTip": "ワンジョン ペニエヨ！（팬と이が連音してペニ）",
@@ -928,7 +928,7 @@
     },
     {
       "id": "create-03",
-      "scene": "creators",
+      "scene": "social",
       "ja": "ありがとうございます、すごく励みになります！",
       "textbook": "감사합니다, 많은 격려가 됩니다.",
       "pronunciationTip": "カムサハムニダ、クン ヒミ テヨ！（힘と이が連音してヒミ）",
@@ -942,7 +942,7 @@
     },
     {
       "id": "create-04",
-      "scene": "creators",
+      "scene": "social",
       "ja": "写真を撮ってSNSに載せてもいいですか？",
       "textbook": "사진을 촬영하여 게시해도 되겠습니까?",
       "pronunciationTip": "サジン ッチゴソ オルリョド テルカヨ？",
@@ -956,7 +956,7 @@
     },
     {
       "id": "create-05",
-      "scene": "creators",
+      "scene": "social",
       "ja": "気軽にシェアしてくださいね！",
       "textbook": "자유롭게 공유해 주시기 바랍니다.",
       "pronunciationTip": "ピョナゲ コンユヘ ジュセヨ！（편하게は連音してピョナゲ）",
@@ -970,7 +970,7 @@
     },
     {
       "id": "create-06",
-      "scene": "creators",
+      "scene": "social",
       "ja": "普段どんなツールを使っていますか？",
       "textbook": "주로 어떤 도구를 사용하십니까?",
       "pronunciationTip": "チュロ オットン トゥル ッスセヨ？",
@@ -984,7 +984,7 @@
     },
     {
       "id": "create-07",
-      "scene": "creators",
+      "scene": "social",
       "ja": "インスタやってますか？",
       "textbook": "인스타그램 계정이 있으십니까?",
       "pronunciationTip": "インスタ ハセヨ？",
@@ -998,7 +998,7 @@
     },
     {
       "id": "create-08",
-      "scene": "creators",
+      "scene": "social",
       "ja": "いつか一緒にコラボ（制作）してみたいです！",
       "textbook": "언젠가 함께 협업해 보고 싶습니다.",
       "pronunciationTip": "オンジェンガ カチ チャゴペ ボゴ シポヨ！（작업해は連音してチャゴペ）",
@@ -1012,7 +1012,7 @@
     },
     {
       "id": "create-09",
-      "scene": "creators",
+      "scene": "social",
       "ja": "立ち寄ってくれてありがとうございます！",
       "textbook": "방문해 주셔서 감사합니다.",
       "pronunciationTip": "トゥルロ チュショソ カムサヘヨ！",
@@ -1026,7 +1026,7 @@
     },
     {
       "id": "create-10",
-      "scene": "creators",
+      "scene": "social",
       "ja": "これからもずっと応援しています！",
       "textbook": "앞으로도 계속 응원하겠습니다.",
       "pronunciationTip": "ケソク ウンウォナルケヨ！（응원할게요は連音＋濃音）",

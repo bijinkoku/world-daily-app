@@ -52,7 +52,7 @@
     {
       "id": "fan-compliment",
       "title": "韓国ファンに作品を褒められた！",
-      "scene": "creators",
+      "scene": "social",
       "icon": "🎨",
       "level": "初級〜中級",
       "setting": "ソウルの展示会やイベント会場で、韓国のファンがあなたの作品を見て声をかけてくれた場面。",
@@ -101,7 +101,7 @@
     {
       "id": "creator-chat",
       "title": "韓国クリエイターに話しかける",
-      "scene": "creators",
+      "scene": "social",
       "icon": "✨",
       "level": "中級",
       "setting": "イラスト・アートイベントで、気になっていた韓国アーティストのブースを訪ねた場面。",

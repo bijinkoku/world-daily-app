@@ -1,0 +1,52 @@
+{
+  "dialogues": [
+    {
+      "id": "es-bar-order",
+      "title": "マドリードのバルでコーヒー注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "マドリードの街角のバルで、スペイン流にアイスコーヒーを注文する場面。",
+      "partnerName": "店員",
+      "turns": [
+        { "partnerText": "¡Buenas! ¿Qué te pongo?", "partnerJa": "こんにちは！何にしましょうか？", "userJa": "アイスコーヒーを1つもらえますか？", "userText": "¿Me pones un café con hielo?", "tip": "メ ポネス ウン カフェ コン イエロ？", "accept": ["me pones un cafe con hielo", "un cafe con hielo"] },
+        { "partnerText": "¡Vale! ¿Para tomar aquí o para llevar?", "partnerJa": "了解！店内ですか、持ち帰りですか？", "userJa": "持ち帰りでお願いします。", "userText": "Para llevar, por favor.", "tip": "パラ ジェバール、ポル ファボール", "accept": ["para llevar por favor", "para llevar"] },
+        { "partnerText": "Aquí tienes. ¡Que lo disfrutes!", "partnerJa": "どうぞ。楽しんでね！", "userJa": "了解！ありがとう！またね！", "userText": "¡Vale, muchas gracias! ¡Hasta luego!", "tip": "バレ、ムーチャス グラシアス！アスタ ルエゴ！", "accept": ["vale muchas gracias hasta luego", "muchas gracias"] }
+      ],
+      "closingText": "¡Hasta luego, buen día!",
+      "closingJa": "またね、いい一日を！"
+    },
+    {
+      "id": "es-friend-chat",
+      "title": "バルセロナで友達と趣味トーク",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "バルセロナのイベントで現地の人と意気投合してインスタを交換する場面。",
+      "partnerName": "ルシア",
+      "turns": [
+        { "partnerText": "¡Hola! ¿Qué tal? Soy Lucía.", "partnerJa": "こんにちは！調子どう？ルシアです。", "userJa": "はじめまして！休みの日は何をするのが好き？", "userText": "¡Encantado! ¿Qué te gusta hacer en tu tiempo libre?", "tip": "エンカンタード！ケ テ グスタ アセール エン トゥ ティエンポ リブレ？", "accept": ["encantado que te gusta hacer en tu tiempo libre", "que te gusta hacer en tu tiempo libre"] },
+        { "partnerText": "Me encanta viajar y sacar fotos. ¿Y a ti?", "partnerJa": "旅行と写真を撮るのが大好きなの。あなたは？", "userJa": "めっちゃいいね！インスタやってる？", "userText": "¡Qué guay! ¿Tienes Instagram?", "tip": "ケ グアイ！ティエネス インスタグラム？", "accept": ["que guay tienes instagram", "tienes instagram"] },
+        { "partnerText": "¡Sí, claro! Aquí tienes mi perfil.", "partnerJa": "うん、もちろん！これが私のプロフィールだよ。", "userJa": "今日めっちゃ楽しかった！またね！", "userText": "¡Me lo he pasado genial! ¡Hasta luego!", "tip": "メ ロ エ パサード ヘニアル！アスタ ルエゴ！", "accept": ["me lo he pasado genial", "hasta luego"] }
+      ],
+      "closingText": "¡Igualmente! ¡Nos vemos pronto!",
+      "closingJa": "こちらこそ！またすぐ会おうね！"
+    },
+    {
+      "id": "es-slow-chat",
+      "title": "速いスペイン語をスマートに聞き返す",
+      "scene": "trouble",
+      "icon": "💬",
+      "level": "初級",
+      "setting": "街の人のスペイン語が速くて聞き取れず、ゆっくり話してもらう場面。",
+      "partnerName": "カルロス",
+      "turns": [
+        { "partnerText": "Si sigues todo recto y giras a la derecha llegarás enseguida a la plaza.", "partnerJa": "まっすぐ行って右に曲がればすぐ広場に着くよ。", "userJa": "すみません、もう一度言ってもらえますか？", "userText": "Perdona, ¿puedes repetir?", "tip": "ペルドナ、プエデス レペティール？", "accept": ["perdona puedes repetir", "puedes repetir"] },
+        { "partnerText": "¡Claro! Perdona, hablo muy rápido.", "partnerJa": "もちろん！ごめん、早口だったね。", "userJa": "もう少しゆっくり話してもらえますか？スペイン語はまだ勉強中なんです。", "userText": "¿Puedes hablar más despacio? Todavía estoy aprendiendo español.", "tip": "プエデス アブラール マス デスパシオ？トダビア エストイ アプレンディエンド エスパニョール", "accept": ["puedes hablar mas despacio", "todavia estoy aprendiendo espanol"] },
+        { "partnerText": "¡No pasa nada! Todo recto y a la derecha.", "partnerJa": "全然大丈夫！まっすぐ行って右だよ。", "userJa": "了解！ありがとう！", "userText": "¡Vale, muchas gracias!", "tip": "バレ、ムーチャス グラシアス！", "accept": ["vale muchas gracias", "muchas gracias"] }
+      ],
+      "closingText": "¡De nada! ¡Buen viaje!",
+      "closingJa": "どういたしまして！良い旅を！"
+    }
+  ]
+}
