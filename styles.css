@@ -1459,3 +1459,59 @@ html, body {
   background: color-mix(in srgb, var(--accent) 28%, transparent);
   color: var(--accent-bright);
 }
+
+/* Clear Visual Hierarchy: Underline Area Tabs + Spaced Language Pills */
+.lang-nav-panel {
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 14px;
+  padding: 6px 12px 4px;
+  margin-bottom: 10px;
+}
+
+.lang-nav-panel .area-switcher {
+  gap: 18px;
+  padding: 2px 2px 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+  margin-bottom: 10px;
+}
+
+.lang-nav-panel .area-tab {
+  padding: 6px 2px 9px;
+  border-radius: 0;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: -1px;
+}
+
+.lang-nav-panel .area-tab:hover {
+  color: var(--text);
+  background: transparent;
+}
+
+.lang-nav-panel .area-tab.active {
+  color: #f8fafc;
+  background: transparent;
+  border-bottom-color: var(--accent);
+}
+
+.lang-nav-panel .area-tab-count {
+  font-size: 0.68rem;
+  padding: 0 5px;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-muted);
+}
+
+.lang-nav-panel .area-tab.active .area-tab-count {
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  color: var(--accent-bright);
+}
+
+.lang-nav-panel .lang-switcher {
+  padding: 2px 0 8px;
+  margin-bottom: 0;
+}
