@@ -1616,7 +1616,9 @@ function applyLanguageTheme(lang) {
   const searchEl = document.getElementById('searchInput');
   const quickLabel = document.getElementById('quickSectionLabel');
 
-  if (titleEl) titleEl.textContent = `${lang.flag} ${lang.name}`;
+  if (titleEl) {
+    titleEl.innerHTML = `<span class="brand-flag">${escapeHtml(lang.flag || '')}</span><span class="brand-name">${escapeHtml(lang.name || '')}</span>`;
+  }
   if (badgeEl) badgeEl.textContent = lang.region || lang.nativeName;
   if (subEl) subEl.textContent = lang.tagline || '';
   if (searchEl) searchEl.placeholder = lang.searchPlaceholder || 'フレーズ・日本語で検索';

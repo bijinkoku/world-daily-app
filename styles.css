@@ -90,8 +90,22 @@ button {
   font-size: 1.12rem;
   font-weight: 800;
   letter-spacing: -0.01em;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: #f8fafc;
+}
+
+.brand-flag {
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.brand-name {
   background: linear-gradient(90deg, #f8fafc, #6ee7b7);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -976,13 +990,16 @@ body.embedded .main {
 }
 
 html, body {
-  background: radial-gradient(circle at top right, var(--bg-glow) 0%, var(--bg) 52%);
-  transition: background 0.35s ease;
+  background-color: var(--bg);
+  background-image: radial-gradient(circle at top right, var(--bg-glow) 0%, transparent 52%);
+  background-repeat: no-repeat;
+  transition: background-image 0.35s ease;
   font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang TC", "Noto Sans CJK JP", "Segoe UI", Roboto, sans-serif;
 }
 
 .brand-text {
   min-width: 0;
+  flex: 1;
 }
 
 .brand-title-row {
@@ -1001,6 +1018,8 @@ html, body {
   color: var(--accent-bright);
   border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
   letter-spacing: 0.03em;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .header-stats {
@@ -1990,6 +2009,32 @@ html, body {
 }
 
 @media (max-width: 720px) {
+  .topbar-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .brand {
+    width: 100%;
+  }
+  .brand-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+  }
+  .brand-title {
+    font-size: 1.02rem;
+  }
+  .header-stats {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .header-stats .progress-pill {
+    margin-left: auto;
+  }
   .basics-grid {
     grid-template-columns: 1fr;
   }
@@ -2000,5 +2045,91 @@ html, body {
   }
   .basics-toggle-sub {
     white-space: normal;
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    position: static;
+    padding: max(10px, env(safe-area-inset-top)) 12px 8px;
+  }
+  .brand-sub {
+    font-size: 0.7rem;
+  }
+  .mp3-trigger-btn {
+    height: 30px;
+    padding: 0 9px;
+    font-size: 0.72rem;
+  }
+  .all-langs-btn {
+    height: 30px;
+    padding: 0 9px;
+    font-size: 0.73rem;
+  }
+  .link-copy-btn {
+    width: 30px;
+    height: 30px;
+    font-size: 0.84rem;
+  }
+  .progress-pill {
+    font-size: 0.72rem;
+    padding: 4px 9px;
+  }
+  .lang-nav-panel {
+    padding: 4px 10px 2px;
+    margin-bottom: 8px;
+    border-radius: 12px;
+  }
+  .lang-nav-panel .area-switcher {
+    gap: 14px;
+    margin-bottom: 6px;
+  }
+  .lang-nav-panel .area-tab {
+    font-size: 0.76rem;
+    padding: 5px 2px 7px;
+  }
+  .lang-nav-panel .lang-switcher {
+    padding: 2px 0 6px;
+    gap: 6px;
+  }
+  .lang-pill {
+    padding: 5px 10px;
+    font-size: 0.78rem;
+    gap: 5px;
+  }
+  .mode-switch {
+    gap: 4px;
+  }
+  .mode-btn {
+    font-size: 0.7rem;
+    padding: 7px 2px;
+    letter-spacing: -0.02em;
+    border-radius: 9px;
+  }
+  .controls-row.audio-row {
+    gap: 8px;
+  }
+  .select-wrap {
+    flex: 1 1 130px;
+    min-width: 0;
+  }
+  .select-wrap select {
+    flex: 1;
+    min-width: 0;
+    max-width: 100%;
+  }
+  .play-actions {
+    margin-left: 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .play-actions button {
+    width: 100%;
+    white-space: nowrap;
+    text-align: center;
+    padding: 8px 6px;
+    font-size: 0.78rem;
   }
 }
