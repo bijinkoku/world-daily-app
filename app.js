@@ -337,13 +337,42 @@ function loadVoices() {
   }
 }
 
+let playAllTimerId = null;
+
+function updatePlaybackControls(statusText = '', phraseText = '') {
+  const isPlaying = Boolean(state.isPlayingAll);
+  document.body.classList.toggle('is-playing-all', isPlaying);
+
+  const bar = document.getElementById('floatingAudioBar');
+  const statusEl = document.getElementById('floatingAudioStatus');
+  const textEl = document.getElementById('floatingAudioText');
+  if (bar) {
+    bar.classList.toggle('hidden', !isPlaying);
+    if (isPlaying) {
+      if (statusEl && statusText) statusEl.textContent = statusText;
+      if (textEl) textEl.textContent = phraseText || '';
+    }
+  }
+
+  const playAllBtn = document.getElementById('playAllBtn');
+  if (playAllBtn) {
+    playAllBtn.textContent = isPlaying ? '■ 聞き流しを停止' : '▶ 連続聞き流し';
+    playAllBtn.classList.toggle('is-playing', isPlaying);
+  }
+}
+
 function stopAudio() {
+  if (playAllTimerId) {
+    clearTimeout(playAllTimerId);
+    playAllTimerId = null;
+  }
   state.isPlayingAll = false;
   state.activePhraseId = null;
   if (speechSynthOk) {
     try { window.speechSynthesis.cancel(); } catch (_) {}
   }
   updatePlayingHighlight();
+  updatePlaybackControls();
 }
 
 function speakText(text, rateOverride = null, onEnd = null) {
@@ -377,20 +406,20 @@ function playAllBasics() {
 
   function playNext() {
     if (!state.isPlayingAll || idx >= list.length) {
-      state.isPlayingAll = false;
-      state.activePhraseId = null;
-      updatePlayingHighlight();
+      stopAudio();
       return;
     }
+    const currentNum = idx + 1;
     const item = list[idx++];
     state.activePhraseId = item.id;
     updatePlayingHighlight();
+    updatePlaybackControls(`基本10選を連続再生中 (${currentNum} / ${list.length})`, item.text);
     const card = document.querySelector(`.basic-card[data-id="${item.id}"]`);
     if (card) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 
     speakText(item.text, state.speechRate, () => {
       if (!state.isPlayingAll) return;
-      setTimeout(playNext, 850);
+      playAllTimerId = setTimeout(playNext, 850);
     });
   }
   playNext();
@@ -408,20 +437,20 @@ function playAllFiltered() {
 
   function playNext() {
     if (!state.isPlayingAll || idx >= list.length) {
-      state.isPlayingAll = false;
-      state.activePhraseId = null;
-      updatePlayingHighlight();
+      stopAudio();
       return;
     }
+    const currentNum = idx + 1;
     const item = list[idx++];
     state.activePhraseId = item.id;
     updatePlayingHighlight();
+    updatePlaybackControls(`連続聞き流し中 (${currentNum} / ${list.length})`, item.text);
     const card = document.querySelector(`.phrase-card[data-id="${item.id}"]`);
     if (card) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 
     speakText(item.text, state.speechRate, () => {
       if (!state.isPlayingAll) return;
-      setTimeout(playNext, 850);
+      playAllTimerId = setTimeout(playNext, 850);
     });
   }
   playNext();
@@ -1546,8 +1575,22 @@ function bindEvents() {
     renderPhrasesMode();
     showToast('🔀 カードをシャッフルしました');
   });
-  document.getElementById('playAllBtn')?.addEventListener('click', playAllFiltered);
-  document.getElementById('stopAudioBtn')?.addEventListener('click', stopAudio);
+  document.getElementById('playAllBtn')?.addEventListener('click', () => {
+    if (state.isPlayingAll) {
+      stopAudio();
+      showToast('■ 連続聞き流しを停止しました');
+    } else {
+      playAllFiltered();
+    }
+  });
+  document.getElementById('stopAudioBtn')?.addEventListener('click', () => {
+    stopAudio();
+    showToast('■ 音声を停止しました');
+  });
+  document.getElementById('floatingStopBtn')?.addEventListener('click', () => {
+    stopAudio();
+    showToast('■ 連続聞き流しを停止しました');
+  });
 
   // Quick Response controls
   document.getElementById('quickSceneSelect')?.addEventListener('change', e => {
@@ -1865,30 +1908,26 @@ function renderMp3Modal() {
   if (tracks.length > 0) {
     const streamCard = document.createElement('div');
     streamCard.className = 'mp3-stream-card';
+    const isPlaying = Boolean(state.isPlayingAll);
     streamCard.innerHTML = `
       <div class="mp3-stream-info">
         <div class="mp3-stream-title">🔊 アプリ内で今すぐ連続聞き流し</div>
         <div class="mp3-stream-desc">ダウンロード不要で、${escapeHtml(lang.name)}のフレーズをこの画面のまま自動連続再生します。</div>
       </div>
-      <button type="button" class="btn-primary mp3-play-now-btn">▶ この画面で連続聞き流しを始める</button>
+      <button type="button" class="btn-primary mp3-play-now-btn${isPlaying ? ' is-playing' : ''}">${isPlaying ? '■ 連続聞き流しを停止する' : '▶ この画面で連続聞き流しを始める'}</button>
     `;
     streamCard.querySelector('.mp3-play-now-btn')?.addEventListener('click', () => {
-      closeMp3Modal();
-      switchMode('phrases');
-      if (!state.isPlayingAll) playAllFiltered();
+      if (state.isPlayingAll) {
+        stopAudio();
+        showToast('■ 連続聞き流しを停止しました');
+        closeMp3Modal();
+      } else {
+        closeMp3Modal();
+        switchMode('phrases');
+        playAllFiltered();
+      }
     });
     body.appendChild(streamCard);
-
-    const banner = document.createElement('div');
-    banner.className = 'mp3-lang-banner';
-    banner.innerHTML = `
-      <div>
-        <div class="mp3-lang-banner-title">${escapeHtml(lang.flag)} ${escapeHtml(lang.name)} 聞き流しMP3</div>
-        <div class="mp3-lang-banner-note">${escapeHtml((lang.mp3 && lang.mp3.note) || 'オフラインで繰り返し聞き流せるネイティブ音声ファイルです。')}</div>
-      </div>
-      <span class="mp3-free-pill">無料プレゼント</span>
-    `;
-    body.appendChild(banner);
 
     const list = document.createElement('div');
     list.className = 'mp3-track-list';
@@ -1947,6 +1986,7 @@ function renderMp3Modal() {
       `
       : '';
 
+    const isPlaying = Boolean(state.isPlayingAll);
     empty.innerHTML = `
       <div class="mp3-empty-icon">🎙️</div>
       <div class="mp3-empty-title">${escapeHtml(lang.flag)} ${escapeHtml(lang.name)} のMP3音声は現在制作中です</div>
@@ -1954,13 +1994,19 @@ function renderMp3Modal() {
         ネイティブ音声の聞き流しMP3を順次追加しています。<br />
         今すぐ聴きたい場合は、このアプリ内の「▶ 連続聞き流し」で全フレーズを連続再生できます。
       </div>
-      <button type="button" class="btn-primary mp3-play-now-btn">▶ この画面で連続聞き流しを始める</button>
+      <button type="button" class="btn-primary mp3-play-now-btn${isPlaying ? ' is-playing' : ''}">${isPlaying ? '■ 連続聞き流しを停止する' : '▶ この画面で連続聞き流しを始める'}</button>
       ${readyHtml}
     `;
     empty.querySelector('.mp3-play-now-btn')?.addEventListener('click', () => {
-      closeMp3Modal();
-      switchMode('phrases');
-      if (!state.isPlayingAll) playAllFiltered();
+      if (state.isPlayingAll) {
+        stopAudio();
+        showToast('■ 連続聞き流しを停止しました');
+        closeMp3Modal();
+      } else {
+        closeMp3Modal();
+        switchMode('phrases');
+        playAllFiltered();
+      }
     });
     empty.querySelectorAll('.mp3-switch-ready').forEach(btn => {
       btn.addEventListener('click', async () => {
@@ -2207,10 +2253,14 @@ function setupPwaInstall() {
       /iPad|iPhone|iPod/.test(ua) ||
       (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     const isAndroid = /Android/i.test(ua);
-    const isMobile = isIOS || isAndroid || /Mobile/i.test(ua);
+    const isTouchTablet =
+      navigator.maxTouchPoints > 1 &&
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(pointer: coarse)').matches;
+    const isMobileOrTablet = isIOS || isAndroid || /Mobile|Tablet/i.test(ua) || isTouchTablet;
     const isIOSSafari =
       isIOS && /Safari/i.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|Line|FBAN|FBAV|Instagram/i.test(ua);
-    return { isIOS, isAndroid, isMobile, isIOSSafari };
+    return { isIOS, isAndroid, isMobile: isMobileOrTablet, isMobileOrTablet, isIOSSafari };
   }
 
   function isBannerDismissedRecently() {
@@ -2223,7 +2273,8 @@ function setupPwaInstall() {
   }
 
   function showInstallBanner(mode) {
-    if (isEmbedded || isStandalone() || isBannerDismissedRecently()) return;
+    const { isMobileOrTablet } = getPlatformInfo();
+    if (isEmbedded || isStandalone() || !isMobileOrTablet || isBannerDismissedRecently()) return;
     if (!installBanner) return;
 
     if (mode === 'native') {
@@ -2331,7 +2382,8 @@ function setupPwaInstall() {
   });
 
   function onNativeInstallReady() {
-    if (!isEmbedded && !isStandalone()) {
+    const { isMobileOrTablet } = getPlatformInfo();
+    if (!isEmbedded && !isStandalone() && isMobileOrTablet) {
       installChipBtn?.classList.remove('hidden');
       showInstallBanner('native');
     }
@@ -2346,17 +2398,17 @@ function setupPwaInstall() {
     showToast('ホーム画面にアプリを追加しました！');
   });
 
-  if (isEmbedded || isStandalone()) {
+  const { isIOS, isMobileOrTablet } = getPlatformInfo();
+  if (isEmbedded || isStandalone() || !isMobileOrTablet) {
     installChipBtn?.classList.add('hidden');
     hideInstallBanner(false);
   } else if (deferredInstallPrompt) {
     onNativeInstallReady();
   } else {
     installChipBtn?.classList.remove('hidden');
-    const { isIOS, isMobile } = getPlatformInfo();
     if (isIOS) {
       setTimeout(() => showInstallBanner('ios'), 900);
-    } else if (isMobile) {
+    } else {
       setTimeout(() => {
         if (!deferredInstallPrompt) showInstallBanner('ios');
       }, 2500);

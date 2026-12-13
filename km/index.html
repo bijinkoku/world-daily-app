@@ -16,7 +16,7 @@
   <link rel="manifest" href="/km/manifest.json" />
   <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
   <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/styles.css?v=12" />
+  <link rel="stylesheet" href="/styles.css?v=13" />
 </head>
 <body>
   <script>if (window.self !== window.top || location.search.includes('embedded=1')) document.body.classList.add('embedded'); if (new URLSearchParams(location.search).get('all') === '1') document.body.classList.add('all-lang-mode');</script>
@@ -270,6 +270,18 @@
     </div>
   </div>
 
+  <!-- Floating Continuous Playback Bar -->
+  <div id="floatingAudioBar" class="floating-audio-bar hidden" role="region" aria-label="連続聞き流しコントロール">
+    <div class="floating-audio-info">
+      <div class="floating-audio-status">
+        <span class="floating-audio-dot" aria-hidden="true"></span>
+        <span id="floatingAudioStatus">連続聞き流し中</span>
+      </div>
+      <div id="floatingAudioText" class="floating-audio-text"></div>
+    </div>
+    <button id="floatingStopBtn" type="button" class="floating-stop-btn" aria-label="連続聞き流しを停止">■ 停止</button>
+  </div>
+
   <!-- Smartphone / PWA Install Banner -->
   <aside id="installBanner" class="install-banner hidden" role="dialog" aria-label="アプリのインストール案内">
     <img src="/icons/icon-192.png" alt="" class="install-banner-icon" />
@@ -302,6 +314,6 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="/app.js?v=13"></script>
+  <script src="/app.js?v=14"></script>
 </body>
 </html>
