@@ -1258,5 +1258,152 @@
         "看到漢字就懂了！ (漢字を見ればわかります！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "zh-tw-basic-01",
+      "scene": "basics",
+      "text": "你好！",
+      "ja": "こんにちは！",
+      "textbook": "您好！",
+      "pronunciationTip": "ニーハオ！",
+      "nuance": "台湾でも最初に覚えたい基本の挨拶。フレンドリーに 哈囉（ハロー）！もよく使う。",
+      "casual": 1,
+      "alt": [
+        "哈囉！ (ハロー！)",
+        "早安！ (おはよう！)"
+      ],
+      "reading": "nǐ hǎo!"
+    },
+    {
+      "id": "zh-tw-basic-02",
+      "scene": "basics",
+      "text": "謝謝！",
+      "ja": "ありがとう！",
+      "textbook": "謝謝您！",
+      "pronunciationTip": "シェシェ！",
+      "nuance": "感謝を伝える基本の言葉。台湾では少し長めに 謝謝你（シェシェニィ）と言うとより温かい。",
+      "casual": 1,
+      "alt": [
+        "謝謝你！ (ありがとうね！)",
+        "感謝！ (感謝！)"
+      ],
+      "reading": "xiè xie!"
+    },
+    {
+      "id": "zh-tw-basic-03",
+      "scene": "basics",
+      "text": "不會！",
+      "ja": "どういたしまして！",
+      "textbook": "不客氣。",
+      "pronunciationTip": "ブー フイ！",
+      "nuance": "台湾人が「謝謝」に返す圧倒的No.1の返事！教科書的な「不客氣」よりずっと自然。",
+      "casual": 1,
+      "alt": [
+        "不客氣！ (どういたしまして)"
+      ],
+      "reading": "bú huì!"
+    },
+    {
+      "id": "zh-tw-basic-04",
+      "scene": "basics",
+      "text": "不好意思。",
+      "ja": "すみません。",
+      "textbook": "對不起。",
+      "pronunciationTip": "ブー ハオ イー ス",
+      "nuance": "呼びかけ・謝罪・道を通るとき、全部これ1つで済む台湾最強の万能フレーズ！",
+      "casual": 1,
+      "alt": [
+        "對不起 (ごめんなさい)",
+        "請問… (すみません、お尋ねしますが)"
+      ],
+      "reading": "bù hǎo yì si."
+    },
+    {
+      "id": "zh-tw-basic-05",
+      "scene": "basics",
+      "text": "我要這個。",
+      "ja": "これをください。",
+      "textbook": "請給我這個。",
+      "pronunciationTip": "ウォ ヤオ ヂェ グ",
+      "nuance": "夜市やドリンクスタンドでメニューを指差しながら使える必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "麻煩這個 (これをお願いします)"
+      ],
+      "reading": "wǒ yào zhè ge."
+    },
+    {
+      "id": "zh-tw-basic-06",
+      "scene": "basics",
+      "text": "好！",
+      "ja": "はい！／いいよ！",
+      "textbook": "好的。",
+      "pronunciationTip": "ハオ！",
+      "nuance": "了解・OK・はいを表す基本の返事。台湾では語尾に 喔 をつけて 好喔！ が定番。",
+      "casual": 1,
+      "alt": [
+        "對 (そうです)",
+        "不是 / 不要 (いいえ / いりません)"
+      ],
+      "reading": "hǎo!"
+    },
+    {
+      "id": "zh-tw-basic-07",
+      "scene": "basics",
+      "text": "好好吃！",
+      "ja": "すごくおいしい！",
+      "textbook": "很好吃。",
+      "pronunciationTip": "ハオ ハオ チー！",
+      "nuance": "台湾グルメを褒めるときの超定番。お店のおばちゃんに言うと満面の笑みが返ってくる。",
+      "casual": 2,
+      "alt": [
+        "超好吃！ (めっちゃおいしい！)"
+      ],
+      "reading": "hǎo hǎo chī!"
+    },
+    {
+      "id": "zh-tw-basic-08",
+      "scene": "basics",
+      "text": "多少錢？",
+      "ja": "いくらですか？",
+      "textbook": "請問這個多少錢？",
+      "pronunciationTip": "ドゥオ シャオ チェン？",
+      "nuance": "夜市やお店で値段を聞くときの基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "這個多少錢？ (これいくら？)"
+      ],
+      "reading": "duō shǎo qián?"
+    },
+    {
+      "id": "zh-tw-basic-09",
+      "scene": "basics",
+      "text": "沒關係！",
+      "ja": "大丈夫だよ！／気にしないで！",
+      "textbook": "沒有關係。",
+      "pronunciationTip": "メイ グァン シー！",
+      "nuance": "謝られたときの優しいフォローや「平気だよ」を伝える定番表現。",
+      "casual": 1,
+      "alt": [
+        "沒事！ (平気だよ！)"
+      ],
+      "reading": "méi guān xi!"
+    },
+    {
+      "id": "zh-tw-basic-10",
+      "scene": "basics",
+      "text": "掰掰！",
+      "ja": "バイバイ！／またね！",
+      "textbook": "再見。",
+      "pronunciationTip": "バイバイ！",
+      "nuance": "台湾の日常で一番使われる別れの挨拶。丁寧な場面では 再見（ザイジェン）。",
+      "casual": 2,
+      "alt": [
+        "再見！ (さようなら)",
+        "下次見！ (また今度！)"
+      ],
+      "reading": "bāi bāi!"
+    }
   ]
 }

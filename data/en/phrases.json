@@ -1178,5 +1178,144 @@
       ],
       "text": "You know what I mean?"
     }
+  ],
+  "basics": [
+    {
+      "id": "en-basic-01",
+      "scene": "basics",
+      "text": "Hello!",
+      "ja": "こんにちは！",
+      "textbook": "Hello.",
+      "pronunciationTip": "ハロー！",
+      "nuance": "時間帯を問わず使える英語の最も基本的な挨拶。",
+      "casual": 1,
+      "alt": [
+        "Hi!",
+        "Good afternoon!",
+        "Hey there!"
+      ]
+    },
+    {
+      "id": "en-basic-02",
+      "scene": "basics",
+      "text": "Good morning!",
+      "ja": "おはようございます！",
+      "textbook": "Good morning.",
+      "pronunciationTip": "グッ モーニン！",
+      "nuance": "朝の挨拶の基本。カジュアルには Morning! だけでもOK。",
+      "casual": 1,
+      "alt": [
+        "Morning!"
+      ]
+    },
+    {
+      "id": "en-basic-03",
+      "scene": "basics",
+      "text": "Thank you!",
+      "ja": "ありがとう！",
+      "textbook": "Thank you very much.",
+      "pronunciationTip": "センキュー！",
+      "nuance": "感謝を伝える基本のフレーズ。より丁寧なら Thank you so much!",
+      "casual": 1,
+      "alt": [
+        "Thanks!",
+        "Thank you so much!"
+      ]
+    },
+    {
+      "id": "en-basic-04",
+      "scene": "basics",
+      "text": "You're welcome!",
+      "ja": "どういたしまして！",
+      "textbook": "You are welcome.",
+      "pronunciationTip": "ユア ウェルカム！",
+      "nuance": "お礼を言われたときの定番の返し。カジュアルには No problem! も頻出。",
+      "casual": 1,
+      "alt": [
+        "No problem!",
+        "Anytime!"
+      ]
+    },
+    {
+      "id": "en-basic-05",
+      "scene": "basics",
+      "text": "Excuse me.",
+      "ja": "すみません。",
+      "textbook": "Excuse me.",
+      "pronunciationTip": "エクスキュズ ミー",
+      "nuance": "店員さんを呼ぶとき・人混みを通るとき・道を尋ねるときの万能ワード。",
+      "casual": 1,
+      "alt": [
+        "I'm sorry. (ごめんなさい)"
+      ]
+    },
+    {
+      "id": "en-basic-06",
+      "scene": "basics",
+      "text": "Please.",
+      "ja": "お願いします。",
+      "textbook": "Please.",
+      "pronunciationTip": "プリーズ",
+      "nuance": "注文やお願いの語尾につけるだけで一気に丁寧になる魔法の言葉。",
+      "casual": 1,
+      "alt": [
+        "This one, please. (これをください)"
+      ]
+    },
+    {
+      "id": "en-basic-07",
+      "scene": "basics",
+      "text": "Yes, please.",
+      "ja": "はい、お願いします。",
+      "textbook": "Yes, please.",
+      "pronunciationTip": "イエス、プリーズ",
+      "nuance": "勧められたものを受け取るときの基本。断るときは No, thank you.",
+      "casual": 1,
+      "alt": [
+        "No, thank you. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "en-basic-08",
+      "scene": "basics",
+      "text": "It's delicious!",
+      "ja": "おいしいです！",
+      "textbook": "This is delicious.",
+      "pronunciationTip": "イッツ デリシャス！",
+      "nuance": "料理を褒めるときの超基本。日常では So good! や Yummy! もよく使う。",
+      "casual": 1,
+      "alt": [
+        "So good!",
+        "Yummy!"
+      ]
+    },
+    {
+      "id": "en-basic-09",
+      "scene": "basics",
+      "text": "How much is this?",
+      "ja": "これはいくらですか？",
+      "textbook": "How much does this cost?",
+      "pronunciationTip": "ハウ マッチ イズ ディス？",
+      "nuance": "お店やマーケットで値段を聞くときの鉄板フレーズ。",
+      "casual": 1,
+      "alt": [
+        "How much is it?"
+      ]
+    },
+    {
+      "id": "en-basic-10",
+      "scene": "basics",
+      "text": "See you!",
+      "ja": "またね！／さようなら！",
+      "textbook": "Goodbye.",
+      "pronunciationTip": "シー ユー！",
+      "nuance": "別れ際の最も基本的な挨拶。丁寧には Goodbye! や Have a nice day!",
+      "casual": 1,
+      "alt": [
+        "Bye!",
+        "Goodbye!",
+        "Have a nice day!"
+      ]
+    }
   ]
 }

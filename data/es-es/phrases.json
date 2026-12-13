@@ -1182,5 +1182,141 @@
         "¡Mil gracias! (本当にありがとう！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "es-es-basic-01",
+      "scene": "basics",
+      "text": "¡Hola!",
+      "ja": "こんにちは！／やあ！",
+      "textbook": "¡Hola!",
+      "pronunciationTip": "オラ！（Hは発音しない）",
+      "nuance": "スペイン語の基本挨拶。お店に入るときも笑顔で ¡Hola! と言うのが現地流。",
+      "casual": 1,
+      "alt": [
+        "¡Buenas! (やあ！時間帯問わず)"
+      ]
+    },
+    {
+      "id": "es-es-basic-02",
+      "scene": "basics",
+      "text": "¡Buenos días!",
+      "ja": "おはようございます！",
+      "textbook": "¡Buenos días!",
+      "pronunciationTip": "ブエノス ディアス！",
+      "nuance": "朝の挨拶の基本。スペインではお昼の14時頃まで使うことも多い。",
+      "casual": 1,
+      "alt": [
+        "¡Buenas tardes! (こんにちは)"
+      ]
+    },
+    {
+      "id": "es-es-basic-03",
+      "scene": "basics",
+      "text": "¡Gracias!",
+      "ja": "ありがとう！",
+      "textbook": "¡Muchas gracias!",
+      "pronunciationTip": "グラシアス！（cは少し舌を挟む音）",
+      "nuance": "感謝の超基本。より丁寧には ¡Muchas gracias!。",
+      "casual": 1,
+      "alt": [
+        "¡Muchas gracias!",
+        "¡Mil gracias!"
+      ]
+    },
+    {
+      "id": "es-es-basic-04",
+      "scene": "basics",
+      "text": "¡De nada!",
+      "ja": "どういたしまして！",
+      "textbook": "De nada.",
+      "pronunciationTip": "デ ナダ！",
+      "nuance": "お礼を言われたときの定番の返し。",
+      "casual": 1,
+      "alt": [
+        "¡No hay de qué! (どういたしまして)"
+      ]
+    },
+    {
+      "id": "es-es-basic-05",
+      "scene": "basics",
+      "text": "Perdona.",
+      "ja": "すみません。",
+      "textbook": "Perdone.",
+      "pronunciationTip": "ペルドナ",
+      "nuance": "店員さんを呼ぶときや軽く謝るときの基本。より丁寧には Perdone / Disculpe。",
+      "casual": 1,
+      "alt": [
+        "Disculpa. (すみません)",
+        "Lo siento (ごめんなさい)"
+      ]
+    },
+    {
+      "id": "es-es-basic-06",
+      "scene": "basics",
+      "text": "Por favor.",
+      "ja": "お願いします。",
+      "textbook": "Por favor.",
+      "pronunciationTip": "ポル ファボール",
+      "nuance": "バルでの注文やお願いに添える必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Esto, por favor. (これをください)"
+      ]
+    },
+    {
+      "id": "es-es-basic-07",
+      "scene": "basics",
+      "text": "Sí, por favor.",
+      "ja": "はい、お願いします。",
+      "textbook": "Sí. / No.",
+      "pronunciationTip": "シ、ポル ファボール",
+      "nuance": "肯定の基本。断るときは No, gracias（いいえ、結構です）。",
+      "casual": 1,
+      "alt": [
+        "No, gracias. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "es-es-basic-08",
+      "scene": "basics",
+      "text": "¡Qué rico!",
+      "ja": "おいしい！",
+      "textbook": "Está delicioso.",
+      "pronunciationTip": "ケ リコ！",
+      "nuance": "タパスやパエリアを食べてパッと出したい褒め言葉。¡Qué bueno! も定番。",
+      "casual": 2,
+      "alt": [
+        "¡Qué bueno! (おいしい！)",
+        "¡Buenísimo! (絶品！)"
+      ]
+    },
+    {
+      "id": "es-es-basic-09",
+      "scene": "basics",
+      "text": "¿Cuánto cuesta?",
+      "ja": "いくらですか？",
+      "textbook": "¿Cuánto cuesta esto?",
+      "pronunciationTip": "クアント クエスタ？",
+      "nuance": "お店や市場で値段を尋ねる基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "¿Cuánto es? (いくらですか？)"
+      ]
+    },
+    {
+      "id": "es-es-basic-10",
+      "scene": "basics",
+      "text": "¡Adiós!",
+      "ja": "さようなら！",
+      "textbook": "¡Adiós!",
+      "pronunciationTip": "アディオス！",
+      "nuance": "別れ際の基本。お店を出るときに ¡Hasta luego!（またね）と言うのがスペイン流。",
+      "casual": 1,
+      "alt": [
+        "¡Hasta luego! (またね！)",
+        "¡Nos vemos! (また会おうね！)"
+      ]
+    }
   ]
 }

@@ -1178,5 +1178,144 @@
         "Maraming salamat po! (本当にありがとう！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "fil-basic-01",
+      "scene": "basics",
+      "text": "Kumusta!",
+      "ja": "こんにちは！／元気？",
+      "textbook": "Kumusta po kayo?",
+      "pronunciationTip": "クムスタ！",
+      "nuance": "フィリピンで最も親しまれている挨拶。丁寧にするなら語尾に po をつけて Kumusta po!",
+      "casual": 1,
+      "alt": [
+        "Magandang araw! (こんにちは)",
+        "Hello po!"
+      ]
+    },
+    {
+      "id": "fil-basic-02",
+      "scene": "basics",
+      "text": "Magandang umaga po!",
+      "ja": "おはようございます！",
+      "textbook": "Magandang umaga po.",
+      "pronunciationTip": "マガンダン ウマガ ポ！",
+      "nuance": "朝の丁寧な挨拶。po をつけると年上や店員さんにとても礼儀正しく響く。",
+      "casual": 1,
+      "alt": [
+        "Magandang hapon po! (こんにちは)",
+        "Magandang gabi po! (こんばんは)"
+      ]
+    },
+    {
+      "id": "fil-basic-03",
+      "scene": "basics",
+      "text": "Salamat po!",
+      "ja": "ありがとうございます！",
+      "textbook": "Maraming salamat po.",
+      "pronunciationTip": "サラマット ポ！",
+      "nuance": "感謝の基本フレーズ。より気持ちを込めるなら Maraming salamat po!（本当にありがとう）。",
+      "casual": 1,
+      "alt": [
+        "Salamat! (ありがとう)",
+        "Maraming salamat!"
+      ]
+    },
+    {
+      "id": "fil-basic-04",
+      "scene": "basics",
+      "text": "Walang anuman!",
+      "ja": "どういたしまして！",
+      "textbook": "Walang anuman po.",
+      "pronunciationTip": "ワラン アヌマン！",
+      "nuance": "お礼を言われたときの定番の返し。丁寧には Walang anuman po!",
+      "casual": 1,
+      "alt": [
+        "Walang problema! (問題ないよ！)"
+      ]
+    },
+    {
+      "id": "fil-basic-05",
+      "scene": "basics",
+      "text": "Pasensya na po.",
+      "ja": "すみません。／ごめんなさい。",
+      "textbook": "Paumanhin po.",
+      "pronunciationTip": "パセンシャ ナ ポ",
+      "nuance": "謝罪やちょっと申し訳ないときの温かい表現。人混みを通るときは Excuse me po! も定番。",
+      "casual": 1,
+      "alt": [
+        "Sorry po! (ごめんなさい)",
+        "Excuse me po! (すみません)"
+      ]
+    },
+    {
+      "id": "fil-basic-06",
+      "scene": "basics",
+      "text": "Ito po.",
+      "ja": "これをください。（お願いします）",
+      "textbook": "Paki-bigay po ito.",
+      "pronunciationTip": "イト ポ",
+      "nuance": "指差しながら Ito po（これお願いします）と言えばお店や屋台でそのまま通じる。",
+      "casual": 1,
+      "alt": [
+        "Isa po nito (これ1つください)",
+        "Paki-bigay po ito (これをお願いします)"
+      ]
+    },
+    {
+      "id": "fil-basic-07",
+      "scene": "basics",
+      "text": "Opo.",
+      "ja": "はい。（丁寧）",
+      "textbook": "Opo. / Hindi po.",
+      "pronunciationTip": "オポ",
+      "nuance": "丁寧な「はい」は Opo（カジュアルは Oo）、いいえは Hindi po（カジュアルは Hindi）。",
+      "casual": 1,
+      "alt": [
+        "Oo (はい・カジュアル)",
+        "Hindi po (いいえ・丁寧)"
+      ]
+    },
+    {
+      "id": "fil-basic-08",
+      "scene": "basics",
+      "text": "Masarap!",
+      "ja": "おいしい！",
+      "textbook": "Masarap po ito.",
+      "pronunciationTip": "マサラップ！",
+      "nuance": "フィリピン料理やマンゴーを食べて笑顔で言いたい定番ワード！すごくおいしいなら Ang sarap!",
+      "casual": 2,
+      "alt": [
+        "Ang sarap! (めっちゃおいしい！)"
+      ]
+    },
+    {
+      "id": "fil-basic-09",
+      "scene": "basics",
+      "text": "Magkano po ito?",
+      "ja": "これはいくらですか？",
+      "textbook": "Magkano po ito?",
+      "pronunciationTip": "マグカノ ポ イト？",
+      "nuance": "マーケットやお店で値段を聞くときの必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Magkano po? (いくらですか？)"
+      ]
+    },
+    {
+      "id": "fil-basic-10",
+      "scene": "basics",
+      "text": "Paalam!",
+      "ja": "さようなら！",
+      "textbook": "Paalam po.",
+      "pronunciationTip": "パアラム！",
+      "nuance": "日常の別れ際では Ingat!（気をつけてね！）や Bye po! が一番よく使われる。",
+      "casual": 1,
+      "alt": [
+        "Ingat ka! (気をつけてね！)",
+        "Bye po! (バイバイ！)"
+      ]
+    }
   ]
 }

@@ -1178,5 +1178,141 @@
         "Makasih banyak ya! (本当にありがとう！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "id-basic-01",
+      "scene": "basics",
+      "text": "Halo!",
+      "ja": "こんにちは！／やあ！",
+      "textbook": "Selamat siang!",
+      "pronunciationTip": "ハロー！",
+      "nuance": "バリ島でもジャカルタでも時間帯を問わず使える一番手軽な挨拶。",
+      "casual": 1,
+      "alt": [
+        "Selamat siang! (こんにちは)",
+        "Selamat sore! (夕方こんにちは)"
+      ]
+    },
+    {
+      "id": "id-basic-02",
+      "scene": "basics",
+      "text": "Selamat pagi!",
+      "ja": "おはようございます！",
+      "textbook": "Selamat pagi!",
+      "pronunciationTip": "スラマッ パギ！",
+      "nuance": "朝の定番挨拶。ホテルのスタッフに笑顔で言うと気持ちよく1日が始まる。",
+      "casual": 1,
+      "alt": [
+        "Pagi! (おはよう！カジュアル)"
+      ]
+    },
+    {
+      "id": "id-basic-03",
+      "scene": "basics",
+      "text": "Terima kasih!",
+      "ja": "ありがとう！",
+      "textbook": "Terima kasih banyak.",
+      "pronunciationTip": "テリマ カシ！",
+      "nuance": "感謝の基本フレーズ。カジュアルには Makasih!（マカシ！）と短く言うのも超定番。",
+      "casual": 1,
+      "alt": [
+        "Makasih! (ありがとう・カジュアル)",
+        "Terima kasih banyak! (本当にありがとう)"
+      ]
+    },
+    {
+      "id": "id-basic-04",
+      "scene": "basics",
+      "text": "Sama-sama!",
+      "ja": "どういたしまして！",
+      "textbook": "Sama-sama.",
+      "pronunciationTip": "サマ サマ！",
+      "nuance": "ありがとうと言われたら反射で返したい、可愛くて覚えやすい定番の返事。",
+      "casual": 1,
+      "alt": [
+        "Kembali! (どういたしまして)"
+      ]
+    },
+    {
+      "id": "id-basic-05",
+      "scene": "basics",
+      "text": "Permisi.",
+      "ja": "すみません。",
+      "textbook": "Permisi.",
+      "pronunciationTip": "プルミスィ",
+      "nuance": "呼びかけや前を通るときは Permisi、謝るときは Maaf と使い分けると完璧。",
+      "casual": 1,
+      "alt": [
+        "Maaf. (ごめんなさい)",
+        "Maaf ya (ごめんね)"
+      ]
+    },
+    {
+      "id": "id-basic-06",
+      "scene": "basics",
+      "text": "Tolong.",
+      "ja": "お願いします。",
+      "textbook": "Tolong.",
+      "pronunciationTip": "トロン",
+      "nuance": "何かを頼むときに添える基本の丁寧ワード。「助けて！」の意味にもなる。",
+      "casual": 1,
+      "alt": [
+        "Ini satu, ya. (これ1つお願いします)"
+      ]
+    },
+    {
+      "id": "id-basic-07",
+      "scene": "basics",
+      "text": "Ya, terima kasih.",
+      "ja": "はい、ありがとう。",
+      "textbook": "Ya. / Tidak.",
+      "pronunciationTip": "ヤ、テリマ カシ",
+      "nuance": "返事の基本。日常会話では「いいえ」に Enggak（ンガッ）もよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Tidak, terima kasih. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "id-basic-08",
+      "scene": "basics",
+      "text": "Enak sekali!",
+      "ja": "とてもおいしい！",
+      "textbook": "Sangat enak.",
+      "pronunciationTip": "エナッ スカリ！",
+      "nuance": "ナシゴレンやミーゴレンを食べて言いたい定番。短く Enak!（うまい！）でもOK。",
+      "casual": 1,
+      "alt": [
+        "Enak banget! (めっちゃおいしい！)"
+      ]
+    },
+    {
+      "id": "id-basic-09",
+      "scene": "basics",
+      "text": "Berapa harganya?",
+      "ja": "いくらですか？",
+      "textbook": "Berapa harga ini?",
+      "pronunciationTip": "ブラパ ハルガニャ？",
+      "nuance": "市場やショップで値段を聞くときの基本フレーズ。短く Berapa?（いくら？）でも通じる。",
+      "casual": 1,
+      "alt": [
+        "Ini berapa? (これいくら？)"
+      ]
+    },
+    {
+      "id": "id-basic-10",
+      "scene": "basics",
+      "text": "Sampai jumpa!",
+      "ja": "またね！／さようなら！",
+      "textbook": "Selamat tinggal.",
+      "pronunciationTip": "サンパイ ジュンパ！",
+      "nuance": "別れ際の基本挨拶。カジュアルには Dadah!（バイバイ！）もよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Dadah! (バイバイ！)",
+        "Hati-hati ya! (気をつけてね！)"
+      ]
+    }
   ]
 }

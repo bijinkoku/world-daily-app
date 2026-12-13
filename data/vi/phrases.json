@@ -1180,5 +1180,138 @@
         "Cảm ơn nhiều lắm! (本当にありがとう！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "vi-basic-01",
+      "scene": "basics",
+      "text": "Xin chào!",
+      "ja": "こんにちは！",
+      "textbook": "Xin chào.",
+      "pronunciationTip": "シン チャオ！",
+      "nuance": "時間帯を問わず使えるベトナム語の基本挨拶。笑顔で言えばどこでも通じる。",
+      "casual": 1,
+      "alt": [
+        "Chào bạn! (やあ！同年代へ)"
+      ]
+    },
+    {
+      "id": "vi-basic-02",
+      "scene": "basics",
+      "text": "Cảm ơn!",
+      "ja": "ありがとう！",
+      "textbook": "Cảm ơn rất nhiều.",
+      "pronunciationTip": "カム オン！",
+      "nuance": "感謝の基本フレーズ。より丁寧には Cảm ơn nhiều!（本当にありがとう）。",
+      "casual": 1,
+      "alt": [
+        "Cảm ơn nhiều! (本当にありがとう)"
+      ]
+    },
+    {
+      "id": "vi-basic-03",
+      "scene": "basics",
+      "text": "Không có gì!",
+      "ja": "どういたしまして！",
+      "textbook": "Không có chi.",
+      "pronunciationTip": "コン コー ジー！",
+      "nuance": "ありがとうに対する定番の返し。「なんでもないよ」という気軽なニュアンス。",
+      "casual": 1,
+      "alt": [
+        "Không sao đâu! (大丈夫だよ！)"
+      ]
+    },
+    {
+      "id": "vi-basic-04",
+      "scene": "basics",
+      "text": "Xin lỗi!",
+      "ja": "すみません！／ごめんなさい！",
+      "textbook": "Xin lỗi.",
+      "pronunciationTip": "シン ローイ！",
+      "nuance": "謝るとき・人混みを通るとき・声をかけるときの基本表現。",
+      "casual": 1,
+      "alt": [
+        "Em ơi! (店員さんを呼ぶとき)"
+      ]
+    },
+    {
+      "id": "vi-basic-05",
+      "scene": "basics",
+      "text": "Cho tôi cái này.",
+      "ja": "これをください。",
+      "textbook": "Làm ơn cho tôi cái này.",
+      "pronunciationTip": "チョ トイ カイ ナイ",
+      "nuance": "フォー屋やカフェでメニューを指差して注文するときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Một cái này (これ1つください)"
+      ]
+    },
+    {
+      "id": "vi-basic-06",
+      "scene": "basics",
+      "text": "Vâng, cảm ơn.",
+      "ja": "はい、ありがとう。",
+      "textbook": "Vâng. / Không.",
+      "pronunciationTip": "ヴァン、カム オン",
+      "nuance": "返事の基本。南部（ホーチミン）では「はい」に Dạ（ヤー）がよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Dạ! (はい！南部)",
+        "Không, cảm ơn. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "vi-basic-07",
+      "scene": "basics",
+      "text": "Ngon quá!",
+      "ja": "めっちゃおいしい！",
+      "textbook": "Rất ngon.",
+      "pronunciationTip": "ンゴン クワー！",
+      "nuance": "フォーやバインミーを食べてすぐ使いたい最高の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Rất ngon! (とてもおいしい！)"
+      ]
+    },
+    {
+      "id": "vi-basic-08",
+      "scene": "basics",
+      "text": "Bao nhiêu tiền?",
+      "ja": "いくらですか？",
+      "textbook": "Cái này bao nhiêu tiền?",
+      "pronunciationTip": "バオ ニエウ ティエン？",
+      "nuance": "市場や屋台で値段を聞くときの必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Cái này bao nhiêu? (これいくら？)"
+      ]
+    },
+    {
+      "id": "vi-basic-09",
+      "scene": "basics",
+      "text": "Không sao đâu!",
+      "ja": "大丈夫だよ！／気にしないで！",
+      "textbook": "Không có vấn đề gì.",
+      "pronunciationTip": "コン サオ ダウ！",
+      "nuance": "相手をフォローしたり「問題ないよ」と伝えるときの優しい定番表現。",
+      "casual": 2,
+      "alt": [
+        "Được rồi! (大丈夫・もう十分だよ)"
+      ]
+    },
+    {
+      "id": "vi-basic-10",
+      "scene": "basics",
+      "text": "Tạm biệt!",
+      "ja": "さようなら！",
+      "textbook": "Tạm biệt.",
+      "pronunciationTip": "タム ビエット！",
+      "nuance": "別れ際の基本挨拶。友達同士では Bye bye! や Hẹn gặp lại!（またね！）も頻出。",
+      "casual": 1,
+      "alt": [
+        "Hẹn gặp lại! (またね！)"
+      ]
+    }
   ]
 }

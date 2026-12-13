@@ -1178,5 +1178,142 @@
         "Tausend Dank! (本当にありがとう！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "de-basic-01",
+      "scene": "basics",
+      "text": "Hallo!",
+      "ja": "こんにちは！／やあ！",
+      "textbook": "Guten Tag!",
+      "pronunciationTip": "ハロー！",
+      "nuance": "ドイツ語圏で時間帯や相手を選ばず幅広く使える一番手軽な挨拶。",
+      "casual": 1,
+      "alt": [
+        "Guten Tag! (こんにちは・丁寧)",
+        "Hi! (やあ！)"
+      ]
+    },
+    {
+      "id": "de-basic-02",
+      "scene": "basics",
+      "text": "Guten Morgen!",
+      "ja": "おはようございます！",
+      "textbook": "Guten Morgen!",
+      "pronunciationTip": "グーテン モルゲン！",
+      "nuance": "朝の丁寧な挨拶。カジュアルには Morgen! だけでもOK。",
+      "casual": 1,
+      "alt": [
+        "Morgen! (おはよう！)",
+        "Guten Abend! (こんばんは)"
+      ]
+    },
+    {
+      "id": "de-basic-03",
+      "scene": "basics",
+      "text": "Danke!",
+      "ja": "ありがとう！",
+      "textbook": "Vielen Dank.",
+      "pronunciationTip": "ダンケ！",
+      "nuance": "感謝の基本フレーズ。より丁寧には Danke schön!（どうもありがとう）や Vielen Dank!。",
+      "casual": 1,
+      "alt": [
+        "Danke schön!",
+        "Vielen Dank!"
+      ]
+    },
+    {
+      "id": "de-basic-04",
+      "scene": "basics",
+      "text": "Bitte schön!",
+      "ja": "どういたしまして！／どうぞ！",
+      "textbook": "Bitte schön.",
+      "pronunciationTip": "ビッテ シェーン！",
+      "nuance": "「どういたしまして」「お願いします」「どうぞ」すべてをこなすドイツ語最強の万能ワード！",
+      "casual": 1,
+      "alt": [
+        "Bitte! (どういたしまして・お願いします)",
+        "Gern geschehen! (どういたしまして)"
+      ]
+    },
+    {
+      "id": "de-basic-05",
+      "scene": "basics",
+      "text": "Entschuldigung!",
+      "ja": "すみません！",
+      "textbook": "Entschuldigung.",
+      "pronunciationTip": "エンチュルディグング！",
+      "nuance": "呼びかけ・謝罪・人混みを通るときすべてに使える必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Tut mir leid. (ごめんなさい)"
+      ]
+    },
+    {
+      "id": "de-basic-06",
+      "scene": "basics",
+      "text": "Das hier, bitte.",
+      "ja": "これをください。",
+      "textbook": "Ich möchte das hier, bitte.",
+      "pronunciationTip": "ダス ヒア、ビッテ",
+      "nuance": "パン屋やカフェでショーケースを指差しながら使える超実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Einmal das, bitte. (これ1つお願いします)"
+      ]
+    },
+    {
+      "id": "de-basic-07",
+      "scene": "basics",
+      "text": "Ja, bitte.",
+      "ja": "はい、お願いします。",
+      "textbook": "Ja. / Nein.",
+      "pronunciationTip": "ヤー、ビッテ",
+      "nuance": "基本の返事。肯定は Ja（ヤー）、否定は Nein, danke（ナイン、ダンケ：いいえ結構です）。",
+      "casual": 1,
+      "alt": [
+        "Nein, danke. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "de-basic-08",
+      "scene": "basics",
+      "text": "Sehr lecker!",
+      "ja": "とてもおいしい！",
+      "textbook": "Das schmeckt sehr gut.",
+      "pronunciationTip": "ゼア レッカー！",
+      "nuance": "料理やビール、スイーツを褒めるドイツ語の定番一言。",
+      "casual": 2,
+      "alt": [
+        "Super lecker! (めっちゃおいしい！)"
+      ]
+    },
+    {
+      "id": "de-basic-09",
+      "scene": "basics",
+      "text": "Was kostet das?",
+      "ja": "これはいくらですか？",
+      "textbook": "Wie viel kostet das?",
+      "pronunciationTip": "ヴァス コステット ダス？",
+      "nuance": "マーケットやお店で値段を聞くときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Wie viel macht das? (お会計いくらですか？)"
+      ]
+    },
+    {
+      "id": "de-basic-10",
+      "scene": "basics",
+      "text": "Tschüss!",
+      "ja": "バイバイ！／またね！",
+      "textbook": "Auf Wiedersehen!",
+      "pronunciationTip": "チュース！",
+      "nuance": "ドイツの日常で圧倒的に使われる別れの挨拶。丁寧な場面では Auf Wiedersehen!",
+      "casual": 2,
+      "alt": [
+        "Auf Wiedersehen! (さようなら・丁寧)",
+        "Bis bald! (またすぐね！)"
+      ]
+    }
   ]
 }

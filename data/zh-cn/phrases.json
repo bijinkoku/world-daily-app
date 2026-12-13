@@ -1258,5 +1258,153 @@
         "看汉字就懂了！ (漢字を見ればわかります！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "zh-cn-basic-01",
+      "scene": "basics",
+      "text": "你好！",
+      "ja": "こんにちは！",
+      "textbook": "您好！",
+      "pronunciationTip": "ニーハオ！",
+      "nuance": "時間帯を問わず使える中国語の基本挨拶。目上の人には 您好（ニンハオ）！",
+      "casual": 1,
+      "alt": [
+        "您好！ (丁寧)",
+        "早上好！ (おはよう)"
+      ],
+      "reading": "nǐ hǎo!"
+    },
+    {
+      "id": "zh-cn-basic-02",
+      "scene": "basics",
+      "text": "谢谢！",
+      "ja": "ありがとう！",
+      "textbook": "非常感谢。",
+      "pronunciationTip": "シェシェ！",
+      "nuance": "感謝の基本フレーズ。より丁寧に言うなら 非常感谢（フェイチャン ガンシェ）！",
+      "casual": 1,
+      "alt": [
+        "谢谢你！ (ありがとう)",
+        "太感谢了！ (本当にありがとう)"
+      ],
+      "reading": "xiè xie!"
+    },
+    {
+      "id": "zh-cn-basic-03",
+      "scene": "basics",
+      "text": "不客气！",
+      "ja": "どういたしまして！",
+      "textbook": "不用谢。",
+      "pronunciationTip": "ブー クーチー！",
+      "nuance": "ありがとうに対する定番の返し。カジュアルには 没事（メイシー）！もよく使う。",
+      "casual": 1,
+      "alt": [
+        "没事！ (気にしないで！)",
+        "不用谢！ (お礼には及ばないよ)"
+      ],
+      "reading": "bú kè qi!"
+    },
+    {
+      "id": "zh-cn-basic-04",
+      "scene": "basics",
+      "text": "不好意思。",
+      "ja": "すみません。",
+      "textbook": "对不起。",
+      "pronunciationTip": "ブー ハオ イー ス",
+      "nuance": "呼びかけ・軽い謝罪・人混みを通るときに幅広く使える便利フレーズ。",
+      "casual": 1,
+      "alt": [
+        "对不起 (ごめんなさい)",
+        "请问… (すみません、お尋ねします)"
+      ],
+      "reading": "bù hǎo yì si."
+    },
+    {
+      "id": "zh-cn-basic-05",
+      "scene": "basics",
+      "text": "我要这个。",
+      "ja": "これをください。",
+      "textbook": "请给我这个。",
+      "pronunciationTip": "ウォ ヤオ ヂェ グ",
+      "nuance": "食堂やお店でメニューを指差して注文するときの基本。",
+      "casual": 1,
+      "alt": [
+        "来一个这个 (これを1つください)"
+      ],
+      "reading": "wǒ yào zhè ge."
+    },
+    {
+      "id": "zh-cn-basic-06",
+      "scene": "basics",
+      "text": "好的！",
+      "ja": "はい！／わかりました！",
+      "textbook": "好的。",
+      "pronunciationTip": "ハオ ダ！",
+      "nuance": "「はい・OK」を表す一番自然で丁寧な返事。断るときは 不用（ブーヨン）。",
+      "casual": 1,
+      "alt": [
+        "是的 (はい)",
+        "不用，谢谢 (いいえ、結構です)"
+      ],
+      "reading": "hǎo de!"
+    },
+    {
+      "id": "zh-cn-basic-07",
+      "scene": "basics",
+      "text": "很好吃！",
+      "ja": "おいしいです！",
+      "textbook": "非常好吃。",
+      "pronunciationTip": "ヘン ハオ チー！",
+      "nuance": "中華料理を褒めるときの基本。めっちゃおいしい！なら 太好吃了！",
+      "casual": 1,
+      "alt": [
+        "太好吃了！ (めっちゃおいしい！)"
+      ],
+      "reading": "hěn hǎo chī!"
+    },
+    {
+      "id": "zh-cn-basic-08",
+      "scene": "basics",
+      "text": "多少钱？",
+      "ja": "いくらですか？",
+      "textbook": "请问这个多少钱？",
+      "pronunciationTip": "ドゥオ シャオ チェン？",
+      "nuance": "お店や市場で値段を聞くときの必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "这个多少钱？ (これいくら？)"
+      ],
+      "reading": "duō shǎo qián?"
+    },
+    {
+      "id": "zh-cn-basic-09",
+      "scene": "basics",
+      "text": "没关系！",
+      "ja": "大丈夫です！／気にしないで！",
+      "textbook": "没有关系。",
+      "pronunciationTip": "メイ グァン シー！",
+      "nuance": "相手をフォローしたり「問題ないよ」と伝えるときの定番。",
+      "casual": 1,
+      "alt": [
+        "没事！ (平気だよ！)"
+      ],
+      "reading": "méi guān xi!"
+    },
+    {
+      "id": "zh-cn-basic-10",
+      "scene": "basics",
+      "text": "再见！",
+      "ja": "さようなら！／またね！",
+      "textbook": "再见。",
+      "pronunciationTip": "ザイ ジェン！",
+      "nuance": "別れ際の基本挨拶。親しい間柄では 拜拜（バイバイ）！もよく使う。",
+      "casual": 1,
+      "alt": [
+        "拜拜！ (バイバイ！)",
+        "回头见！ (またね！)"
+      ],
+      "reading": "zài jiàn!"
+    }
   ]
 }

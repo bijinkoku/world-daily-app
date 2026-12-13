@@ -1258,5 +1258,149 @@
       ],
       "reading": "chuai phim hai noi dai mai"
     }
+  ],
+  "basics": [
+    {
+      "id": "th-basic-01",
+      "scene": "basics",
+      "text": "สวัสดีครับ / ค่ะ",
+      "ja": "こんにちは！／おはよう！",
+      "textbook": "สวัสดีครับ / ค่ะ",
+      "pronunciationTip": "サワディー クラップ（男性）／カー（女性）",
+      "nuance": "朝昼晩いつでも使えるタイ語の最重要挨拶。合掌しながら言うととても丁寧！",
+      "casual": 1,
+      "alt": [
+        "หวัดดี (友達同士のカジュアル)"
+      ],
+      "reading": "sà-wàt-dee kráp / kâ"
+    },
+    {
+      "id": "th-basic-02",
+      "scene": "basics",
+      "text": "ขอบคุณครับ / ค่ะ",
+      "ja": "ありがとうございます！",
+      "textbook": "ขอบคุณมากครับ / ค่ะ",
+      "pronunciationTip": "コップン クラップ（男性）／カー（女性）",
+      "nuance": "感謝の超基本。より丁寧に言うなら ขอบคุณมาก（コップン マーク：本当にありがとう）。",
+      "casual": 1,
+      "alt": [
+        "ขอบคุณมาก (本当にありがとう)"
+      ],
+      "reading": "kòp-kun kráp / kâ"
+    },
+    {
+      "id": "th-basic-03",
+      "scene": "basics",
+      "text": "ไม่เป็นไรครับ / ค่ะ",
+      "ja": "どういたしまして！／大丈夫です！",
+      "textbook": "ไม่เป็นไร",
+      "pronunciationTip": "マイ ペン ライ クラップ／カー",
+      "nuance": "「どういたしまして」「気にしないで」「大丈夫」すべてに使えるタイ最強の魔法ワード！",
+      "casual": 1,
+      "alt": [
+        "ยินดีครับ / ค่ะ (喜んで)"
+      ],
+      "reading": "mâi pen rai kráp / kâ"
+    },
+    {
+      "id": "th-basic-04",
+      "scene": "basics",
+      "text": "ขอโทษครับ / ค่ะ",
+      "ja": "すみません。／ごめんなさい。",
+      "textbook": "ขอโทษครับ / ค่ะ",
+      "pronunciationTip": "コートート クラップ／カー",
+      "nuance": "謝るとき・人混みを通るとき・店員さんに声をかけるときの基本表現。",
+      "casual": 1,
+      "alt": [
+        "ขอทางหน่อย (ちょっと通してください)"
+      ],
+      "reading": "kǒr-tôot kráp / kâ"
+    },
+    {
+      "id": "th-basic-05",
+      "scene": "basics",
+      "text": "เอาอันนี้ครับ / ค่ะ",
+      "ja": "これをください。",
+      "textbook": "ขออันนี้ครับ / ค่ะ",
+      "pronunciationTip": "アオ アン ニー クラップ／カー",
+      "nuance": "屋台やカフェで指差しながら注文できる最強フレーズ。",
+      "casual": 1,
+      "alt": [
+        "เอาหนึ่งที่ (1つください)"
+      ],
+      "reading": "ao an-née kráp / kâ"
+    },
+    {
+      "id": "th-basic-06",
+      "scene": "basics",
+      "text": "ใช่ครับ",
+      "ja": "はい（そうです）。",
+      "textbook": "ใช่ครับ / ค่ะ",
+      "pronunciationTip": "チャイ クラップ（女性は チャーイ カー）",
+      "nuance": "返事の基本。語尾に ครับ（クラップ）/ ค่ะ（カー）をつけると丁寧になる。",
+      "casual": 1,
+      "alt": [
+        "ใช่ค่ะ (女性)",
+        "ไม่ใช่ (いいえ・違います)"
+      ],
+      "reading": "châi / mâi châi"
+    },
+    {
+      "id": "th-basic-07",
+      "scene": "basics",
+      "text": "อร่อยมาก!",
+      "ja": "すごくおいしい！",
+      "textbook": "อร่อยมากครับ / ค่ะ",
+      "pronunciationTip": "アロイ マーク！",
+      "nuance": "屋台やレストランで言うと現地のお母さんが満面の笑顔になる鉄板フレーズ。",
+      "casual": 2,
+      "alt": [
+        "อร่อย! (おいしい！)"
+      ],
+      "reading": "à-ròi mâak!"
+    },
+    {
+      "id": "th-basic-08",
+      "scene": "basics",
+      "text": "เท่าไหร่ครับ / ค่ะ?",
+      "ja": "いくらですか？",
+      "textbook": "อันนี้ราคาเท่าไหร่",
+      "pronunciationTip": "タオ ライ クラップ／カー？",
+      "nuance": "ナイトマーケットやお店で値段を聞くときの必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "อันนี้เท่าไหร่ (これいくら？)"
+      ],
+      "reading": "tâo-rài kráp / kâ?"
+    },
+    {
+      "id": "th-basic-09",
+      "scene": "basics",
+      "text": "ไม่เอาครับ / ค่ะ",
+      "ja": "いりません（結構です）。",
+      "textbook": "ไม่รับครับ / ค่ะ",
+      "pronunciationTip": "マイ アオ クラップ／カー",
+      "nuance": "屋台の客引きやレジ袋を優しく断るときの基本表現。",
+      "casual": 1,
+      "alt": [
+        "ไม่เป็นไร (大丈夫です)"
+      ],
+      "reading": "mâi ao kráp / kâ"
+    },
+    {
+      "id": "th-basic-10",
+      "scene": "basics",
+      "text": "แล้วเจอกันนะ!",
+      "ja": "またね！",
+      "textbook": "ลาก่อน",
+      "pronunciationTip": "レーオ ヂャー ガン ナ！",
+      "nuance": "別れ際の挨拶。丁寧には別れ際にも สวัสดีครับ / ค่ะ（サワディー）が使える！",
+      "casual": 2,
+      "alt": [
+        "บ๊ายบาย! (バイバイ！)",
+        "สวัสดีครับ / ค่ะ (さようなら)"
+      ],
+      "reading": "báai-baai! / láew jer gan!"
+    }
   ]
 }

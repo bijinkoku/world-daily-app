@@ -24,6 +24,8 @@ const state = {
   scenes: [],
   sceneMap: {},
   phrases: [],
+  basics: [],
+  basicsOpen: false,
   dialogues: [],
   // Filters
   selectedScene: 'all',
@@ -360,9 +362,37 @@ function speakText(text, rateOverride = null, onEnd = null) {
 }
 
 function updatePlayingHighlight() {
-  document.querySelectorAll('.phrase-card').forEach(el => {
+  document.querySelectorAll('.phrase-card, .basic-card').forEach(el => {
     el.classList.toggle('playing', el.dataset.id === state.activePhraseId);
   });
+}
+
+function playAllBasics() {
+  stopAudio();
+  const list = state.basics || [];
+  if (!list.length) return;
+  state.isPlayingAll = true;
+  let idx = 0;
+
+  function playNext() {
+    if (!state.isPlayingAll || idx >= list.length) {
+      state.isPlayingAll = false;
+      state.activePhraseId = null;
+      updatePlayingHighlight();
+      return;
+    }
+    const item = list[idx++];
+    state.activePhraseId = item.id;
+    updatePlayingHighlight();
+    const card = document.querySelector(`.basic-card[data-id="${item.id}"]`);
+    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+    speakText(item.text, state.speechRate, () => {
+      if (!state.isPlayingAll) return;
+      setTimeout(playNext, 850);
+    });
+  }
+  playNext();
 }
 
 function playAllFiltered() {
@@ -609,7 +639,106 @@ function renderSceneShelf() {
   }
 }
 
+function renderBasicsDrawer() {
+  const drawer = document.getElementById('basicsDrawer');
+  if (!drawer) return;
+  const basics = state.basics || [];
+  if (!basics.length) {
+    drawer.classList.add('hidden');
+    drawer.innerHTML = '';
+    return;
+  }
+  drawer.classList.remove('hidden');
+  const langName = (state.currentLang && state.currentLang.shortName) || 'この言語';
+  const preview = basics.slice(0, 2).map(b => b.text).join(' / ');
+  const isOpen = !!state.basicsOpen;
+
+  drawer.innerHTML = `
+    <button type="button" class="basics-toggle" id="basicsToggleBtn" aria-expanded="${isOpen}">
+      <div class="basics-toggle-left">
+        <span class="basics-pill">🔰 まずはこれだけ</span>
+        <div class="basics-toggle-text">
+          <strong>${escapeHtml(langName)}の超基本 10選（固定順）</strong>
+          <span class="basics-toggle-sub">${escapeHtml(preview)} など最初に覚えたい定番ワード</span>
+        </div>
+      </div>
+      <span class="basics-chevron ${isOpen ? 'open' : ''}">${isOpen ? '閉じる ▴' : '開く ▾'}</span>
+    </button>
+    ${isOpen ? `
+      <div class="basics-body">
+        <div class="basics-toolbar">
+          <span class="basics-note">※ メインのランダムフレーズ帳（${state.phrases.length}選）とは別枠で、いつでも固定順で確認できます。</span>
+          <div class="basics-toolbar-actions">
+            <button type="button" class="btn-secondary btn-sm" id="playAllBasicsBtn">▶ 10選を連続再生</button>
+            <button type="button" class="btn-ghost btn-sm" id="stopBasicsBtn">■ 停止</button>
+          </div>
+        </div>
+        <div class="basics-grid">
+          ${basics.map((b, idx) => `
+            <article class="basic-card ${state.activePhraseId === b.id ? 'playing' : ''}" data-id="${b.id}">
+              <div class="basic-card-head">
+                <span class="basic-num">${String(idx + 1).padStart(2, '0')}</span>
+                <div class="basic-main">
+                  <div class="basic-text">${escapeHtml(b.text)}</div>
+                  ${b.reading ? `<div class="basic-reading">${escapeHtml(b.reading)}</div>` : ''}
+                  <div class="basic-ja">${escapeHtml(b.ja)}</div>
+                </div>
+              </div>
+              <div class="basic-meta">
+                <div class="basic-tip"><span class="tip-tag">発音</span> ${escapeHtml(b.pronunciationTip)}</div>
+                <div class="basic-nuance">${escapeHtml(b.nuance)}</div>
+                ${b.alt && b.alt.length ? `<div class="basic-alt">言い換え: ${escapeHtml(b.alt.join(' / '))}</div>` : ''}
+              </div>
+              <div class="basic-actions">
+                <button type="button" class="btn-secondary btn-sm js-basic-speak" data-id="${b.id}">🔊 再生</button>
+                <button type="button" class="btn-ghost btn-sm js-basic-slow" data-id="${b.id}">🐢 ゆっくり</button>
+              </div>
+            </article>
+          `).join('')}
+        </div>
+      </div>
+    ` : ''}
+  `;
+
+  drawer.querySelector('#basicsToggleBtn')?.addEventListener('click', () => {
+    state.basicsOpen = !state.basicsOpen;
+    renderBasicsDrawer();
+  });
+
+  if (isOpen) {
+    drawer.querySelector('#playAllBasicsBtn')?.addEventListener('click', playAllBasics);
+    drawer.querySelector('#stopBasicsBtn')?.addEventListener('click', stopAudio);
+    drawer.querySelectorAll('.js-basic-speak').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const b = state.basics.find(x => x.id === btn.dataset.id);
+        if (!b) return;
+        stopAudio();
+        state.activePhraseId = b.id;
+        updatePlayingHighlight();
+        speakText(b.text, state.speechRate, () => {
+          state.activePhraseId = null;
+          updatePlayingHighlight();
+        });
+      });
+    });
+    drawer.querySelectorAll('.js-basic-slow').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const b = state.basics.find(x => x.id === btn.dataset.id);
+        if (!b) return;
+        stopAudio();
+        state.activePhraseId = b.id;
+        updatePlayingHighlight();
+        speakText(b.text, 0.72, () => {
+          state.activePhraseId = null;
+          updatePlayingHighlight();
+        });
+      });
+    });
+  }
+}
+
 function renderPhrasesMode() {
+  renderBasicsDrawer();
   renderSceneShelf();
   const list = getFilteredPhrases();
   const meta = document.getElementById('phraseListMeta');
@@ -1802,6 +1931,7 @@ async function switchLanguage(langId, updateUrl = true) {
   state.currentLang = lang;
   state.activeAreaId = lang.area || (state.areas[0] && state.areas[0].id) || '';
   state.selectedScene = 'all';
+  state.basicsOpen = false;
   state.searchQuery = '';
   const searchEl = document.getElementById('searchInput');
   if (searchEl) searchEl.value = '';
@@ -1826,14 +1956,15 @@ async function switchLanguage(langId, updateUrl = true) {
     let cached = state.langCache[lang.id];
     if (!cached) {
       const [phrasesRes, dialoguesRes] = await Promise.all([
-        fetch(`./data/${lang.id}/phrases.json?v=7`, { cache: 'no-cache' }),
-        fetch(`./data/${lang.id}/dialogues.json?v=7`, { cache: 'no-cache' })
+        fetch(`./data/${lang.id}/phrases.json?v=8`, { cache: 'no-cache' }),
+        fetch(`./data/${lang.id}/dialogues.json?v=8`, { cache: 'no-cache' })
       ]);
       const phrasesData = await phrasesRes.json();
       const dialoguesData = await dialoguesRes.json();
       cached = {
         scenes: phrasesData.scenes || [],
         phrases: phrasesData.phrases || [],
+        basics: phrasesData.basics || [],
         dialogues: dialoguesData.dialogues || []
       };
       state.langCache[lang.id] = cached;
@@ -1843,6 +1974,7 @@ async function switchLanguage(langId, updateUrl = true) {
     state.sceneMap = {};
     state.scenes.forEach(s => { state.sceneMap[s.id] = s; });
     state.phrases = shuffleArray(cached.phrases);
+    state.basics = cached.basics || [];
     state.dialogues = cached.dialogues;
     state.selectedDialogueId = state.dialogues.length ? state.dialogues[0].id : '';
   } catch (err) {

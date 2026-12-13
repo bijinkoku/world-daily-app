@@ -1258,5 +1258,151 @@
       ],
       "reading": "hó m̀h hó yíh sé dāi béi ngóh tái?"
     }
+  ],
+  "basics": [
+    {
+      "id": "zh-hk-basic-01",
+      "scene": "basics",
+      "text": "你好！",
+      "ja": "こんにちは！",
+      "textbook": "你好。",
+      "pronunciationTip": "ネイ ホウ！",
+      "nuance": "広東語の基本の挨拶。朝は 早晨（ジョウサン）！と言うのが香港流。",
+      "casual": 1,
+      "alt": [
+        "早晨！ (おはよう！)",
+        "哈囉！ (ハロー！)"
+      ],
+      "reading": "néih hóu!"
+    },
+    {
+      "id": "zh-hk-basic-02",
+      "scene": "basics",
+      "text": "唔該！",
+      "ja": "ありがとう！（サービスや手伝いに）",
+      "textbook": "唔該晒！",
+      "pronunciationTip": "ムゴイ！",
+      "nuance": "香港で1日50回聞く最強ワード！店員さんを呼ぶ「すみません」と「ありがとう」の両方に使える。",
+      "casual": 1,
+      "alt": [
+        "多謝！ (プレゼントや厚意へのありがとう)",
+        "唔該晒！ (本当にありがとう)"
+      ],
+      "reading": "m̀h gōi!"
+    },
+    {
+      "id": "zh-hk-basic-03",
+      "scene": "basics",
+      "text": "唔使客氣！",
+      "ja": "どういたしまして！",
+      "textbook": "不用客氣。",
+      "pronunciationTip": "ムサイ ハッヘイ！",
+      "nuance": "お礼を言われたときの丁寧な返し。カジュアルには 唔使唔該（いいよいいよ）。",
+      "casual": 1,
+      "alt": [
+        "小意思！ (お安い御用だよ)"
+      ],
+      "reading": "m̀h sái haak hei!"
+    },
+    {
+      "id": "zh-hk-basic-04",
+      "scene": "basics",
+      "text": "對唔住。",
+      "ja": "すみません。／ごめんなさい。",
+      "textbook": "對唔住。",
+      "pronunciationTip": "ドイ ム ヂュ",
+      "nuance": "謝罪や人混みを通るときの表現。呼びかけのすみませんは 唔該（ムゴイ）！",
+      "casual": 1,
+      "alt": [
+        "唔好意思 (ちょっとすみません)"
+      ],
+      "reading": "deui m̀h jyuh."
+    },
+    {
+      "id": "zh-hk-basic-05",
+      "scene": "basics",
+      "text": "唔該要呢個。",
+      "ja": "これをください。",
+      "textbook": "請給我這個。",
+      "pronunciationTip": "ムゴイ イウ ニー ゴ",
+      "nuance": "茶餐廳や飲茶でメニューを指差しながら注文する基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "要一個呢個 (これ1つください)"
+      ],
+      "reading": "m̀h gōi yiu nī go."
+    },
+    {
+      "id": "zh-hk-basic-06",
+      "scene": "basics",
+      "text": "好呀！",
+      "ja": "はい！／いいよ！",
+      "textbook": "好。",
+      "pronunciationTip": "ホウ アー！",
+      "nuance": "快くOKするときの自然な広東語。否定は 唔係（ムハイ：違う）／唔使（ムサイ：いらない）。",
+      "casual": 2,
+      "alt": [
+        "係 (はい)",
+        "唔使，唔該 (いりません、ありがとう)"
+      ],
+      "reading": "hóu a!"
+    },
+    {
+      "id": "zh-hk-basic-07",
+      "scene": "basics",
+      "text": "好好食！",
+      "ja": "めっちゃおいしい！",
+      "textbook": "很好吃。",
+      "pronunciationTip": "ホウ ホウ セッ！",
+      "nuance": "広東語では「食べる」を 食 と言うので、おいしいは 好食（ホウセッ）！",
+      "casual": 2,
+      "alt": [
+        "好味！ (うまい！)"
+      ],
+      "reading": "hóu hóu sihk!"
+    },
+    {
+      "id": "zh-hk-basic-08",
+      "scene": "basics",
+      "text": "幾多錢呀？",
+      "ja": "いくらですか？",
+      "textbook": "請問幾多錢？",
+      "pronunciationTip": "ゲイ ドー チン アー？",
+      "nuance": "街市やお店で値段を聞くときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "呢個幾多錢？ (これいくら？)"
+      ],
+      "reading": "géi dō chín a?"
+    },
+    {
+      "id": "zh-hk-basic-09",
+      "scene": "basics",
+      "text": "唔緊要！",
+      "ja": "大丈夫だよ！／気にしないで！",
+      "textbook": "沒關係。",
+      "pronunciationTip": "ム ガン イウ！",
+      "nuance": "謝られたときの優しい返しや「問題ないよ」を表す定番。",
+      "casual": 1,
+      "alt": [
+        "冇問題！ (問題ないよ！)"
+      ],
+      "reading": "m̀h gán yiu!"
+    },
+    {
+      "id": "zh-hk-basic-10",
+      "scene": "basics",
+      "text": "拜拜！",
+      "ja": "バイバイ！／またね！",
+      "textbook": "再見。",
+      "pronunciationTip": "バイバイ！",
+      "nuance": "香港の日常で最も使われる別れの挨拶。丁寧には 再見（ジョイギン）。",
+      "casual": 2,
+      "alt": [
+        "再見！ (さようなら)",
+        "下次見！ (また今度！)"
+      ],
+      "reading": "bāai bāai!"
+    }
   ]
 }

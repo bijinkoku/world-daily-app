@@ -1258,5 +1258,148 @@
       ],
       "reading": "Chuoy sorse nov ti nis ban te?"
     }
+  ],
+  "basics": [
+    {
+      "id": "km-basic-01",
+      "scene": "basics",
+      "text": "សួស្តី!",
+      "ja": "こんにちは！",
+      "textbook": "ជម្រាបសួរ",
+      "pronunciationTip": "スオスダイ！",
+      "nuance": "朝昼晩いつでも使えるカンボジア語（クメール語）の基本挨拶。丁寧には ជម្រាបសួរ（チョムリアップスオ）。",
+      "casual": 1,
+      "alt": [
+        "ជម្រាបសួរ (丁寧なこんにちは)"
+      ],
+      "reading": "Suosdei!"
+    },
+    {
+      "id": "km-basic-02",
+      "scene": "basics",
+      "text": "អរគុណ!",
+      "ja": "ありがとう！",
+      "textbook": "អរគុណច្រើន",
+      "pronunciationTip": "オークン！",
+      "nuance": "感謝の基本フレーズ。とてもありがとう！なら អរគុណច្រើន（オークン チュラウン）！",
+      "casual": 1,
+      "alt": [
+        "អរគុណច្រើន! (本当にありがとう！)"
+      ],
+      "reading": "Orkun!"
+    },
+    {
+      "id": "km-basic-03",
+      "scene": "basics",
+      "text": "មិនអីទេ!",
+      "ja": "どういたしまして！／大丈夫です！",
+      "textbook": "មិនអីទេ",
+      "pronunciationTip": "ミン アイ テー！",
+      "nuance": "「どういたしまして」「気にしないで」「大丈夫だよ」すべてに使える最強フレーズ！",
+      "casual": 1,
+      "alt": [
+        "អត់អីទេ! (大丈夫だよ・カジュアル)"
+      ],
+      "reading": "Min ei te!"
+    },
+    {
+      "id": "km-basic-04",
+      "scene": "basics",
+      "text": "សុំទោស!",
+      "ja": "すみません！／ごめんなさい！",
+      "textbook": "សុំទោស",
+      "pronunciationTip": "ソム トー！",
+      "nuance": "呼びかけ・謝罪・人混みを通るときすべてに使える基本表現。",
+      "casual": 1,
+      "alt": [
+        "សុំទោសណា (ごめんね)"
+      ],
+      "reading": "Som tos!"
+    },
+    {
+      "id": "km-basic-05",
+      "scene": "basics",
+      "text": "សុំយកមួយនេះ។",
+      "ja": "これをください。",
+      "textbook": "សូមយកមួយនេះ",
+      "pronunciationTip": "ソム ヨー ムオイ ニ",
+      "nuance": "カフェや屋台でメニューを指差しながら注文するときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "យកមួយនេះ (これください)"
+      ],
+      "reading": "Som yok muoy nih."
+    },
+    {
+      "id": "km-basic-06",
+      "scene": "basics",
+      "text": "បាទ / ចាស។",
+      "ja": "はい。",
+      "textbook": "បាទ / ចាស",
+      "pronunciationTip": "バー（男性）／チャー（女性）",
+      "nuance": "男性は បាទ（バー）、女性は ចាស（チャー）を使うのがクメール語の丁寧な返事。いいえは ទេ（テー）。",
+      "casual": 1,
+      "alt": [
+        "ទេ (いいえ)",
+        "អូខេ (OK！)"
+      ],
+      "reading": "Bat / Jas."
+    },
+    {
+      "id": "km-basic-07",
+      "scene": "basics",
+      "text": "ឆ្ងាញ់ណាស់!",
+      "ja": "すごくおいしい！",
+      "textbook": "ឆ្ងាញ់ណាស់",
+      "pronunciationTip": "チュガン ナッ！",
+      "nuance": "クメール料理を食べて言うとお店の人がすごく喜んでくれる鉄板フレーズ。",
+      "casual": 2,
+      "alt": [
+        "ឆ្ងាញ់! (おいしい！)"
+      ],
+      "reading": "Chnganh nas!"
+    },
+    {
+      "id": "km-basic-08",
+      "scene": "basics",
+      "text": "ថ្លៃប៉ុន្មាន?",
+      "ja": "いくらですか？",
+      "textbook": "នេះថ្លៃប៉ុន្មាន?",
+      "pronunciationTip": "トライ ポンマーン？",
+      "nuance": "オールドマーケットや屋台で値段を聞くときの必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "នេះថ្លៃប៉ុន្មាន? (これいくら？)"
+      ],
+      "reading": "Thlai ponman?"
+    },
+    {
+      "id": "km-basic-09",
+      "scene": "basics",
+      "text": "អត់យកទេ អរគុណ។",
+      "ja": "いりません、ありがとう。",
+      "textbook": "មិនយកទេ អរគុណ",
+      "pronunciationTip": "オッ ヨー テー、オークン",
+      "nuance": "トゥクトゥクや客引きを笑顔で優しく断るときの便利な一言。",
+      "casual": 1,
+      "alt": [
+        "អត់អីទេ អរគុណ (大丈夫です、ありがとう)"
+      ],
+      "reading": "Ot yok te, orkun."
+    },
+    {
+      "id": "km-basic-10",
+      "scene": "basics",
+      "text": "លាហើយ!",
+      "ja": "さようなら！／またね！",
+      "textbook": "ជម្រាបលា",
+      "pronunciationTip": "リア ハーイ！",
+      "nuance": "別れ際の基本挨拶。丁寧には ជម្រាបលា（チョムリアップ リア）。",
+      "casual": 1,
+      "alt": [
+        "ជួបគ្នាពេលក្រោយ! (また今度会おうね！)"
+      ],
+      "reading": "Lea haey!"
+    }
   ]
 }

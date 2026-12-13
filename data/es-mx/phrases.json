@@ -1178,5 +1178,142 @@
         "¡Muchísimas gracias! (本当にありがとう！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "es-mx-basic-01",
+      "scene": "basics",
+      "text": "¡Hola!",
+      "ja": "こんにちは！／やあ！",
+      "textbook": "¡Hola!",
+      "pronunciationTip": "オラ！（Hは発音しない）",
+      "nuance": "スペイン語圏で時間帯を問わず使える最重要の挨拶。笑顔で「オラ！」だけで一気に場が和む。",
+      "casual": 1,
+      "alt": [
+        "¡Buenas tardes! (こんにちは)",
+        "¡Buenas noches! (こんばんは)"
+      ]
+    },
+    {
+      "id": "es-mx-basic-02",
+      "scene": "basics",
+      "text": "¡Buenos días!",
+      "ja": "おはようございます！",
+      "textbook": "¡Buenos días!",
+      "pronunciationTip": "ブエノス ディアス！",
+      "nuance": "朝の定番挨拶。メキシコではすれ違う人にも気軽に明るく挨拶する文化がある。",
+      "casual": 1,
+      "alt": [
+        "¡Buen día! (おはよう！)"
+      ]
+    },
+    {
+      "id": "es-mx-basic-03",
+      "scene": "basics",
+      "text": "¡Gracias!",
+      "ja": "ありがとう！",
+      "textbook": "¡Muchas gracias!",
+      "pronunciationTip": "グラシアス！",
+      "nuance": "感謝の基本フレーズ。より気持ちを込めるなら ¡Muchas gracias!（本当にありがとう）。",
+      "casual": 1,
+      "alt": [
+        "¡Muchas gracias!",
+        "¡Mil gracias! (本当にありがとう)"
+      ]
+    },
+    {
+      "id": "es-mx-basic-04",
+      "scene": "basics",
+      "text": "¡De nada!",
+      "ja": "どういたしまして！",
+      "textbook": "De nada.",
+      "pronunciationTip": "デ ナダ！",
+      "nuance": "お礼への基本の返し。メキシコでは ¡No hay de qué! も温かくてよく使われる。",
+      "casual": 1,
+      "alt": [
+        "¡No hay de qué! (どういたしまして)",
+        "¡Con gusto! (喜んで！)"
+      ]
+    },
+    {
+      "id": "es-mx-basic-05",
+      "scene": "basics",
+      "text": "Disculpa.",
+      "ja": "すみません。",
+      "textbook": "Disculpe.",
+      "pronunciationTip": "ディスクルパ",
+      "nuance": "呼びかけや謝罪の基本。メキシコでは道を通るときに Con permiso（通してください）も必須！",
+      "casual": 1,
+      "alt": [
+        "Perdón. (ごめんなさい)",
+        "Con permiso (ちょっと通ります)"
+      ]
+    },
+    {
+      "id": "es-mx-basic-06",
+      "scene": "basics",
+      "text": "Por favor.",
+      "ja": "お願いします。",
+      "textbook": "Por favor.",
+      "pronunciationTip": "ポル ファボール",
+      "nuance": "注文や依頼の最後に添えるだけで丁寧になる魔法のフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Este, por favor. (これをください)"
+      ]
+    },
+    {
+      "id": "es-mx-basic-07",
+      "scene": "basics",
+      "text": "Sí, por favor.",
+      "ja": "はい、お願いします。",
+      "textbook": "Sí. / No.",
+      "pronunciationTip": "シ、ポル ファボール",
+      "nuance": "基本の返事。肯定は Sí（シ）、否定は No, gracias（いいえ、結構です）。",
+      "casual": 1,
+      "alt": [
+        "No, gracias. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "es-mx-basic-08",
+      "scene": "basics",
+      "text": "¡Qué rico!",
+      "ja": "おいしい！",
+      "textbook": "Está delicioso.",
+      "pronunciationTip": "ケ リコ！",
+      "nuance": "タコスやカフェで料理を褒めるメキシコ定番の一言。すごくおいしいなら ¡Está riquísimo!",
+      "casual": 2,
+      "alt": [
+        "¡Está delicioso! (おいしいです！)"
+      ]
+    },
+    {
+      "id": "es-mx-basic-09",
+      "scene": "basics",
+      "text": "¿Cuánto cuesta?",
+      "ja": "いくらですか？",
+      "textbook": "¿Cuánto cuesta esto?",
+      "pronunciationTip": "クアント クエスタ？",
+      "nuance": "市場やお店で値段を聞くときの基本フレーズ。シンプルに ¿Cuánto es?（いくら？）も頻出。",
+      "casual": 1,
+      "alt": [
+        "¿Cuánto es? (いくらですか？)"
+      ]
+    },
+    {
+      "id": "es-mx-basic-10",
+      "scene": "basics",
+      "text": "¡Adiós!",
+      "ja": "さようなら！",
+      "textbook": "¡Adiós!",
+      "pronunciationTip": "アディオス！",
+      "nuance": "別れ際の基本挨拶。メキシコでは ¡Hasta luego!（また後で！）や ¡Bye! もよく使う。",
+      "casual": 1,
+      "alt": [
+        "¡Nos vemos! (またね！)",
+        "¡Hasta luego! (また後で！)"
+      ]
+    }
   ]
 }

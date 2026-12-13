@@ -1178,5 +1178,141 @@
         "Grazie mille! (本当にありがとう！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "it-basic-01",
+      "scene": "basics",
+      "text": "Ciao!",
+      "ja": "やあ！／こんにちは！／バイバイ！",
+      "textbook": "Buongiorno!",
+      "pronunciationTip": "チャオ！",
+      "nuance": "親しい間柄で会い際にも別れ際にも使える万能挨拶。丁寧には Buongiorno!",
+      "casual": 2,
+      "alt": [
+        "Buongiorno! (おはよう・こんにちは)",
+        "Salve! (こんにちは・丁寧)"
+      ]
+    },
+    {
+      "id": "it-basic-02",
+      "scene": "basics",
+      "text": "Buongiorno!",
+      "ja": "おはようございます！／こんにちは！",
+      "textbook": "Buongiorno!",
+      "pronunciationTip": "ボンジョルノ！",
+      "nuance": "お店や初対面の人に昼頃まで使える、明るくて丁寧な基本の挨拶。",
+      "casual": 1,
+      "alt": [
+        "Buonasera! (こんばんは)"
+      ]
+    },
+    {
+      "id": "it-basic-03",
+      "scene": "basics",
+      "text": "Grazie!",
+      "ja": "ありがとう！",
+      "textbook": "Grazie mille.",
+      "pronunciationTip": "グラッツィエ！",
+      "nuance": "感謝の基本フレーズ。より気持ちを込めるなら Grazie mille!（本当にありがとう）。",
+      "casual": 1,
+      "alt": [
+        "Grazie mille! (本当にありがとう)"
+      ]
+    },
+    {
+      "id": "it-basic-04",
+      "scene": "basics",
+      "text": "Prego!",
+      "ja": "どういたしまして！／どうぞ！",
+      "textbook": "Prego.",
+      "pronunciationTip": "プレーゴ！",
+      "nuance": "お礼への返しだけでなく「どうぞお入りください」「何かご用ですか？」にも使える超便利ワード。",
+      "casual": 1,
+      "alt": [
+        "Di niente! (気にしないで！)"
+      ]
+    },
+    {
+      "id": "it-basic-05",
+      "scene": "basics",
+      "text": "Mi scusi.",
+      "ja": "すみません。",
+      "textbook": "Mi scusi.",
+      "pronunciationTip": "ミ スクージ",
+      "nuance": "呼びかけや軽い謝罪の基本。友達や同年代には Scusa、お店や目上の人には Mi scusi。",
+      "casual": 1,
+      "alt": [
+        "Scusa. (ごめん・カジュアル)",
+        "Permesso (ちょっと通ります)"
+      ]
+    },
+    {
+      "id": "it-basic-06",
+      "scene": "basics",
+      "text": "Per favore.",
+      "ja": "お願いします。",
+      "textbook": "Per favore.",
+      "pronunciationTip": "ペル ファヴォーレ",
+      "nuance": "バールやレストランで注文に添える丁寧ワード。",
+      "casual": 1,
+      "alt": [
+        "Questo, per favore. (これをください)"
+      ]
+    },
+    {
+      "id": "it-basic-07",
+      "scene": "basics",
+      "text": "Sì, grazie.",
+      "ja": "はい、ありがとう。",
+      "textbook": "Sì. / No.",
+      "pronunciationTip": "スィ、グラッツィエ",
+      "nuance": "肯定の基本。断るときは No, grazie（いいえ、結構です）。",
+      "casual": 1,
+      "alt": [
+        "No, grazie. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "it-basic-08",
+      "scene": "basics",
+      "text": "Buonissimo!",
+      "ja": "めっちゃおいしい！",
+      "textbook": "È molto buono.",
+      "pronunciationTip": "ボニッシモ！",
+      "nuance": "パスタやジェラートを食べて笑顔で言いたいイタリア語の鉄板褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "È buonissimo! (すごくおいしい！)",
+        "Che buono! (おいしいね！)"
+      ]
+    },
+    {
+      "id": "it-basic-09",
+      "scene": "basics",
+      "text": "Quanto costa?",
+      "ja": "いくらですか？",
+      "textbook": "Quanto costa questo?",
+      "pronunciationTip": "クアント コスタ？",
+      "nuance": "お店や市場で値段を聞くときの基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Quanto viene? (おいくらですか？)"
+      ]
+    },
+    {
+      "id": "it-basic-10",
+      "scene": "basics",
+      "text": "Arrivederci!",
+      "ja": "さようなら！",
+      "textbook": "Arrivederci.",
+      "pronunciationTip": "アッリヴェデルチ！",
+      "nuance": "お店を出るときや丁寧な場面での別れの挨拶。カジュアルには Ciao! や A presto!",
+      "casual": 1,
+      "alt": [
+        "A presto! (またすぐね！)",
+        "Ciao! (バイバイ！)"
+      ]
+    }
   ]
 }

@@ -1178,5 +1178,140 @@
         "Merci mille fois ! (本当にありがとう！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "fr-basic-01",
+      "scene": "basics",
+      "text": "Bonjour !",
+      "ja": "こんにちは！／おはよう！",
+      "textbook": "Bonjour.",
+      "pronunciationTip": "ボンジュール！",
+      "nuance": "フランスではお店に入るときも店員さんに必ず Bonjour ! と挨拶するのが大切なマナー。",
+      "casual": 1,
+      "alt": [
+        "Salut ! (やあ！友達同士)",
+        "Bonsoir ! (こんばんは)"
+      ]
+    },
+    {
+      "id": "fr-basic-02",
+      "scene": "basics",
+      "text": "Merci !",
+      "ja": "ありがとう！",
+      "textbook": "Merci beaucoup.",
+      "pronunciationTip": "メルシー！",
+      "nuance": "感謝の基本フレーズ。より丁寧には Merci beaucoup !（本当にありがとう）。",
+      "casual": 1,
+      "alt": [
+        "Merci beaucoup ! (本当にありがとう)"
+      ]
+    },
+    {
+      "id": "fr-basic-03",
+      "scene": "basics",
+      "text": "De rien !",
+      "ja": "どういたしまして！",
+      "textbook": "Je vous en prie.",
+      "pronunciationTip": "ドゥ リヤン！",
+      "nuance": "ありがとうに対する定番の返し。お店など丁寧な場では Je vous en prie.",
+      "casual": 1,
+      "alt": [
+        "Avec plaisir ! (喜んで！)"
+      ]
+    },
+    {
+      "id": "fr-basic-04",
+      "scene": "basics",
+      "text": "Excusez-moi.",
+      "ja": "すみません。",
+      "textbook": "Excusez-moi.",
+      "pronunciationTip": "エクスキュゼ モワ",
+      "nuance": "呼びかけ・道を聞く・人混みを通るときの丁寧な基本表現。謝罪は Pardon.",
+      "casual": 1,
+      "alt": [
+        "Pardon ! (すみません・ごめんなさい)"
+      ]
+    },
+    {
+      "id": "fr-basic-05",
+      "scene": "basics",
+      "text": "S'il vous plaît.",
+      "ja": "お願いします。",
+      "textbook": "S'il vous plaît.",
+      "pronunciationTip": "シル ヴ プレ",
+      "nuance": "カフェの注文やお願いの語尾に必ず添えたい丁寧ワード。",
+      "casual": 1,
+      "alt": [
+        "Ça, s'il vous plaît. (これをください)"
+      ]
+    },
+    {
+      "id": "fr-basic-06",
+      "scene": "basics",
+      "text": "Oui, merci.",
+      "ja": "はい、ありがとう。",
+      "textbook": "Oui. / Non.",
+      "pronunciationTip": "ウィ、メルシー",
+      "nuance": "基本の返事。肯定は Oui（ウィ）、否定は Non, merci（ノン、メルシー：いいえ結構です）。",
+      "casual": 1,
+      "alt": [
+        "Non, merci. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "fr-basic-07",
+      "scene": "basics",
+      "text": "C'est délicieux !",
+      "ja": "おいしいです！",
+      "textbook": "C'est très bon.",
+      "pronunciationTip": "セ デリシュー！",
+      "nuance": "料理やパンを褒めるときの定番。もっと気軽に言うなら C'est trop bon !",
+      "casual": 1,
+      "alt": [
+        "C'est très bon ! (とてもおいしい)",
+        "C'est trop bon ! (めっちゃうまい！)"
+      ]
+    },
+    {
+      "id": "fr-basic-08",
+      "scene": "basics",
+      "text": "C'est combien ?",
+      "ja": "いくらですか？",
+      "textbook": "Combien coûte ceci ?",
+      "pronunciationTip": "セ コンビヤン？",
+      "nuance": "マルシェやショップで値段を聞くときのシンプルで自然な定番表現。",
+      "casual": 1,
+      "alt": [
+        "Combien ça coûte ? (これいくら？)"
+      ]
+    },
+    {
+      "id": "fr-basic-09",
+      "scene": "basics",
+      "text": "Ça va !",
+      "ja": "元気だよ！／大丈夫！",
+      "textbook": "Je vais bien.",
+      "pronunciationTip": "サ ヴァ！",
+      "nuance": "挨拶の返事から「大丈夫だよ」「いいよ」まで何でも使えるフランス語最強ワード。",
+      "casual": 2,
+      "alt": [
+        "Pas de problème ! (問題ないよ！)"
+      ]
+    },
+    {
+      "id": "fr-basic-10",
+      "scene": "basics",
+      "text": "Au revoir !",
+      "ja": "さようなら！",
+      "textbook": "Au revoir.",
+      "pronunciationTip": "オ ルヴォワール！",
+      "nuance": "別れ際の丁寧な基本挨拶。お店を出るときは Merci, au revoir ! が完璧。",
+      "casual": 1,
+      "alt": [
+        "À bientôt ! (またすぐね！)",
+        "Bonne journée ! (よい一日を！)"
+      ]
+    }
   ]
 }

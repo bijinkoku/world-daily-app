@@ -1181,5 +1181,146 @@
         "Cheers, really helpful! (ありがとう、すごく助かる！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "en-gb-basic-01",
+      "scene": "basics",
+      "text": "Hello!",
+      "ja": "こんにちは！",
+      "textbook": "Hello.",
+      "pronunciationTip": "ハロー！",
+      "nuance": "イギリスでも基本の挨拶は Hello!。親しい間柄では Hiya! も定番。",
+      "casual": 1,
+      "alt": [
+        "Hi!",
+        "Hiya!",
+        "Good afternoon!"
+      ]
+    },
+    {
+      "id": "en-gb-basic-02",
+      "scene": "basics",
+      "text": "Good morning!",
+      "ja": "おはようございます！",
+      "textbook": "Good morning.",
+      "pronunciationTip": "グッ モーニン！",
+      "nuance": "朝の定番挨拶。イギリスでは明るく Morning! と短く言うことも多い。",
+      "casual": 1,
+      "alt": [
+        "Morning!"
+      ]
+    },
+    {
+      "id": "en-gb-basic-03",
+      "scene": "basics",
+      "text": "Thank you!",
+      "ja": "ありがとう！",
+      "textbook": "Thank you very much.",
+      "pronunciationTip": "センキュー！",
+      "nuance": "基本の Thank you! に加え、イギリスでは Cheers! が日常のありがとうとして超頻出。",
+      "casual": 1,
+      "alt": [
+        "Cheers!",
+        "Thanks!",
+        "Ta!"
+      ]
+    },
+    {
+      "id": "en-gb-basic-04",
+      "scene": "basics",
+      "text": "You're welcome!",
+      "ja": "どういたしまして！",
+      "textbook": "You are welcome.",
+      "pronunciationTip": "ユア ウェルカム！",
+      "nuance": "お礼への基本の返し。イギリスでは No worries! や My pleasure! もよく使われる。",
+      "casual": 1,
+      "alt": [
+        "No worries!",
+        "Not at all!"
+      ]
+    },
+    {
+      "id": "en-gb-basic-05",
+      "scene": "basics",
+      "text": "Excuse me.",
+      "ja": "すみません。",
+      "textbook": "Excuse me.",
+      "pronunciationTip": "エクスキュズ ミー",
+      "nuance": "イギリス人はちょっとぶつかったときや呼びかけにも Sorry! を本当によく使う。",
+      "casual": 1,
+      "alt": [
+        "Sorry!",
+        "Sorry about that!"
+      ]
+    },
+    {
+      "id": "en-gb-basic-06",
+      "scene": "basics",
+      "text": "Please.",
+      "ja": "お願いします。",
+      "textbook": "Please.",
+      "pronunciationTip": "プリーズ",
+      "nuance": "イギリスでは特に please を添えるマナーが大切にされる。",
+      "casual": 1,
+      "alt": [
+        "This one, please."
+      ]
+    },
+    {
+      "id": "en-gb-basic-07",
+      "scene": "basics",
+      "text": "Yes, please.",
+      "ja": "はい、お願いします。",
+      "textbook": "Yes, please.",
+      "pronunciationTip": "イエス、プリーズ",
+      "nuance": "紅茶や袋などを勧められたときの基本の返事。断るときは No, thanks.",
+      "casual": 1,
+      "alt": [
+        "No, thanks. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "en-gb-basic-08",
+      "scene": "basics",
+      "text": "It's lovely!",
+      "ja": "おいしい！／素敵！",
+      "textbook": "It is delicious.",
+      "pronunciationTip": "イッツ ラヴリー！",
+      "nuance": "イギリス流の万能褒め言葉。料理にも景色にも人にも使える。",
+      "casual": 1,
+      "alt": [
+        "It's delicious!",
+        "Brilliant!"
+      ]
+    },
+    {
+      "id": "en-gb-basic-09",
+      "scene": "basics",
+      "text": "How much is this?",
+      "ja": "これはいくらですか？",
+      "textbook": "How much does this cost?",
+      "pronunciationTip": "ハウ マッチ イズ ディス？",
+      "nuance": "パブ・お店・マーケットで値段を尋ねる基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "How much is that?"
+      ]
+    },
+    {
+      "id": "en-gb-basic-10",
+      "scene": "basics",
+      "text": "See you!",
+      "ja": "またね！／さようなら！",
+      "textbook": "Goodbye.",
+      "pronunciationTip": "シー ユー！",
+      "nuance": "別れ際の基本。See you! やイギリスらしい Cheers, bye! もよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Bye!",
+        "Cheerio!",
+        "Cheers, bye!"
+      ]
+    }
   ]
 }

@@ -1182,5 +1182,144 @@
         "Valeu demais! (本当にありがとう！)"
       ]
     }
+  ],
+  "basics": [
+    {
+      "id": "pt-br-basic-01",
+      "scene": "basics",
+      "text": "Olá!",
+      "ja": "こんにちは！",
+      "textbook": "Olá!",
+      "pronunciationTip": "オラー！",
+      "nuance": "ブラジルで一番よく使われる明るい挨拶。初対面でも気軽に Oi! でOK。",
+      "casual": 2,
+      "alt": [
+        "Oi! (やあ！)",
+        "Tudo bem? (元気？)"
+      ]
+    },
+    {
+      "id": "pt-br-basic-02",
+      "scene": "basics",
+      "text": "Bom dia!",
+      "ja": "おはようございます！",
+      "textbook": "Bom dia!",
+      "pronunciationTip": "ボン ジーア！",
+      "nuance": "朝の挨拶の基本。午後は Boa tarde!、夜は Boa noite!。",
+      "casual": 1,
+      "alt": [
+        "Boa tarde! (こんにちは)",
+        "Boa noite! (こんばんは)"
+      ]
+    },
+    {
+      "id": "pt-br-basic-03",
+      "scene": "basics",
+      "text": "Obrigado!",
+      "ja": "ありがとう！",
+      "textbook": "Muito obrigado(a).",
+      "pronunciationTip": "オブリガード！（女性は Obrigada!）",
+      "nuance": "話し手が男性なら Obrigado、女性なら Obrigada を使うのがポルトガル語の特徴！",
+      "casual": 1,
+      "alt": [
+        "Obrigada! (女性)",
+        "Muito obrigado(a)!",
+        "Valeu! (サンキュー！)"
+      ]
+    },
+    {
+      "id": "pt-br-basic-04",
+      "scene": "basics",
+      "text": "De nada!",
+      "ja": "どういたしまして！",
+      "textbook": "De nada.",
+      "pronunciationTip": "ヂ ナダ！",
+      "nuance": "お礼を言われたときの基本の返し。ブラジルでは Imagina!（とんでもないよ！）も超頻出。",
+      "casual": 1,
+      "alt": [
+        "Imagina! (気にしないで！)",
+        "Por nada! (どういたしまして)"
+      ]
+    },
+    {
+      "id": "pt-br-basic-05",
+      "scene": "basics",
+      "text": "Desculpa.",
+      "ja": "ごめんなさい。／すみません。",
+      "textbook": "Desculpe.",
+      "pronunciationTip": "ヂスクルパ",
+      "nuance": "謝るときは Desculpa、呼びかけや前を通るときは Com licença を使う。",
+      "casual": 1,
+      "alt": [
+        "Com licença. (失礼します)",
+        "Desculpe. (丁寧)"
+      ]
+    },
+    {
+      "id": "pt-br-basic-06",
+      "scene": "basics",
+      "text": "Por favor.",
+      "ja": "お願いします。",
+      "textbook": "Por favor.",
+      "pronunciationTip": "ポル ファヴォール",
+      "nuance": "注文やお願いの語尾に添える基本の丁寧ワード。",
+      "casual": 1,
+      "alt": [
+        "Este aqui, por favor. (これをください)"
+      ]
+    },
+    {
+      "id": "pt-br-basic-07",
+      "scene": "basics",
+      "text": "Sim, por favor.",
+      "ja": "はい、お願いします。",
+      "textbook": "Sim. / Não.",
+      "pronunciationTip": "シン、ポル ファヴォール",
+      "nuance": "肯定の基本。断るときは Não, obrigado(a)（いいえ、結構です）。",
+      "casual": 1,
+      "alt": [
+        "Não, obrigado(a). (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "pt-br-basic-08",
+      "scene": "basics",
+      "text": "Que delícia!",
+      "ja": "めっちゃおいしい！",
+      "textbook": "Está delicioso.",
+      "pronunciationTip": "キ デリシア！",
+      "nuance": "ブラジル料理やアサイーを食べて笑顔で言いたい定番の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Muito bom! (すごくおいしい！)"
+      ]
+    },
+    {
+      "id": "pt-br-basic-09",
+      "scene": "basics",
+      "text": "Quanto custa?",
+      "ja": "いくらですか？",
+      "textbook": "Quanto custa isso?",
+      "pronunciationTip": "クアント クスタ？",
+      "nuance": "市場やショップで値段を聞くときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Quanto é? (いくらですか？)"
+      ]
+    },
+    {
+      "id": "pt-br-basic-10",
+      "scene": "basics",
+      "text": "Tchau!",
+      "ja": "バイバイ！／またね！",
+      "textbook": "Adeus.",
+      "pronunciationTip": "チャオ！",
+      "nuance": "ブラジルで一番よく使われる別れの挨拶。Até mais!（またね）も定番。",
+      "casual": 2,
+      "alt": [
+        "Até mais! (またね！)",
+        "Até logo! (また後で！)"
+      ]
+    }
   ]
 }
