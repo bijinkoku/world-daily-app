@@ -1965,9 +1965,22 @@ function renderMp3Modal() {
     });
     body.appendChild(list);
 
+    if (lang.youtubeUrl) {
+      const ytCard = document.createElement('div');
+      ytCard.className = 'mp3-youtube-card';
+      ytCard.innerHTML = `
+        <div class="mp3-stream-info">
+          <div class="mp3-stream-title">📺 YouTubeで字幕付き聞き流し動画を見る</div>
+          <div class="mp3-stream-desc">ネイティブ表現・読み方・日本語訳を画面で確認しながら聞き流せます。</div>
+        </div>
+        <a class="mp3-youtube-btn" href="${escapeHtml(lang.youtubeUrl)}" target="_blank" rel="noopener noreferrer">▶ YouTubeで開く</a>
+      `;
+      body.appendChild(ytCard);
+    }
+
     const tips = document.createElement('div');
     tips.className = 'mp3-tips-box';
-    tips.innerHTML = '💡 <strong>おすすめ活用法：</strong>スマホの「ファイル」アプリや音楽プレイヤーに保存しておくと、<strong>海外旅行の飛行機内や地下鉄などオフライン環境</strong>でも通信量ゼロで聞き流せます。登録不要・完全無料です。';
+    tips.innerHTML = '💡 <strong>おすすめ活用法：</strong>スマホの「ファイル」アプリや音楽プレイヤーに保存しておくと、<strong>海外旅行の飛行機内や地下鉄などオフライン環境</strong>でも通信量ゼロで聞き流せます。登録不要・完全無料です。<br><span class="mp3-tips-note">※ YouTubeアプリやSNS内ブラウザから開いている場合、ダウンロードできないことがあります。その際は右上のメニューから <strong>「Safari / Chrome で開く」</strong> を選んでから保存してください。</span>';
     body.appendChild(tips);
   } else {
     const empty = document.createElement('div');
