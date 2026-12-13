@@ -1617,13 +1617,15 @@ function applyLanguageTheme(lang) {
   const quickLabel = document.getElementById('quickSectionLabel');
 
   if (titleEl) {
-    titleEl.innerHTML = `<span class="brand-flag">${escapeHtml(lang.flag || '')}</span><span class="brand-name">${escapeHtml(lang.name || '')}</span>`;
+    titleEl.innerHTML = `<span class="brand-name">World Daily</span>`;
   }
-  if (badgeEl) badgeEl.textContent = lang.region || lang.nativeName;
+  if (badgeEl) {
+    badgeEl.textContent = `${lang.flag ? `${lang.flag} ` : ''}${lang.name || ''}`;
+  }
   if (subEl) subEl.textContent = lang.tagline || '';
   if (searchEl) searchEl.placeholder = lang.searchPlaceholder || 'フレーズ・日本語で検索';
   if (quickLabel) quickLabel.textContent = `⚡ 瞬発力トレーニング（パッと${lang.name}を出す）`;
-  document.title = `${lang.name} — World Daily`;
+  document.title = `World Daily — ${lang.name}`;
 }
 
 function renderAreaSwitcher() {
