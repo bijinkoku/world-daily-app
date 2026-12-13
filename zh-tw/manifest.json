@@ -1,0 +1,32 @@
+{
+  "id": "/zh-tw/",
+  "name": "台湾華語フレーズ — ちょうどいい日常会話",
+  "short_name": "台湾華語フレーズ",
+  "description": "中国語（台湾）のネイティブ日常フレーズ＆3往復ミニ会話。台湾でそのまま通じる日常フレーズ＆繁体字",
+  "start_url": "/zh-tw/",
+  "scope": "/zh-tw/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

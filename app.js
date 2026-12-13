@@ -15,6 +15,7 @@ const SpeechRec = typeof window !== 'undefined'
 const speechSynthOk = typeof window !== 'undefined' && 'speechSynthesis' in window;
 
 const state = {
+  isAllLangMode: false,
   areas: [],
   activeAreaId: '',
   languages: [],
@@ -1602,6 +1603,31 @@ function hexToRgba(hex, alpha) {
   return `rgba(${r}, ${g}, ${b}, ${alpha})`;
 }
 
+const LANG_APP_NAMES = {
+  'en': '英語フレーズ',
+  'en-gb': 'イギリス英語フレーズ',
+  'ko': '韓国語フレーズ',
+  'zh-tw': '台湾華語フレーズ',
+  'zh-cn': '中国語フレーズ',
+  'zh-hk': '香港広東語フレーズ',
+  'es-mx': 'スペイン語(MX)フレーズ',
+  'es-es': 'スペイン語フレーズ',
+  'fr': 'フランス語フレーズ',
+  'it': 'イタリア語フレーズ',
+  'de': 'ドイツ語フレーズ',
+  'pt-br': 'ポルトガル語フレーズ',
+  'th': 'タイ語フレーズ',
+  'vi': 'ベトナム語フレーズ',
+  'id': 'インドネシア語フレーズ',
+  'fil': 'フィリピン語フレーズ',
+  'km': 'カンボジア語フレーズ'
+};
+
+function getLangAppTitle(lang) {
+  if (!lang) return '英語フレーズ';
+  return LANG_APP_NAMES[lang.id] || `${lang.shortName || lang.name}フレーズ`;
+}
+
 function applyLanguageTheme(lang) {
   const root = document.documentElement;
   root.style.setProperty('--accent', lang.accent || '#10b981');
@@ -1615,17 +1641,32 @@ function applyLanguageTheme(lang) {
   const subEl = document.getElementById('brandSub');
   const searchEl = document.getElementById('searchInput');
   const quickLabel = document.getElementById('quickSectionLabel');
+  const installModalSub = document.querySelector('.install-modal-sub');
+  const appTitle = getLangAppTitle(lang);
 
-  if (titleEl) {
-    titleEl.innerHTML = `<span class="brand-name">World Daily</span>`;
+  if (state.isAllLangMode) {
+    if (titleEl) {
+      titleEl.innerHTML = `<span class="brand-name">World Daily</span>`;
+    }
+    if (badgeEl) {
+      badgeEl.textContent = `${lang.flag ? `${lang.flag} ` : ''}${lang.name || ''}`;
+    }
+    document.title = `World Daily — ${lang.name}`;
+  } else {
+    if (titleEl) {
+      titleEl.innerHTML = `<span class="brand-name">${escapeHtml(appTitle)}</span>`;
+    }
+    if (badgeEl) {
+      badgeEl.textContent = `${lang.flag ? `${lang.flag} ` : ''}${lang.nativeName || lang.name || ''}`;
+    }
+    document.title = `${appTitle} — ちょうどいい日常会話`;
   }
-  if (badgeEl) {
-    badgeEl.textContent = `${lang.flag ? `${lang.flag} ` : ''}${lang.name || ''}`;
+  if (installModalSub) {
+    installModalSub.textContent = `${appTitle} をアプリとして快適に使えます`;
   }
   if (subEl) subEl.textContent = lang.tagline || '';
   if (searchEl) searchEl.placeholder = lang.searchPlaceholder || 'フレーズ・日本語で検索';
   if (quickLabel) quickLabel.textContent = `⚡ 瞬発力トレーニング（パッと${lang.name}を出す）`;
-  document.title = `World Daily — ${lang.name}`;
 }
 
 function renderAreaSwitcher() {
@@ -1892,7 +1933,9 @@ function renderMp3Modal() {
   } else {
     const empty = document.createElement('div');
     empty.className = 'mp3-empty-state';
-    const readyLangs = state.languages.filter(l => getLangMp3Tracks(l).length > 0);
+    const readyLangs = state.isAllLangMode
+      ? state.languages.filter(l => getLangMp3Tracks(l).length > 0)
+      : [];
     const readyHtml = readyLangs.length
       ? `
         <div class="mp3-ready-langs">
@@ -1961,23 +2004,26 @@ async function switchLanguage(langId, updateUrl = true) {
   renderAreaSwitcher();
   renderLangSwitcher();
 
-  if (updateUrl) {
+  if (updateUrl && state.isAllLangMode) {
     try {
       const url = new URL(window.location.href);
       url.searchParams.set('lang', lang.id);
+      url.searchParams.set('all', '1');
       window.history.replaceState({}, '', url.toString());
     } catch (_) {}
   }
-  try {
-    localStorage.setItem(STORAGE_LAST_LANG, lang.id);
-  } catch (_) {}
+  if (state.isAllLangMode) {
+    try {
+      localStorage.setItem(STORAGE_LAST_LANG, lang.id);
+    } catch (_) {}
+  }
 
   try {
     let cached = state.langCache[lang.id];
     if (!cached) {
       const [phrasesRes, dialoguesRes] = await Promise.all([
-        fetch(`./data/${lang.id}/phrases.json?v=8`, { cache: 'no-cache' }),
-        fetch(`./data/${lang.id}/dialogues.json?v=8`, { cache: 'no-cache' })
+        fetch(`/data/${lang.id}/phrases.json?v=8`, { cache: 'no-cache' }),
+        fetch(`/data/${lang.id}/dialogues.json?v=8`, { cache: 'no-cache' })
       ]);
       const phrasesData = await phrasesRes.json();
       const dialoguesData = await dialoguesRes.json();
@@ -2029,10 +2075,10 @@ async function init() {
 
   document.getElementById('copyLangLinkBtn')?.addEventListener('click', async () => {
     const langId = (state.currentLang && state.currentLang.id) || 'en';
-    const url = `${window.location.origin}${window.location.pathname}?lang=${langId}`;
+    const url = `${window.location.origin}/${langId}/`;
     try {
       await navigator.clipboard.writeText(url);
-      showToast(`直リンクをコピーしました（?lang=${langId}）`);
+      showToast(`専用URLをコピーしました（/${langId}/）`);
     } catch (_) {
       showToast(url);
     }
@@ -2063,23 +2109,47 @@ async function init() {
   setupHorizontalScrollers();
   bindEvents();
 
+  const params = new URLSearchParams(window.location.search);
+  state.isAllLangMode = params.get('all') === '1';
+  document.body.classList.toggle('all-lang-mode', state.isAllLangMode);
+
   try {
-    const res = await fetch('./data/languages.json?v=7', { cache: 'no-cache' });
+    const res = await fetch('/data/languages.json?v=8', { cache: 'no-cache' });
     const manifest = await res.json();
     state.areas = manifest.areas || [];
     state.languages = manifest.languages || [];
     const openBtn = document.getElementById('openLangModalBtn');
     if (openBtn) openBtn.textContent = `🌐 全${state.languages.length}言語`;
 
-    const params = new URLSearchParams(window.location.search);
     const paramLang = params.get('lang');
+    const fixedLang = document.documentElement.dataset.fixedLang || '';
+
+    // Legacy ?lang=xx redirect to clean dedicated path /xx/ (unless in ?all=1 admin mode)
+    if (!state.isAllLangMode && !fixedLang && paramLang && state.languages.some(l => l.id === paramLang)) {
+      const nextParams = new URLSearchParams(params);
+      nextParams.delete('lang');
+      const qs = nextParams.toString();
+      window.location.replace(`/${paramLang}/${qs ? `?${qs}` : ''}`);
+      return;
+    }
+
     let savedLang = '';
     try { savedLang = localStorage.getItem(STORAGE_LAST_LANG) || ''; } catch (_) {}
-    const initialId = (paramLang && state.languages.some(l => l.id === paramLang))
-      ? paramLang
-      : ((savedLang && state.languages.some(l => l.id === savedLang)) ? savedLang : (manifest.defaultLang || 'en'));
 
-    await switchLanguage(initialId, Boolean(paramLang));
+    let initialId;
+    if (state.isAllLangMode) {
+      initialId = (paramLang && state.languages.some(l => l.id === paramLang))
+        ? paramLang
+        : ((fixedLang && state.languages.some(l => l.id === fixedLang))
+          ? fixedLang
+          : ((savedLang && state.languages.some(l => l.id === savedLang)) ? savedLang : (manifest.defaultLang || 'en')));
+    } else {
+      initialId = (fixedLang && state.languages.some(l => l.id === fixedLang))
+        ? fixedLang
+        : (manifest.defaultLang || 'en');
+    }
+
+    await switchLanguage(initialId, state.isAllLangMode);
     if (params.get('mp3') === '1') {
       openMp3Modal();
     }
@@ -2158,11 +2228,11 @@ function setupPwaInstall() {
 
     if (mode === 'native') {
       if (installBannerTitle) installBannerTitle.textContent = 'アプリとしてインストール';
-      if (installBannerDesc) installBannerDesc.textContent = 'ホーム画面から1タップ起動・全言語をサクッと学習';
+      if (installBannerDesc) installBannerDesc.textContent = 'ホーム画面から1タップ起動・日常フレーズをサクッと学習';
       if (installActionBtn) installActionBtn.textContent = '📲 インストール';
     } else {
       if (installBannerTitle) installBannerTitle.textContent = 'ホーム画面に追加してアプリ化';
-      if (installBannerDesc) installBannerDesc.textContent = 'ホーム画面から1タップで世界の日常フレーズを学習';
+      if (installBannerDesc) installBannerDesc.textContent = 'ホーム画面から1タップで日常フレーズを学習';
       if (installActionBtn) installActionBtn.textContent = '📲 追加方法';
     }
     installBanner.classList.remove('hidden');
@@ -2303,7 +2373,7 @@ function setupPwaInstall() {
       }
     });
     navigator.serviceWorker
-      .register('./sw.js', { updateViaCache: 'none' })
+      .register('/sw.js', { scope: '/', updateViaCache: 'none' })
       .then(reg => {
         reg.update().catch(() => {});
       })

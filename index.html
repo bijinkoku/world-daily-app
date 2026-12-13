@@ -3,35 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="英語・韓国語・メキシコスペイン語・台湾華語など、世界中のネイティブ日常フレーズを1タップで切り替え学習。発音チェック・瞬発力トレ・連続聞き流し対応。" />
-  <meta property="og:title" content="World Daily — ちょうどいい世界の日常フレーズ" />
-  <meta property="og:description" content="ネイティブ感覚のローカル日常会話フレーズ＆3往復ミニ会話。言語ごとにカラーと音声が自動で切り替わる多言語学習アプリ。" />
+  <meta name="description" content="ちょうどいい日常英語フレーズ＆3往復ミニ会話。発音チェック・瞬発力トレ・連続聞き流し対応の無料学習アプリ。" />
+  <meta property="og:title" content="英語フレーズ — ちょうどいい日常会話" />
+  <meta property="og:description" content="ネイティブ感覚の日常英語フレーズ＆3往復ミニ会話。発音チェック・瞬発力トレ・連続聞き流し対応。" />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#0f172a" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="World Daily" />
+  <meta name="apple-mobile-web-app-title" content="英語フレーズ" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <title>World Daily — ちょうどいい世界の日常フレーズ</title>
-  <link rel="manifest" href="manifest.json" />
-  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
-  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <title>英語フレーズ — ちょうどいい日常会話</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/styles.css?v=12" />
 </head>
 <body>
-  <script>if (window.self !== window.top || location.search.includes('embedded=1')) document.body.classList.add('embedded');</script>
+  <script>if (window.self !== window.top || location.search.includes('embedded=1')) document.body.classList.add('embedded'); if (new URLSearchParams(location.search).get('all') === '1') document.body.classList.add('all-lang-mode');</script>
   <div class="app">
     <!-- Sticky Top Header -->
     <header class="topbar">
       <div class="topbar-inner">
         <div class="brand">
-          <img src="icons/icon.svg" alt="" class="brand-icon" />
+          <img src="/icons/icon.svg" alt="" class="brand-icon" />
           <div class="brand-text">
             <div class="brand-title-row">
-              <h1 id="brandTitle" class="brand-title"><span class="brand-name">World Daily</span></h1>
-              <span id="langBadge" class="lang-region-badge">🇺🇸 英語</span>
+              <h1 id="brandTitle" class="brand-title"><span class="brand-name">英語フレーズ</span></h1>
+              <span id="langBadge" class="lang-region-badge">🇺🇸 English (US)</span>
             </div>
-            <p id="brandSub" class="brand-sub">ちょうどいい世界の日常フレーズ × 瞬発力 × 発音チェック</p>
+            <p id="brandSub" class="brand-sub">ちょうどいい日常英語 × 瞬発力 × 発音チェック</p>
           </div>
         </div>
         <div class="header-stats">
@@ -272,10 +272,10 @@
 
   <!-- Smartphone / PWA Install Banner -->
   <aside id="installBanner" class="install-banner hidden" role="dialog" aria-label="アプリのインストール案内">
-    <img src="icons/icon-192.png" alt="" class="install-banner-icon" />
+    <img src="/icons/icon-192.png" alt="" class="install-banner-icon" />
     <div class="install-banner-body">
       <p id="installBannerTitle" class="install-banner-title">アプリとしてインストール</p>
-      <p id="installBannerDesc" class="install-banner-desc">ホーム画面から1タップ起動・全言語をサクッと学習</p>
+      <p id="installBannerDesc" class="install-banner-desc">ホーム画面から1タップ起動・日常フレーズをサクッと学習</p>
     </div>
     <div class="install-banner-actions">
       <button id="installActionBtn" type="button" class="btn-install-primary">📲 インストール</button>
@@ -287,10 +287,10 @@
   <div id="installModal" class="install-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
     <div class="install-modal-card">
       <div class="install-modal-head">
-        <img src="icons/icon-192.png" alt="World Daily" />
+        <img src="/icons/icon-192.png" alt="英語フレーズ" />
         <div>
           <h2 id="installModalTitle" class="install-modal-title">ホーム画面に追加してアプリ化</h2>
-          <p class="install-modal-sub">World Daily をアプリとして快適に使えます</p>
+          <p class="install-modal-sub">英語フレーズ をアプリとして快適に使えます</p>
         </div>
       </div>
       <ol id="installModalSteps" class="install-steps"></ol>
@@ -302,6 +302,6 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=12"></script>
+  <script src="/app.js?v=13"></script>
 </body>
 </html>

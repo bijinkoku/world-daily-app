@@ -2417,3 +2417,11 @@ body.embedded .install-modal-backdrop {
     font-size: 0.72rem;
   }
 }
+
+/* ==================== SINGLE-LANGUAGE DEFAULT MODE ==================== */
+/* By default, hide cross-language tabs & modal button so each language URL feels like a dedicated app.
+   Add ?all=1 to the URL (sets body.all-lang-mode) to show all-language switcher for admin preview. */
+body:not(.all-lang-mode) .lang-nav-panel,
+body:not(.all-lang-mode) #openLangModalBtn {
+  display: none !important;
+}
