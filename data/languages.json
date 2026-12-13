@@ -1,11 +1,36 @@
 {
   "defaultLang": "en",
   "areas": [
-    { "id": "global", "title": "世界共通（定番）", "icon": "🌍", "desc": "世界中で通じるベース言語（アメリカ・イギリス）" },
-    { "id": "east-asia", "title": "東アジア", "icon": "🌏", "desc": "韓国・台湾・中国本土・香港の地域差まで網羅" },
-    { "id": "europe", "title": "ヨーロッパ", "icon": "🇪🇺", "desc": "観光・食・アート・デザインに人気の王道4言語" },
-    { "id": "latin-america", "title": "中南米", "icon": "🌎", "desc": "メキシコ現地スペイン語＆ブラジルポルトガル語" },
-    { "id": "southeast-asia", "title": "東南アジア", "icon": "🌴", "desc": "旅・グルメ・街歩きで笑顔が生まれる5言語" }
+    {
+      "id": "global",
+      "title": "世界共通（定番）",
+      "icon": "🌍",
+      "desc": "世界中で通じるベース言語（アメリカ・イギリス）"
+    },
+    {
+      "id": "east-asia",
+      "title": "東アジア",
+      "icon": "🌏",
+      "desc": "韓国・台湾・中国本土・香港の地域差まで網羅"
+    },
+    {
+      "id": "europe",
+      "title": "ヨーロッパ",
+      "icon": "🇪🇺",
+      "desc": "観光・食・アート・デザインに人気の王道4言語"
+    },
+    {
+      "id": "latin-america",
+      "title": "中南米",
+      "icon": "🌎",
+      "desc": "メキシコ現地スペイン語＆ブラジルポルトガル語"
+    },
+    {
+      "id": "southeast-asia",
+      "title": "東南アジア",
+      "icon": "🌴",
+      "desc": "旅・グルメ・街歩きで笑顔が生まれる5言語"
+    }
   ],
   "languages": [
     {
@@ -18,7 +43,13 @@
       "region": "US / Global",
       "flag": "🇺🇸",
       "speechLang": "en-US",
-      "preferredVoices": ["Samantha", "Google US English", "Alex", "Karen", "Daniel"],
+      "preferredVoices": [
+        "Samantha",
+        "Google US English",
+        "Alex",
+        "Karen",
+        "Daniel"
+      ],
       "accent": "#10b981",
       "accent2": "#06b6d4",
       "scriptType": "latin",
@@ -60,7 +91,13 @@
       "region": "ソウル / 標準",
       "flag": "🇰🇷",
       "speechLang": "ko-KR",
-      "preferredVoices": ["Yuna", "Google 한국의", "Sora", "Minji", "SunHi"],
+      "preferredVoices": [
+        "Yuna",
+        "Google 한국의",
+        "Sora",
+        "Minji",
+        "SunHi"
+      ],
       "accent": "#38bdf8",
       "accent2": "#f472b6",
       "scriptType": "hangul",
@@ -79,7 +116,12 @@
       "region": "台湾華語 / 繁体字",
       "flag": "🇹🇼",
       "speechLang": "zh-TW",
-      "preferredVoices": ["Meijia", "Google 國語（臺灣）", "HsiaoChen", "Tingting"],
+      "preferredVoices": [
+        "Meijia",
+        "Google 國語（臺灣）",
+        "HsiaoChen",
+        "Tingting"
+      ],
       "accent": "#eab308",
       "accent2": "#22c55e",
       "scriptType": "cjk",
@@ -98,7 +140,11 @@
       "region": "普通話 / 簡体字",
       "flag": "🇨🇳",
       "speechLang": "zh-CN",
-      "preferredVoices": ["Tingting", "Google 普通话（中国大陆）", "Xiaoxiao"],
+      "preferredVoices": [
+        "Tingting",
+        "Google 普通话（中国大陆）",
+        "Xiaoxiao"
+      ],
       "accent": "#ef4444",
       "accent2": "#f59e0b",
       "scriptType": "cjk",
@@ -117,7 +163,12 @@
       "region": "メキシコ現地",
       "flag": "🇲🇽",
       "speechLang": "es-MX",
-      "preferredVoices": ["Paulina", "Juan", "Google español de Estados Unidos", "Dalia"],
+      "preferredVoices": [
+        "Paulina",
+        "Juan",
+        "Google español de Estados Unidos",
+        "Dalia"
+      ],
       "accent": "#f97316",
       "accent2": "#14b8a6",
       "scriptType": "latin",
@@ -136,7 +187,12 @@
       "region": "スペイン本土",
       "flag": "🇪🇸",
       "speechLang": "es-ES",
-      "preferredVoices": ["Monica", "Jorge", "Google español", "Elvira"],
+      "preferredVoices": [
+        "Monica",
+        "Jorge",
+        "Google español",
+        "Elvira"
+      ],
       "accent": "#e11d48",
       "accent2": "#fbbf24",
       "scriptType": "latin",
@@ -155,14 +211,19 @@
       "region": "パリ / 標準",
       "flag": "🇫🇷",
       "speechLang": "fr-FR",
-      "preferredVoices": ["Thomas", "Amelie", "Google français", "Audrey"],
+      "preferredVoices": [
+        "Thomas",
+        "Amelie",
+        "Google français",
+        "Audrey"
+      ],
       "accent": "#6366f1",
       "accent2": "#38bdf8",
       "scriptType": "latin",
       "tagline": "パリのカフェ・街歩き・アート巡りで自然に使えるフランス語",
       "textbookLabel": "丁寧表現 / 補足",
       "searchPlaceholder": "フランス語・日本語で検索（例：ボンジュール、カフェ、おいしい）",
-      "statusLabel": "24選"
+      "statusLabel": "80選"
     },
     {
       "id": "it",
@@ -174,14 +235,19 @@
       "region": "ローマ・ミラノ",
       "flag": "🇮🇹",
       "speechLang": "it-IT",
-      "preferredVoices": ["Alice", "Luca", "Google italiano", "Elsa"],
+      "preferredVoices": [
+        "Alice",
+        "Luca",
+        "Google italiano",
+        "Elsa"
+      ],
       "accent": "#22c55e",
       "accent2": "#f43f5e",
       "scriptType": "latin",
       "tagline": "バール・食事・街歩きが10倍楽しくなる陽気なイタリア語",
       "textbookLabel": "丁寧表現 / 補足",
       "searchPlaceholder": "イタリア語・日本語で検索（例：チャオ、エスプレッソ、おいしい）",
-      "statusLabel": "24選"
+      "statusLabel": "80選"
     },
     {
       "id": "de",
@@ -193,14 +259,19 @@
       "region": "ベルリン・ミュンヘン",
       "flag": "🇩🇪",
       "speechLang": "de-DE",
-      "preferredVoices": ["Anna", "Markus", "Google Deutsch", "Katja"],
+      "preferredVoices": [
+        "Anna",
+        "Markus",
+        "Google Deutsch",
+        "Katja"
+      ],
       "accent": "#f59e0b",
       "accent2": "#64748b",
       "scriptType": "latin",
       "tagline": "ベルリンやミュンヘンでスマートに伝わる日常ドイツ語",
       "textbookLabel": "丁寧表現 / 補足",
       "searchPlaceholder": "ドイツ語・日本語で検索（例：ありがとう、ビール、いくら）",
-      "statusLabel": "24選"
+      "statusLabel": "80選"
     },
     {
       "id": "en-gb",
@@ -212,14 +283,19 @@
       "region": "ロンドン / UK",
       "flag": "🇬🇧",
       "speechLang": "en-GB",
-      "preferredVoices": ["Daniel", "Serena", "Google UK English Female", "Kate"],
+      "preferredVoices": [
+        "Daniel",
+        "Serena",
+        "Google UK English Female",
+        "Kate"
+      ],
       "accent": "#2563eb",
       "accent2": "#f43f5e",
       "scriptType": "latin",
       "tagline": "Cheers / Lovely / Takeaway などイギリス現地ネイティブ英語",
       "textbookLabel": "アメリカ英語との違い",
       "searchPlaceholder": "イギリス英語・日本語で検索（例：チアーズ、持ち帰り、素敵）",
-      "statusLabel": "24選"
+      "statusLabel": "80選"
     },
     {
       "id": "zh-hk",
@@ -231,14 +307,18 @@
       "region": "香港ローカル",
       "flag": "🇭🇰",
       "speechLang": "zh-HK",
-      "preferredVoices": ["Sinji", "Google 粵語（香港）", "HiuMaan"],
+      "preferredVoices": [
+        "Sinji",
+        "Google 粵語（香港）",
+        "HiuMaan"
+      ],
       "accent": "#ec4899",
       "accent2": "#f59e0b",
       "scriptType": "cjk",
       "tagline": "飲茶・茶餐廳・香港の街でそのまま通じるリアル広東語",
       "textbookLabel": "北京語との違い / 補足",
       "searchPlaceholder": "広東語・読み・日本語で検索（例：ムゴイ、おいしい、お会計）",
-      "statusLabel": "24選"
+      "statusLabel": "80選"
     },
     {
       "id": "pt-br",
@@ -250,14 +330,19 @@
       "region": "ブラジル現地",
       "flag": "🇧🇷",
       "speechLang": "pt-BR",
-      "preferredVoices": ["Luciana", "Felipe", "Google português do Brasil", "Francisca"],
+      "preferredVoices": [
+        "Luciana",
+        "Felipe",
+        "Google português do Brasil",
+        "Francisca"
+      ],
       "accent": "#16a34a",
       "accent2": "#facc15",
       "scriptType": "latin",
       "tagline": "Beleza! / Valeu! など明るく温かいブラジル現地日常会話",
       "textbookLabel": "丁寧表現 / 補足",
       "searchPlaceholder": "ポルトガル語・日本語で検索（例：オブリガード、いいね、元気）",
-      "statusLabel": "24選"
+      "statusLabel": "80選"
     },
     {
       "id": "th",
@@ -269,7 +354,12 @@
       "region": "バンコク / 標準",
       "flag": "🇹🇭",
       "speechLang": "th-TH",
-      "preferredVoices": ["Kanya", "Google ไทย", "Premwadee", "Niwat"],
+      "preferredVoices": [
+        "Kanya",
+        "Google ไทย",
+        "Premwadee",
+        "Niwat"
+      ],
       "accent": "#a855f7",
       "accent2": "#ec4899",
       "scriptType": "other",
@@ -288,7 +378,12 @@
       "region": "ハノイ / ホーチミン",
       "flag": "🇻🇳",
       "speechLang": "vi-VN",
-      "preferredVoices": ["Linh", "Google Tiếng Việt", "HoaiMy", "NamMinh"],
+      "preferredVoices": [
+        "Linh",
+        "Google Tiếng Việt",
+        "HoaiMy",
+        "NamMinh"
+      ],
       "accent": "#14b8a6",
       "accent2": "#facc15",
       "scriptType": "latin",
@@ -307,7 +402,12 @@
       "region": "バリ島・ジャカルタ",
       "flag": "🇮🇩",
       "speechLang": "id-ID",
-      "preferredVoices": ["Damayanti", "Google Bahasa Indonesia", "Gadis", "Ardi"],
+      "preferredVoices": [
+        "Damayanti",
+        "Google Bahasa Indonesia",
+        "Gadis",
+        "Ardi"
+      ],
       "accent": "#dc2626",
       "accent2": "#fb923c",
       "scriptType": "latin",
@@ -326,7 +426,11 @@
       "region": "セブ・マニラ",
       "flag": "🇵🇭",
       "speechLang": "fil-PH",
-      "preferredVoices": ["Google Filipino", "Blessica", "Angelo"],
+      "preferredVoices": [
+        "Google Filipino",
+        "Blessica",
+        "Angelo"
+      ],
       "accent": "#2563eb",
       "accent2": "#facc15",
       "scriptType": "latin",
@@ -345,7 +449,11 @@
       "region": "クメール語",
       "flag": "🇰🇭",
       "speechLang": "km-KH",
-      "preferredVoices": ["Google ខ្មែរ", "Sreymom", "Piseth"],
+      "preferredVoices": [
+        "Google ខ្មែរ",
+        "Sreymom",
+        "Piseth"
+      ],
       "accent": "#0ea5e9",
       "accent2": "#eab308",
       "scriptType": "other",

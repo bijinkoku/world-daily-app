@@ -59,7 +59,7 @@
   ],
   "phrases": [
     {
-      "id": "uk-r1",
+      "id": "uk-r01",
       "scene": "reactions",
       "text": "Lovely!",
       "ja": "素敵だね！いいね！",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "id": "uk-r2",
+      "id": "uk-r02",
       "scene": "reactions",
       "text": "Cheers!",
       "ja": "ありがとう！／じゃあね！／乾杯！",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "id": "uk-r3",
+      "id": "uk-r03",
       "scene": "reactions",
       "text": "No way, really?",
       "ja": "うそでしょ、マジで？",
@@ -101,21 +101,120 @@
       ]
     },
     {
-      "id": "uk-g1",
+      "id": "uk-r04",
+      "scene": "reactions",
+      "text": "Brilliant!",
+      "ja": "最高だね！素晴らしい！",
+      "textbook": "That's great!",
+      "pronunciationTip": "ブリリアント！",
+      "nuance": "イギリス人が良いニュースやアイデアを褒めるときに連発する定番ワード。",
+      "casual": 2,
+      "alt": [
+        "Marvelous! (見事だね！)",
+        "Ace! (最高！・口語)"
+      ]
+    },
+    {
+      "id": "uk-r05",
+      "scene": "reactions",
+      "text": "Spot on!",
+      "ja": "ドンピシャ！まさにその通り！",
+      "textbook": "Exactly right.",
+      "pronunciationTip": "スポット オン！",
+      "nuance": "相手の意見や予想がピタリと当たったときの超イギリスらしい返し。",
+      "casual": 2,
+      "alt": [
+        "Fair enough. (たしかにね)",
+        "Makes total sense. (完全に納得！)"
+      ]
+    },
+    {
+      "id": "uk-r06",
+      "scene": "reactions",
+      "text": "Fair enough.",
+      "ja": "まあたしかにね／納得！",
+      "textbook": "That makes sense.",
+      "pronunciationTip": "フェア イナフ",
+      "nuance": "イギリス英語で1日何回も聞こえてくる落ち着いた大人の相づち。",
+      "casual": 2,
+      "alt": [
+        "Too right! (ほんとそれ！)",
+        "Good point. (いいとこ突くね)"
+      ]
+    },
+    {
+      "id": "uk-r07",
+      "scene": "reactions",
+      "text": "Not bad at all!",
+      "ja": "すごくいいね！（全く悪くないね！）",
+      "textbook": "That's quite good.",
+      "pronunciationTip": "ノット バッド アット オール！",
+      "nuance": "控えめな表現で高く褒める、イギリス人ならではのユーモアある褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Pretty decent! (かなりいいね！)",
+        "Proper good! (めっちゃいい！)"
+      ]
+    },
+    {
+      "id": "uk-r08",
+      "scene": "reactions",
+      "text": "You're joking!",
+      "ja": "冗談でしょ！？マジで！？",
+      "textbook": "Are you kidding?",
+      "pronunciationTip": "ユア ジョーキング！",
+      "nuance": "驚いたときに自然に口から出るUK定番表現。",
+      "casual": 2,
+      "alt": [
+        "No chance! (まさか！ありえない！)",
+        "Get out of here! (うそでしょ！)"
+      ]
+    },
+    {
+      "id": "uk-r09",
+      "scene": "reactions",
+      "text": "I hear you.",
+      "ja": "わかるよ、言いたいことすごくわかる。",
+      "textbook": "I understand.",
+      "pronunciationTip": "アイ ヒア ユー",
+      "nuance": "相手の気持ちに寄り添う優しい相づち。",
+      "casual": 2,
+      "alt": [
+        "I get what you mean. (言いたいことわかるよ)",
+        "Absolutely. (まさにその通り)"
+      ]
+    },
+    {
+      "id": "uk-r10",
+      "scene": "reactions",
+      "text": "Sorted!",
+      "ja": "バッチリ準備OK！解決したよ！",
+      "textbook": "All set!",
+      "pronunciationTip": "ソーティッド！",
+      "nuance": "予約や手配が済んだときに「よし、これで万端！」と使うイギリス名物ワード。",
+      "casual": 2,
+      "alt": [
+        "All sorted! (全部OK！)",
+        "Easy peasy! (朝飯前だよ！)"
+      ],
+      "reading": 3
+    },
+    {
+      "id": "uk-g01",
       "scene": "greetings",
       "text": "You alright?",
       "ja": "調子どう？（元気？）",
       "textbook": "How are you?",
       "pronunciationTip": "ユー オールライト？",
-      "nuance": "イギリスの挨拶の定番！「大丈夫？」ではなく「やあ元気？」の意味。返しは 'Yeah, good thanks, you?'。",
+      "nuance": "イギリスの挨拶の定番！「大丈夫？」ではなく「やあ元気？」の意味。",
       "casual": 2,
       "alt": [
         "Alright, mate? (よっ、元気？)",
-        "How's it going? (調子どう？)"
+        "Yeah, good thanks, you? (元気だよ、そっちは？)"
       ]
     },
     {
-      "id": "uk-g2",
+      "id": "uk-g02",
       "scene": "greetings",
       "text": "Lovely to meet you!",
       "ja": "お会いできて嬉しいです！",
@@ -129,7 +228,7 @@
       ]
     },
     {
-      "id": "uk-g3",
+      "id": "uk-g03",
       "scene": "greetings",
       "text": "See you later, cheers!",
       "ja": "またね、ありがとう！",
@@ -143,7 +242,105 @@
       ]
     },
     {
-      "id": "uk-c1",
+      "id": "uk-g04",
+      "scene": "greetings",
+      "text": "Hiya!",
+      "ja": "やあ！こんにちは！",
+      "textbook": "Hello!",
+      "pronunciationTip": "ハイヤ！",
+      "nuance": "イギリスのカフェや友達同士でよく聞くフレンドリーな挨拶。",
+      "casual": 2,
+      "alt": [
+        "Morning! (おはよう！)",
+        "Afternoon! (こんにちは！)"
+      ]
+    },
+    {
+      "id": "uk-g05",
+      "scene": "greetings",
+      "text": "Long time no see!",
+      "ja": "お久しぶりだね！",
+      "textbook": "It's been a while.",
+      "pronunciationTip": "ロング タイム ノー シー！",
+      "nuance": "久しぶりの再会にパッと出る明るい一言。",
+      "casual": 2,
+      "alt": [
+        "How have you been? (最近どうしてた？)",
+        "What have you been up to? (最近何してたの？)"
+      ]
+    },
+    {
+      "id": "uk-g06",
+      "scene": "greetings",
+      "text": "Bit chilly today, isn't it?",
+      "ja": "今日ちょっと肌寒いね？",
+      "textbook": "It's a bit cold today.",
+      "pronunciationTip": "ビット チリー トゥデイ、イズント イット？",
+      "nuance": "天気の話はイギリス人の国民的アイスブレイク！付加疑問で会話が弾む。",
+      "casual": 2,
+      "alt": [
+        "Lovely weather today! (今日いい天気だね！)",
+        "Looks like rain. (雨降りそうだね)"
+      ]
+    },
+    {
+      "id": "uk-g07",
+      "scene": "greetings",
+      "text": "I'd better get going.",
+      "ja": "そろそろ行かなきゃ／お先に失礼します。",
+      "textbook": "I should go now.",
+      "pronunciationTip": "アイド ベター ゲット ゴーイング",
+      "nuance": "集まりやパブからスマートに切り上げる定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "I'm off now! (じゃあ行くね！)",
+        "See you tomorrow! (また明日！)"
+      ]
+    },
+    {
+      "id": "uk-g08",
+      "scene": "greetings",
+      "text": "Get home safe!",
+      "ja": "気をつけて帰ってね！",
+      "textbook": "Have a safe trip home.",
+      "pronunciationTip": "ゲット ホーム セイフ！",
+      "nuance": "別れ際に友達を気遣う温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Text me when you're back! (着いたら連絡してね！)",
+        "Mind how you go! (気をつけてね・UK表現)"
+      ]
+    },
+    {
+      "id": "uk-g09",
+      "scene": "greetings",
+      "text": "Have a lovely trip!",
+      "ja": "よい旅を！",
+      "textbook": "Have a nice trip.",
+      "pronunciationTip": "ハヴ ア ラヴリー トリップ！",
+      "nuance": "旅先で出会った人や出発する人へ贈る素敵な挨拶。",
+      "casual": 2,
+      "alt": [
+        "Have a great weekend! (よい週末を！)",
+        "Enjoy! (楽しんでね！)"
+      ]
+    },
+    {
+      "id": "uk-g10",
+      "scene": "greetings",
+      "text": "I'll drop you a message!",
+      "ja": "あとでメッセージするね！",
+      "textbook": "I'll text you later.",
+      "pronunciationTip": "アイル ドロップ ユー ア メッセージ！",
+      "nuance": "「drop a message（メッセージを送る）」はイギリスでよく使われる軽やかな表現。",
+      "casual": 2,
+      "alt": [
+        "Let's keep in touch! (また連絡しようね！)",
+        "Speak soon! (またすぐ話そうね！)"
+      ]
+    },
+    {
+      "id": "uk-c01",
       "scene": "cafe",
       "text": "Could I get a flat white, please?",
       "ja": "フラットホワイトを1ついただけますか？",
@@ -153,11 +350,11 @@
       "casual": 2,
       "alt": [
         "Can I have an iced latte, please?",
-        "A pint of lager, please. (パブでビール1パイント)"
+        "A cup of tea, please. (紅茶1杯お願いします)"
       ]
     },
     {
-      "id": "uk-c2",
+      "id": "uk-c02",
       "scene": "cafe",
       "text": "To take away, please.",
       "ja": "持ち帰りでお願いします。",
@@ -167,11 +364,11 @@
       "casual": 2,
       "alt": [
         "To have in, please. (店内で)",
-        "Could I get the bill, please? (お会計お願いします ※USはcheck)"
+        "Eating in, please. (店内で食べます)"
       ]
     },
     {
-      "id": "uk-c3",
+      "id": "uk-c03",
       "scene": "cafe",
       "text": "This is gorgeous!",
       "ja": "これ最高に美味しい！",
@@ -185,7 +382,105 @@
       ]
     },
     {
-      "id": "uk-t1",
+      "id": "uk-c04",
+      "scene": "cafe",
+      "text": "A pint of lager, please.",
+      "ja": "パブで生ビール1パイントお願いします。",
+      "textbook": "One draft beer, please.",
+      "pronunciationTip": "ア パイント オヴ ラーガー、プリーズ",
+      "nuance": "ロンドンのパブ文化の象徴！ハーフサイズなら「Half a pint」。",
+      "casual": 2,
+      "alt": [
+        "Half a pint, please. (ハーフパイントで)",
+        "Fish and chips, please. (フィッシュ＆チップス1つ)"
+      ]
+    },
+    {
+      "id": "uk-c05",
+      "scene": "cafe",
+      "text": "What would you recommend?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "What is your recommendation?",
+      "pronunciationTip": "ワット ウッジュ レコメンド？",
+      "nuance": "パブやレストランで迷ったときに店員さんと会話が弾む一言。",
+      "casual": 2,
+      "alt": [
+        "What's the special today? (今日のおすすめは何ですか？)",
+        "What's good here? (ここ何が美味しい？)"
+      ]
+    },
+    {
+      "id": "uk-c06",
+      "scene": "cafe",
+      "text": "Could we get some tap water, please?",
+      "ja": "無料のお水（水道水）をいただけますか？",
+      "textbook": "Could we have some water?",
+      "pronunciationTip": "クッド ウィ ゲット サム タップ ウォーター、プリーズ？",
+      "nuance": "イギリスのレストランで無料のお水を頼むときの定番表現。",
+      "casual": 2,
+      "alt": [
+        "Still or sparkling? (ガスなしか炭酸か←店員さんの定番)",
+        "Just tap water, thanks. (普通のお水で大丈夫です)"
+      ]
+    },
+    {
+      "id": "uk-c07",
+      "scene": "cafe",
+      "text": "Could I get the bill, please?",
+      "ja": "お会計お願いします。",
+      "textbook": "Check, please. (US)",
+      "pronunciationTip": "クダイ ゲット ザ ビル、プリーズ？",
+      "nuance": "アメリカは check、イギリスは bill！丁寧でスマートなお会計。",
+      "casual": 2,
+      "alt": [
+        "Can we pay by card? (カードで払えますか？)",
+        "Can we split the bill? (別会計できますか？)"
+      ]
+    },
+    {
+      "id": "uk-c08",
+      "scene": "cafe",
+      "text": "Do you have a table for two?",
+      "ja": "2名ですが席はありますか？",
+      "textbook": "Is there a table available?",
+      "pronunciationTip": "ドゥ ユー ハヴ ア テーブル フォー トゥー？",
+      "nuance": "パブやレストランに入ったときの第一声。",
+      "casual": 2,
+      "alt": [
+        "Outside, please. (テラス席で)",
+        "How long is the wait? (どれくらい待ちますか？)"
+      ]
+    },
+    {
+      "id": "uk-c09",
+      "scene": "cafe",
+      "text": "Is service included?",
+      "ja": "サービス料は含まれていますか？",
+      "textbook": "Is the tip included?",
+      "pronunciationTip": "イズ サーヴィス インクルーディッド？",
+      "nuance": "ロンドンのレストランは12.5%のサービス料が自動で入っていることが多いので確認に便利！",
+      "casual": 2,
+      "alt": [
+        "No need for a receipt, cheers. (レシート不要です)",
+        "Everything was lovely! (すべて最高でした！)"
+      ]
+    },
+    {
+      "id": "uk-c10",
+      "scene": "cafe",
+      "text": "No bag, thanks.",
+      "ja": "袋はいらないです、ありがとう。",
+      "textbook": "I don't need a bag.",
+      "pronunciationTip": "ノー バッグ、サンクス",
+      "nuance": "スーパーやショップでスマートに伝えられる一言。",
+      "casual": 2,
+      "alt": [
+        "I've got my own bag. (マイバッグ持ってます)",
+        "Cheers, have a good one! (ありがとう、よい一日を！)"
+      ]
+    },
+    {
+      "id": "uk-t01",
       "scene": "travel",
       "text": "How much is this, please?",
       "ja": "これおいくらですか？",
@@ -195,11 +490,11 @@
       "casual": 2,
       "alt": [
         "Do you take contactless? (タッチ決済できますか？)",
-        "Is this the queue? (ここが列ですか？ ※USはline)"
+        "How much is it altogether? (全部でいくらですか？)"
       ]
     },
     {
-      "id": "uk-t2",
+      "id": "uk-t02",
       "scene": "travel",
       "text": "Just having a look, thanks.",
       "ja": "ちょっと見てるだけです、ありがとう。",
@@ -209,11 +504,11 @@
       "casual": 2,
       "alt": [
         "Just browsing, cheers!",
-        "No bag, thanks. (袋は大丈夫です)"
+        "Could I try this on? (試着してもいいですか？)"
       ]
     },
     {
-      "id": "uk-t3",
+      "id": "uk-t03",
       "scene": "travel",
       "text": "Would you mind taking a quick photo?",
       "ja": "ちょっと写真を撮っていただけますか？",
@@ -223,11 +518,109 @@
       "casual": 2,
       "alt": [
         "Cheers, that's brilliant! (ありがとう、最高！)",
-        "Where's the nearest Tube station? (一番近い地下鉄駅はどこ？)"
+        "Could you take one more? (もう1枚お願いできますか？)"
       ]
     },
     {
-      "id": "uk-q1",
+      "id": "uk-t04",
+      "scene": "travel",
+      "text": "Excuse me, is this the queue?",
+      "ja": "すみません、ここが列ですか？",
+      "textbook": "Is this the line? (US)",
+      "pronunciationTip": "エクスキュース ミー、イズ ディス ザ キュー？",
+      "nuance": "イギリス人は並ぶマナーをとても大切にする！列は line ではなく queue（キュー）。",
+      "casual": 2,
+      "alt": [
+        "Where's the nearest Tube station? (一番近い地下鉄駅はどこ？)",
+        "Mind the gap! (足元にご注意！←ロンドン地下鉄名物)"
+      ]
+    },
+    {
+      "id": "uk-t05",
+      "scene": "travel",
+      "text": "How long is it on foot?",
+      "ja": "歩いてどれくらいかかりますか？",
+      "textbook": "How far is it walking?",
+      "pronunciationTip": "ハウ ロング イズ イット オン フット？",
+      "nuance": "歩くかロンドンバス・Tubeに乗るか迷ったときに便利な一言。",
+      "casual": 2,
+      "alt": [
+        "It's just round the corner. (すぐそこの角ですよ)",
+        "About ten minutes' walk. (歩いて約10分)"
+      ]
+    },
+    {
+      "id": "uk-t06",
+      "scene": "travel",
+      "text": "Excuse me, where are the toilets?",
+      "ja": "すみません、トイレはどこですか？",
+      "textbook": "Where is the restroom? (US)",
+      "pronunciationTip": "エクスキュース ミー、ウェア アー ザ トイレッツ？",
+      "nuance": "イギリスでは restroom ではなく toilets や loo（ルー）を使う！",
+      "casual": 2,
+      "alt": [
+        "Where's the loo? (トイレどこ？・カジュアルUK)",
+        "Straight ahead, on the left. (まっすぐ左です)"
+      ]
+    },
+    {
+      "id": "uk-t07",
+      "scene": "travel",
+      "text": "Just here is fine, cheers!",
+      "ja": "ここで降ろしてください、ありがとう！",
+      "textbook": "You can drop me off here.",
+      "pronunciationTip": "ジャスト ヒア イズ ファイン、チアーズ！",
+      "nuance": "ブラックキャブ（ロンドンタクシー）やUberで降りるときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "By the corner, please. (角のあたりでお願いします)",
+        "Thanks very much! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "uk-t08",
+      "scene": "travel",
+      "text": "What's the wifi password, please?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Could I have the wifi password?",
+      "pronunciationTip": "ワッツ ザ ワイファイ パスワード、プリーズ？",
+      "nuance": "ロンドンのカフェで作業したいときにすぐ使える表現。",
+      "casual": 2,
+      "alt": [
+        "Do you have wifi here? (Wi-Fiありますか？)",
+        "Is there a plug socket? (コンセントありますか？※UKはsocket)"
+      ]
+    },
+    {
+      "id": "uk-t09",
+      "scene": "travel",
+      "text": "Do you have this in another size?",
+      "ja": "これの他のサイズはありますか？",
+      "textbook": "Is there another size?",
+      "pronunciationTip": "ドゥ ユー ハヴ ディス イン アナザー サイズ？",
+      "nuance": "ショッピングでサイズや色違いを聞く定番表現。",
+      "casual": 2,
+      "alt": [
+        "Where are the fitting rooms? (試着室はどこですか？)",
+        "I'll take this one, please. (これにします)"
+      ]
+    },
+    {
+      "id": "uk-t10",
+      "scene": "travel",
+      "text": "Can I use contactless on the Tube?",
+      "ja": "地下鉄でタッチ決済は使えますか？",
+      "textbook": "Can I pay by card on the subway?",
+      "pronunciationTip": "キャン アイ ユース コンタクトレス オン ザ チューブ？",
+      "nuance": "ロンドンの地下鉄・バスは日本のタッチ決済カードやApple Payでそのまま乗れて超便利！",
+      "casual": 2,
+      "alt": [
+        "Tap in and tap out. (乗るときと降りるときにタッチ)",
+        "Which platform for Soho? (ソーホー行きは何番線ですか？)"
+      ]
+    },
+    {
+      "id": "uk-q01",
       "scene": "requests",
       "text": "Could you give me a hand for a sec?",
       "ja": "ちょっとだけ手を貸してもらえますか？",
@@ -237,11 +630,11 @@
       "casual": 2,
       "alt": [
         "Sorry to bother you... (お手数ですが…)",
-        "Excuse me, could I squeeze past? (すみません、通していただけますか？)"
+        "Cheers, appreciate it! (ありがとう、助かります！)"
       ]
     },
     {
-      "id": "uk-q2",
+      "id": "uk-q02",
       "scene": "requests",
       "text": "Fancy grabbing a coffee?",
       "ja": "コーヒーでも飲みに行かない？",
@@ -255,7 +648,7 @@
       ]
     },
     {
-      "id": "uk-q3",
+      "id": "uk-q03",
       "scene": "requests",
       "text": "Sorry, I can't make it today.",
       "ja": "ごめんね、今日は行けないんだ。",
@@ -269,7 +662,105 @@
       ]
     },
     {
-      "id": "uk-f1",
+      "id": "uk-q04",
+      "scene": "requests",
+      "text": "Hang on a sec!",
+      "ja": "ちょっと1秒待ってね！",
+      "textbook": "Wait a second.",
+      "pronunciationTip": "ハング オン ア セック！",
+      "nuance": "買い物の途中や待ち合わせで気軽に使える一言。",
+      "casual": 2,
+      "alt": [
+        "Bear with me a moment. (少々お待ちくださいね)",
+        "Won't be long! (すぐ終わるよ！)"
+      ]
+    },
+    {
+      "id": "uk-q05",
+      "scene": "requests",
+      "text": "Sorry to be a pain, could you...?",
+      "ja": "お手数かけてすみませんが、〜していただけますか？",
+      "textbook": "Sorry to bother you.",
+      "pronunciationTip": "ソーリー トゥ ビー ア ペイン、クッジュ…？",
+      "nuance": "イギリス人らしい謙虚で感じのいいクッション表現！",
+      "casual": 2,
+      "alt": [
+        "That's so kind of you. (本当にご親切に！)",
+        "Thanks ever so much! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "uk-q06",
+      "scene": "requests",
+      "text": "No rush at all, take your time.",
+      "ja": "急がなくて大丈夫だよ、ゆっくりしてね。",
+      "textbook": "There's no hurry.",
+      "pronunciationTip": "ノー ラッシュ アット オール、テイク ユア タイム",
+      "nuance": "相手を安心させて「焦らなくていいよ」と伝える優しい表現。",
+      "casual": 2,
+      "alt": [
+        "Whenever you're ready. (準備ができたらでいいよ)",
+        "No pressure! (気楽にね！)"
+      ]
+    },
+    {
+      "id": "uk-q07",
+      "scene": "requests",
+      "text": "Sorry, could I just squeeze past?",
+      "ja": "すみません、ちょっと通していただけますか？",
+      "textbook": "Excuse me, let me pass.",
+      "pronunciationTip": "ソーリー、クダイ ジャスト スクイーズ パースト？",
+      "nuance": "混雑したパブやTubeでスマートに通るUKならではの表現！",
+      "casual": 2,
+      "alt": [
+        "Excuse me! (すみません！)",
+        "Cheers! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "uk-q08",
+      "scene": "requests",
+      "text": "This round is on me!",
+      "ja": "この1杯（ここは）私のおごりだよ！",
+      "textbook": "I'll pay for this round.",
+      "pronunciationTip": "ディス ラウンド イズ オン ミー！",
+      "nuance": "イギリスのパブ文化で順番に奢り合う「ラウンド制」の定番カッコいい一言！",
+      "casual": 2,
+      "alt": [
+        "My treat today! (今日は私のおごり！)",
+        "Let's split it. (割り勘にしよう)"
+      ]
+    },
+    {
+      "id": "uk-q09",
+      "scene": "requests",
+      "text": "Don't be silly, it's nothing!",
+      "ja": "いやいや大したことないよ、気にしないで！",
+      "textbook": "It's really nothing.",
+      "pronunciationTip": "ドント ビー シリー、イッツ ナッシング！",
+      "nuance": "お礼を言われたときに謙遜して返すイギリスらしい温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Not a bother! (全然手間じゃないよ！)",
+        "My pleasure! (喜んで！)"
+      ]
+    },
+    {
+      "id": "uk-q10",
+      "scene": "requests",
+      "text": "Any recommendations round here?",
+      "ja": "この辺でおすすめの場所ってある？",
+      "textbook": "Do you recommend any places nearby?",
+      "pronunciationTip": "エニー レコメンデーションズ ラウンド ヒア？",
+      "nuance": "ローカルなパブや隠れ家カフェを聞き出すときに万能な一言。",
+      "casual": 2,
+      "alt": [
+        "Any good pubs nearby? (近くにいいパブある？)",
+        "I'll definitely check it out! (絶対行ってみるね！)"
+      ]
+    },
+    {
+      "id": "uk-f01",
       "scene": "feelings",
       "text": "I'm chuffed!",
       "ja": "めっちゃ嬉しい！",
@@ -280,10 +771,11 @@
       "alt": [
         "I'm thrilled! (大興奮だよ！)",
         "Can't wait! (待ちきれない！)"
-      ]
+      ],
+      "reading": 3
     },
     {
-      "id": "uk-f2",
+      "id": "uk-f02",
       "scene": "feelings",
       "text": "So sorry I'm late!",
       "ja": "遅れて本当にごめんなさい！",
@@ -297,7 +789,7 @@
       ]
     },
     {
-      "id": "uk-f3",
+      "id": "uk-f03",
       "scene": "feelings",
       "text": "No worries at all!",
       "ja": "全然大丈夫だよ！気にしないで！",
@@ -311,7 +803,106 @@
       ]
     },
     {
-      "id": "uk-s1",
+      "id": "uk-f04",
+      "scene": "feelings",
+      "text": "I'm absolutely knackered.",
+      "ja": "今日めっちゃくたくただよ〜。",
+      "textbook": "I'm completely exhausted.",
+      "pronunciationTip": "アイム アブソルートリー ナッカード",
+      "nuance": "イギリス英語の「めっちゃ疲れた！」の代表格 knackered！",
+      "casual": 2,
+      "alt": [
+        "I'm shattered. (くたくただよ・UK口語)",
+        "Need a proper cuppa. (ちゃんとした紅茶が一杯必要だ)"
+      ],
+      "reading": 3
+    },
+    {
+      "id": "uk-f05",
+      "scene": "feelings",
+      "text": "That's made my day!",
+      "ja": "おかげで今日最高の一日になったよ！",
+      "textbook": "That made me very happy.",
+      "pronunciationTip": "ザッツ メイド マイ デイ！",
+      "nuance": "親切にされたときや褒められたときに返す、心が温まる最高の一言。",
+      "casual": 2,
+      "alt": [
+        "How lovely of you! (なんて優しいの！)",
+        "Really appreciate it! (本当に感謝してるよ！)"
+      ]
+    },
+    {
+      "id": "uk-f06",
+      "scene": "feelings",
+      "text": "Phew, what a relief!",
+      "ja": "ふう、よかったー！ホッとした！",
+      "textbook": "I'm so relieved.",
+      "pronunciationTip": "フュー、ワット ア リリーフ！",
+      "nuance": "トラブルが解決したときやホッとしたときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Thank goodness! (本当によかった！)",
+        "Lucky us! (ラッキーだったね！)"
+      ]
+    },
+    {
+      "id": "uk-f07",
+      "scene": "feelings",
+      "text": "Well done! You smashed it!",
+      "ja": "すごいね！大成功じゃん！お疲れさま！",
+      "textbook": "Great job!",
+      "pronunciationTip": "ウェル ダン！ユー スマッシュド イット！",
+      "nuance": "「smash it（完璧にやり遂げる）」はイギリスでよく使われる最高級のエール。",
+      "casual": 2,
+      "alt": [
+        "Good on you! (よくやったね！)",
+        "Have a good rest! (ゆっくり休んでね！)"
+      ]
+    },
+    {
+      "id": "uk-f08",
+      "scene": "feelings",
+      "text": "Fingers crossed!",
+      "ja": "うまくいきますように！頑張って！",
+      "textbook": "Good luck!",
+      "pronunciationTip": "フィンガーズ クロスド！",
+      "nuance": "人差し指と中指を重ねて幸運を祈る英語圏の定番応援フレーズ。",
+      "casual": 2,
+      "alt": [
+        "You've got this! (君ならできるよ！)",
+        "Best of luck! (幸運を祈ってるよ！)"
+      ]
+    },
+    {
+      "id": "uk-f09",
+      "scene": "feelings",
+      "text": "I'm a bit nervous, to be honest.",
+      "ja": "正直、ちょっと緊張してるんだ。",
+      "textbook": "I'm slightly nervous.",
+      "pronunciationTip": "アイム ア ビット ナーヴァス、トゥ ビー オネスト",
+      "nuance": "「to be honest（正直なところ）」を添えるとすごくイギリスネイティブっぽい。",
+      "casual": 2,
+      "alt": [
+        "Excited though! (でも楽しみだよ！)",
+        "It'll be fine! (きっと大丈夫！)"
+      ]
+    },
+    {
+      "id": "uk-f10",
+      "scene": "feelings",
+      "text": "Love the vibe in here!",
+      "ja": "ここの雰囲気すごく好き！",
+      "textbook": "This place has a great atmosphere.",
+      "pronunciationTip": "ラヴ ザ ヴァイブ イン ヒア！",
+      "nuance": "ロンドンのパブやカフェで感動したときの最高の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "So cosy in here! (すごく居心地いいね！※UK綴り cosy)",
+        "Proper lovely place! (本当に素敵な場所だね！)"
+      ]
+    },
+    {
+      "id": "uk-s01",
       "scene": "social",
       "text": "What do you get up to at the weekend?",
       "ja": "週末は普段何をして過ごすの？",
@@ -325,7 +916,7 @@
       ]
     },
     {
-      "id": "uk-s2",
+      "id": "uk-s02",
       "scene": "social",
       "text": "Are you on Instagram?",
       "ja": "インスタやってる？",
@@ -339,7 +930,7 @@
       ]
     },
     {
-      "id": "uk-s3",
+      "id": "uk-s03",
       "scene": "social",
       "text": "Had a brilliant time today!",
       "ja": "今日めちゃくちゃ楽しかった！",
@@ -353,7 +944,105 @@
       ]
     },
     {
-      "id": "uk-b1",
+      "id": "uk-s04",
+      "scene": "social",
+      "text": "Love your jacket!",
+      "ja": "そのジャケットすごくいいね！",
+      "textbook": "I really like your jacket.",
+      "pronunciationTip": "ラヴ ユア ジャケット！",
+      "nuance": "I を省いてサラッと褒めるのが一番ネイティブらしいスタイル。",
+      "casual": 2,
+      "alt": [
+        "Great style! (センスいいね！)",
+        "Suits you! (すごく似合ってるよ！)"
+      ]
+    },
+    {
+      "id": "uk-s05",
+      "scene": "social",
+      "text": "I'm loving London so far!",
+      "ja": "今のところロンドン最高に楽しんでるよ！",
+      "textbook": "I really like London.",
+      "pronunciationTip": "アイム ラヴィング ロンドン ソー ファー！",
+      "nuance": "これを言うとロンドナーが嬉しそうに穴場スポットを教えてくれる！",
+      "casual": 2,
+      "alt": [
+        "The museums here are amazing! (ここの美術館すごいね！)",
+        "Everyone's been so friendly! (みんなすごく親切だね！)"
+      ]
+    },
+    {
+      "id": "uk-s06",
+      "scene": "social",
+      "text": "Are you into films or art?",
+      "ja": "映画とかアートは好き？",
+      "textbook": "Do you like movies or art?",
+      "pronunciationTip": "アー ユー イントゥ フィルムズ オア アート？",
+      "nuance": "イギリスでは movie より film がよく使われる！",
+      "casual": 2,
+      "alt": [
+        "Seen any good films lately? (最近いい映画観た？)",
+        "I'm really into photography. (写真にハマってるんだ)"
+      ]
+    },
+    {
+      "id": "uk-s07",
+      "scene": "social",
+      "text": "It's been lovely chatting with you!",
+      "ja": "お話しできてすごく楽しかったよ！",
+      "textbook": "It was nice talking to you.",
+      "pronunciationTip": "イッツ ビーン ラヴリー チャッティング ウィズ ユー！",
+      "nuance": "会話が弾んだ相手に素直な好意を伝える温かい一言。",
+      "casual": 2,
+      "alt": [
+        "You're so easy to talk to! (すごく話しやすいね！)",
+        "We should do this again! (また集まろうね！)"
+      ]
+    },
+    {
+      "id": "uk-s08",
+      "scene": "social",
+      "text": "Have you ever been to Japan?",
+      "ja": "日本に行ったことある？",
+      "textbook": "Have you visited Japan?",
+      "pronunciationTip": "ハヴ ユー エヴァー ビーン トゥ ジャパン？",
+      "nuance": "日本旅行が大人気のイギリスで必ず盛り上がる鉄板トピック！",
+      "casual": 2,
+      "alt": [
+        "It's top of my bucket list! (死ぬまでに行きたい場所No.1だよ！←相手の定番返し)",
+        "Let me know if you visit! (来るときは教えてね！)"
+      ]
+    },
+    {
+      "id": "uk-s09",
+      "scene": "social",
+      "text": "Are you on WhatsApp?",
+      "ja": "WhatsApp使ってる？",
+      "textbook": "Do you use WhatsApp?",
+      "pronunciationTip": "アー ユー オン ワッツアップ？",
+      "nuance": "イギリスでも日常連絡は100% WhatsApp！",
+      "casual": 2,
+      "alt": [
+        "I'll WhatsApp you later! (あとでWhatsAppするね！)",
+        "Here's my number. (これが私の番号だよ)"
+      ]
+    },
+    {
+      "id": "uk-s10",
+      "scene": "social",
+      "text": "If you ever come to Japan, give me a shout!",
+      "ja": "日本に来ることがあったらぜひ声かけてね！",
+      "textbook": "Please contact me if you come to Japan.",
+      "pronunciationTip": "イフ ユー エヴァー カム トゥ ジャパン、ギヴ ミー ア シャウト！",
+      "nuance": "「give me a shout（声かけてね）」は超イギリスらしいフレンドリーな表現！",
+      "casual": 2,
+      "alt": [
+        "I'll show you around! (案内するからね！)",
+        "Take care, cheers! (気をつけてね、ありがとう！)"
+      ]
+    },
+    {
+      "id": "uk-b01",
       "scene": "trouble",
       "text": "Sorry, could you say that again?",
       "ja": "すみません、もう一度言ってもらえますか？",
@@ -367,7 +1056,7 @@
       ]
     },
     {
-      "id": "uk-b2",
+      "id": "uk-b02",
       "scene": "trouble",
       "text": "Could you speak a bit slower, please?",
       "ja": "もう少しゆっくり話してもらえますか？",
@@ -381,7 +1070,7 @@
       ]
     },
     {
-      "id": "uk-b3",
+      "id": "uk-b03",
       "scene": "trouble",
       "text": "I'm still getting used to British English.",
       "ja": "イギリス英語にまだ慣れているところなんです。",
@@ -392,6 +1081,104 @@
       "alt": [
         "My English is still a work in progress.",
         "Thanks for being so patient! (ゆっくり聞いてくれてありがとう)"
+      ]
+    },
+    {
+      "id": "uk-b04",
+      "scene": "trouble",
+      "text": "What do you call this over here?",
+      "ja": "こっち（イギリス）ではこれ何て呼ぶの？",
+      "textbook": "What is this called in the UK?",
+      "pronunciationTip": "ワット ドゥ ユー コール ディス オーヴァー ヒア？",
+      "nuance": "US英語とUK英語の違いを楽しむ最強の会話フレーズ！",
+      "casual": 2,
+      "alt": [
+        "Is that a British slang? (それイギリススラング？)",
+        "Love that word! (その言葉いいね！)"
+      ]
+    },
+    {
+      "id": "uk-b05",
+      "scene": "trouble",
+      "text": "What does that mean, by the way?",
+      "ja": "ちなみに、それどういう意味ですか？",
+      "textbook": "What is the meaning of that?",
+      "pronunciationTip": "ワット ダズ ザット ミーン、バイ ザ ウェイ？",
+      "nuance": "知らないUK表現を自然に聞ける便利な一言。",
+      "casual": 2,
+      "alt": [
+        "Oh, I see! That's clever! (あ、なるほど！面白いね！)",
+        "I'll remember that one! (覚えとくね！)"
+      ]
+    },
+    {
+      "id": "uk-b06",
+      "scene": "trouble",
+      "text": "Bear with me a sec, let me think...",
+      "ja": "ちょっと待ってね、考えさせて…",
+      "textbook": "Wait a moment, let me think.",
+      "pronunciationTip": "ベア ウィズ ミー ア セック、レット ミー シンク…",
+      "nuance": "無言にならずに考える時間をスマートに稼げるUK流つなぎフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Let's see... (ええと…)",
+        "How shall I put it... (どう言おうかな…)"
+      ]
+    },
+    {
+      "id": "uk-b07",
+      "scene": "trouble",
+      "text": "Oh, what's it called again...?",
+      "ja": "あー、あれ何て名前だっけ…",
+      "textbook": "I forgot the name.",
+      "pronunciationTip": "オー、ワッツ イット コールド アゲイン…",
+      "nuance": "単語や地名が喉まで出かかっているときのネイティブらしいひとり言。",
+      "casual": 2,
+      "alt": [
+        "It's on the tip of my tongue! (喉まで出かかってるのに！)",
+        "It'll come back to me. (すぐ思い出すはず)"
+      ]
+    },
+    {
+      "id": "uk-b08",
+      "scene": "trouble",
+      "text": "I mean... / Basically...",
+      "ja": "つまりね…／要するにね…",
+      "textbook": "In other words...",
+      "pronunciationTip": "アイ ミーン…／ベイシカリー…",
+      "nuance": "言い直したり話をまとめたりするときの鉄板つなぎ言葉。",
+      "casual": 2,
+      "alt": [
+        "Sort of... (なんていうか…)",
+        "Actually... (実はね…)"
+      ]
+    },
+    {
+      "id": "uk-b09",
+      "scene": "trouble",
+      "text": "Ah, got it! Cheers!",
+      "ja": "あ、なるほどわかった！ありがとう！",
+      "textbook": "I understand now, thank you.",
+      "pronunciationTip": "ア、ゴット イット！チアーズ！",
+      "nuance": "説明してもらって理解できたときに明るく返す定番表現。",
+      "casual": 2,
+      "alt": [
+        "Makes total sense! (完全に納得！)",
+        "Crystal clear! (めちゃくちゃ分かりやすい！)"
+      ]
+    },
+    {
+      "id": "uk-b10",
+      "scene": "trouble",
+      "text": "Could you spell that for me, please?",
+      "ja": "スペルを教えてもらえますか？",
+      "textbook": "Could you write that down?",
+      "pronunciationTip": "クッジュ スペル ザット フォー ミー、プリーズ？",
+      "nuance": "地名や聞き慣れない単語を確認するときの救世主フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Could you type it on my phone? (スマホに打ってもらえますか？)",
+        "Cheers, really helpful! (ありがとう、すごく助かる！)"
       ]
     }
   ]

@@ -59,7 +59,7 @@
   ],
   "phrases": [
     {
-      "id": "fr-r1",
+      "id": "fr-r01",
       "scene": "reactions",
       "text": "Ça marche !",
       "ja": "いいね！了解！それでいこう！",
@@ -73,21 +73,21 @@
       ]
     },
     {
-      "id": "fr-r2",
+      "id": "fr-r02",
       "scene": "reactions",
       "text": "Sérieux ?!",
       "ja": "マジで！？本当！？",
       "textbook": "Vraiment ?",
-      "pronunciationTip": "セリウ？！（語尾を上げて）",
+      "pronunciationTip": "セリウ？！",
       "nuance": "友達同士やカジュアルな会話で1日何回も使うリアルな驚き。",
-      "casual": 2,
+      "casual": 3,
       "alt": [
         "Vraiment ? (本当に？・丁寧)",
         "C'est pas vrai ! (うそでしょ！)"
       ]
     },
     {
-      "id": "fr-r3",
+      "id": "fr-r03",
       "scene": "reactions",
       "text": "Carrément !",
       "ja": "ほんとそれ！もちろん！",
@@ -101,21 +101,119 @@
       ]
     },
     {
-      "id": "fr-g1",
+      "id": "fr-r04",
+      "scene": "reactions",
+      "text": "C'est génial !",
+      "ja": "最高じゃん！すごいね！",
+      "textbook": "C'est formidable.",
+      "pronunciationTip": "セ ジェニアル！",
+      "nuance": "嬉しいニュースや素敵なアイデアに対する明るい定番リアクション。",
+      "casual": 2,
+      "alt": [
+        "Incroyable ! (信じられないほどすごい！)",
+        "Trop cool ! (めっちゃクール！)"
+      ]
+    },
+    {
+      "id": "fr-r05",
+      "scene": "reactions",
+      "text": "Ah, je vois !",
+      "ja": "あー、なるほどね！わかった！",
+      "textbook": "Je comprends.",
+      "pronunciationTip": "ア、ジュ ヴォワ！",
+      "nuance": "相手の説明を聞いてスッキリ納得したときの自然な相づち。",
+      "casual": 2,
+      "alt": [
+        "C'est logique ! (筋が通ってるね！)",
+        "D'accord, je comprends. (なるほど、わかりました)"
+      ]
+    },
+    {
+      "id": "fr-r06",
+      "scene": "reactions",
+      "text": "Exactement !",
+      "ja": "まさにその通り！",
+      "textbook": "Tout à fait.",
+      "pronunciationTip": "エグザクトマン！",
+      "nuance": "相手の言葉にピタッと同意するときの歯切れのいい返し。",
+      "casual": 2,
+      "alt": [
+        "C'est ça ! (そうそう、それ！)",
+        "Tu as raison ! (その通りだね！)"
+      ]
+    },
+    {
+      "id": "fr-r07",
+      "scene": "reactions",
+      "text": "C'est trop mignon !",
+      "ja": "めっちゃ可愛い！",
+      "textbook": "C'est très mignon.",
+      "pronunciationTip": "セ トロ ミニョン！",
+      "nuance": "雑貨・カフェ・犬などを見たときにパッと出るフランス定番の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "C'est magnifique ! (めっちゃ美しい！)",
+        "J'adore ! (大好き！)"
+      ]
+    },
+    {
+      "id": "fr-r08",
+      "scene": "reactions",
+      "text": "Sans blague ?!",
+      "ja": "うそでしょ！？冗談でしょ！？",
+      "textbook": "Ce n'est pas possible !",
+      "pronunciationTip": "サン ブラーグ？！",
+      "nuance": "信じられない話を聞いたときの自然な驚き。",
+      "casual": 3,
+      "alt": [
+        "Tu rigoles ?! (冗談言ってるでしょ！？)",
+        "C'est fou ! (やばいね！)"
+      ]
+    },
+    {
+      "id": "fr-r09",
+      "scene": "reactions",
+      "text": "Pas mal !",
+      "ja": "なかなかいいね！（けっこうすごい！）",
+      "textbook": "C'est assez bien.",
+      "pronunciationTip": "パ マル！",
+      "nuance": "フランス語では「悪くない＝かなりいいね！」の褒め言葉として超頻出。",
+      "casual": 2,
+      "alt": [
+        "C'est vraiment bien ! (本当にいいね！)",
+        "Sympa ! (いい感じだね！)"
+      ]
+    },
+    {
+      "id": "fr-r10",
+      "scene": "reactions",
+      "text": "Avec plaisir !",
+      "ja": "喜んで！もちろん！",
+      "textbook": "Volontiers.",
+      "pronunciationTip": "アヴェック プレジール！",
+      "nuance": "頼まれごとや「ありがとう」への返しにも使えるエレガントな万能表現。",
+      "casual": 2,
+      "alt": [
+        "De rien ! (どういたしまして！)",
+        "Je t'en prie ! (どうぞ／どういたしまして)"
+      ]
+    },
+    {
+      "id": "fr-g01",
       "scene": "greetings",
       "text": "Bonjour ! Ça va ?",
       "ja": "こんにちは！調子どう？",
       "textbook": "Bonjour, comment allez-vous ?",
       "pronunciationTip": "ボンジュール！サ ヴァ？",
-      "nuance": "フランスではお店に入るときも必ず最初に Bonjour! と言うのが鉄則マナー！",
+      "nuance": "お店に入るときも必ず最初に Bonjour! と言うのがフランスの鉄則マナー！",
       "casual": 2,
       "alt": [
-        "Salut ! Ça va ? (やあ元気？・友達)",
+        "Salut ! Ça va ? (やあ元気？)",
         "Ça va super, et toi ? (めっちゃ元気、そっちは？)"
       ]
     },
     {
-      "id": "fr-g2",
+      "id": "fr-g02",
       "scene": "greetings",
       "text": "Enchanté !",
       "ja": "はじめまして！",
@@ -129,13 +227,13 @@
       ]
     },
     {
-      "id": "fr-g3",
+      "id": "fr-g03",
       "scene": "greetings",
       "text": "Bonne journée !",
       "ja": "よい一日を！",
       "textbook": "Au revoir.",
       "pronunciationTip": "ボンヌ ジュルネ！",
-      "nuance": "お店を出るときや別れ際に必ず添えるフランス流の素敵な挨拶。夕方以降は Bonne soirée!。",
+      "nuance": "お店を出るときや別れ際に必ず添えるフランス流の素敵な挨拶。",
       "casual": 2,
       "alt": [
         "À bientôt ! (またすぐね！)",
@@ -143,7 +241,105 @@
       ]
     },
     {
-      "id": "fr-c1",
+      "id": "fr-g04",
+      "scene": "greetings",
+      "text": "Bonsoir !",
+      "ja": "こんばんは！",
+      "textbook": "Bonsoir.",
+      "pronunciationTip": "ボンソワール！",
+      "nuance": "夕方18時以降は Bonjour の代わりに Bonsoir を使うのがフランス流。",
+      "casual": 2,
+      "alt": [
+        "Bonne soirée ! (よい夜を！)",
+        "Bonne nuit ! (おやすみなさい！)"
+      ]
+    },
+    {
+      "id": "fr-g05",
+      "scene": "greetings",
+      "text": "Ça fait longtemps !",
+      "ja": "お久しぶりだね！",
+      "textbook": "Cela fait longtemps.",
+      "pronunciationTip": "サ フェ ロンタン！",
+      "nuance": "久しぶりに会った相手への明るい第一声。",
+      "casual": 2,
+      "alt": [
+        "Quoi de neuf ? (最近何かあった？)",
+        "Content de te revoir ! (また会えて嬉しい！)"
+      ]
+    },
+    {
+      "id": "fr-g06",
+      "scene": "greetings",
+      "text": "Il fait super beau aujourd'hui !",
+      "ja": "今日めっちゃ天気いいね！",
+      "textbook": "Il fait très beau aujourd'hui.",
+      "pronunciationTip": "イル フェ スーパー ボー オジュルドゥイ！",
+      "nuance": "カフェのテラス席で雑談を始めるのに最適な一言。",
+      "casual": 2,
+      "alt": [
+        "Il fait frais aujourd'hui. (今日ちょっと涼しいね)",
+        "Il fait chaud ! (暑いね！)"
+      ]
+    },
+    {
+      "id": "fr-g07",
+      "scene": "greetings",
+      "text": "Je dois y aller.",
+      "ja": "そろそろ行かなきゃ／お先に失礼します。",
+      "textbook": "Je dois partir maintenant.",
+      "pronunciationTip": "ジュ ドワ イ アレ",
+      "nuance": "集まりやカフェから切り上げるときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "J'y vais ! (じゃあ行くね！)",
+        "À demain ! (また明日！)"
+      ]
+    },
+    {
+      "id": "fr-g08",
+      "scene": "greetings",
+      "text": "Rentre bien !",
+      "ja": "気をつけて帰ってね！",
+      "textbook": "Rentrez bien chez vous.",
+      "pronunciationTip": "ラントル ビアン！",
+      "nuance": "別れ際に友達を気遣う温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Fais attention à toi ! (気をつけてね！)",
+        "Envoie-moi un message en arrivant. (着いたら連絡してね)"
+      ]
+    },
+    {
+      "id": "fr-g09",
+      "scene": "greetings",
+      "text": "Bon voyage !",
+      "ja": "よい旅を！",
+      "textbook": "Je vous souhaite un bon voyage.",
+      "pronunciationTip": "ボン ヴォヤージュ！",
+      "nuance": "旅先で出会った人や出発する人へ贈る素敵な挨拶。",
+      "casual": 2,
+      "alt": [
+        "Profite bien ! (思いっきり楽しんでね！)",
+        "Bon appétit ! (召し上がれ！)"
+      ]
+    },
+    {
+      "id": "fr-g10",
+      "scene": "greetings",
+      "text": "On s'écrit bientôt !",
+      "ja": "またすぐメッセージしようね！",
+      "textbook": "Nous resterons en contact.",
+      "pronunciationTip": "オン セクリ ビアント！",
+      "nuance": "SNS交換や別れ際に添える自然な結び。",
+      "casual": 2,
+      "alt": [
+        "On reste en contact ! (また連絡しようね！)",
+        "À très vite ! (またすぐね！)"
+      ]
+    },
+    {
+      "id": "fr-c01",
       "scene": "cafe",
       "text": "Un café crème, s'il vous plaît.",
       "ja": "カフェクレームを1つお願いします。",
@@ -153,25 +349,25 @@
       "casual": 2,
       "alt": [
         "Un expresso, s'il vous plaît. (エスプレッソ1つ)",
-        "Une carafe d'eau, s'il vous plaît. (無料のお水カラフェを1つ)"
+        "Un café allongé. (アメリカンコーヒー)"
       ]
     },
     {
-      "id": "fr-c2",
+      "id": "fr-c02",
       "scene": "cafe",
       "text": "À emporter, s'il vous plaît.",
       "ja": "持ち帰りでお願いします。",
       "textbook": "C'est pour emporter.",
       "pronunciationTip": "ア アンポルテ、シル ヴ プレ",
-      "nuance": "パン屋（ブーランジェリー）やカフェで必須。店内なら 'Sur place'。",
+      "nuance": "パン屋やカフェで必須。店内なら 'Sur place'。",
       "casual": 2,
       "alt": [
         "Sur place, s'il vous plaît. (店内で)",
-        "L'addition, s'il vous plaît. (お会計お願いします)"
+        "Merci beaucoup ! (ありがとう！)"
       ]
     },
     {
-      "id": "fr-c3",
+      "id": "fr-c03",
       "scene": "cafe",
       "text": "C'est trop bon !",
       "ja": "これめっちゃ美味しい！",
@@ -181,11 +377,109 @@
       "casual": 2,
       "alt": [
         "Délicieux ! (絶品！)",
-        "J'adore ! (大好き！)"
+        "Un vrai régal ! (最高の美味しさ！)"
       ]
     },
     {
-      "id": "fr-t1",
+      "id": "fr-c04",
+      "scene": "cafe",
+      "text": "Un croissant, s'il vous plaît.",
+      "ja": "クロワッサンを1つお願いします。",
+      "textbook": "Je voudrais un croissant.",
+      "pronunciationTip": "アン クロワッサン、シル ヴ プレ",
+      "nuance": "パリの朝、ブーランジェリーで毎日使いたい定番フレーズ！",
+      "casual": 2,
+      "alt": [
+        "Une baguette, s'il vous plaît. (バゲット1本)",
+        "Un pain au chocolat. (パン・オ・ショコラ1つ)"
+      ]
+    },
+    {
+      "id": "fr-c05",
+      "scene": "cafe",
+      "text": "Qu'est-ce que vous recommandez ?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "Quelle est la spécialité ?",
+      "pronunciationTip": "ケスク ヴ ルコマンデ？",
+      "nuance": "ビストロで迷ったときにギャルソンと会話が弾む一言。",
+      "casual": 2,
+      "alt": [
+        "Quel est le plat du jour ? (今日の日替わりは何ですか？)",
+        "C'est quoi ça ? (これ何ですか？)"
+      ]
+    },
+    {
+      "id": "fr-c06",
+      "scene": "cafe",
+      "text": "Une carafe d'eau, s'il vous plaît.",
+      "ja": "無料のお水（カラフェ）を1つお願いします。",
+      "textbook": "Pourriez-vous nous apporter de l'eau ?",
+      "pronunciationTip": "ユヌ カラフ ドー、シル ヴ プレ",
+      "nuance": "フランスのレストランで無料のお水を頼むときの必須フレーズ！",
+      "casual": 2,
+      "alt": [
+        "De l'eau gazeuse, s'il vous plaît. (炭酸水をお願いします)",
+        "Un verre de vin rouge. (赤ワインを1杯)"
+      ]
+    },
+    {
+      "id": "fr-c07",
+      "scene": "cafe",
+      "text": "L'addition, s'il vous plaît.",
+      "ja": "お会計お願いします。",
+      "textbook": "Pourrais-je avoir l'addition ?",
+      "pronunciationTip": "ラディシオン、シル ヴ プレ",
+      "nuance": "カフェでもビストロでも席にいながら使える定番お会計。",
+      "casual": 2,
+      "alt": [
+        "Je peux payer par carte ? (カードで払えますか？)",
+        "On peut payer séparément ? (別会計できますか？)"
+      ]
+    },
+    {
+      "id": "fr-c08",
+      "scene": "cafe",
+      "text": "Une table pour deux, s'il vous plaît.",
+      "ja": "2名で席をお願いします。",
+      "textbook": "Avez-vous une table pour deux ?",
+      "pronunciationTip": "ユヌ ターブル プール ドゥ、シル ヴ プレ",
+      "nuance": "ビストロやカフェに入ったときの第一声。",
+      "casual": 2,
+      "alt": [
+        "En terrasse, s'il vous plaît. (テラス席でお願いします)",
+        "À l'intérieur. (店内で)"
+      ]
+    },
+    {
+      "id": "fr-c09",
+      "scene": "cafe",
+      "text": "C'est tout, merci.",
+      "ja": "以上で大丈夫です、ありがとう。",
+      "textbook": "Ce sera tout, merci.",
+      "pronunciationTip": "セ トゥ、メルシー",
+      "nuance": "パン屋やカフェで注文を終えるときのスマートな締めの一言。",
+      "casual": 2,
+      "alt": [
+        "Et avec ceci ? (他にご注文は？←店員さんの定番)",
+        "Bonne journée ! (よい一日を！)"
+      ]
+    },
+    {
+      "id": "fr-c10",
+      "scene": "cafe",
+      "text": "Pas de sac, merci.",
+      "ja": "袋は大丈夫です、ありがとう。",
+      "textbook": "Je n'ai pas besoin de sac.",
+      "pronunciationTip": "パ ドゥ サック、メルシー",
+      "nuance": "スーパーやパン屋でスマートに伝えられる一言。",
+      "casual": 2,
+      "alt": [
+        "Sans ticket, merci. (レシート不要です)",
+        "Merci, au revoir ! (ありがとう、さようなら！)"
+      ]
+    },
+    {
+      "id": "fr-t01",
       "scene": "travel",
       "text": "C'est combien, s'il vous plaît ?",
       "ja": "これいくらですか？",
@@ -195,11 +489,11 @@
       "casual": 2,
       "alt": [
         "Je peux payer par carte ? (カードで払えますか？)",
-        "C'est tout, merci. (以上で大丈夫です)"
+        "Ça fait combien en tout ? (全部でいくらですか？)"
       ]
     },
     {
-      "id": "fr-t2",
+      "id": "fr-t02",
       "scene": "travel",
       "text": "Je regarde juste, merci.",
       "ja": "ちょっと見ているだけです、ありがとう。",
@@ -209,11 +503,11 @@
       "casual": 2,
       "alt": [
         "Je peux essayer ? (試着してもいいですか？)",
-        "Pas de sac, merci. (袋は大丈夫です)"
+        "Vous avez une autre taille ? (他のサイズはありますか？)"
       ]
     },
     {
-      "id": "fr-t3",
+      "id": "fr-t03",
       "scene": "travel",
       "text": "Vous pouvez nous prendre en photo ?",
       "ja": "写真を撮ってもらえますか？",
@@ -223,11 +517,109 @@
       "casual": 2,
       "alt": [
         "Merci beaucoup ! (本当にありがとう！)",
-        "Où est le métro ? (地下鉄はどこですか？)"
+        "Elle est superbe ! (すごく綺麗に撮れてる！)"
       ]
     },
     {
-      "id": "fr-q1",
+      "id": "fr-t04",
+      "scene": "travel",
+      "text": "Comment aller ici, s'il vous plaît ?",
+      "ja": "ここはどうやって行きますか？（地図を見せて）",
+      "textbook": "Pourriez-vous m'indiquer le chemin ?",
+      "pronunciationTip": "コマン タレ イシ、シル ヴ プレ？",
+      "nuance": "スマホの地図を見せながら尋ねる最短フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Où est la station de métro ? (地下鉄駅はどこですか？)",
+        "C'est loin à pied ? (歩いて遠いですか？)"
+      ]
+    },
+    {
+      "id": "fr-t05",
+      "scene": "travel",
+      "text": "C'est à combien de minutes à pied ?",
+      "ja": "歩いて何分くらいですか？",
+      "textbook": "Combien de temps faut-il à pied ?",
+      "pronunciationTip": "セ タ コンビアン ドゥ ミニュット ア ピエ？",
+      "nuance": "歩くかメトロに乗るか迷ったときに便利な一言。",
+      "casual": 2,
+      "alt": [
+        "C'est tout près ! (すぐ近くですよ！)",
+        "Tout droit, puis à gauche. (まっすぐ行って左)"
+      ]
+    },
+    {
+      "id": "fr-t06",
+      "scene": "travel",
+      "text": "Où sont les toilettes, s'il vous plaît ?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Pourriez-vous m'indiquer les toilettes ?",
+      "pronunciationTip": "ウ ソン レ トワレット、シル ヴ プレ？",
+      "nuance": "旅先で絶対に覚えておきたい基本の安心フレーズ。",
+      "casual": 2,
+      "alt": [
+        "C'est au fond à droite. (奥の右です)",
+        "Merci beaucoup ! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "fr-t07",
+      "scene": "travel",
+      "text": "Vous pouvez vous arrêter ici, merci.",
+      "ja": "ここで止めてください、ありがとう。",
+      "textbook": "Arrêtez-vous ici, s'il vous plaît.",
+      "pronunciationTip": "ヴ プヴェ ヴ ザレテ イシ、メルシー",
+      "nuance": "タクシーやUberで目的地に着いたときに伝える一言。",
+      "casual": 2,
+      "alt": [
+        "Juste après le feu. (信号のすぐ先で)",
+        "Merci, bonne journée ! (ありがとう、よい一日を！)"
+      ]
+    },
+    {
+      "id": "fr-t08",
+      "scene": "travel",
+      "text": "Quel est le mot de passe du wifi ?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Avez-vous le code wifi ?",
+      "pronunciationTip": "ケル エ ル モ ドゥ パス デュ ワイファイ？",
+      "nuance": "パリのカフェやホテルで作業したいときにすぐ使える表現。",
+      "casual": 2,
+      "alt": [
+        "Il y a le wifi ici ? (ここにWi-Fiありますか？)",
+        "Il y a une prise ? (コンセントありますか？)"
+      ]
+    },
+    {
+      "id": "fr-t09",
+      "scene": "travel",
+      "text": "Vous avez une autre couleur ?",
+      "ja": "他の色はありますか？",
+      "textbook": "Avez-vous d'autres coloris ?",
+      "pronunciationTip": "ヴ ザヴェ ユヌ オートル クルール？",
+      "nuance": "ブティックや雑貨屋で色違いを聞く定番表現。",
+      "casual": 2,
+      "alt": [
+        "Je vais prendre celui-ci. (これにします)",
+        "Où sont les cabines ? (試着室はどこですか？)"
+      ]
+    },
+    {
+      "id": "fr-t10",
+      "scene": "travel",
+      "text": "Vous faites la détaxe ?",
+      "ja": "免税（デタックス）できますか？",
+      "textbook": "Est-ce que la détaxe est possible ?",
+      "pronunciationTip": "ヴ フェット ラ デタックス？",
+      "nuance": "パリでのショッピングに必須の免税ワード「détaxe」！",
+      "casual": 2,
+      "alt": [
+        "Voici mon passeport. (こちらパスポートです)",
+        "Par carte, s'il vous plaît. (カードでお願いします)"
+      ]
+    },
+    {
+      "id": "fr-q01",
       "scene": "requests",
       "text": "Vous pouvez m'aider un instant ?",
       "ja": "ちょっと手伝ってもらえますか？",
@@ -241,7 +633,7 @@
       ]
     },
     {
-      "id": "fr-q2",
+      "id": "fr-q02",
       "scene": "requests",
       "text": "On y va ensemble ?",
       "ja": "一緒に行かない？",
@@ -255,7 +647,7 @@
       ]
     },
     {
-      "id": "fr-q3",
+      "id": "fr-q03",
       "scene": "requests",
       "text": "Dommage, je ne peux pas aujourd'hui.",
       "ja": "残念だけど、今日は行けないんだ。",
@@ -269,12 +661,110 @@
       ]
     },
     {
-      "id": "fr-f1",
+      "id": "fr-q04",
+      "scene": "requests",
+      "text": "Attends une seconde !",
+      "ja": "ちょっと1秒待ってね！",
+      "textbook": "Attendez un instant.",
+      "pronunciationTip": "アタン ユヌ スゴンド！",
+      "nuance": "買い物の途中や待ち合わせで気軽に使える一言。",
+      "casual": 2,
+      "alt": [
+        "J'arrive tout de suite ! (すぐ行くよ！)",
+        "Deux minutes ! (2分待って！)"
+      ]
+    },
+    {
+      "id": "fr-q05",
+      "scene": "requests",
+      "text": "Désolé de vous déranger.",
+      "ja": "お邪魔してすみません（ちょっとよろしいですか）。",
+      "textbook": "Excusez-moi de vous importuner.",
+      "pronunciationTip": "デゾレ ドゥ ヴ デランジェ",
+      "nuance": "何か尋ねたりお願いしたりする前のエレガントなクッション表現。",
+      "casual": 2,
+      "alt": [
+        "C'est très gentil à vous. (とてもご親切にありがとう)",
+        "Merci infiniment ! (心からありがとう！)"
+      ]
+    },
+    {
+      "id": "fr-q06",
+      "scene": "requests",
+      "text": "Prends ton temps, rien ne presse.",
+      "ja": "ゆっくりでいいよ、急がないから。",
+      "textbook": "Ne vous pressez pas.",
+      "pronunciationTip": "プラン トン タン、リアン ヌ プレス",
+      "nuance": "相手を安心させて「焦らなくて大丈夫」と伝える優しい表現。",
+      "casual": 2,
+      "alt": [
+        "Pas de pression ! (気楽にね！)",
+        "Quand tu veux ! (いつでもいいよ！)"
+      ]
+    },
+    {
+      "id": "fr-q07",
+      "scene": "requests",
+      "text": "Pardon, je peux passer ?",
+      "ja": "すみません、通ってもいいですか？",
+      "textbook": "Excusez-moi, permettez-moi de passer.",
+      "pronunciationTip": "パルドン、ジュ プ パセ？",
+      "nuance": "混雑したメトロやマルシェで毎日使う必須のマナー表現。",
+      "casual": 2,
+      "alt": [
+        "Pardon ! (すみません！)",
+        "Merci ! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "fr-q08",
+      "scene": "requests",
+      "text": "C'est moi qui invite aujourd'hui !",
+      "ja": "今日は私のおごりだよ！",
+      "textbook": "C'est pour moi aujourd'hui.",
+      "pronunciationTip": "セ モワ キ アンヴィット オジュルドゥイ！",
+      "nuance": "カフェやワインをごちそうしたいときのカッコいい一言。",
+      "casual": 2,
+      "alt": [
+        "On partage ? (割り勘にしようか？)",
+        "Merci pour l'invitation ! (ごちそうさま、ありがとう！)"
+      ]
+    },
+    {
+      "id": "fr-q09",
+      "scene": "requests",
+      "text": "Ne t'embête pas, vraiment !",
+      "ja": "いや本当に気にしないで、大丈夫だよ！",
+      "textbook": "Ne vous donnez pas cette peine.",
+      "pronunciationTip": "ヌ タンベット パ、ヴレマン！",
+      "nuance": "相手が気を遣ってくれたときに優しく返す表現。",
+      "casual": 2,
+      "alt": [
+        "C'est rien du tout ! (大したことないよ！)",
+        "Avec plaisir ! (喜んで！)"
+      ]
+    },
+    {
+      "id": "fr-q10",
+      "scene": "requests",
+      "text": "Tu as des bonnes adresses à me conseiller ?",
+      "ja": "どこかおすすめのいいお店ある？",
+      "textbook": "Avez-vous des recommandations ?",
+      "pronunciationTip": "テュ ア デ ボンヌ ザドレス ア ム コンセイエ？",
+      "nuance": "「bonnes adresses（穴場のいいお店）」はパリっ子が大好きな表現！",
+      "casual": 2,
+      "alt": [
+        "Un bon bistro dans le coin ? (この辺にいいビストロある？)",
+        "Je note ! (メモしとくね！)"
+      ]
+    },
+    {
+      "id": "fr-f01",
       "scene": "feelings",
       "text": "Je suis trop content !",
       "ja": "めっちゃ嬉しい！",
       "textbook": "Je suis très heureux.",
-      "pronunciationTip": "ジュ スイ トロ コンタン！（女性は contente コンタント）",
+      "pronunciationTip": "ジュ スイ トロ コンタン！（女性は contente）",
       "nuance": "trop（めっちゃ）を使ったネイティブの自然な喜び表現。",
       "casual": 2,
       "alt": [
@@ -283,7 +773,7 @@
       ]
     },
     {
-      "id": "fr-f2",
+      "id": "fr-f02",
       "scene": "feelings",
       "text": "Désolé, je suis en retard.",
       "ja": "ごめんなさい、遅れました。",
@@ -297,7 +787,7 @@
       ]
     },
     {
-      "id": "fr-f3",
+      "id": "fr-f03",
       "scene": "feelings",
       "text": "Pas de souci !",
       "ja": "全然大丈夫だよ！問題ないよ！",
@@ -307,11 +797,109 @@
       "casual": 2,
       "alt": [
         "C'est pas grave ! (気にしないで！)",
-        "De rien ! (どういたしまして！)"
+        "T'inquiète pas ! (心配しないで！)"
       ]
     },
     {
-      "id": "fr-s1",
+      "id": "fr-f04",
+      "scene": "feelings",
+      "text": "Je suis crevé aujourd'hui.",
+      "ja": "今日めっちゃ疲れた〜。",
+      "textbook": "Je suis très fatigué aujourd'hui.",
+      "pronunciationTip": "ジュ スイ クルヴェ オジュルドゥイ",
+      "nuance": "パリの石畳を歩き回った日の超ネイティブらしい一言。",
+      "casual": 2,
+      "alt": [
+        "Je suis fatigué. (疲れたよ)",
+        "J'ai besoin d'un café. (コーヒー1杯必要だ)"
+      ]
+    },
+    {
+      "id": "fr-f05",
+      "scene": "feelings",
+      "text": "Ça me touche beaucoup !",
+      "ja": "すごく感動したよ！嬉しいな！",
+      "textbook": "Je suis très ému.",
+      "pronunciationTip": "サ ム トゥッシュ ボークー！",
+      "nuance": "親切や素敵な言葉に心から感謝を伝えるエレガントな表現。",
+      "casual": 2,
+      "alt": [
+        "C'est adorable ! (本当に優しいね！)",
+        "Merci du fond du cœur. (心からありがとう)"
+      ]
+    },
+    {
+      "id": "fr-f06",
+      "scene": "feelings",
+      "text": "Ouf, quel soulagement !",
+      "ja": "ふう、よかったー！ホッとした！",
+      "textbook": "Quel soulagement.",
+      "pronunciationTip": "ウフ、ケル スラージュマン！",
+      "nuance": "トラブルが解決したときやホッとしたときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Tant mieux ! (よかったね！)",
+        "Quelle chance ! (ラッキーだったね！)"
+      ]
+    },
+    {
+      "id": "fr-f07",
+      "scene": "feelings",
+      "text": "Bon courage !",
+      "ja": "頑張ってね！（お疲れさま！）",
+      "textbook": "Je vous souhaite bon courage.",
+      "pronunciationTip": "ボン クラージュ！",
+      "nuance": "仕事中や挑戦中の人に贈るフランスならではの温かいエール。",
+      "casual": 2,
+      "alt": [
+        "Tu vas gérer ! (君ならうまくやれるよ！)",
+        "Bravo ! (お見事！よく頑張ったね！)"
+      ]
+    },
+    {
+      "id": "fr-f08",
+      "scene": "feelings",
+      "text": "J'ai trop hâte !",
+      "ja": "めっちゃ楽しみ！待ちきれない！",
+      "textbook": "J'attends cela avec impatience.",
+      "pronunciationTip": "ジェ トロ アート！",
+      "nuance": "旅行やイベント、友達と会う前に送ると喜ばれる定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Vivement demain ! (明日が待ち遠しい！)",
+        "Ça va être super ! (絶対最高になるよ！)"
+      ]
+    },
+    {
+      "id": "fr-f09",
+      "scene": "feelings",
+      "text": "Je suis un peu stressé.",
+      "ja": "ちょっと緊張してるんだ。",
+      "textbook": "Je suis un peu nerveux.",
+      "pronunciationTip": "ジュ スイ アン プ ストレセ",
+      "nuance": "素直な気持ちを伝えて場を和ませる表現。",
+      "casual": 2,
+      "alt": [
+        "Mais très excité ! (でもすごく楽しみ！)",
+        "Tout va bien se passer. (きっとうまくいくよ)"
+      ]
+    },
+    {
+      "id": "fr-f10",
+      "scene": "feelings",
+      "text": "J'adore l'ambiance ici !",
+      "ja": "ここの雰囲気すごく好き！",
+      "textbook": "L'atmosphère ici est très agréable.",
+      "pronunciationTip": "ジャドール ランビアンス イシ！",
+      "nuance": "パリのカフェやビストロで感動したときの最高の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "C'est super cosy ! (すごく居心地いいね！)",
+        "Quel bel endroit ! (なんて素敵な場所！)"
+      ]
+    },
+    {
+      "id": "fr-s01",
       "scene": "social",
       "text": "Qu'est-ce que tu aimes faire ?",
       "ja": "普段何をするのが好き？",
@@ -325,7 +913,7 @@
       ]
     },
     {
-      "id": "fr-s2",
+      "id": "fr-s02",
       "scene": "social",
       "text": "Tu as Instagram ?",
       "ja": "インスタやってる？",
@@ -339,7 +927,7 @@
       ]
     },
     {
-      "id": "fr-s3",
+      "id": "fr-s03",
       "scene": "social",
       "text": "C'était trop bien aujourd'hui !",
       "ja": "今日めっちゃ楽しかった！",
@@ -353,7 +941,105 @@
       ]
     },
     {
-      "id": "fr-b1",
+      "id": "fr-s04",
+      "scene": "social",
+      "text": "J'adore ton style !",
+      "ja": "あなたのスタイルすごく好き！",
+      "textbook": "Vous avez beaucoup de style.",
+      "pronunciationTip": "ジャドール トン スティール！",
+      "nuance": "ファッションやセンスを自然に褒める万能表現。",
+      "casual": 2,
+      "alt": [
+        "Ta veste est trop belle ! (そのジャケットすごく素敵！)",
+        "Tu as très bon goût ! (センスいいね！)"
+      ]
+    },
+    {
+      "id": "fr-s05",
+      "scene": "social",
+      "text": "J'adore Paris !",
+      "ja": "パリ（フランス）が大好きです！",
+      "textbook": "J'aime beaucoup la France.",
+      "pronunciationTip": "ジャドール パリ！",
+      "nuance": "これを言うとフランスの人は嬉しそうに街の魅力を語ってくれる。",
+      "casual": 2,
+      "alt": [
+        "La cuisine ici est incroyable ! (ここの料理最高だね！)",
+        "Les gens sont super sympas ! (みんなすごく気さくだね！)"
+      ]
+    },
+    {
+      "id": "fr-s06",
+      "scene": "social",
+      "text": "Tu aimes le cinéma ou l'art ?",
+      "ja": "映画とかアートは好き？",
+      "textbook": "Aimez-vous le cinéma ?",
+      "pronunciationTip": "テュ エム ル シネマ ウ ラール？",
+      "nuance": "フランス人が大好きなカルチャートークの鉄板テーマ！",
+      "casual": 2,
+      "alt": [
+        "Quel est ton film préféré ? (一番好きな映画は？)",
+        "Moi aussi j'adore la photo ! (私も写真大好きなんだ！)"
+      ]
+    },
+    {
+      "id": "fr-s07",
+      "scene": "social",
+      "text": "C'est super sympa de discuter avec toi !",
+      "ja": "あなたとお話しできてすごく楽しい！",
+      "textbook": "C'est un plaisir de parler avec vous.",
+      "pronunciationTip": "セ スーパー サンパ ドゥ ディスキュテ アヴェック トワ！",
+      "nuance": "会話が弾んだ相手に素直な好意を伝える温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Tu es super sympa ! (本当にいい人だね！)",
+        "On s'entend super bien ! (私たちすごく気が合うね！)"
+      ]
+    },
+    {
+      "id": "fr-s08",
+      "scene": "social",
+      "text": "Tu es déjà allé au Japon ?",
+      "ja": "日本に行ったことある？",
+      "textbook": "Êtes-vous déjà allé au Japon ?",
+      "pronunciationTip": "テュ エ デジャ アレ オ ジャポン？",
+      "nuance": "親日家・日本文化ファンが非常に多いフランスで必ず盛り上がるトピック！",
+      "casual": 2,
+      "alt": [
+        "J'aimerais trop visiter Tokyo ! (東京行ってみたいな！←相手の定番返し)",
+        "Si tu viens au Japon, dis-moi ! (日本に来たら教えてね！)"
+      ]
+    },
+    {
+      "id": "fr-s09",
+      "scene": "social",
+      "text": "Tu écoutes quoi comme musique ?",
+      "ja": "普段どんな音楽聴くの？",
+      "textbook": "Quel genre de musique écoutez-vous ?",
+      "pronunciationTip": "テュ エクート クワ コム ミュジック？",
+      "nuance": "音楽の話で一気に距離が縮まる定番トーク。",
+      "casual": 2,
+      "alt": [
+        "Tu peux me recommander un artiste ? (おすすめアーティスト教えて！)",
+        "J'adore cette chanson ! (この曲大好き！)"
+      ]
+    },
+    {
+      "id": "fr-s10",
+      "scene": "social",
+      "text": "Si tu viens au Japon, fais-moi signe !",
+      "ja": "日本に来たら絶対連絡してね！",
+      "textbook": "Si vous venez au Japon, contactez-moi.",
+      "pronunciationTip": "シ テュ ヴィアン オ ジャポン、フェ モワ シーニュ！",
+      "nuance": "「fais-moi signe（合図して＝連絡してね）」はおしゃれなフランス流の結び！",
+      "casual": 2,
+      "alt": [
+        "Je te ferai visiter ! (案内するからね！)",
+        "À très bientôt ! (またすぐね！)"
+      ]
+    },
+    {
+      "id": "fr-b01",
       "scene": "trouble",
       "text": "Pardon, vous pouvez répéter ?",
       "ja": "すみません、もう一度言ってもらえますか？",
@@ -367,7 +1053,7 @@
       ]
     },
     {
-      "id": "fr-b2",
+      "id": "fr-b02",
       "scene": "trouble",
       "text": "Vous pouvez parler un peu plus lentement ?",
       "ja": "もう少しゆっくり話してもらえますか？",
@@ -376,12 +1062,12 @@
       "nuance": "フランス語はリエゾンが速いので、これを使えると一気に楽になる。",
       "casual": 2,
       "alt": [
-        "Ça veut dire quoi ? (それどういう意味？)",
-        "Comment on dit ça en français ? (フランス語で何て言うの？)"
+        "Plus lentement, s'il vous plaît. (ゆっくりお願いします)",
+        "Désolé, j'ai raté ça. (すみません、聞き逃しました)"
       ]
     },
     {
-      "id": "fr-b3",
+      "id": "fr-b03",
       "scene": "trouble",
       "text": "J'apprends encore le français.",
       "ja": "フランス語はまだ勉強中なんです。",
@@ -392,6 +1078,104 @@
       "alt": [
         "Je parle un petit peu français. (少しだけ話せます)",
         "Merci pour votre patience ! (ありがとう！)"
+      ]
+    },
+    {
+      "id": "fr-b04",
+      "scene": "trouble",
+      "text": "Comment on dit ça en français ?",
+      "ja": "これはフランス語で何と言いますか？",
+      "textbook": "Comment appelle-t-on cela en français ?",
+      "pronunciationTip": "コマン オン ディ サ アン フランセ？",
+      "nuance": "会話しながら生きた語彙を覚えられる最強の質問。",
+      "casual": 2,
+      "alt": [
+        "Comment ça se prononce ? (どう発音するの？)",
+        "Ça veut dire quoi ? (どういう意味？)"
+      ]
+    },
+    {
+      "id": "fr-b05",
+      "scene": "trouble",
+      "text": "Ça veut dire quoi ce mot ?",
+      "ja": "この言葉はどういう意味ですか？",
+      "textbook": "Que signifie ce mot ?",
+      "pronunciationTip": "サ ヴ ディール クワ ス モ？",
+      "nuance": "知らない単語に出会ったときにすぐ聞ける便利な一言。",
+      "casual": 2,
+      "alt": [
+        "Ah, c'est intéressant ! (あ、面白いね！)",
+        "Je vais m'en souvenir ! (覚えとくね！)"
+      ]
+    },
+    {
+      "id": "fr-b06",
+      "scene": "trouble",
+      "text": "Attends, laisse-moi réfléchir...",
+      "ja": "ちょっと待って、考えさせて…",
+      "textbook": "Laissez-moi réfléchir un instant.",
+      "pronunciationTip": "アタン、レス モワ レフレシール…",
+      "nuance": "無言にならずに考える時間をスマートに稼げるつなぎフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Euh... (うーん…)",
+        "Comment dire... (なんて言おうかな…)"
+      ]
+    },
+    {
+      "id": "fr-b07",
+      "scene": "trouble",
+      "text": "Ah, comment ça s'appelait déjà...",
+      "ja": "あー、あれ名前何だっけ…",
+      "textbook": "Je ne me souviens plus du nom.",
+      "pronunciationTip": "ア、コマン サ サプレ デジャ…",
+      "nuance": "単語や地名が喉まで出かかっているときのネイティブらしいひとり言。",
+      "casual": 2,
+      "alt": [
+        "Je l'ai sur le bout de la langue. (喉まで出かかってるのに)",
+        "Ça va me revenir. (すぐ思い出すはず)"
+      ]
+    },
+    {
+      "id": "fr-b08",
+      "scene": "trouble",
+      "text": "Du coup... / En fait...",
+      "ja": "それでね…／実はね…",
+      "textbook": "Donc... / En réalité...",
+      "pronunciationTip": "デュ クー…／アン フェット…",
+      "nuance": "現代フランス人が1分間に何回も使う最強のネイティブつなぎ言葉！",
+      "casual": 3,
+      "alt": [
+        "Bref... (まあ要するに…)",
+        "Bah... (まあ…／えっと…)"
+      ]
+    },
+    {
+      "id": "fr-b09",
+      "scene": "trouble",
+      "text": "Ah d'accord, j'ai compris ! Merci !",
+      "ja": "あ、なるほど、わかりました！ありがとう！",
+      "textbook": "J'ai bien compris, merci.",
+      "pronunciationTip": "ア ダコール、ジェ コンプリ！メルシー！",
+      "nuance": "説明してもらって理解できたときに明るく返す定番表現。",
+      "casual": 2,
+      "alt": [
+        "C'est très clair ! (すごく分かりやすい！)",
+        "Merci beaucoup ! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "fr-b10",
+      "scene": "trouble",
+      "text": "Vous pouvez l'écrire ici, s'il vous plaît ?",
+      "ja": "ここに書いてもらえますか？",
+      "textbook": "Pourriez-vous l'écrire ici ?",
+      "pronunciationTip": "ヴ プヴェ レクリール イシ、シル ヴ プレ？",
+      "nuance": "綴りと発音が違うフランス語で、スマホに打ってもらう最強の救世主フレーズ！",
+      "casual": 2,
+      "alt": [
+        "Vous pouvez épeler ? (スペルを教えてもらえますか？)",
+        "Merci mille fois ! (本当にありがとう！)"
       ]
     }
   ]
