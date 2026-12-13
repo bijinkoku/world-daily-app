@@ -1,19 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1e293b"/>
-      <stop offset="100%" stop-color="#0f172a"/>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#18253d"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </radialGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6b94c"/>
+      <stop offset="100%" stop-color="#c97a24"/>
     </linearGradient>
-    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#10b981"/>
-      <stop offset="50%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#f97316"/>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2ee08c"/>
+      <stop offset="55%" stop-color="#18c2b4"/>
+      <stop offset="100%" stop-color="#06a6dc"/>
     </linearGradient>
   </defs>
   <rect width="128" height="128" rx="28" fill="url(#bg)"/>
-  <circle cx="64" cy="64" r="42" fill="none" stroke="url(#acc)" stroke-width="5"/>
-  <ellipse cx="64" cy="64" rx="20" ry="42" fill="none" stroke="url(#acc)" stroke-width="3.5" opacity="0.85"/>
-  <line x1="22" y1="64" x2="106" y2="64" stroke="url(#acc)" stroke-width="3.5" opacity="0.85"/>
-  <line x1="28" y1="44" x2="100" y2="44" stroke="url(#acc)" stroke-width="2.5" opacity="0.65"/>
-  <line x1="28" y1="84" x2="100" y2="84" stroke="url(#acc)" stroke-width="2.5" opacity="0.65"/>
+  <!-- Back speech bubble (warm amber) -->
+  <path d="M62 27 H91 A14 14 0 0 1 105 41 V57 A14 14 0 0 1 91 71 H89 L95 79 Q96 81 93.5 80.5 L78 71 H62 A14 14 0 0 1 48 57 V41 A14 14 0 0 1 62 27 Z"
+        fill="url(#amber)" stroke="#fcd385" stroke-opacity="0.55" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Front speech bubble (emerald to cyan) -->
+  <path d="M38 46 H68 A15 15 0 0 1 83 61 V78 A15 15 0 0 1 68 93 H48 L35 102.5 Q32.5 104 33.5 101 L36.5 93 A15 15 0 0 1 23 78 V61 A15 15 0 0 1 38 46 Z"
+        fill="url(#teal)" fill-opacity="0.95" stroke="#8ff2e8" stroke-opacity="0.65" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- 3-bar soundwave -->
+  <rect x="40" y="62.5" width="5.6" height="14" rx="2.8" fill="#ffffff"/>
+  <rect x="50.2" y="56.5" width="5.6" height="26" rx="2.8" fill="#ffffff"/>
+  <rect x="60.4" y="62.5" width="5.6" height="14" rx="2.8" fill="#ffffff"/>
 </svg>
