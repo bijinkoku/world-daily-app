@@ -1,9 +1,9 @@
-const CACHE_NAME = 'world-daily-v7';
+const CACHE_NAME = 'world-daily-v9';
 const ASSETS = [
   '/',
   '/index.html',
-  '/styles.css?v=15',
-  '/app.js?v=16',
+  '/styles.css?v=17',
+  '/app.js?v=17',
   '/manifest.json',
   '/icons/icon.svg',
   '/icons/icon-192.png',

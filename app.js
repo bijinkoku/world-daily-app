@@ -815,7 +815,7 @@ function renderPhrasesMode() {
           ${p.alt && p.alt.length ? `
           <div class="tip-line">
             <span class="tip-tag muted">言い換え</span>
-            <span style="color:#cbd5e1;">${escapeHtml(p.alt.join(' / '))}</span>
+            <span style="color:var(--text);">${escapeHtml(p.alt.join(' / '))}</span>
           </div>` : ''}
         </div>
 
@@ -1012,7 +1012,7 @@ function renderQuickMode() {
         ${item.alt && item.alt.length ? `
           <div class="tip-line" style="margin-bottom:10px;">
             <span class="tip-tag muted">別表現</span>
-            <span style="color:#cbd5e1;">${escapeHtml(item.alt.join(' / '))}</span>
+            <span style="color:var(--text);">${escapeHtml(item.alt.join(' / '))}</span>
           </div>` : ''}
         <div class="phrase-actions">
           <button id="quickSpeakBtn" type="button" class="btn-secondary">🔊 お手本を聞く</button>
@@ -1361,14 +1361,14 @@ function renderDialogueMode() {
     if (state.dialogueHint === 'full') {
       hintHtml = `
         <div class="turn-hint">
-          <div style="font-weight:800;color:#a7f3d0;margin-bottom:3px;">${escapeHtml(currentTurn.userText)}</div>
+          <div style="font-weight:800;color:var(--accent);margin-bottom:3px;">${escapeHtml(currentTurn.userText)}</div>
           <div style="font-size:0.78rem;color:var(--text-muted);">発音コツ: ${escapeHtml(currentTurn.tip)}</div>
         </div>
       `;
     } else if (state.dialogueHint === 'initials') {
       hintHtml = `
         <div class="turn-hint">
-          <div style="font-weight:700;color:#fcd34d;letter-spacing:0.03em;">${escapeHtml(makeInitialsHint(currentTurn.userText))}</div>
+          <div style="font-weight:700;color:#8a5612;letter-spacing:0.03em;">${escapeHtml(makeInitialsHint(currentTurn.userText))}</div>
         </div>
       `;
     }
@@ -1422,7 +1422,7 @@ function renderDialogueMode() {
     ` : `
       <div class="dialogue-complete">
         <h3 style="margin:0 0 6px;">🎉 ミニ会話クリア！</h3>
-        <p style="margin:0 0 14px;font-size:0.86rem;color:#cbd5e1;">いいキャッチボールでした！次は「頭文字ヒント」や「ヒントなし」にも挑戦してみよう。</p>
+        <p style="margin:0 0 14px;font-size:0.86rem;color:var(--text-muted);">いいキャッチボールでした！次は「頭文字ヒント」や「ヒントなし」にも挑戦してみよう。</p>
         <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
           <button id="dlgReplayBtn" type="button" class="btn-secondary">↻ もう一回やる</button>
           <button id="dlgNextSceneBtn" type="button" class="btn-primary">次のシーンへ →</button>
