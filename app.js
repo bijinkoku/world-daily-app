@@ -1814,12 +1814,28 @@ function renderMp3Modal() {
   if (!body || !lang) return;
 
   const tracks = getLangMp3Tracks(lang);
-  if (titleEl) titleEl.textContent = `🎧 ${lang.flag} ${lang.name} 無料MP3ダウンロード`;
-  if (subEl) subEl.textContent = 'オフライン・飛行機内・通勤中の聞き流しに使える無料音声プレゼント';
+  if (titleEl) titleEl.textContent = `🎧 ${lang.flag} ${lang.name} 聞き流し＆無料MP3`;
+  if (subEl) subEl.textContent = 'この画面での連続聞き流しと、オフライン用無料MP3ダウンロードが使えます';
 
   body.innerHTML = '';
 
   if (tracks.length > 0) {
+    const streamCard = document.createElement('div');
+    streamCard.className = 'mp3-stream-card';
+    streamCard.innerHTML = `
+      <div class="mp3-stream-info">
+        <div class="mp3-stream-title">🔊 アプリ内で今すぐ連続聞き流し</div>
+        <div class="mp3-stream-desc">ダウンロード不要で、${escapeHtml(lang.name)}のフレーズをこの画面のまま自動連続再生します。</div>
+      </div>
+      <button type="button" class="btn-primary mp3-play-now-btn">▶ この画面で連続聞き流しを始める</button>
+    `;
+    streamCard.querySelector('.mp3-play-now-btn')?.addEventListener('click', () => {
+      closeMp3Modal();
+      switchMode('phrases');
+      if (!state.isPlayingAll) playAllFiltered();
+    });
+    body.appendChild(streamCard);
+
     const banner = document.createElement('div');
     banner.className = 'mp3-lang-banner';
     banner.innerHTML = `
