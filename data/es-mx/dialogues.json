@@ -47,50 +47,50 @@
       "closingJa": "嬉しいな！またね！"
     },
     {
-      "id": "mx-creator-chat",
-      "title": "メキシコのアーティストと交流",
+      "id": "mx-friend-chat",
+      "title": "メキシコシティで現地の友達と交流",
       "scene": "social",
-      "icon": "🎨",
+      "icon": "🎉",
       "level": "初級〜中級",
-      "setting": "メキシコシティのアートマーケットで、素敵なイラストを描く現地作家に話しかける場面。",
+      "setting": "メキシコシティのカフェや公園で、気さくな現地の人と仲良くなる場面。",
       "partnerName": "ディエゴ",
       "turns": [
         {
-          "partnerText": "¡Hola! Bienvenido, pasa a ver mis ilustraciones.",
-          "partnerJa": "やあ！ようこそ、よかったらイラスト見ていってね。",
-          "userJa": "あなたの作品の雰囲気すごく好きです！めっちゃいいね！",
-          "userText": "¡Me encanta la vibra de tu obra! ¡Qué padre!",
-          "tip": "メ エンカンタ ラ ビブラ デ トゥ オブラ！ケ パドレ！",
+          "partnerText": "¡Hola! ¿Vienes de Japón? ¡Qué padre!",
+          "partnerJa": "やあ！日本から来たの？めっちゃいいね！",
+          "userJa": "うん！あなたのスタイルすごく好き！",
+          "userText": "¡Sí! ¡Me encanta tu estilo!",
+          "tip": "シ！メ エンカンタ トゥ エスティロ！",
           "accept": [
-            "me encanta la vibra de tu obra",
-            "que padre"
+            "si me encanta tu estilo",
+            "me encanta tu estilo"
           ]
         },
         {
-          "partnerText": "¡Órale, mil gracias! ¿Tú también dibujas?",
-          "partnerJa": "おおっ、本当にありがとう！君も絵を描くの？",
-          "userJa": "もちろん！インスタやってますか？",
-          "userText": "¡Claro que sí! ¿Tienes Instagram?",
-          "tip": "クラロ ケ シ！ティエネス インスタグラム？",
+          "partnerText": "¡Órale, mil gracias! ¿Te está gustando México?",
+          "partnerJa": "おおっ、本当にありがとう！メキシコ楽しんでる？",
+          "userJa": "すごく楽しい！おすすめのスポットってどこ？",
+          "userText": "¡Mucho! ¿Qué lugares me recomiendas visitar?",
+          "tip": "ムーチョ！ケ ルガレス メ レコミエンダス ビシタール？",
           "accept": [
-            "claro que si tienes instagram",
+            "que lugares me recomiendas visitar",
+            "que lugares me recomiendas"
+          ]
+        },
+        {
+          "partnerText": "Te recomiendo Coyoacán y Roma Norte. ¡Te van a encantar!",
+          "partnerJa": "コヨアカンとローマ・ノルテがおすすめだよ！絶対気に入るよ！",
+          "userJa": "めっちゃ親切！インスタやってますか？",
+          "userText": "¡Qué buena onda! ¿Tienes Instagram?",
+          "tip": "ケ ブエナ オンダ！ティエネス インスタグラム？",
+          "accept": [
+            "que buena onda tienes instagram",
             "tienes instagram"
-          ]
-        },
-        {
-          "partnerText": "¡Sí, claro! Aquí está mi cuenta. Seguimos en contacto.",
-          "partnerJa": "もちろん！これが僕のアカウントだよ。また連絡しよう！",
-          "userJa": "めっちゃ親切！またね！",
-          "userText": "¡Qué buena onda! ¡Nos vemos luego!",
-          "tip": "ケ ブエナ オンダ！ノス ベモス ルエゴ！",
-          "accept": [
-            "que buena onda nos vemos luego",
-            "nos vemos luego"
           ]
         }
       ],
-      "closingText": "¡Órale! ¡Cuídate mucho!",
-      "closingJa": "よし！気をつけてね！"
+      "closingText": "¡Sí, claro! ¡Cuídate mucho y nos vemos pronto!",
+      "closingJa": "もちろん！気をつけてね、またすぐ会おう！"
     },
     {
       "id": "mx-mande-trouble",

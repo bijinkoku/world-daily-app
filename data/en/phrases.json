@@ -901,86 +901,86 @@
     {
       "id": "cre-01",
       "scene": "social",
-      "ja": "本当にありがとう、すごく励みになります！",
-      "textbook": "Thank you very much. I appreciate your compliment.",
-      "pronunciationTip": "センキュー ソー マッチ、ザッ ミーンズ ア ロッ！",
-      "nuance": "海外ファンや仲間から作品を褒められたときの最高の返し。温かくて謙虚さも伝わる。",
-      "casual": 1,
+      "ja": "休みの日って普段何してるの？",
+      "textbook": "What are your hobbies?",
+      "pronunciationTip": "ワッドゥ ユー ライク トゥ ドゥ フォー ファン？",
+      "nuance": "What is your hobby? よりもずっと自然なネイティブ定番の趣味の聞き方。",
+      "casual": 2,
       "alt": [
-        "Appreciate it so much!",
-        "That really means a lot to me!"
+        "What do you usually do on weekends?",
+        "What are you into these days?"
       ],
-      "text": "Thank you so much, that means a lot!"
+      "text": "What do you like to do for fun?"
     },
     {
       "id": "cre-02",
       "scene": "social",
-      "ja": "あなたの作品の大ファンなんです！",
-      "textbook": "I like your artwork very much.",
-      "pronunciationTip": "アイマ ヒュージ ファン ノヴ ユア ワーク！",
-      "nuance": "海外クリエイターに話しかけるときの鉄板オープナー。work（不可算）で「作品全般」。",
+      "ja": "そのコーデ（スタイル）めっちゃおしゃれだね！",
+      "textbook": "Your fashion style is very nice.",
+      "pronunciationTip": "アイ ラヴ ユア スタイル！",
+      "nuance": "ファッション・髪型・雰囲気をサラッと褒めて一瞬で距離を縮める万能フレーズ。",
       "casual": 2,
       "alt": [
-        "I love everything you make!",
-        "I've been following your stuff!"
+        "Love your outfit!",
+        "You have great taste!"
       ],
-      "text": "I'm a huge fan of your work!"
+      "text": "I love your style!"
     },
     {
       "id": "cre-03",
       "scene": "social",
-      "ja": "この作品の雰囲気、すごく好きです",
-      "textbook": "I like the atmosphere of this artwork.",
-      "pronunciationTip": "アイ ラヴ ザ ヴァイブ オヴ ディス ピース",
-      "nuance": "vibe（雰囲気・世界観）と piece（1点の作品）はアート・デザイン界隈の頻出ワード！",
-      "casual": 2,
+      "ja": "会えて本当に嬉しかったよ！",
+      "textbook": "I was very glad to meet you.",
+      "pronunciationTip": "イッ ワズ ソー ナイス ミーティン ユー！",
+      "nuance": "初対面の人と別れるときの鉄板。Nice to meet you の過去形で温かく締めくくれる。",
+      "casual": 1,
       "alt": [
-        "The colors on this are insane!",
-        "Love the mood here."
+        "So great meeting you!",
+        "Lovely meeting you!"
       ],
-      "text": "I love the vibe of this piece."
+      "text": "It was so nice meeting you!"
     },
     {
       "id": "cre-04",
       "scene": "social",
-      "ja": "これ作るのにどれくらいかかりました？",
-      "textbook": "How many hours did you spend making this?",
-      "pronunciationTip": "ハウ ロン ディッ ディス テイク ユー？",
-      "nuance": "クリエイター同士の会話が一気に盛り上がる自然な質問。",
+      "ja": "今日めちゃくちゃ楽しかった！",
+      "textbook": "I enjoyed today very much.",
+      "pronunciationTip": "アイ ハッ ソー マッチ ファン トゥデイ！",
+      "nuance": "遊び・食事・観光のあとに素直な楽しさを伝えるネイティブ定番表現。",
       "casual": 2,
       "alt": [
-        "What's your process like?",
-        "How did you make this?"
+        "I had a blast today!",
+        "Today was awesome!"
       ],
-      "text": "How long did this take you?"
+      "text": "I had so much fun today!"
     },
     {
       "id": "cre-05",
       "scene": "social",
-      "ja": "普段どんなツール使ってるんですか？",
-      "textbook": "Which software or tools do you use?",
-      "pronunciationTip": "ワッ ツールズ ドゥユ ユージュアリー ユーズ？",
-      "nuance": "ソフト・画材・カメラなど制作環境の話題を広げる定番フレーズ。",
-      "casual": 1,
+      "ja": "普段どんな音楽聴くの？",
+      "textbook": "What genre of music do you listen to?",
+      "pronunciationTip": "ワッ カインダ ミュージック アー ユー イントゥ？",
+      "nuance": "be into 〜（〜にハマってる・好き）を使うと一気にこなれた雑談に！映画やアニメにも応用OK。",
+      "casual": 2,
       "alt": [
-        "What software do you use?",
-        "What's your setup?"
+        "What kind of movies are you into?",
+        "Who's your favorite artist?"
       ],
-      "text": "What tools do you usually use?"
+      "text": "What kind of music are you into?"
     },
     {
       "id": "cre-06",
       "scene": "social",
-      "ja": "ぜひ気軽にシェアしてください！",
-      "textbook": "You may share this if you want.",
-      "pronunciationTip": "フィール フリー トゥ シェアリッ！（share itがつながる）",
-      "nuance": "SNS投稿や写真撮影を「遠慮なくどうぞ！」と歓迎するときのスマートな一言。",
+      "ja": "この辺りでおすすめの場所ある？",
+      "textbook": "Do you have any recommended places near here?",
+      "pronunciationTip": "エニー レコメンデーションズ アラウンド ヒア？",
+      "nuance": "カフェ・レストラン・観光スポットなど、現地の人におすすめを聞くときの超便利な一言。",
       "casual": 2,
       "alt": [
-        "Go right ahead and post it!",
-        "Tag me if you post it!"
+        "Any good food spots around here?",
+        "Where do you recommend?"
       ],
-      "text": "Feel free to share it!"
+      "text": "Any recommendations around here?"
     },
     {
       "id": "cre-07",
@@ -988,11 +988,11 @@
       "ja": "インスタかXやってますか？",
       "textbook": "Do you have an Instagram or X account?",
       "pronunciationTip": "アー ユー オン インスタグラム オア エックス？",
-      "nuance": "SNSを聞くときは on + サービス名 を使うのがネイティブ流！",
+      "nuance": "仲良くなった相手とSNSを交換するときの定番。on + サービス名 がネイティブ流！",
       "casual": 2,
       "alt": [
-        "What's your handle? (ID何？)",
-        "Can I follow you on Insta?"
+        "What's your Insta?",
+        "Can I add you on Instagram?"
       ],
       "text": "Are you on Instagram or X?"
     },
@@ -1002,41 +1002,41 @@
       "ja": "また連絡取り合いましょう！",
       "textbook": "Let us keep communicating in the future.",
       "pronunciationTip": "レッツ ステイ イン タッチ！",
-      "nuance": "展示会やイベント、オンライン交流の別れ際に縁をつなぐ温かい定番表現。",
+      "nuance": "旅先やイベント、語学交換などで出会った人との別れ際に縁をつなぐ温かい表現。",
       "casual": 1,
       "alt": [
         "Keep in touch!",
-        "Hit me up anytime!"
+        "Let's hang out again sometime!"
       ],
       "text": "Let's stay in touch!"
     },
     {
       "id": "cre-09",
       "scene": "social",
-      "ja": "いつかぜひコラボしたいです！",
-      "textbook": "I would like to collaborate with you in the future.",
-      "pronunciationTip": "アイド ラヴ トゥ コラブ サムタイム！",
-      "nuance": "collaborate を collab と略すのが海外クリエイター界隈の自然なスタイル。",
+      "ja": "日本に行ったことある？",
+      "textbook": "Have you visited Japan before?",
+      "pronunciationTip": "ハヴ ユー エヴァー ビン トゥ ジャパン？",
+      "nuance": "海外の人と一番盛り上がる鉄板トピック！アニメ・食・旅行の話に自然と広がる。",
       "casual": 2,
       "alt": [
-        "We should do a project together!",
-        "Let's work on something sometime!"
+        "Have you ever visited Tokyo?",
+        "Would you like to visit Japan sometime?"
       ],
-      "text": "I'd love to collab sometime!"
+      "text": "Have you ever been to Japan?"
     },
     {
       "id": "cre-10",
       "scene": "social",
-      "ja": "立ち寄ってくれてありがとう！",
-      "textbook": "Thank you for visiting my booth.",
-      "pronunciationTip": "サンクス フォー ストッピン バイ！",
-      "nuance": "展示会ブース、ギャラリー、配信、SNSコメントなど来てくれた人へのお礼に万能。",
-      "casual": 2,
+      "ja": "日本に来たら絶対連絡してね！",
+      "textbook": "Please contact me if you come to Japan.",
+      "pronunciationTip": "ヒッ ミー アップ イフ ユー エヴァー カム トゥ ジャパン！",
+      "nuance": "hit me up（気軽に連絡してね）はネイティブの友達同士で超頻出のフレンドリー表現。",
+      "casual": 3,
       "alt": [
-        "So glad you came by!",
-        "Thanks for checking out my work!"
+        "Let me know if you ever visit Japan!",
+        "Text me when you're in Japan!"
       ],
-      "text": "Thanks for stopping by!"
+      "text": "Hit me up if you ever come to Japan!"
     },
     {
       "id": "trb-01",

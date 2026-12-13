@@ -594,7 +594,7 @@ function renderSceneShelf() {
       banner.innerHTML = `
         <div>
           <h2 class="scene-banner-title">🌈 全シーンのカジュアル表現（${state.phrases.length}フレーズ）</h2>
-          <p class="scene-banner-desc">日常雑談・カフェ・旅行・海外クリエイター交流まで、すぐ口から出したい表現を厳選。</p>
+          <p class="scene-banner-desc">日常雑談・カフェ・旅行・友達づくりやSNS交流まで、すぐ口から出したい表現を厳選。</p>
         </div>
       `;
     } else {

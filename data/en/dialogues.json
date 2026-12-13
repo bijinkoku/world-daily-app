@@ -52,104 +52,102 @@
       "closingText": "Yep, just tap right here. Have a good one!"
     },
     {
-      "id": "fan-compliment",
-      "title": "海外ファンに作品を褒められた！",
+      "id": "local-friend-chat",
+      "title": "旅先のカフェやイベントで意気投合！",
       "scene": "social",
-      "icon": "🎨",
+      "icon": "🎉",
       "level": "初級〜中級",
-      "setting": "展示会やイベント会場で、海外のファンがあなたの作品を見て声をかけてくれた場面。",
-      "partnerName": "Visitor",
+      "setting": "旅先のカフェや交流イベントで、隣の席の人と話が弾んで仲良くなる場面。",
+      "partnerName": "Sam",
       "turns": [
         {
-          "partnerJa": "わあ、すみません！あなたの作品の雰囲気すごく好きです。最高ですね！",
-          "userJa": "本当にありがとう、すごく励みになります！",
-          "tip": "センキュー ソー マッチ、ザッ ミーンズ ア ロッ！",
+          "partnerJa": "やあ、日本から来たの？そのジャケットすごくおしゃれだね！",
+          "userJa": "ありがとう！あなたのスタイルもめっちゃ素敵だね！",
+          "tip": "サンクス！アイ ラヴ ユア スタイル トゥー！",
           "accept": [
-            "thank you so much that means a lot",
-            "thanks so much that means a lot",
-            "that means a lot",
-            "thank you that means a lot"
+            "thanks i love your style too",
+            "i love your style",
+            "thank you i love your style"
           ],
-          "partnerText": "Whoa, excuse me! I love the vibe of your work. It's amazing!",
-          "userText": "Thank you so much, that means a lot!"
+          "partnerText": "Hey, are you visiting from Japan? I really like your jacket!",
+          "userText": "Thanks! I love your style too!"
         },
         {
-          "partnerJa": "ちょっと写真撮ってSNSに載せてもいいですか？",
-          "userJa": "全然いいよ！気軽にシェアしてね！",
-          "tip": "ノー ウォリーズ！フィール フリー トゥ シェアリッ！",
+          "partnerJa": "ありがとう！この街は初めて？休みの日は普段なにしてるの？",
+          "userJa": "カフェ巡りとか旅行が好きだよ。この辺りでおすすめの場所ある？",
+          "tip": "アイ ライク カフェ ホッピン アン トラヴェリン。エニー レコメンデーションズ アラウンド ヒア？",
           "accept": [
-            "feel free to share it",
-            "no worries feel free to share it",
-            "sure feel free to share it",
-            "go ahead"
+            "any recommendations around here",
+            "do you have any recommendations",
+            "where do you recommend"
           ],
-          "partnerText": "Do you mind if I take a quick photo and post it?",
-          "userText": "No worries! Feel free to share it!"
+          "partnerText": "Thanks! Is this your first time here? What do you like to do for fun?",
+          "userText": "I like cafe hopping and traveling. Any recommendations around here?"
         },
         {
-          "partnerJa": "最高、絶対タグ付けしますね！お話できてよかったです。",
-          "userJa": "立ち寄ってくれてありがとう！いい一日を！",
-          "tip": "サンクス フォー ストッピン バイ！ハヴァ グッ ワン！",
-          "accept": [
-            "thanks for stopping by have a good one",
-            "thanks for stopping by",
-            "thank you for stopping by"
-          ],
-          "partnerText": "Awesome, I'll definitely tag you! Thanks for chatting with me.",
-          "userText": "Thanks for stopping by! Have a good one!"
-        }
-      ],
-      "closingJa": "あなたもね！これからも素敵な作品を楽しみにしています！",
-      "closingText": "You too! Keep up the awesome work!"
-    },
-    {
-      "id": "creator-chat",
-      "title": "海外クリエイターに話しかける",
-      "scene": "social",
-      "icon": "✨",
-      "level": "中級",
-      "setting": "クリエイター交流イベントで、気になっていた海外アーティストに話しかける場面。",
-      "partnerName": "Alex",
-      "turns": [
-        {
-          "partnerJa": "やあ！作品を見に来てくれてありがとう。",
-          "userJa": "あなたの大ファンなんです！この作品の雰囲気すごく好き！",
-          "tip": "アイマ ヒュージ ファン ノヴ ユア ワーク！アイ ラヴ ザ ヴァイブ オヴ ディス ピース",
-          "accept": [
-            "i'm a huge fan of your work",
-            "i love the vibe of this piece",
-            "huge fan of your work"
-          ],
-          "partnerText": "Hey! Thanks for coming over to check out my stuff.",
-          "userText": "I'm a huge fan of your work! I love the vibe of this piece."
-        },
-        {
-          "partnerJa": "うわあ、最高に嬉しいよ！あなたも作品作ってるの？",
-          "userJa": "うん！普段どんなツール使ってるんですか？",
-          "tip": "イェア！ワッ ツールズ ドゥユ ユージュアリー ユーズ？",
-          "accept": [
-            "what tools do you usually use",
-            "yeah what tools do you usually use",
-            "what tools do you use"
-          ],
-          "partnerText": "Oh wow, that made my day! Do you make art too?",
-          "userText": "Yeah! What tools do you usually use?"
-        },
-        {
-          "partnerJa": "だいたいProcreateとBlenderかな。あなたの作品もぜひ見たいな！",
-          "userJa": "インスタかXやってますか？また連絡取り合いましょう！",
-          "tip": "アー ユー オン インスタグラム オア エックス？レッツ ステイ イン タッチ！",
+          "partnerJa": "すぐ近くに最高のコーヒー屋があるよ！よかったら後でマップ送ろうか？",
+          "userJa": "本当？インスタかXやってますか？また連絡取り合いましょう！",
+          "tip": "リアリー？アー ユー オン インスタグラム オア エックス？レッツ ステイ イン タッチ！",
           "accept": [
             "are you on instagram or x",
             "let's stay in touch",
             "are you on instagram"
           ],
-          "partnerText": "Mostly Procreate and Blender. I'd love to check out your stuff too!",
-          "userText": "Are you on Instagram or X? Let's stay in touch!"
+          "partnerText": "There's an awesome coffee spot right around the corner! Want me to send you the pin?",
+          "userText": "Really? Are you on Instagram or X? Let's stay in touch!"
         }
       ],
-      "closingJa": "もちろん！これが僕のQRコードだよ。ぜひまた連絡しよう！",
-      "closingText": "For sure! Here's my QR code. Let's definitely stay in touch!"
+      "closingJa": "もちろん！会えて嬉しかったよ、いい旅をね！",
+      "closingText": "For sure! It was so nice meeting you. Enjoy your trip!"
+    },
+    {
+      "id": "hobby-music-talk",
+      "title": "友達と趣味・音楽トークで盛り上がる",
+      "scene": "social",
+      "icon": "🎧",
+      "level": "初級〜中級",
+      "setting": "語学交換やバーで新しく知り合った友達と、休日の過ごし方や音楽の話をする場面。",
+      "partnerName": "Alex",
+      "turns": [
+        {
+          "partnerJa": "ねえ、普段休みの日はどんなことしてるの？",
+          "userJa": "映画観たり音楽聴いたりかな。あなたは普段どんな音楽聴くの？",
+          "tip": "ウォッチング ムービーズ アン リスニン トゥ ミュージック。ワッ カインダ ミュージック アー ユー イントゥ？",
+          "accept": [
+            "what kind of music are you into",
+            "what music do you like",
+            "what do you listen to"
+          ],
+          "partnerText": "Hey, what do you usually like to do on weekends?",
+          "userText": "Watching movies and listening to music. What kind of music are you into?"
+        },
+        {
+          "partnerJa": "インディーロックとか日本のシティポップもめっちゃ聴くよ！",
+          "userJa": "うそでしょ！めっちゃいいね！今日すごく楽しかったよ！",
+          "tip": "ノー ウェイ！ザッツ オーサム！アイ ハッ ソー マッチ ファン トゥデイ！",
+          "accept": [
+            "no way that's awesome i had so much fun today",
+            "i had so much fun today",
+            "no way"
+          ],
+          "partnerText": "Mostly indie rock, and I'm actually super into Japanese city pop too!",
+          "userText": "No way! That's awesome! I had so much fun today!"
+        },
+        {
+          "partnerJa": "僕もだよ！おすすめのプレイリスト今度送るね。",
+          "userJa": "会えて本当に嬉しかったよ！また連絡取り合いましょう！",
+          "tip": "イッ ワズ ソー ナイス ミーティン ユー！レッツ ステイ イン タッチ！",
+          "accept": [
+            "it was so nice meeting you let's stay in touch",
+            "it was so nice meeting you",
+            "let's stay in touch"
+          ],
+          "partnerText": "Me too! I'll send you my favorite playlist later.",
+          "userText": "It was so nice meeting you! Let's stay in touch!"
+        }
+      ],
+      "closingJa": "ぜひ！またすぐ遊ぼうね！",
+      "closingText": "Definitely! Let's hang out again soon!"
     },
     {
       "id": "catch-up",
@@ -498,49 +496,49 @@
       "closingText": "About five minutes on foot. Enjoy your trip!"
     },
     {
-      "id": "creator-collab",
-      "title": "海外クリエイターとコラボのきっかけ作り",
+      "id": "japan-travel-talk",
+      "title": "日本旅行の話で盛り上がる！",
       "scene": "social",
-      "icon": "🚀",
-      "level": "中級",
-      "setting": "オンラインやイベントで意気投合したクリエイターと次の展開につなげる会話。",
+      "icon": "🇯🇵",
+      "level": "初級〜中級",
+      "setting": "海外で出会った友達と日本のグルメや旅行の話で盛り上がる場面。",
       "partnerName": "Taylor",
       "turns": [
         {
-          "partnerJa": "あなたの作風すごく好き！最新の作品ってどれくらいかかったの？",
-          "userJa": "えーっとね…だいたい3日かな。伝わるかな？",
-          "tip": "レミ シー…アバウト スリー デイズ。ダズ ザッ メイク センス？",
+          "partnerJa": "日本のラーメンと京都のお寺、ずっと行ってみたくて！",
+          "userJa": "日本に行ったことある？まだなら絶対おすすめだよ！",
+          "tip": "ハヴ ユー エヴァー ビン トゥ ジャパン？イフ ノッ、ユー シュッ デフィニトリー ゴー！",
           "accept": [
-            "let me see",
-            "about three days",
-            "does that make sense"
+            "have you ever been to japan",
+            "have you been to japan",
+            "you should definitely go"
           ],
-          "partnerText": "I really like your style! How long did your latest piece take you?",
-          "userText": "Let me see... about three days. Does that make sense?"
+          "partnerText": "I've always wanted to try real Japanese ramen and visit Kyoto!",
+          "userText": "Have you ever been to Japan? If not, you should definitely go!"
         },
         {
-          "partnerJa": "めっちゃわかる！あの描き込み量ですごく早いね。",
-          "userJa": "本当にありがとう！いつかぜひコラボしたいです！",
-          "tip": "センキュー ソー マッチ！アイド ラヴ トゥ コラブ サムタイム！",
+          "partnerJa": "まだないんだ！来年こそ東京と大阪に行こうと思ってるよ。",
+          "userJa": "いいね！日本に来たら絶対連絡してね！",
+          "tip": "サウンズ グッ！ヒッ ミー アップ イフ ユー エヴァー カム トゥ ジャパン！",
           "accept": [
-            "i'd love to collab sometime",
-            "thank you so much i'd love to collab sometime",
-            "love to collab"
+            "hit me up if you ever come to japan",
+            "sounds good hit me up if you ever come to japan",
+            "let me know if you ever come to japan"
           ],
-          "partnerText": "Totally! That's super fast for that level of detail.",
-          "userText": "Thank you so much! I'd love to collab sometime!"
+          "partnerText": "Not yet! I'm planning to visit Tokyo and Osaka next year.",
+          "userText": "Sounds good! Hit me up if you ever come to Japan!"
         },
         {
-          "partnerJa": "ぜひぜひ！アイデア浮かんだらいつでもDMしてね。",
-          "userJa": "いいね！それでいこう！また連絡取り合いましょう！",
-          "tip": "サウンズ グッ！レッツ ステイ イン タッチ！",
+          "partnerJa": "本当！？地元の美味しいお店、ぜひ案内してほしいな！",
+          "userJa": "もちろん！また連絡取り合いましょう！",
+          "tip": "フォー シュア！レッツ ステイ イン タッチ！",
           "accept": [
-            "sounds good let's stay in touch",
+            "for sure let's stay in touch",
             "let's stay in touch",
-            "sounds good"
+            "for sure"
           ],
-          "partnerText": "I'm totally down! Shoot me a DM whenever you have an idea.",
-          "userText": "Sounds good! Let's stay in touch!"
+          "partnerText": "Really? I'd love to check out your favorite local food spots!",
+          "userText": "For sure! Let's stay in touch!"
         }
       ],
       "closingJa": "楽しみにしてるよ！じゃあまたね！",
@@ -552,7 +550,7 @@
       "scene": "feelings",
       "icon": "🌙",
       "level": "初級〜中級",
-      "setting": "仕事や制作でくたくたの夜、友達と軽く近況を話し合う場面。",
+      "setting": "仕事や勉強でくたくたの夜、友達と軽く近況を話し合う場面。",
       "partnerName": "Jamie",
       "turns": [
         {
