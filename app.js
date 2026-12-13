@@ -2160,7 +2160,7 @@ async function init() {
   document.body.classList.toggle('all-lang-mode', state.isAllLangMode);
 
   try {
-    const res = await fetch('/data/languages.json?v=8', { cache: 'no-cache' });
+    const res = await fetch('/data/languages.json?v=9', { cache: 'no-cache' });
     const manifest = await res.json();
     state.areas = manifest.areas || [];
     state.languages = manifest.languages || [];
