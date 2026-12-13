@@ -1931,6 +1931,7 @@ function renderMp3Modal() {
 
     const list = document.createElement('div');
     list.className = 'mp3-track-list';
+    const isHttpOrigin = typeof window !== 'undefined' && /^https?:$/.test(window.location.protocol);
     tracks.forEach(track => {
       const card = document.createElement('div');
       card.className = 'mp3-track-card';
@@ -1939,6 +1940,14 @@ function renderMp3Modal() {
       if (track.duration) metaParts.push(`<span>⏱ ${escapeHtml(track.duration)}</span>`);
       if (track.size) metaParts.push(`<span>💾 ${escapeHtml(track.size)}</span>`);
       metaParts.push('<span>🎵 MP3</span>');
+
+      const proxyBase = (isHttpOrigin && track.filename)
+        ? `/api/audio/${encodeURIComponent(track.filename)}`
+        : track.url;
+      const streamUrl = proxyBase;
+      const downloadUrl = (isHttpOrigin && track.filename)
+        ? `${proxyBase}?download=1`
+        : track.url;
 
       card.innerHTML = `
         <div class="mp3-track-top">
@@ -1950,13 +1959,26 @@ function renderMp3Modal() {
             ${track.desc ? `<div class="mp3-track-desc">${escapeHtml(track.desc)}</div>` : ''}
           </div>
         </div>
+        <div class="mp3-preview-wrap">
+          <div class="mp3-preview-label">🎧 MP3をその場で試聴する（ネイティブ音声）</div>
+          <audio class="mp3-audio-player" controls preload="none" src="${escapeHtml(streamUrl)}">
+            お使いのブラウザは音声再生に対応していません。
+          </audio>
+        </div>
         <div class="mp3-track-bottom">
           <div class="mp3-track-meta">${metaParts.join('')}</div>
-          <a class="mp3-download-btn" href="${escapeHtml(track.url)}" download="${escapeHtml(track.filename || '')}" target="_blank" rel="noopener noreferrer">
+          <a class="mp3-download-btn" href="${escapeHtml(downloadUrl)}" download="${escapeHtml(track.filename || '')}">
             ⬇ 無料ダウンロード
           </a>
         </div>
       `;
+      const audioEl = card.querySelector('.mp3-audio-player');
+      audioEl?.addEventListener('play', () => {
+        if (state.isPlayingAll) stopAudio();
+        body.querySelectorAll('.mp3-audio-player').forEach(other => {
+          if (other !== audioEl && !other.paused) other.pause();
+        });
+      });
       const dlLink = card.querySelector('.mp3-download-btn');
       dlLink?.addEventListener('click', () => {
         showToast(`🎧 ${track.title} のダウンロードを開始しました`);
@@ -2039,6 +2061,11 @@ function openMp3Modal() {
 }
 
 function closeMp3Modal() {
+  document.querySelectorAll('#mp3Modal .mp3-audio-player').forEach(audio => {
+    try {
+      audio.pause();
+    } catch (_) {}
+  });
   document.getElementById('mp3Modal')?.classList.add('hidden');
 }
 

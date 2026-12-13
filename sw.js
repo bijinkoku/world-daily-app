@@ -1,9 +1,9 @@
-const CACHE_NAME = 'world-daily-v6';
+const CACHE_NAME = 'world-daily-v7';
 const ASSETS = [
   '/',
   '/index.html',
-  '/styles.css?v=14',
-  '/app.js?v=15',
+  '/styles.css?v=15',
+  '/app.js?v=16',
   '/manifest.json',
   '/icons/icon.svg',
   '/icons/icon-192.png',
@@ -29,7 +29,7 @@ self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.endsWith('.mp3')) return;
+  if (url.pathname.endsWith('.mp3') || url.pathname.startsWith('/api/audio/')) return;
 
   event.respondWith(
     fetch(event.request, { cache: 'no-cache' })
