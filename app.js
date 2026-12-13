@@ -2053,9 +2053,11 @@ async function init() {
     if (e.key === 'Escape') {
       closeLangModal();
       closeMp3Modal();
+      document.getElementById('installModal')?.classList.add('hidden');
     }
   });
 
+  setupPwaInstall();
   setupHorizontalScrollers();
   bindEvents();
 
@@ -2093,5 +2095,218 @@ window.addEventListener('message', e => {
     stopQuickTimer();
   }
 });
+
+/* ==================== PWA INSTALL & SERVICE WORKER ==================== */
+let deferredInstallPrompt = null;
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+  window.dispatchEvent(new CustomEvent('world-daily-install-ready'));
+});
+
+function setupPwaInstall() {
+  const STORAGE_BANNER_DISMISSED = 'world_daily_install_dismissed_v1';
+  const DISMISS_TTL_MS = 3 * 24 * 60 * 60 * 1000; // 3 days
+
+  const installChipBtn = document.getElementById('installChipBtn');
+  const installBanner = document.getElementById('installBanner');
+  const installBannerTitle = document.getElementById('installBannerTitle');
+  const installBannerDesc = document.getElementById('installBannerDesc');
+  const installActionBtn = document.getElementById('installActionBtn');
+  const installDismissBtn = document.getElementById('installDismissBtn');
+
+  const installModal = document.getElementById('installModal');
+  const installModalSteps = document.getElementById('installModalSteps');
+  const installModalNote = document.getElementById('installModalNote');
+  const installModalClose = document.getElementById('installModalClose');
+
+  const isEmbedded = document.body.classList.contains('embedded');
+
+  function isStandalone() {
+    return (
+      window.matchMedia('(display-mode: standalone)').matches ||
+      window.navigator.standalone === true
+    );
+  }
+
+  function getPlatformInfo() {
+    const ua = navigator.userAgent || '';
+    const isIOS =
+      /iPad|iPhone|iPod/.test(ua) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const isAndroid = /Android/i.test(ua);
+    const isMobile = isIOS || isAndroid || /Mobile/i.test(ua);
+    const isIOSSafari =
+      isIOS && /Safari/i.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|Line|FBAN|FBAV|Instagram/i.test(ua);
+    return { isIOS, isAndroid, isMobile, isIOSSafari };
+  }
+
+  function isBannerDismissedRecently() {
+    try {
+      const ts = Number(localStorage.getItem(STORAGE_BANNER_DISMISSED) || '0');
+      return ts > 0 && Date.now() - ts < DISMISS_TTL_MS;
+    } catch {
+      return false;
+    }
+  }
+
+  function showInstallBanner(mode) {
+    if (isEmbedded || isStandalone() || isBannerDismissedRecently()) return;
+    if (!installBanner) return;
+
+    if (mode === 'native') {
+      if (installBannerTitle) installBannerTitle.textContent = 'アプリとしてインストール';
+      if (installBannerDesc) installBannerDesc.textContent = 'ホーム画面から1タップ起動・全言語をサクッと学習';
+      if (installActionBtn) installActionBtn.textContent = '📲 インストール';
+    } else {
+      if (installBannerTitle) installBannerTitle.textContent = 'ホーム画面に追加してアプリ化';
+      if (installBannerDesc) installBannerDesc.textContent = 'ホーム画面から1タップで世界の日常フレーズを学習';
+      if (installActionBtn) installActionBtn.textContent = '📲 追加方法';
+    }
+    installBanner.classList.remove('hidden');
+  }
+
+  function hideInstallBanner(remember = false) {
+    installBanner?.classList.add('hidden');
+    if (remember) {
+      try {
+        localStorage.setItem(STORAGE_BANNER_DISMISSED, String(Date.now()));
+      } catch {
+        // ignore
+      }
+    }
+  }
+
+  function openInstallGuide() {
+    const { isIOS, isIOSSafari, isAndroid } = getPlatformInfo();
+    let stepsHtml = '';
+    let noteText = '';
+
+    if (isIOS) {
+      stepsHtml = `
+        <li>
+          <span class="install-step-num">1</span>
+          <div>画面下の <strong>共有ボタン（□↑）</strong> をタップします（iPad は右上）。</div>
+        </li>
+        <li>
+          <span class="install-step-num">2</span>
+          <div>メニューを少し下にスクロールして <strong>「ホーム画面に追加」</strong> をタップします。</div>
+        </li>
+        <li>
+          <span class="install-step-num">3</span>
+          <div>右上の <strong>「追加」</strong> をタップすると、ホーム画面にアイコンが作成されます。</div>
+        </li>
+      `;
+      if (!isIOSSafari) {
+        noteText = '※ 現在のブラウザでは追加メニューが出ない場合があります。右下のコンパスアイコン等から Safari で開き直してお試しください。';
+      }
+    } else if (isAndroid) {
+      stepsHtml = `
+        <li>
+          <span class="install-step-num">1</span>
+          <div>ブラウザ右上の <strong>メニュー（⋮）</strong> をタップします。</div>
+        </li>
+        <li>
+          <span class="install-step-num">2</span>
+          <div><strong>「アプリをインストール」</strong> または <strong>「ホーム画面に追加」</strong> をタップします。</div>
+        </li>
+      `;
+    } else {
+      stepsHtml = `
+        <li>
+          <span class="install-step-num">1</span>
+          <div>アドレスバー右側の <strong>インストールアイコン（💻↓）</strong> またはブラウザメニューを開きます。</div>
+        </li>
+        <li>
+          <span class="install-step-num">2</span>
+          <div><strong>「アプリとしてインストール」</strong> を選ぶと専用ウィンドウで起動できます。</div>
+        </li>
+      `;
+    }
+
+    if (installModalSteps) installModalSteps.innerHTML = stepsHtml;
+    if (installModalNote) {
+      installModalNote.textContent = noteText;
+      installModalNote.classList.toggle('hidden', !noteText);
+    }
+    installModal?.classList.remove('hidden');
+  }
+
+  async function triggerInstall() {
+    if (deferredInstallPrompt) {
+      deferredInstallPrompt.prompt();
+      try {
+        const choice = await deferredInstallPrompt.userChoice;
+        if (choice.outcome === 'accepted') {
+          hideInstallBanner(true);
+          installChipBtn?.classList.add('hidden');
+        }
+      } catch {
+        // ignore
+      }
+      deferredInstallPrompt = null;
+      return;
+    }
+    openInstallGuide();
+  }
+
+  installChipBtn?.addEventListener('click', triggerInstall);
+  installActionBtn?.addEventListener('click', triggerInstall);
+  installDismissBtn?.addEventListener('click', () => hideInstallBanner(true));
+  installModalClose?.addEventListener('click', () => installModal?.classList.add('hidden'));
+  installModal?.addEventListener('click', e => {
+    if (e.target === installModal) installModal.classList.add('hidden');
+  });
+
+  function onNativeInstallReady() {
+    if (!isEmbedded && !isStandalone()) {
+      installChipBtn?.classList.remove('hidden');
+      showInstallBanner('native');
+    }
+  }
+
+  window.addEventListener('world-daily-install-ready', onNativeInstallReady);
+
+  window.addEventListener('appinstalled', () => {
+    deferredInstallPrompt = null;
+    hideInstallBanner(true);
+    installChipBtn?.classList.add('hidden');
+    showToast('ホーム画面にアプリを追加しました！');
+  });
+
+  if (isEmbedded || isStandalone()) {
+    installChipBtn?.classList.add('hidden');
+    hideInstallBanner(false);
+  } else if (deferredInstallPrompt) {
+    onNativeInstallReady();
+  } else {
+    installChipBtn?.classList.remove('hidden');
+    const { isIOS, isMobile } = getPlatformInfo();
+    if (isIOS) {
+      setTimeout(() => showInstallBanner('ios'), 900);
+    } else if (isMobile) {
+      setTimeout(() => {
+        if (!deferredInstallPrompt) showInstallBanner('ios');
+      }, 2500);
+    }
+  }
+
+  if ('serviceWorker' in navigator) {
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    let refreshing = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (hadController && !refreshing) {
+        refreshing = true;
+        window.location.reload();
+      }
+    });
+    navigator.serviceWorker
+      .register('./sw.js', { updateViaCache: 'none' })
+      .then(reg => {
+        reg.update().catch(() => {});
+      })
+      .catch(() => {});
+  }
+}
 
 document.addEventListener('DOMContentLoaded', init);

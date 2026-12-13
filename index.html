@@ -15,7 +15,8 @@
   <title>World Daily — ちょうどいい世界の日常フレーズ</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
   <script>if (window.self !== window.top || location.search.includes('embedded=1')) document.body.classList.add('embedded');</script>
@@ -41,6 +42,9 @@
           </button>
           <button id="openLangModalBtn" type="button" class="all-langs-btn" aria-label="すべての言語をエリア別に選ぶ">
             🌐 言語一覧
+          </button>
+          <button id="installChipBtn" type="button" class="install-chip hidden" aria-label="アプリとしてインストール">
+            📲 アプリ化
           </button>
           <button id="copyLangLinkBtn" type="button" class="link-copy-btn" title="この言語の直リンクをコピー">🔗</button>
           <div class="progress-pill" aria-label="習得進捗">
@@ -266,9 +270,38 @@
     </div>
   </div>
 
+  <!-- Smartphone / PWA Install Banner -->
+  <aside id="installBanner" class="install-banner hidden" role="dialog" aria-label="アプリのインストール案内">
+    <img src="icons/icon-192.png" alt="" class="install-banner-icon" />
+    <div class="install-banner-body">
+      <p id="installBannerTitle" class="install-banner-title">アプリとしてインストール</p>
+      <p id="installBannerDesc" class="install-banner-desc">ホーム画面から1タップ起動・全言語をサクッと学習</p>
+    </div>
+    <div class="install-banner-actions">
+      <button id="installActionBtn" type="button" class="btn-install-primary">📲 インストール</button>
+      <button id="installDismissBtn" type="button" class="btn-install-close" aria-label="閉じる">✕</button>
+    </div>
+  </aside>
+
+  <!-- Install Guide Modal (iOS / Manual) -->
+  <div id="installModal" class="install-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="install-modal-card">
+      <div class="install-modal-head">
+        <img src="icons/icon-192.png" alt="World Daily" />
+        <div>
+          <h2 id="installModalTitle" class="install-modal-title">ホーム画面に追加してアプリ化</h2>
+          <p class="install-modal-sub">World Daily をアプリとして快適に使えます</p>
+        </div>
+      </div>
+      <ol id="installModalSteps" class="install-steps"></ol>
+      <p id="installModalNote" class="install-modal-note hidden"></p>
+      <button id="installModalClose" type="button" class="install-modal-close-btn">閉じる</button>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=10"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>
