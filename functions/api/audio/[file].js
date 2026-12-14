@@ -15,7 +15,21 @@ const ALLOWED_FILES = new Set([
   'WorldDaily_VI_DailyPhrases90.mp3',
   'WorldDaily_ID_DailyPhrases90.mp3',
   'WorldDaily_FIL_DailyPhrases90.mp3',
-  'WorldDaily_KM_DailyPhrases90.mp3'
+  'WorldDaily_KM_DailyPhrases90.mp3',
+  // Wave 2 (13 languages)
+  'WorldDaily_EN_AU_DailyPhrases90.mp3',
+  'WorldDaily_EL_DailyPhrases90.mp3',
+  'WorldDaily_FI_DailyPhrases90.mp3',
+  'WorldDaily_SV_DailyPhrases90.mp3',
+  'WorldDaily_NB_DailyPhrases90.mp3',
+  'WorldDaily_CS_DailyPhrases90.mp3',
+  'WorldDaily_PL_DailyPhrases90.mp3',
+  'WorldDaily_TR_DailyPhrases90.mp3',
+  'WorldDaily_DA_DailyPhrases90.mp3',
+  'WorldDaily_NL_DailyPhrases90.mp3',
+  'WorldDaily_MS_DailyPhrases90.mp3',
+  'WorldDaily_HU_DailyPhrases90.mp3',
+  'WorldDaily_PT_PT_DailyPhrases90.mp3'
 ]);
 
 const RELEASE_BASE = 'https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2';

@@ -849,7 +849,7 @@ async def run_for_language(lang_id: str, audio_only: bool = False, video_only: b
     audio_out_dir.mkdir(parents=True, exist_ok=True)
     video_out_dir.mkdir(parents=True, exist_ok=True)
 
-    sem = asyncio.Semaphore(3)
+    sem = asyncio.Semaphore(2)
     print(f"[{lang_id}] Generating TTS WAV cache for {len(phrases)} phrases ({cfg['vf']} / {cfg['vm']})...", flush=True)
     tasks = []
     for p in phrases:
