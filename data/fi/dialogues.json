@@ -1,0 +1,148 @@
+{
+  "dialogues": [
+    {
+      "id": "fi-cafe",
+      "title": "ヘルシンキのカフェでシナモンロール注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "デザイン地区の居心地のいいカフェでコーヒーとシナモンロールを注文する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Moi! Mitä saisi olla?",
+          "partnerJa": "こんにちは！何になさいますか？",
+          "userJa": "コーヒーを1ついただけますか？",
+          "userText": "Saisinko yhden kahvin, kiitos?",
+          "tip": "サイシンコ ユフデン カハヴィン、キートス？",
+          "accept": [
+            "saisinko yhden kahvin kiitos",
+            "saisinko yhden kahvin",
+            "yksi kahvi kiitos"
+          ]
+        },
+        {
+          "partnerText": "Totta kai! Täällä vai mukaan?",
+          "partnerJa": "もちろんです！店内ですか、お持ち帰りですか？",
+          "userJa": "店内でお願いします。あとシナモンロールを1つ！",
+          "userText": "Täällä, kiitos. Ja yksi korvapuusti!",
+          "tip": "ターッラ、キートス。ヤ ユクシ コルヴァプースティ！",
+          "accept": [
+            "taalla kiitos ja yksi korvapuusti",
+            "taalla kiitos",
+            "yksi korvapuusti"
+          ]
+        },
+        {
+          "partnerText": "Ole hyvä! Hyvää päivänjatkoa!",
+          "partnerJa": "はいどうぞ！よい一日を！",
+          "userJa": "ありがとう！よい一日を！",
+          "userText": "Kiitos paljon! Samoin!",
+          "tip": "キートス パリョン！サモイン！",
+          "accept": [
+            "kiitos paljon samoin",
+            "kiitos samoin",
+            "kiitos paljon"
+          ]
+        }
+      ],
+      "closingText": "Kiitos, moi moi!",
+      "closingJa": "ありがとう、またね！"
+    },
+    {
+      "id": "fi-sauna",
+      "title": "海辺の公衆サウナでローカルと交流",
+      "scene": "social",
+      "icon": "🧖",
+      "level": "初級〜中級",
+      "setting": "ヘルシンキの海辺サウナで、ロウリュをきっかけに地元の人と会話が弾む場面。",
+      "partnerName": "ミッコ",
+      "turns": [
+        {
+          "partnerText": "Moi! Saako heittää lisää löylyä?",
+          "partnerJa": "やあ！ロウリュをもっとかけてもいい？",
+          "userJa": "うん、もちろん！いいロウリュだね！",
+          "userText": "Joo, totta kai! Onpa hyvät löylyt!",
+          "tip": "ヨー、トッタ カイ！オンパ ヒュヴァット ロウリュット！",
+          "accept": [
+            "joo totta kai onpa hyvat loylyt",
+            "joo totta kai",
+            "totta kai"
+          ]
+        },
+        {
+          "partnerText": "Sä puhut tosi hyvin suomea!",
+          "partnerJa": "フィンランド語すごく上手だね！",
+          "userJa": "ありがとう！フィンランド語はまだ勉強中なんです。",
+          "userText": "Kiitos! Mä opiskelen vielä suomea.",
+          "tip": "キートス！マ オピスケレン ヴィエラ スオメア",
+          "accept": [
+            "kiitos ma opiskelen viela suomea",
+            "ma opiskelen viela suomea",
+            "opiskelen viela suomea"
+          ]
+        },
+        {
+          "partnerText": "Mahtavaa! Nähdään taas joskus!",
+          "partnerJa": "すごいね！またいつか会おうね！",
+          "userJa": "会えて嬉しかったよ！またね！",
+          "userText": "Kiva nähdä! Moi moi!",
+          "tip": "キヴァ ナハダ！モイ モイ！",
+          "accept": [
+            "kiva nahda moi moi",
+            "kiva nahda",
+            "moi moi"
+          ]
+        }
+      ],
+      "closingText": "Moi moi, hyvää matkaa!",
+      "closingJa": "バイバイ、よい旅を！"
+    },
+    {
+      "id": "fi-shop",
+      "title": "デザインショップでお土産選び",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "ヘルシンキのデザインショップでマグカップの値段と色違いを聞く場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Moikka! Voinko auttaa?",
+          "partnerJa": "こんにちは！何かお手伝いしましょうか？",
+          "userJa": "これいくらですか？",
+          "userText": "Paljonko tää maksaa?",
+          "tip": "パリョンコ ター マクサー？",
+          "accept": [
+            "paljonko taa maksaa",
+            "paljonko tama maksaa"
+          ]
+        },
+        {
+          "partnerText": "Se on kaksikymmentä euroa.",
+          "partnerJa": "20ユーロです。",
+          "userJa": "すごく素敵！カードで払えますか？",
+          "userText": "Tosi kiva! Voinko maksaa kortilla?",
+          "tip": "トシ キヴァ！ヴォインコ マクサー コルティッラ？",
+          "accept": [
+            "tosi kiva voinko maksaa kortilla",
+            "voinko maksaa kortilla"
+          ]
+        },
+        {
+          "partnerText": "Totta kai, ole hyvä! Kiitos!",
+          "partnerJa": "もちろんです、どうぞ！ありがとうございます！",
+          "userJa": "ありがとう！よい一日を！",
+          "userText": "Kiitos! Hyvää päivänjatkoa!",
+          "tip": "キートス！ヒュヴァー パイヴァンヤトコア！",
+          "accept": [
+            "kiitos hyvaa paivanjatkoa",
+            "hyvaa paivanjatkoa"
+          ]
+        }
+      ],
+      "closingText": "Kiitos samoin, hei hei!",
+      "closingJa": "あなたもね、またどうぞ！"
+    }
+  ]
+}

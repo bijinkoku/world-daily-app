@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ja" data-fixed-lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="フィンランド語のネイティブ日常フレーズ＆3往復ミニ会話。発音チェック・瞬発力トレ・連続聞き流し対応の無料学習アプリ。" />
+  <meta property="og:title" content="フィンランド語フレーズ — ちょうどいい日常会話" />
+  <meta property="og:description" content="ちょうどいいフィンランド語 × カフェ＆サウナ旅 × 発音チェック。ネイティブ感覚のフィンランド語日常フレーズ＆3往復ミニ会話。" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f7f5f0" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="フィンランド語フレーズ" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>フィンランド語フレーズ — ちょうどいい日常会話</title>
+  <link rel="manifest" href="/fi/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/styles.css?v=17" />
+</head>
+<body>
+  <script>if (window.self !== window.top || location.search.includes('embedded=1')) document.body.classList.add('embedded'); if (new URLSearchParams(location.search).get('all') === '1') document.body.classList.add('all-lang-mode');</script>
+  <div class="app">
+    <!-- Sticky Top Header -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <img src="/icons/icon.svg" alt="" class="brand-icon" />
+          <div class="brand-text">
+            <div class="brand-title-row">
+              <h1 id="brandTitle" class="brand-title"><span class="brand-name">フィンランド語フレーズ</span></h1>
+              <span id="langBadge" class="lang-region-badge">🇫🇮 Suomi</span>
+            </div>
+            <p id="brandSub" class="brand-sub">ちょうどいいフィンランド語 × カフェ＆サウナ旅 × 発音チェック</p>
+          </div>
+        </div>
+        <div class="header-stats">
+          <button id="openMp3ModalBtn" type="button" class="mp3-trigger-btn" aria-label="無料MP3音声をダウンロード">
+            <span class="mp3-btn-icon">🎧</span>
+            <span class="mp3-btn-label">無料MP3</span>
+            <span id="mp3BtnBadge" class="mp3-btn-badge">FREE</span>
+          </button>
+          <button id="openLangModalBtn" type="button" class="all-langs-btn" aria-label="すべての言語をエリア別に選ぶ">
+            🌐 言語一覧
+          </button>
+          <button id="installChipBtn" type="button" class="install-chip hidden" aria-label="アプリとしてインストール">
+            📲 アプリ化
+          </button>
+          <button id="copyLangLinkBtn" type="button" class="link-copy-btn" title="この言語の直リンクをコピー">🔗</button>
+          <div class="progress-pill" aria-label="習得進捗">
+            習得 <strong id="masteredCount">0</strong> / <span id="totalCount">0</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Area Tabs (Underline) + Area Languages (Pills) -->
+      <div class="lang-nav-panel">
+        <nav id="areaSwitcher" class="area-switcher" role="tablist" aria-label="エリア切り替え"></nav>
+        <nav id="langSwitcher" class="lang-switcher" role="tablist" aria-label="言語切り替え"></nav>
+      </div>
+
+      <!-- Mode Switch -->
+      <nav class="mode-switch" role="tablist" aria-label="学習モード">
+        <button id="tabPhrases" type="button" role="tab" aria-selected="true" class="mode-btn active">
+          💬 フレーズ帳
+        </button>
+        <button id="tabQuick" type="button" role="tab" aria-selected="false" class="mode-btn">
+          ⚡ 瞬発力トレ
+        </button>
+        <button id="tabPronounce" type="button" role="tab" aria-selected="false" class="mode-btn">
+          🎤 発音チェック
+        </button>
+        <button id="tabDialogue" type="button" role="tab" aria-selected="false" class="mode-btn">
+          🗣️ ミニ会話
+        </button>
+      </nav>
+    </header>
+
+    <main class="main">
+      <!-- Speech Recognition Support Notice -->
+      <div id="speechWarning" class="notice-banner hidden" role="status">
+        ⚠️ このブラウザでは音声認識（マイク判定）が利用できません。Chrome / Safari / Edge で開くと発音チェックが使えます（音声再生・サイレント学習はそのまま使えます）。
+      </div>
+
+      <!-- ==================== 1. PHRASES MODE ==================== -->
+      <section id="phrasesSection" class="mode-section">
+        <!-- Fixed Basic 10 Phrases Accordion (Separate from 80 random phrases) -->
+        <div id="basicsDrawer" class="basics-drawer hidden"></div>
+
+        <div class="section-head">
+          <span class="section-label">シーンを選択</span>
+          <span id="sceneCountMeta" class="section-meta">読み込み中...</span>
+        </div>
+
+        <div id="sceneShelf" class="scene-shelf" role="listbox" aria-label="シーン一覧"></div>
+        <div id="selectedSceneBanner" class="scene-banner"></div>
+
+        <!-- Controls -->
+        <div class="controls-card">
+          <div class="controls-row">
+            <div class="search-wrap">
+              <span class="search-icon">🔍</span>
+              <input id="searchInput" type="search" placeholder="フレーズ・日本語で検索" />
+            </div>
+            <label class="toggle-chip">
+              <input id="hideMasteredCheck" type="checkbox" />
+              <span>未習得のみ</span>
+            </label>
+          </div>
+          <div class="controls-row audio-row">
+            <label class="select-wrap">
+              <span>音声</span>
+              <select id="voiceSelect"></select>
+            </label>
+            <label class="select-wrap">
+              <span>速度</span>
+              <select id="rateSelect">
+                <option value="0.75">🐢 ゆっくり (0.75x)</option>
+                <option value="0.95" selected>🔊 標準 (0.95x)</option>
+                <option value="1.15">⚡ ネイティブ (1.15x)</option>
+              </select>
+            </label>
+            <div class="play-actions">
+              <button id="shufflePhrasesBtn" type="button" class="btn-ghost">🔀 シャッフル</button>
+              <button id="playAllBtn" type="button" class="btn-primary">▶ 連続聞き流し</button>
+              <button id="stopAudioBtn" type="button" class="btn-ghost">■ 停止</button>
+              <button id="inlineMp3Btn" type="button" class="btn-ghost mp3-inline-btn">🎧 MP3保存</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="phraseListMeta" class="list-meta"></div>
+        <div id="phraseList" class="phrase-list"></div>
+      </section>
+
+      <!-- ==================== 2. QUICK RESPONSE (瞬発力トレ) ==================== -->
+      <section id="quickSection" class="mode-section hidden">
+        <div class="section-head">
+          <span id="quickSectionLabel" class="section-label">⚡ 瞬発力トレーニング（パッと声に出す）</span>
+          <span id="quickStatsMeta" class="section-meta">クリア 0問</span>
+        </div>
+
+        <div class="controls-card">
+          <div class="controls-row audio-row">
+            <label class="select-wrap">
+              <span>シーン</span>
+              <select id="quickSceneSelect">
+                <option value="all">全シーン（ランダム）</option>
+              </select>
+            </label>
+            <label class="select-wrap">
+              <span>制限時間</span>
+              <select id="quickTimerSelect">
+                <option value="3">3秒（鬼スピード）</option>
+                <option value="5" selected>5秒（標準）</option>
+                <option value="8">8秒（じっくり）</option>
+                <option value="0">制限なし</option>
+              </select>
+            </label>
+            <label class="select-wrap">
+              <span>回答方法</span>
+              <select id="quickInputSelect">
+                <option value="voice" selected>🎤 声で答える</option>
+                <option value="silent">🤫 サイレント（電車OK）</option>
+              </select>
+            </label>
+            <label class="toggle-chip">
+              <input id="quickUnmasteredOnly" type="checkbox" />
+              <span>未習得のみ</span>
+            </label>
+            <div class="play-actions">
+              <button id="quickStartBtn" type="button" class="btn-primary">↻ スタート / シャッフル</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="quickStage" class="stage-card"></div>
+      </section>
+
+      <!-- ==================== 3. PRONUNCIATION DOJO (発音チェック) ==================== -->
+      <section id="pronounceSection" class="mode-section hidden">
+        <div class="section-head">
+          <span class="section-label">🎤 発音チェック道場（リアルタイム音声判定）</span>
+          <span id="pronounceStatsMeta" class="section-meta">ベスト記録を保存中</span>
+        </div>
+
+        <div class="controls-card">
+          <div class="controls-row audio-row">
+            <label class="select-wrap">
+              <span>シーン</span>
+              <select id="pronounceSceneSelect">
+                <option value="all">全シーン</option>
+              </select>
+            </label>
+            <label class="toggle-chip">
+              <input id="pronounceUnmasteredOnly" type="checkbox" />
+              <span>未習得のみ</span>
+            </label>
+            <div class="play-actions">
+              <button id="pronounceShuffleBtn" type="button" class="btn-ghost">🔀 シャッフル</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="pronounceStage" class="stage-card"></div>
+      </section>
+
+      <!-- ==================== 4. MINI DIALOGUE (3往復ミニ会話) ==================== -->
+      <section id="dialogueSection" class="mode-section hidden">
+        <div class="section-head">
+          <span class="section-label">🗣️ 3往復ミニ会話（ロールプレイ）</span>
+          <span id="dialogueStatsMeta" class="section-meta">クリア 0 シーン</span>
+        </div>
+
+        <div id="dialogueShelf" class="dialogue-shelf"></div>
+
+        <div class="controls-card">
+          <div class="controls-row audio-row">
+            <label class="select-wrap">
+              <span>ヒント表示</span>
+              <select id="dialogueHintSelect">
+                <option value="full" selected>👀 カンペ全表示</option>
+                <option value="initials">🔤 頭文字ヒント</option>
+                <option value="none">🔥 ヒントなし（日本語のみ）</option>
+              </select>
+            </label>
+            <label class="select-wrap">
+              <span>返答モード</span>
+              <select id="dialogueInputSelect">
+                <option value="voice" selected>🎤 声で会話</option>
+                <option value="silent">🤫 サイレント練習</option>
+              </select>
+            </label>
+            <div class="play-actions">
+              <button id="dialogueResetBtn" type="button" class="btn-ghost">↺ 最初からやり直す</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="dialogueStage" class="stage-card"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- All Languages Area Modal -->
+  <div id="langModal" class="lang-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
+    <div class="lang-modal-card">
+      <div class="lang-modal-head">
+        <div>
+          <h2 id="langModalTitle" class="lang-modal-title">🌐 言語・地域を選ぶ</h2>
+          <p class="lang-modal-sub">選んだ言語のデータだけを読み込むので、何言語増えても軽快に動きます</p>
+        </div>
+        <button id="closeLangModalBtn" type="button" class="lang-modal-close" aria-label="閉じる">✕</button>
+      </div>
+      <div id="langModalBody" class="lang-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Free MP3 Download Modal -->
+  <div id="mp3Modal" class="lang-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="mp3ModalTitle">
+    <div class="lang-modal-card mp3-modal-card">
+      <div class="lang-modal-head">
+        <div>
+          <h2 id="mp3ModalTitle" class="lang-modal-title">🎧 無料MP3音声ダウンロード</h2>
+          <p id="mp3ModalSub" class="lang-modal-sub">オフライン・飛行機内・通勤中の聞き流しに使える無料音声プレゼント</p>
+        </div>
+        <button id="closeMp3ModalBtn" type="button" class="lang-modal-close" aria-label="閉じる">✕</button>
+      </div>
+      <div id="mp3ModalBody" class="lang-modal-body mp3-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Floating Continuous Playback Bar -->
+  <div id="floatingAudioBar" class="floating-audio-bar hidden" role="region" aria-label="連続聞き流しコントロール">
+    <div class="floating-audio-info">
+      <div class="floating-audio-status">
+        <span class="floating-audio-dot" aria-hidden="true"></span>
+        <span id="floatingAudioStatus">連続聞き流し中</span>
+      </div>
+      <div id="floatingAudioText" class="floating-audio-text"></div>
+    </div>
+    <button id="floatingStopBtn" type="button" class="floating-stop-btn" aria-label="連続聞き流しを停止">■ 停止</button>
+  </div>
+
+  <!-- Smartphone / PWA Install Banner -->
+  <aside id="installBanner" class="install-banner hidden" role="dialog" aria-label="アプリのインストール案内">
+    <img src="/icons/icon-192.png" alt="" class="install-banner-icon" />
+    <div class="install-banner-body">
+      <p id="installBannerTitle" class="install-banner-title">アプリとしてインストール</p>
+      <p id="installBannerDesc" class="install-banner-desc">ホーム画面から1タップ起動・日常フレーズをサクッと学習</p>
+    </div>
+    <div class="install-banner-actions">
+      <button id="installActionBtn" type="button" class="btn-install-primary">📲 インストール</button>
+      <button id="installDismissBtn" type="button" class="btn-install-close" aria-label="閉じる">✕</button>
+    </div>
+  </aside>
+
+  <!-- Install Guide Modal (iOS / Manual) -->
+  <div id="installModal" class="install-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="install-modal-card">
+      <div class="install-modal-head">
+        <img src="/icons/icon-192.png" alt="フィンランド語フレーズ" />
+        <div>
+          <h2 id="installModalTitle" class="install-modal-title">ホーム画面に追加してアプリ化</h2>
+          <p class="install-modal-sub">フィンランド語フレーズ をアプリとして快適に使えます</p>
+        </div>
+      </div>
+      <ol id="installModalSteps" class="install-steps"></ol>
+      <p id="installModalNote" class="install-modal-note hidden"></p>
+      <button id="installModalClose" type="button" class="install-modal-close-btn">閉じる</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="/app.js?v=17"></script>
+</body>
+</html>

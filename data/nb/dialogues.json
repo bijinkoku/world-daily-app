@@ -1,0 +1,157 @@
+{
+  "dialogues": [
+    {
+      "id": "nb-cafe",
+      "title": "オスロのカフェでコーヒー＆パン注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "グリーネルロッカ地区のおしゃれなカフェでコーヒーとシナモンロールを頼む場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Hei! Hva kan jeg hjelpe deg med?",
+          "partnerJa": "こんにちは！ご注文は何になさいますか？",
+          "userJa": "コーヒーを1つ、それとシナモンロールをお願いします。",
+          "userText": "Kan jeg få en kaffe og en kanelbolle, takk?",
+          "tip": "カン イェイ フォー エン カッフェ オ エン カネールボッレ、タック？",
+          "accept": [
+            "kan jeg få en kaffe og en kanelbolle takk",
+            "kan jeg fa en kaffe og en kanelbolle takk",
+            "en kaffe og en kanelbolle",
+            "kan jeg få en kaffe"
+          ]
+        },
+        {
+          "partnerText": "Selvfølgelig! Skal du sitte her eller ta med?",
+          "partnerJa": "もちろんです！店内でお召し上がりですか、お持ち帰りですか？",
+          "userJa": "持ち帰りでお願いします。",
+          "userText": "Jeg tar den med meg.",
+          "tip": "イェイ タール デン メ メイ",
+          "accept": [
+            "jeg tar den med meg",
+            "ta med",
+            "å ta med",
+            "a ta med"
+          ]
+        },
+        {
+          "partnerText": "Vær så god! Det blir nitti kroner.",
+          "partnerJa": "はい、どうぞ！90クローネになります。",
+          "userJa": "本当にありがとう！良い一日を！",
+          "userText": "Tusen takk! Ha en fin dag!",
+          "tip": "トゥーセン タック！ハー エン フィン ダーグ！",
+          "accept": [
+            "tusen takk ha en fin dag",
+            "ha en fin dag",
+            "tusen takk"
+          ]
+        }
+      ],
+      "closingText": "Bare hyggelig! Ha en fin dag du også!",
+      "closingJa": "どういたしまして！あなたも良い一日を！"
+    },
+    {
+      "id": "nb-fjord",
+      "title": "フィヨルドのフェリー乗り場で道案内",
+      "scene": "travel",
+      "icon": "⛴️",
+      "level": "初級",
+      "setting": "アーケル・ブリッゲの港で、島行きのフェリー乗り場と写真撮影をお願いする場面。",
+      "partnerName": "地元の人",
+      "turns": [
+        {
+          "partnerText": "Hei! Trenger du hjelp?",
+          "partnerJa": "こんにちは！何かお手伝いしましょうか？",
+          "userJa": "すみません、ここからフェリーはどこから出ていますか？",
+          "userText": "Unnskyld, hvor går fergen herfra?",
+          "tip": "ウンシュル、ヴール ゴール フェルゲン ヘルフラー？",
+          "accept": [
+            "unnskyld hvor går fergen herfra",
+            "unnskyld hvor gar fergen herfra",
+            "hvor går fergen",
+            "hvor gar fergen"
+          ]
+        },
+        {
+          "partnerText": "Den går rett der borte ved kai B1.",
+          "partnerJa": "すぐあそこのB1桟橋から出ますよ。",
+          "userJa": "ああ、なるほど！すごく優しいね！",
+          "userText": "Å ja, skjønner! Så snilt av deg!",
+          "tip": "オー ヤー、シェンネル！ソー スニルト アヴ デイ！",
+          "accept": [
+            "å ja skjønner så snilt av deg",
+            "a ja skjonner sa snilt av deg",
+            "skjønner",
+            "så snilt av deg"
+          ]
+        },
+        {
+          "partnerText": "Bare hyggelig! Fin utsikt her, ikke sant?",
+          "partnerJa": "どういたしまして！ここの景色きれいでしょう？",
+          "userJa": "本当だね！ありがとう、またね！",
+          "userText": "Ikke sant! Tusen takk, ha det bra!",
+          "tip": "イッケ サント！トゥーセン タック、ハー デ ブラー！",
+          "accept": [
+            "ikke sant tusen takk ha det bra",
+            "ha det bra",
+            "tusen takk"
+          ]
+        }
+      ],
+      "closingText": "God tur ut på fjorden! Ha det bra!",
+      "closingJa": "フィヨルドの良い旅を！さようなら！"
+    },
+    {
+      "id": "nb-friend",
+      "title": "オスロのカフェで新しい友達と交流",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "語学交流ミートアップで話が弾んだノルウェー人とインスタを交換する場面。",
+      "partnerName": "イングリッド",
+      "turns": [
+        {
+          "partnerText": "Hei! Du snakker jo kjempegodt norsk!",
+          "partnerJa": "やあ！ノルウェー語すごく上手だね！",
+          "userJa": "ありがとう！今ノルウェー語を勉強中なんです。",
+          "userText": "Takk! Jeg lærer norsk nå.",
+          "tip": "タック！イェイ レーレル ノシュク ノー",
+          "accept": [
+            "takk jeg lærer norsk nå",
+            "takk jeg laerer norsk na",
+            "jeg lærer norsk",
+            "jeg laerer norsk"
+          ]
+        },
+        {
+          "partnerText": "Så kult! Er du på Instagram? Vi kan gå en tur en dag!",
+          "partnerJa": "めっちゃいいね！インスタやってる？今度一緒に散歩しようよ！",
+          "userJa": "いいね！ぜひ！今日すごく楽しかった！",
+          "userText": "Ja, gjerne! Det var kjempegøy i dag!",
+          "tip": "ヤー、イェルネ！デ ヴァール ヒェンペゴイ イ ダーグ！",
+          "accept": [
+            "ja gjerne det var kjempegøy i dag",
+            "ja gjerne det var kjempegoy i dag",
+            "ja gjerne",
+            "det var kjempegøy"
+          ]
+        },
+        {
+          "partnerText": "Helt enig! La oss holde kontakten!",
+          "partnerJa": "ほんとそれ！また連絡取り合おうね！",
+          "userJa": "今日はありがとう！またね！",
+          "userText": "Takk for i dag! Vi ses!",
+          "tip": "タック フォル イ ダーグ！ヴィ セース！",
+          "accept": [
+            "takk for i dag vi ses",
+            "takk for i dag",
+            "vi ses"
+          ]
+        }
+      ],
+      "closingText": "Takk for i dag! Vi ses snart!",
+      "closingJa": "今日はありがとう！またすぐね！"
+    }
+  ]
+}

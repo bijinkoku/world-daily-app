@@ -1,0 +1,1316 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#6366f1",
+      "desc": "ヘルシンキの日常会話でよく聞く自然な相づち・話し言葉"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#38bdf8",
+      "desc": "Moiから始まるフィンランド流の気さくな挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "シナモンロールやコーヒー大国のカフェ注文＆お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "サウナ・デザインショップ・トラム移動などフィンランド旅表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "控えめで丁寧なフィンランド流のお願い・誘い・断り方"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫を素直に伝えるリアルな表現"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "サウナ談義やデザイン好き同士で距離を縮める表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "聞き取れなかったときに落ち着いてつなぐ会話表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "fi-r01",
+      "scene": "reactions",
+      "text": "Joo, totta kai!",
+      "ja": "うん、もちろん！",
+      "textbook": "Kyllä, tietenkin.",
+      "pronunciationTip": "ヨー、トッタ カイ！",
+      "nuance": "書き言葉の Kyllä より話し言葉（puhekieli）の Joo が圧倒的に自然で日常的。",
+      "casual": 2,
+      "alt": [
+        "Totta kai! (もちろん！)",
+        "Joo, sopii! (うん、それでいいよ！)"
+      ]
+    },
+    {
+      "id": "fi-r02",
+      "scene": "reactions",
+      "text": "Ihan totta?!",
+      "ja": "マジで！？本当！？",
+      "textbook": "Onko se todella totta?",
+      "pronunciationTip": "イハン トッタ？！",
+      "nuance": "驚いたときの定番リアクション。友達同士なら Oikeesti?! もよく使われる。",
+      "casual": 3,
+      "alt": [
+        "Oikeesti?! (マジで？！・話し言葉)",
+        "Ei voi olla! (うそでしょ！)"
+      ]
+    },
+    {
+      "id": "fi-r03",
+      "scene": "reactions",
+      "text": "Niin just!",
+      "ja": "そうそう！まさにそれ！",
+      "textbook": "Juuri niin.",
+      "pronunciationTip": "ニーン ユスト！",
+      "nuance": "相手の話に強くうなずくときのヘルシンキ定番の相づち。",
+      "casual": 3,
+      "alt": [
+        "Aivan! (その通り！・少し丁寧)",
+        "Just niin! (まさにそう！)"
+      ]
+    },
+    {
+      "id": "fi-r04",
+      "scene": "reactions",
+      "text": "Mahtavaa!",
+      "ja": "最高だね！すごい！",
+      "textbook": "Se on hienoa.",
+      "pronunciationTip": "マハタヴァー！",
+      "nuance": "嬉しいニュースや素敵な体験に対して明るく返すポジティブな定番ワード。",
+      "casual": 2,
+      "alt": [
+        "Ihanaa! (素敵！最高！)",
+        "Tosi siistiä! (めっちゃクール！)"
+      ]
+    },
+    {
+      "id": "fi-r05",
+      "scene": "reactions",
+      "text": "Aa, okei!",
+      "ja": "あー、なるほど！オッケー！",
+      "textbook": "Ymmärrän.",
+      "pronunciationTip": "アー、オケイ！",
+      "nuance": "納得したときに軽く返す自然な相づち。Ahaa! を添えるのもよく聞く。",
+      "casual": 2,
+      "alt": [
+        "Ahaa, selvä! (あはあ、了解！)",
+        "Joo, ymmärrän! (うん、わかった！)"
+      ]
+    },
+    {
+      "id": "fi-r06",
+      "scene": "reactions",
+      "text": "Kuulostaa hyvältä!",
+      "ja": "いいね！良さそう！",
+      "textbook": "Se kuulostaa hyvältä idealta.",
+      "pronunciationTip": "クーロスター ヒュヴァルタ！",
+      "nuance": "カフェやサウナの提案に「それいいね！」と賛成するときの万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Tosi hyvä idea! (すごくいいアイデア！)",
+        "Sopii hyvin! (ちょうどいいね！)"
+      ]
+    },
+    {
+      "id": "fi-r07",
+      "scene": "reactions",
+      "text": "Tosi kiva!",
+      "ja": "すごくいいね！素敵！",
+      "textbook": "Se on oikein mukavaa.",
+      "pronunciationTip": "トシ キヴァ！",
+      "nuance": "kiva（いい・素敵・楽しい）はフィンランド人が毎日何度も使う超万能ワード。",
+      "casual": 2,
+      "alt": [
+        "Kiva juttu! (いい話だね！)",
+        "Ihan kiva! (なかなかいいね！)"
+      ]
+    },
+    {
+      "id": "fi-r08",
+      "scene": "reactions",
+      "text": "No joo...",
+      "ja": "まあ、そうだね…",
+      "textbook": "Niin kai.",
+      "pronunciationTip": "ノ ヨー…",
+      "nuance": "少し考えながら「まあね」「そうかもね」と柔らかく同意するフィンランドらしい相づち。",
+      "casual": 3,
+      "alt": [
+        "Ehkä joo. (たぶんそうかな)",
+        "Niin varmaan. (そうだと思う)"
+      ]
+    },
+    {
+      "id": "fi-r09",
+      "scene": "reactions",
+      "text": "Tosi siistiä!",
+      "ja": "めっちゃかっこいい！おしゃれ！",
+      "textbook": "Se on erittäin tyylikästä.",
+      "pronunciationTip": "トシ シースティア！",
+      "nuance": "デザイン雑貨や建築、友達のアイデアを見て「クール！」と褒める話し言葉。",
+      "casual": 3,
+      "alt": [
+        "Tosi hienoa! (すごく素敵！)",
+        "Vau, upea! (わあ、素晴らしい！)"
+      ]
+    },
+    {
+      "id": "fi-r10",
+      "scene": "reactions",
+      "text": "Selvä homma!",
+      "ja": "了解！オッケー！",
+      "textbook": "Selvä asia.",
+      "pronunciationTip": "セルヴァ ホンマ！",
+      "nuance": "「わかった、任せて！」と軽快に返すネイティブらしい口語表現。",
+      "casual": 3,
+      "alt": [
+        "Selvä! (了解！)",
+        "Asia selvä! (承知しました！)"
+      ]
+    },
+    {
+      "id": "fi-g01",
+      "scene": "greetings",
+      "text": "Moikka! Mitä kuuluu?",
+      "ja": "やあ！元気？調子どう？",
+      "textbook": "Hei, mitä sinulle kuuluu?",
+      "pronunciationTip": "モイッカ！ミタ クールー？",
+      "nuance": "Moi を少し親しげにした Moikka はヘルシンキのカフェや友達同士で大人気。",
+      "casual": 3,
+      "alt": [
+        "Moi! Miten menee? (やあ！最近どう？)",
+        "Hei, mitä kuuluu? (こんにちは、お元気ですか？)"
+      ]
+    },
+    {
+      "id": "fi-g02",
+      "scene": "greetings",
+      "text": "Ihan hyvää, kiitos! Entä sulle?",
+      "ja": "元気だよ、ありがとう！そっちは？",
+      "textbook": "Kiitos, hyvää. Entä sinulle?",
+      "pronunciationTip": "イハン ヒュヴァー、キートス！エンタ スッレ？",
+      "nuance": "sinulle を sulle と縮めるのが自然な話し言葉（puhekieli）。",
+      "casual": 2,
+      "alt": [
+        "Hyvää kuuluu, kiitos! (元気だよ、ありがとう！)",
+        "Ihan jees! (まあまあいいよ！)"
+      ]
+    },
+    {
+      "id": "fi-g03",
+      "scene": "greetings",
+      "text": "Huomenta!",
+      "ja": "おはよう！",
+      "textbook": "Hyvää huomenta.",
+      "pronunciationTip": "フオメンタ！",
+      "nuance": "日常では Hyvää を省いて Huomenta! だけで挨拶するのが自然。",
+      "casual": 2,
+      "alt": [
+        "Hyvää huomenta! (おはようございます・丁寧)",
+        "Moi, huomenta! (やあ、おはよう！)"
+      ]
+    },
+    {
+      "id": "fi-g04",
+      "scene": "greetings",
+      "text": "Kiva nähdä!",
+      "ja": "会えて嬉しいよ！",
+      "textbook": "On mukava nähdä sinua.",
+      "pronunciationTip": "キヴァ ナハダ！",
+      "nuance": "再会したときにも初対面のあとにも使える温かくてシンプルな挨拶。",
+      "casual": 2,
+      "alt": [
+        "Hauska tutustua! (はじめまして！)",
+        "Kiva nähdä pitkästä aikaa! (久しぶりに会えて嬉しい！)"
+      ]
+    },
+    {
+      "id": "fi-g05",
+      "scene": "greetings",
+      "text": "Hauska tutustua! Mä oon...",
+      "ja": "はじめまして！私は…です。",
+      "textbook": "Hauska tutustua. Minä olen...",
+      "pronunciationTip": "ハウスカ トゥトゥストゥア！マ オーン…",
+      "nuance": "話し言葉では Minä olen を Mä oon と短く言うのがヘルシンキ標準。",
+      "casual": 2,
+      "alt": [
+        "Minä olen... (私は…です・丁寧)",
+        "Mun nimi on... (私の名前は…です)"
+      ]
+    },
+    {
+      "id": "fi-g06",
+      "scene": "greetings",
+      "text": "Miten sun päivä on mennyt?",
+      "ja": "今日はどんな一日だった？",
+      "textbook": "Kuinka päiväsi on sujunut?",
+      "pronunciationTip": "ミテン スン パイヴァ オン メンニュット？",
+      "nuance": "夕方カフェやサウナで会ったときに雑談を始める自然なひと言。",
+      "casual": 2,
+      "alt": [
+        "Miten viikonloppu meni? (週末はどうだった？)",
+        "Mitä tänään teit? (今日は何してたの？)"
+      ]
+    },
+    {
+      "id": "fi-g07",
+      "scene": "greetings",
+      "text": "Tänään on ihana ilma!",
+      "ja": "今日はいい天気だね！",
+      "textbook": "Tänään on kaunis sää.",
+      "pronunciationTip": "タナーン オン イハナ イルマ！",
+      "nuance": "日照時間が大事な北欧では天気トークが最高のアイスブレイク。",
+      "casual": 2,
+      "alt": [
+        "Onpa kylmä tänään! (今日は寒いね！)",
+        "Aurinko paistaa! (太陽が出てるね！)"
+      ]
+    },
+    {
+      "id": "fi-g08",
+      "scene": "greetings",
+      "text": "Hyvää päivänjatkoa!",
+      "ja": "よい一日を！",
+      "textbook": "Hyvää päivänjatkoa sinulle.",
+      "pronunciationTip": "ヒュヴァー パイヴァンヤトコア！",
+      "nuance": "カフェやお店の会計後に店員さんと交わす、フィンランドで最も心地よい別れ言葉。",
+      "casual": 1,
+      "alt": [
+        "Samoin! (あなたもね！・返し方)",
+        "Hyvää viikonloppua! (よい週末を！)"
+      ]
+    },
+    {
+      "id": "fi-g09",
+      "scene": "greetings",
+      "text": "Nähdään pian!",
+      "ja": "またすぐ会おうね！",
+      "textbook": "Nähdään pian uudelleen.",
+      "pronunciationTip": "ナハダーン ピアン！",
+      "nuance": "友達との別れ際の定番。軽く Nähdään!（またね！）だけでもOK。",
+      "casual": 2,
+      "alt": [
+        "Nähdään! (またね！)",
+        "Moi moi! (バイバイ！)"
+      ]
+    },
+    {
+      "id": "fi-g10",
+      "scene": "greetings",
+      "text": "Heippa, kiitos tästä päivästä!",
+      "ja": "バイバイ、今日はありがとう！",
+      "textbook": "Näkemiin ja kiitos tästä päivästä.",
+      "pronunciationTip": "ヘイッパ、キートス タスタ パイヴァスタ！",
+      "nuance": "一緒に過ごした友達と別れるときの温かくてフレンドリーな締めくくり。",
+      "casual": 2,
+      "alt": [
+        "Moikka, oli kiva nähdä! (バイバイ、会えて楽しかった！)",
+        "Pidä huolta itsestäsi! (体に気をつけてね！)"
+      ]
+    },
+    {
+      "id": "fi-c01",
+      "scene": "cafe",
+      "text": "Saisinko yhden kahvin, kiitos?",
+      "ja": "コーヒーを1ついただけますか？",
+      "textbook": "Haluaisin yhden kahvin, kiitos.",
+      "pronunciationTip": "サイシンコ ユフデン カハヴィン、キートス？",
+      "nuance": "Saisinko...（〜をいただけますか？）はフィンランドのカフェ注文で最も丁寧かつ自然な定番。",
+      "casual": 1,
+      "alt": [
+        "Yksi suodatinkahvi, kiitos. (ドリップコーヒー1つお願いします)",
+        "Mä ottaisin yhden latten. (ラテを1つください・話し言葉)"
+      ]
+    },
+    {
+      "id": "fi-c02",
+      "scene": "cafe",
+      "text": "Ja yksi korvapuusti, kiitos!",
+      "ja": "あとシナモンロールを1つお願いします！",
+      "textbook": "Ottaisin myös yhden korvapuustin.",
+      "pronunciationTip": "ヤ ユクシ コルヴァプースティ、キートス！",
+      "nuance": "korvapuusti はフィンランド名物のカルダモン香るシナモンロール。旅先で絶対使いたいひと言。",
+      "casual": 2,
+      "alt": [
+        "Saisinko tämän pullan? (このパンをいただけますか？)",
+        "Tää näyttää hyvältä! (これ美味しそう！)"
+      ]
+    },
+    {
+      "id": "fi-c03",
+      "scene": "cafe",
+      "text": "Kauramaidolla, kiitos.",
+      "ja": "オーツミルクでお願いします。",
+      "textbook": "Haluaisin sen kauramaidolla.",
+      "pronunciationTip": "カウラマイドッラ、キートス",
+      "nuance": "フィンランドはオーツミルク（kauramaito）大国。カフェで必ず選べる定番カスタマイズ。",
+      "casual": 1,
+      "alt": [
+        "Maidolla, kiitos. (ミルクありでお願いします)",
+        "Mustana, kiitos. (ブラックでお願いします)"
+      ]
+    },
+    {
+      "id": "fi-c04",
+      "scene": "cafe",
+      "text": "Täällä vai mukaan? — Mukaan, kiitos.",
+      "ja": "店内ですか、持ち帰り？— 持ち帰りでお願いします。",
+      "textbook": "Otan sen mukaan, kiitos.",
+      "pronunciationTip": "ターッラ ヴァイ ムカーン？— ムカーン、キートス",
+      "nuance": "店員に Täällä vai mukaan? と聞かれたら、店なら Täällä、持ち帰りなら Mukaan と答えるだけ！",
+      "casual": 2,
+      "alt": [
+        "Täällä, kiitos. (店内でお願いします)",
+        "Syön täällä. (ここで食べます)"
+      ]
+    },
+    {
+      "id": "fi-c05",
+      "scene": "cafe",
+      "text": "Mikä täällä on suosituin?",
+      "ja": "ここで一番人気はどれですか？",
+      "textbook": "Mikä on suosituin annoksenne?",
+      "pronunciationTip": "ミカ ターッラ オン スオシトゥイン？",
+      "nuance": "カフェの焼き菓子やレストランのサーモンスープ選びに迷ったときの便利な質問。",
+      "casual": 2,
+      "alt": [
+        "Mitä suosittelet? (おすすめは何ですか？)",
+        "Onko teillä lohikeittoa? (サーモンスープはありますか？)"
+      ]
+    },
+    {
+      "id": "fi-c06",
+      "scene": "cafe",
+      "text": "Tää on ihan superhyvää!",
+      "ja": "これめっちゃ美味しい！",
+      "textbook": "Tämä on todella herkullista.",
+      "pronunciationTip": "ター オン イハン スペルヒュヴァー！",
+      "nuance": "Tämä を Tää にする話し言葉で、美味しさに感動したときのリアルなひと言。",
+      "casual": 3,
+      "alt": [
+        "Tosi hyvää! (すごく美味しい！)",
+        "Herkullista! (絶品です！)"
+      ]
+    },
+    {
+      "id": "fi-c07",
+      "scene": "cafe",
+      "text": "Voinko maksaa kortilla?",
+      "ja": "カードで払えますか？",
+      "textbook": "Voinko maksaa maksukortilla?",
+      "pronunciationTip": "ヴォインコ マクサー コルティッラ？",
+      "nuance": "キャッシュレスが進むフィンランドではほぼ全店でカード払い。念のため聞くときの定番。",
+      "casual": 1,
+      "alt": [
+        "Maksan kortilla. (カードで払います)",
+        "Saisinko kuitin? (レシートをいただけますか？)"
+      ]
+    },
+    {
+      "id": "fi-c08",
+      "scene": "cafe",
+      "text": "Saisinko laskun, kiitos?",
+      "ja": "お会計をお願いします。",
+      "textbook": "Saisinko laskun, kiitos.",
+      "pronunciationTip": "サイシンコ ラスクン、キートス？",
+      "nuance": "レストランでテーブル会計を頼むときの丁寧な定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Voinko maksaa? (お会計できますか？)",
+        "Maksetaan erikseen. (別々で払います)"
+      ]
+    },
+    {
+      "id": "fi-c09",
+      "scene": "cafe",
+      "text": "Onko teillä kasvisvaihtoehtoa?",
+      "ja": "ベジタリアンメニューはありますか？",
+      "textbook": "Onko teillä kasvisruokavaihtoehtoa?",
+      "pronunciationTip": "オンコ テイッラ カスヴィスヴァイフトエフトア？",
+      "nuance": "ヘルシンキのカフェやレストランは植物性・ベジ対応が豊富なので気軽に聞ける。",
+      "casual": 1,
+      "alt": [
+        "Onko tämä vegaaninen? (これはヴィーガンですか？)",
+        "Onko tämä laktoositon? (これは乳糖フリーですか？)"
+      ]
+    },
+    {
+      "id": "fi-c10",
+      "scene": "cafe",
+      "text": "Kiitos, oli tosi hyvää!",
+      "ja": "ごちそうさま、すごく美味しかったです！",
+      "textbook": "Kiitos ruoasta, se oli erinomaista.",
+      "pronunciationTip": "キートス、オリ トシ ヒュヴァー！",
+      "nuance": "お店を出るときに店員さんへ感謝を伝えると、とても喜ばれる自然なひと言。",
+      "casual": 2,
+      "alt": [
+        "Kiitos paljon! (本当にありがとう！)",
+        "Ruoka oli mahtavaa! (料理が最高でした！)"
+      ]
+    },
+    {
+      "id": "fi-t01",
+      "scene": "travel",
+      "text": "Paljonko tää maksaa?",
+      "ja": "これいくらですか？",
+      "textbook": "Paljonko tämä maksaa?",
+      "pronunciationTip": "パリョンコ ター マクサー？",
+      "nuance": "デザインショップやマーケット広場（Kauppatori）で値段を聞く定番の話し言葉。",
+      "casual": 2,
+      "alt": [
+        "Paljonko tämä maksaa? (こちらはおいくらですか？・丁寧)",
+        "Mitä tämä maksaa? (これいくら？)"
+      ]
+    },
+    {
+      "id": "fi-t02",
+      "scene": "travel",
+      "text": "Mä vaan katselen, kiitos.",
+      "ja": "見ているだけです、ありがとう。",
+      "textbook": "Katselen vain, kiitos.",
+      "pronunciationTip": "マ ヴァーン カツェレン、キートス",
+      "nuance": "マリメッコやイッタラなどのデザインショップで店員に声をかけられたときの自然な返し。",
+      "casual": 2,
+      "alt": [
+        "Katselen vain. (見ているだけです)",
+        "Kiitos, pärjään kyllä! (ありがとう、大丈夫です！)"
+      ]
+    },
+    {
+      "id": "fi-t03",
+      "scene": "travel",
+      "text": "Saisinko pussin, kiitos?",
+      "ja": "袋をいただけますか？",
+      "textbook": "Saisinko muovipussin tai paperikassin?",
+      "pronunciationTip": "サイシンコ プッシン、キートス？",
+      "nuance": "ショッピングバッグが欲しいときのひと言。不要なら Ei tarvitse pussia, kiitos.",
+      "casual": 1,
+      "alt": [
+        "Ei tarvitse pussia, kiitos. (袋は結構です、ありがとう)",
+        "Mulla on oma kassi. (マイバッグがあります)"
+      ]
+    },
+    {
+      "id": "fi-t04",
+      "scene": "travel",
+      "text": "Meneekö tää ratikka keskustaan?",
+      "ja": "このトラムは中心街に行きますか？",
+      "textbook": "Meneekö tämä raitiovaunu keskustaan?",
+      "pronunciationTip": "メネーコ ター ラティッカ ケスクスターン？",
+      "nuance": "ヘルシンキ名物の路面電車は話し言葉で ratikka（ラティッカ）と呼ぶのが超ローカル！",
+      "casual": 2,
+      "alt": [
+        "Mistä menee bussi lentokentälle? (空港行きのバスはどこから？)",
+        "Missä on lähin metroasema? (一番近い地下鉄駅はどこ？)"
+      ]
+    },
+    {
+      "id": "fi-t05",
+      "scene": "travel",
+      "text": "Saako täältä vuokrata pyyhkeen?",
+      "ja": "ここでタオルを借りられますか？",
+      "textbook": "Voiko täältä vuokrata pyyhkeen?",
+      "pronunciationTip": "サーコ ターッルタ ヴオクラタ ピューフケーン？",
+      "nuance": "Löyly や Kotiharjun sauna など公衆サウナで必須のリアルな旅フレーズ！",
+      "casual": 1,
+      "alt": [
+        "Saako heittää löylyä? (ロウリュをかけてもいいですか？)",
+        "Missä pukuhuone on? (更衣室はどこですか？)"
+      ]
+    },
+    {
+      "id": "fi-t06",
+      "scene": "travel",
+      "text": "Saako heittää lisää löylyä?",
+      "ja": "ロウリュをもっとかけてもいいですか？",
+      "textbook": "Sopiiko, että heitän lisää löylyä?",
+      "pronunciationTip": "サーコ ヘイッター リサー ロウリュア？",
+      "nuance": "フィンランドのサウナで石に水をかける前の大切なマナー表現。これだけで現地人から一目置かれる！",
+      "casual": 2,
+      "alt": [
+        "Onpa hyvät löylyt! (いいロウリュだね！)",
+        "Ihana sauna! (最高のサウナだね！)"
+      ]
+    },
+    {
+      "id": "fi-t07",
+      "scene": "travel",
+      "text": "Anteeksi, missä on vessa?",
+      "ja": "すみません、トイレはどこですか？",
+      "textbook": "Anteeksi, missä WC sijaitsee?",
+      "pronunciationTip": "アンテークシ、ミッサ オン ヴェッサ？",
+      "nuance": "日常会話では WC より vessa（ヴェッサ）と言うのが圧倒的に自然。",
+      "casual": 2,
+      "alt": [
+        "Missä täällä on vessa? (ここのトイレはどこですか？)",
+        "Onko täällä vessaa? (ここにトイレはありますか？)"
+      ]
+    },
+    {
+      "id": "fi-t08",
+      "scene": "travel",
+      "text": "Voisitko ottaa meistä kuvan?",
+      "ja": "私たちの写真を撮ってもらえますか？",
+      "textbook": "Voisitteko ottaa meistä valokuvan?",
+      "pronunciationTip": "ヴォイシトコ オッター メイスタ クヴァン？",
+      "nuance": "ヘルシンキ大聖堂や海辺で気軽に写真をお願いするときの自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Voitko ottaa kuvan? (写真撮ってくれる？)",
+        "Kiitos tosi paljon! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "fi-t09",
+      "scene": "travel",
+      "text": "Onko teillä tätä toisessa värissä?",
+      "ja": "これの色違いはありますか？",
+      "textbook": "Onko teillä tätä tuotetta muussa värissä?",
+      "pronunciationTip": "オンコ テイッラ タタ トイセッサ ヴァリッサ？",
+      "nuance": "北欧デザインショップや雑貨屋で色・サイズ違いを探すときの必須表現。",
+      "casual": 1,
+      "alt": [
+        "Onko tätä isompaa kokoa? (もっと大きいサイズはありますか？)",
+        "Saako tätä sovittaa? (試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "fi-t10",
+      "scene": "travel",
+      "text": "Ostan tän! Voinko saada verovapaan kuitin?",
+      "ja": "これ買います！免税書類をもらえますか？",
+      "textbook": "Ostan tämän. Saisinko tax free -lomakkeen?",
+      "pronunciationTip": "オスタン タン！ヴォインコ サーダ ヴェロヴァパーン クイティン？",
+      "nuance": "ショップで買い物するときの実戦フレーズ。短く Tax free, kiitos! でも通じる。",
+      "casual": 2,
+      "alt": [
+        "Otan tämän, kiitos! (これください！)",
+        "Saisinko tax free -kuitin? (タックスフリーのレシートをください)"
+      ]
+    },
+    {
+      "id": "fi-q01",
+      "scene": "requests",
+      "text": "Voitko auttaa mua hetken?",
+      "ja": "ちょっと手伝ってもらえる？",
+      "textbook": "Voisitko auttaa minua hetken?",
+      "pronunciationTip": "ヴォイトコ アウッター ムア ヘトケン？",
+      "nuance": "minua を mua に縮めた自然な口語。丁寧にするなら Voisitko auttaa minua?",
+      "casual": 2,
+      "alt": [
+        "Voisitko auttaa minua? (手伝っていただけますか？)",
+        "Anteeksi, voitko auttaa? (すみません、助けてもらえますか？)"
+      ]
+    },
+    {
+      "id": "fi-q02",
+      "scene": "requests",
+      "text": "Mennäänkö kahville?",
+      "ja": "コーヒー飲みに行かない？",
+      "textbook": "Menisimmekö yhdessä kahville?",
+      "pronunciationTip": "メンナーンコ カハヴィッレ？",
+      "nuance": "フィンランド語で「〜しようか？」と誘うときは受身形（Mennäänkö...）を使うのが超自然！",
+      "casual": 3,
+      "alt": [
+        "Lähdetäänkö syömään? (ご飯食べに行かない？)",
+        "Haluatko lähteä saunaan? (サウナに行きたい？)"
+      ]
+    },
+    {
+      "id": "fi-q03",
+      "scene": "requests",
+      "text": "Pääsetkö tänään?",
+      "ja": "今日って空いてる？来られる？",
+      "textbook": "Onko sinulla aikaa tänään?",
+      "pronunciationTip": "パーセトコ タナーン？",
+      "nuance": "スケジュールを確認するときのリアルな口語表現。",
+      "casual": 2,
+      "alt": [
+        "Sopiiko huomenna? (明日で大丈夫？)",
+        "Ootko vapaa viikonloppuna? (週末は空いてる？)"
+      ]
+    },
+    {
+      "id": "fi-q04",
+      "scene": "requests",
+      "text": "Sori, en valitettavasti pääse tänään.",
+      "ja": "ごめん、今日は残念ながら行けないんだ。",
+      "textbook": "Valitettavasti en pääse tänään.",
+      "pronunciationTip": "ソリ、エン ヴァリテッタヴァスティ パーセ タナーン",
+      "nuance": "Sori（ごめん）は英語由来でフィンランドの話し言葉に完全定着している。",
+      "casual": 2,
+      "alt": [
+        "Ensi kerralla sitten! (また今度にしよう！)",
+        "Mulla on kiire tänään. (今日は忙しくて)"
+      ]
+    },
+    {
+      "id": "fi-q05",
+      "scene": "requests",
+      "text": "Sopiiko, jos mä istun tähän?",
+      "ja": "ここに座ってもいいですか？",
+      "textbook": "Saanko istua tähän?",
+      "pronunciationTip": "ソピーコ、ヨス マ イストゥン タハン？",
+      "nuance": "混んでいるカフェやトラムで空席を尋ねるときの感じの良い表現。",
+      "casual": 2,
+      "alt": [
+        "Onko tämä paikka vapaa? (この席は空いていますか？)",
+        "Saanko istua tässä? (ここに座ってもいい？)"
+      ]
+    },
+    {
+      "id": "fi-q06",
+      "scene": "requests",
+      "text": "Voitko suositella hyvää kahvilaa?",
+      "ja": "おすすめのカフェを教えてもらえますか？",
+      "textbook": "Osaisitko suositella hyvää kahvilaa?",
+      "pronunciationTip": "ヴォイトコ スオシテッラ ヒュヴァー カハヴィラー？",
+      "nuance": "ローカルに穴場カフェやサウナを聞くときの鉄板フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Mikä on sun lempipaikka täällä? (ここでお気に入りの場所はどこ？)",
+        "Missä on hyvä sauna? (いいサウナはどこ？)"
+      ]
+    },
+    {
+      "id": "fi-q07",
+      "scene": "requests",
+      "text": "Ei kiitos, pärjään hyvin!",
+      "ja": "いいえ結構です、大丈夫ですよ！",
+      "textbook": "Ei kiitos, selviän kyllä.",
+      "pronunciationTip": "エイ キートス、パルヤーン ヒュヴィン！",
+      "nuance": "親切やセールスを角を立てずに爽やかに断るフィンランド流の言い方。",
+      "casual": 2,
+      "alt": [
+        "Ei kiitos tällä kertaa. (今回は結構です)",
+        "Kaikki hyvin, kiitos! (大丈夫です、ありがとう！)"
+      ]
+    },
+    {
+      "id": "fi-q08",
+      "scene": "requests",
+      "text": "Odota pieni hetki!",
+      "ja": "ちょっとだけ待ってね！",
+      "textbook": "Odota hetkinen, ole hyvä.",
+      "pronunciationTip": "オドタ ピエニ ヘトキ！",
+      "nuance": "レジでカードを出すときや友達を待たせるときの柔らかい表現。短く Hetki! でもOK。",
+      "casual": 2,
+      "alt": [
+        "Hetki pieni! (ちょっと待って！)",
+        "Oota sekunti! (1秒待って！・話し言葉)"
+      ]
+    },
+    {
+      "id": "fi-q09",
+      "scene": "requests",
+      "text": "Voitko lähettää sen mulle?",
+      "ja": "それを私に送ってくれる？",
+      "textbook": "Voisitko lähettää sen minulle?",
+      "pronunciationTip": "ヴォイトコ ラヘッター セン ムッレ？",
+      "nuance": "撮った写真やお店の位置情報を送ってもらうときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Laitatko linkin? (リンク送ってくれる？)",
+        "Kiitos kun lähetit! (送ってくれてありがとう！)"
+      ]
+    },
+    {
+      "id": "fi-q10",
+      "scene": "requests",
+      "text": "Katsotaan ensi viikolla!",
+      "ja": "来週また様子を見よう！（調整しよう！）",
+      "textbook": "Sovitaan tarkemmin ensi viikolla.",
+      "pronunciationTip": "カツォターン エンシ ヴィーコッラ！",
+      "nuance": "予定を今すぐ決めず「また来週連絡しよう」と自然に収める便利表現。",
+      "casual": 2,
+      "alt": [
+        "Pidetään yhteyttä! (また連絡しようね！)",
+        "Ilmoittele sitten! (また教えてね！)"
+      ]
+    },
+    {
+      "id": "fi-f01",
+      "scene": "feelings",
+      "text": "Ei se mitään!",
+      "ja": "気にしないで！大丈夫だよ！",
+      "textbook": "Ei se haittaa.",
+      "pronunciationTip": "エイ セ ミターン！",
+      "nuance": "相手が謝ったときに温かくフォローするフィンランド語の超定番表現。",
+      "casual": 2,
+      "alt": [
+        "Ei haittaa yhtään! (全然気にしないで！)",
+        "Nou hätä! (問題ないよ！・話し言葉)"
+      ]
+    },
+    {
+      "id": "fi-f02",
+      "scene": "feelings",
+      "text": "Sori, mä oon vähän myöhässä!",
+      "ja": "ごめん、ちょっと遅れちゃった！",
+      "textbook": "Anteeksi, olen hieman myöhässä.",
+      "pronunciationTip": "ソリ、マ オーン ヴァハン ミュオハッサ！",
+      "nuance": "時間に正確なフィンランドでは、少し遅れそうなときに素直にこう伝えると印象が良い。",
+      "casual": 2,
+      "alt": [
+        "Anteeksi viivästys! (遅れてすみません！)",
+        "Oon siellä viidessä minuutissa! (5分で着くよ！)"
+      ]
+    },
+    {
+      "id": "fi-f03",
+      "scene": "feelings",
+      "text": "Mä oon tosi iloinen!",
+      "ja": "すごく嬉しい！",
+      "textbook": "Olen erittäin iloinen.",
+      "pronunciationTip": "マ オーン トシ イロイネン！",
+      "nuance": "率直に喜びを伝えるシンプルな表現。控えめな北欧文化でも感謝や喜びはしっかり伝える。",
+      "casual": 2,
+      "alt": [
+        "Ihana kuulla! (それを聞いて嬉しい！)",
+        "Tosi kiva juttu! (すごくいいことだね！)"
+      ]
+    },
+    {
+      "id": "fi-f04",
+      "scene": "feelings",
+      "text": "Voi harmi!",
+      "ja": "ああ、残念！それは大変だったね。",
+      "textbook": "Sepä ikävää.",
+      "pronunciationTip": "ヴォイ ハルミ！",
+      "nuance": "お店が閉まっていたときや友達のちょっとした失敗に寄り添う優しい相づち。",
+      "casual": 2,
+      "alt": [
+        "Harmi juttu. (残念だね)",
+        "Tsemppiä! (頑張って！応援してるよ！)"
+      ]
+    },
+    {
+      "id": "fi-f05",
+      "scene": "feelings",
+      "text": "Mua väsyttää ihan sikana.",
+      "ja": "めっちゃ疲れた〜。",
+      "textbook": "Olen hyvin väsynyt.",
+      "pronunciationTip": "ムア ヴァスュッター イハン シカナ",
+      "nuance": "ihan sikana は若者や友達同士で「めっちゃ・すごく」を表す人気の話し言葉。",
+      "casual": 3,
+      "alt": [
+        "Oon aika väsynyt. (けっこう疲れたよ)",
+        "Tarvitsen kahvia! (コーヒーが必要だ！)"
+      ]
+    },
+    {
+      "id": "fi-f06",
+      "scene": "feelings",
+      "text": "Tsemppiä!",
+      "ja": "頑張って！応援してるよ！",
+      "textbook": "Onnea matkaan!",
+      "pronunciationTip": "ツェンッピア！",
+      "nuance": "試験や仕事前の友達に声をかけるフィンランド人らしい温かいエール。",
+      "casual": 3,
+      "alt": [
+        "Hyvin se menee! (きっとうまくいくよ！)",
+        "Onnea! (おめでとう！／幸運を！)"
+      ]
+    },
+    {
+      "id": "fi-f07",
+      "scene": "feelings",
+      "text": "Oon tosi kiitollinen!",
+      "ja": "本当に感謝してるよ！",
+      "textbook": "Olen hyvin kiitollinen avustasi.",
+      "pronunciationTip": "オーン トシ キートッリネン！",
+      "nuance": "単なる Kiitos 以上に深い感謝を伝えたいときの心に残る表現。",
+      "casual": 1,
+      "alt": [
+        "Kiitos tuhannesti! (本当にありがとう！)",
+        "Oot ihana! (あなた優しいね！)"
+      ]
+    },
+    {
+      "id": "fi-f08",
+      "scene": "feelings",
+      "text": "Jännittää vähän!",
+      "ja": "ちょっと緊張する！／ワクワクする！",
+      "textbook": "Minua jännittää hieman.",
+      "pronunciationTip": "ヤンニッター ヴァハン！",
+      "nuance": "jännittää はネガティブな緊張にも、旅やイベント前のワクワクにも使える便利な動詞。",
+      "casual": 2,
+      "alt": [
+        "Ootan tätä innolla! (めっちゃ楽しみ！)",
+        "Vähän hermostuttaa. (ちょっとドキドキする)"
+      ]
+    },
+    {
+      "id": "fi-f09",
+      "scene": "feelings",
+      "text": "Onneksi olkoon!",
+      "ja": "おめでとう！",
+      "textbook": "Paljon onnea!",
+      "pronunciationTip": "オンネクシ オルコーン！",
+      "nuance": "誕生日や合格などお祝いの定番。短く Onnea! だけでも自然。",
+      "casual": 1,
+      "alt": [
+        "Paljon onnea! (本当におめでとう！)",
+        "Hyvää syntymäpäivää! (お誕生日おめでとう！)"
+      ]
+    },
+    {
+      "id": "fi-f10",
+      "scene": "feelings",
+      "text": "Ota ihan rauhassa!",
+      "ja": "焦らなくて大丈夫、ゆっくりしてね！",
+      "textbook": "Älä kiirehdi.",
+      "pronunciationTip": "オタ イハン ラウハッサ！",
+      "nuance": "rauhassa（穏やかに・落ち着いて）はフィンランドの空気感にぴったりの優しいフォロー。",
+      "casual": 2,
+      "alt": [
+        "Ei ole kiirettä! (急がなくていいよ！)",
+        "Rauhoitu, kaikki järjestyy! (落ち着いて、なんとかなるよ！)"
+      ]
+    },
+    {
+      "id": "fi-s01",
+      "scene": "social",
+      "text": "Mä tykkään suomalaisesta designista!",
+      "ja": "フィンランドのデザインが大好きなんです！",
+      "textbook": "Pidän suomalaisesta muotoilusta.",
+      "pronunciationTip": "マ テュッカーン スオマライセスタ デザインニスタ！",
+      "nuance": "tykkään（好き）は話し言葉の超定番。ヘルシンキでの雑談が一気に盛り上がる話題！",
+      "casual": 2,
+      "alt": [
+        "Rakastan saunaa! (サウナが大好きです！)",
+        "Helsinki on ihana kaupunki! (ヘルシンキは素敵な街ですね！)"
+      ]
+    },
+    {
+      "id": "fi-s02",
+      "scene": "social",
+      "text": "Ootko Instagramissa?",
+      "ja": "インスタやってる？",
+      "textbook": "Onko sinulla Instagram-tili?",
+      "pronunciationTip": "オートコ インスタグラミッサ？",
+      "nuance": "SNS交換するときの最も自然な聞き方。若者同士なら Ig（イーゲー）と言うことも。",
+      "casual": 3,
+      "alt": [
+        "Voinko seurata sua? (フォローしてもいい？)",
+        "Laitetaanko WhatsApp-numerot? (WhatsApp交換しようか？)"
+      ]
+    },
+    {
+      "id": "fi-s03",
+      "scene": "social",
+      "text": "Mä opiskelen vielä suomea.",
+      "ja": "フィンランド語はまだ勉強中なんです。",
+      "textbook": "Opiskelen vielä suomen kieltä.",
+      "pronunciationTip": "マ オピスケレン ヴィエラ スオメア",
+      "nuance": "フィンランド人は外国人がフィンランド語を学ぶことをとても喜んでくれるので会話が弾む！",
+      "casual": 2,
+      "alt": [
+        "Puhun vain vähän suomea. (フィンランド語は少しだけ話せます)",
+        "Suomi on kiva kieli! (フィンランド語は楽しい言語だね！)"
+      ]
+    },
+    {
+      "id": "fi-s04",
+      "scene": "social",
+      "text": "Mitä sä tykkäät tehdä vapaa-ajalla?",
+      "ja": "休みの日は何をするのが好き？",
+      "textbook": "Mitä teet mielelläsi vapaa-ajalla?",
+      "pronunciationTip": "ミタ サ テュッカート テフダ ヴァパー アヤッラ？",
+      "nuance": "sinä を sä に縮めたフレンドリーな質問。サウナ、森歩き、カフェ巡りなど話題が広がる。",
+      "casual": 2,
+      "alt": [
+        "Käytkö usein saunassa? (サウナにはよく行くの？)",
+        "Millaista musiikkia sä kuuntelet? (どんな音楽を聴くの？)"
+      ]
+    },
+    {
+      "id": "fi-s05",
+      "scene": "social",
+      "text": "Ootko käynyt Japanissa?",
+      "ja": "日本に行ったことはある？",
+      "textbook": "Oletko käynyt Japanissa?",
+      "pronunciationTip": "オートコ カウニュット ヤパニッサ？",
+      "nuance": "フィンランドは親日家が多く、アニメやデザイン・食文化の話でとても盛り上がりやすい。",
+      "casual": 2,
+      "alt": [
+        "Mä oon kotoisin Japanista. (日本出身です)",
+        "Haluaisitko käydä Japanissa? (日本に行ってみたい？)"
+      ]
+    },
+    {
+      "id": "fi-s06",
+      "scene": "social",
+      "text": "Tää päivä oli tosi kiva!",
+      "ja": "今日めっちゃ楽しかった！",
+      "textbook": "Tämä päivä oli oikein mukava.",
+      "pronunciationTip": "ター パイヴァ オリ トシ キヴァ！",
+      "nuance": "一緒にカフェや観光を楽しんだあとに伝える素直なひと言。",
+      "casual": 2,
+      "alt": [
+        "Oli superhauskaa! (超楽しかった！)",
+        "Tehdään tää joskus uudestaan! (またいつかやろうね！)"
+      ]
+    },
+    {
+      "id": "fi-s07",
+      "scene": "social",
+      "text": "Sulla on tosi kiva tyyli!",
+      "ja": "ファッションすごくおしゃれだね！",
+      "textbook": "Sinulla on hieno tyyli.",
+      "pronunciationTip": "スッラ オン トシ キヴァ テューリ！",
+      "nuance": "相手の服やバッグ、センスをさりげなく褒めるヘルシンキらしい表現。",
+      "casual": 2,
+      "alt": [
+        "Hieno takki! (素敵なコートだね！)",
+        "Mistä ostit ton? (それどこで買ったの？)"
+      ]
+    },
+    {
+      "id": "fi-s08",
+      "scene": "social",
+      "text": "Kippis!",
+      "ja": "乾杯！",
+      "textbook": "Kippis!",
+      "pronunciationTip": "キッピス！",
+      "nuance": "ビールやロンケロ（ロングドリンク）で乾杯するときの定番！目を合わせて言うのがマナー。",
+      "casual": 2,
+      "alt": [
+        "Hölkyn kölkyn! (乾杯！・ちょっとおちゃめな言い方)",
+        "Terveydeksi! (健康を祝して！)"
+      ]
+    },
+    {
+      "id": "fi-s09",
+      "scene": "social",
+      "text": "Ootko aina asunut Helsingissä?",
+      "ja": "ずっとヘルシンキに住んでるの？",
+      "textbook": "Oletko asunut aina Helsingissä?",
+      "pronunciationTip": "オートコ アイナ アスヌット ヘルシンギッサ？",
+      "nuance": "相手との距離を縮める自然な雑談フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Mistä päin sä oot kotoisin? (どのへんの出身なの？)",
+        "Tykkäätkö asua täällä? (ここに住むの好き？)"
+      ]
+    },
+    {
+      "id": "fi-s10",
+      "scene": "social",
+      "text": "Laita viestiä, kun pääset kotiin!",
+      "ja": "家に着いたらメッセージしてね！",
+      "textbook": "Lähetä viesti, kun olet kotona.",
+      "pronunciationTip": "ライタ ヴィエスティア、クン パーセト コティーン！",
+      "nuance": "夜に友達と別れるときのさりげない優しさが伝わる定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Pidetään yhteyttä! (また連絡しようね！)",
+        "Hyvää kotimatkaa! (気をつけて帰ってね！)"
+      ]
+    },
+    {
+      "id": "fi-b01",
+      "scene": "trouble",
+      "text": "Anteeksi, en ymmärtänyt.",
+      "ja": "すみません、聞き取れませんでした。",
+      "textbook": "Anteeksi, en ymmärtänyt.",
+      "pronunciationTip": "アンテークシ、エン ユンマルタニュット",
+      "nuance": "わからなかったときに落ち着いて伝える最も基本で丁寧な表現。",
+      "casual": 1,
+      "alt": [
+        "En ihan ymmärtänyt. (ちょっとよくわかりませんでした)",
+        "Mitä? (えっ？・友達同士)"
+      ]
+    },
+    {
+      "id": "fi-b02",
+      "scene": "trouble",
+      "text": "Voitko sanoa uudestaan?",
+      "ja": "もう一度言ってもらえますか？",
+      "textbook": "Voisitko toistaa sen?",
+      "pronunciationTip": "ヴォイトコ サノア ウーデスターン？",
+      "nuance": "聞き返すときの自然なフレーズ。語尾に kiitos を添えるとさらに丁寧。",
+      "casual": 2,
+      "alt": [
+        "Voisitko toistaa, kiitos? (繰り返していただけますか？)",
+        "Sori, mikä se oli? (ごめん、なんだっけ？)"
+      ]
+    },
+    {
+      "id": "fi-b03",
+      "scene": "trouble",
+      "text": "Voitko puhua vähän hitaammin?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Voisitko puhua hieman hitaammin?",
+      "pronunciationTip": "ヴォイトコ プフア ヴァハン ヒターミン？",
+      "nuance": "話し言葉（puhekieli）が速くて追いつけないときの強い味方。",
+      "casual": 2,
+      "alt": [
+        "Vähän hitaammin, kiitos! (少しゆっくりお願いします！)",
+        "Opiskelen vielä suomea. (まだ勉強中なんです)"
+      ]
+    },
+    {
+      "id": "fi-b04",
+      "scene": "trouble",
+      "text": "Mitä tämä tarkoittaa?",
+      "ja": "これはどういう意味ですか？",
+      "textbook": "Mitä tämä sana tarkoittaa?",
+      "pronunciationTip": "ミタ タマ タルコイッター？",
+      "nuance": "カフェのメニューや看板、知らない単語をその場で聞くときの必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Mikä tää on suomeksi? (これはフィンランド語で何と言うの？)",
+        "Miten tää sanotaan? (これはどう発音するの？)"
+      ]
+    },
+    {
+      "id": "fi-b05",
+      "scene": "trouble",
+      "text": "Puhutko englantia?",
+      "ja": "英語は話せますか？",
+      "textbook": "Puhutteko englantia?",
+      "pronunciationTip": "プフトコ エングランティア？",
+      "nuance": "フィンランドは英語が非常に通じる国。困ったときの安心ワード。",
+      "casual": 2,
+      "alt": [
+        "Voidaanko puhua englantia? (英語で話してもいいですか？)",
+        "Puhun vain vähän suomea. (フィンランド語は少しだけ話せます)"
+      ]
+    },
+    {
+      "id": "fi-b06",
+      "scene": "trouble",
+      "text": "Hetkinen, mä mietin...",
+      "ja": "えっと、ちょっと考えさせて…",
+      "textbook": "Hetkinen, mietin asiaa.",
+      "pronunciationTip": "ヘトキネン、マ ミエティン…",
+      "nuance": "言葉がすぐに出てこないときに沈黙を自然につなぐ便利フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Tota noin... (えーっと…)",
+        "Miten mä sanoisin... (なんて言えばいいかな…)"
+      ]
+    },
+    {
+      "id": "fi-b07",
+      "scene": "trouble",
+      "text": "Tota noin...",
+      "ja": "えーっと、あのね…",
+      "textbook": "Tuota noin...",
+      "pronunciationTip": "トタ ノイン…",
+      "nuance": "フィンランド人が会話の出だしや考え中に必ず挟む、超ネイティブらしいつなぎ言葉！",
+      "casual": 3,
+      "alt": [
+        "Niinku... (なんか〜みたいな・若者の口癖)",
+        "No... (えっと、まあ…)"
+      ]
+    },
+    {
+      "id": "fi-b08",
+      "scene": "trouble",
+      "text": "En oo ihan varma.",
+      "ja": "ちょっとよくわからないな／自信がないな。",
+      "textbook": "En ole täysin varma.",
+      "pronunciationTip": "エン オー イハン ヴァルマ",
+      "nuance": "はっきり断言できないときに柔らかく濁す自然な話し言葉。",
+      "casual": 2,
+      "alt": [
+        "En tiedä tarkkaan. (詳しくは知らないんだ)",
+        "Tarkistan hetki! (ちょっと確認するね！)"
+      ]
+    },
+    {
+      "id": "fi-b09",
+      "scene": "trouble",
+      "text": "Aa, nyt ymmärrän! Kiitos!",
+      "ja": "あ、今わかりました！ありがとう！",
+      "textbook": "Nyt ymmärrän, kiitos.",
+      "pronunciationTip": "アー、ニュット ユンマッラン！キートス！",
+      "nuance": "丁寧に説明してもらって理解できたときに明るく返すひと言。",
+      "casual": 2,
+      "alt": [
+        "Selvä, kiitos! (わかりました、ありがとう！)",
+        "Nyt tajusin! (今ピンときた！・口語)"
+      ]
+    },
+    {
+      "id": "fi-b10",
+      "scene": "trouble",
+      "text": "Voitko kirjoittaa sen tähän?",
+      "ja": "ここに書いてもらえますか？",
+      "textbook": "Voisitko kirjoittaa sen tähän, kiitos?",
+      "pronunciationTip": "ヴォイトコ キルヨイッター セン タハン？",
+      "nuance": "長くて聞き慣れない地名や店名をスマホに打ってもらうときの救世主フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Miten se kirjoitetaan? (それはどう綴りますか？)",
+        "Kiitos tosi paljon! (本当にありがとう！)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "fi-basic-01",
+      "scene": "basics",
+      "text": "Moi!",
+      "ja": "こんにちは！／やあ！",
+      "textbook": "Hei.",
+      "pronunciationTip": "モイ！",
+      "nuance": "カフェでもお店でも友達にも使えるフィンランド最強の挨拶。日本語の「もしもし」並みに親しみやすい。",
+      "casual": 2,
+      "alt": [
+        "Hei! (こんにちは・少し丁寧)",
+        "Moikka! (やあ！・親しみやすい)"
+      ]
+    },
+    {
+      "id": "fi-basic-02",
+      "scene": "basics",
+      "text": "Kiitos!",
+      "ja": "ありがとう！",
+      "textbook": "Kiitos paljon.",
+      "pronunciationTip": "キートス！",
+      "nuance": "感謝にも注文の語尾の「お願いします」にも使える超重要ワード。",
+      "casual": 1,
+      "alt": [
+        "Kiitos paljon! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "fi-basic-03",
+      "scene": "basics",
+      "text": "Ole hyvä!",
+      "ja": "どういたしまして！／どうぞ！",
+      "textbook": "Ole hyvä.",
+      "pronunciationTip": "オレ ヒュヴァ！",
+      "nuance": "ありがとうの返しにも、物を手渡すときの「どうぞ」にも使える基本表現。",
+      "casual": 1,
+      "alt": [
+        "Ei kestä! (どういたしまして・カジュアル)"
+      ]
+    },
+    {
+      "id": "fi-basic-04",
+      "scene": "basics",
+      "text": "Anteeksi.",
+      "ja": "すみません。／ごめんなさい。",
+      "textbook": "Anteeksi.",
+      "pronunciationTip": "アンテークシ",
+      "nuance": "店員さんを呼ぶとき、道を聞くとき、軽く謝るときまで幅広く使える丁寧な基本ワード。",
+      "casual": 1,
+      "alt": [
+        "Sori! (ごめん！・カジュアル)"
+      ]
+    },
+    {
+      "id": "fi-basic-05",
+      "scene": "basics",
+      "text": "Tämä, kiitos.",
+      "ja": "これをください。",
+      "textbook": "Ottaisin tämän, kiitos.",
+      "pronunciationTip": "タマ、キートス",
+      "nuance": "パン屋やカフェのショーケースで指さしながら注文できる最もシンプルな必須表現。",
+      "casual": 1,
+      "alt": [
+        "Yksi tällainen, kiitos. (これを1つお願いします)"
+      ]
+    },
+    {
+      "id": "fi-basic-06",
+      "scene": "basics",
+      "text": "Joo, kiitos.",
+      "ja": "はい、ありがとう。",
+      "textbook": "Kyllä, kiitos.",
+      "pronunciationTip": "ヨー、キートス",
+      "nuance": "肯定は Joo（うん／はい）や Kyllä（はい）、断るときは Ei kiitos（いいえ結構です）。",
+      "casual": 2,
+      "alt": [
+        "Ei kiitos. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "fi-basic-07",
+      "scene": "basics",
+      "text": "Tosi hyvää!",
+      "ja": "すごくおいしいです！",
+      "textbook": "Tämä on oikein hyvää.",
+      "pronunciationTip": "トシ ヒュヴァー！",
+      "nuance": "コーヒーやシナモンロール、サーモンスープを褒めるときの自然な定番表現。",
+      "casual": 2,
+      "alt": [
+        "Herkullista! (おいしいです！)"
+      ]
+    },
+    {
+      "id": "fi-basic-08",
+      "scene": "basics",
+      "text": "Paljonko tämä maksaa?",
+      "ja": "いくらですか？",
+      "textbook": "Paljonko tämä maksaa?",
+      "pronunciationTip": "パリョンコ タマ マクサー？",
+      "nuance": "マーケットやデザインショップで値段を聞くときの丁寧な基本表現。",
+      "casual": 1,
+      "alt": [
+        "Paljonko tää maksaa? (これいくら？・口語)"
+      ]
+    },
+    {
+      "id": "fi-basic-09",
+      "scene": "basics",
+      "text": "Kaikki hyvin!",
+      "ja": "大丈夫！問題ないよ！",
+      "textbook": "Kaikki on hyvin.",
+      "pronunciationTip": "カイッキ ヒュヴィン！",
+      "nuance": "調子を聞かれたときや「大丈夫？」と気遣われたときに明るく返せる便利表現。",
+      "casual": 2,
+      "alt": [
+        "Ei se mitään! (気にしないで！)"
+      ]
+    },
+    {
+      "id": "fi-basic-10",
+      "scene": "basics",
+      "text": "Moi moi!",
+      "ja": "さようなら！／バイバイ！",
+      "textbook": "Näkemiin.",
+      "pronunciationTip": "モイ モイ！",
+      "nuance": "Moi を2回重ねると「バイバイ」に！お店を出るときも Kiitos, moi moi! がとても自然。",
+      "casual": 2,
+      "alt": [
+        "Hei hei! (バイバイ！)",
+        "Näkemiin! (さようなら・丁寧)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "dialogues": [
+    {
+      "id": "nl-cafe",
+      "title": "アムステルダムの運河カフェで注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "ヨルダーン地区の運河沿いカフェでカフェラテとアップルタルトを注文し、カード払いする場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Goedemorgen! Wat mag het zijn?",
+          "partnerJa": "おはようございます！ご注文は何にしましょうか？",
+          "userJa": "カフェラテを1ついただけますか？",
+          "userText": "Mag ik een koffie verkeerd, alsjeblieft?",
+          "tip": "マッハ イク エン コフィ フェルケールト、アルシェブリーフト？",
+          "accept": [
+            "mag ik een koffie verkeerd alsjeblieft",
+            "mag ik een koffie verkeerd"
+          ]
+        },
+        {
+          "partnerText": "Natuurlijk! Hier opdrinken of om mee te nemen?",
+          "partnerJa": "もちろん！店内でお召し上がりですか、テイクアウトですか？",
+          "userJa": "テイクアウトでお願いします。カード払いできますか？",
+          "userText": "Om mee te nemen, graag. Kan ik hier pinnen?",
+          "tip": "オム メー トゥ ネーメン、フラーハ。カン イク ヒール ピネン？",
+          "accept": [
+            "om mee te nemen graag kan ik hier pinnen",
+            "om mee te nemen",
+            "kan ik hier pinnen"
+          ]
+        },
+        {
+          "partnerText": "Ja hoor, je mag je pas ertegenaan houden. Alsjeblieft!",
+          "partnerJa": "はい、カードをタッチしてくださいね。はい、どうぞ！",
+          "userJa": "ありがとう！よい一日を！",
+          "userText": "Dank je wel! Fijne dag nog!",
+          "tip": "ダンク イェ ヴェル！ファイネ ダッハ ノッハ！",
+          "accept": [
+            "dank je wel fijne dag nog",
+            "fijne dag nog"
+          ]
+        }
+      ],
+      "closingText": "Graag gedaan, jij ook een fijne dag!",
+      "closingJa": "どういたしまして、あなたもよい一日を！"
+    },
+    {
+      "id": "nl-market",
+      "title": "市場で焼きたてストロープワッフル",
+      "scene": "travel",
+      "icon": "🧇",
+      "level": "初級",
+      "setting": "アルバート・カイプ市場の屋台で焼きたてのストロープワッフルを買う場面。",
+      "partnerName": "屋台の店主",
+      "turns": [
+        {
+          "partnerText": "Hoi! Zin in een verse stroopwafel?",
+          "partnerJa": "やあ！焼きたてのストロープワッフルどう？",
+          "userJa": "これいくらですか？",
+          "userText": "Hoeveel kost dit?",
+          "tip": "フーフェール コスト ディット？",
+          "accept": [
+            "hoeveel kost dit",
+            "wat kost dit"
+          ]
+        },
+        {
+          "partnerText": "Drie euro vijftig, lekker warm nog!",
+          "partnerJa": "3ユーロ50セントだよ、まだホカホカだ！",
+          "userJa": "焼きたてのストロープワッフルを1つください！",
+          "userText": "Een verse stroopwafel, graag!",
+          "tip": "エン フェルセ ストロープヴァッフェル、フラーハ！",
+          "accept": [
+            "een verse stroopwafel graag",
+            "een stroopwafel graag"
+          ]
+        },
+        {
+          "partnerText": "Alsjeblieft! Eet smakelijk!",
+          "partnerJa": "はい、どうぞ！召し上がれ！",
+          "userJa": "美味しい！ありがとう！",
+          "userText": "Lekker! Dank je wel!",
+          "tip": "レッカー！ダンク イェ ヴェル！",
+          "accept": [
+            "lekker dank je wel",
+            "dank je wel"
+          ]
+        }
+      ],
+      "closingText": "Graag gedaan! Tot ziens!",
+      "closingJa": "どういたしまして！またね！"
+    },
+    {
+      "id": "nl-social",
+      "title": "ブラウンカフェで乾杯＆SNS交換",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "アムステルダムの居心地いいパブで知り合ったオランダ人と話が弾む場面。",
+      "partnerName": "ソフィー",
+      "turns": [
+        {
+          "partnerText": "Hoi! Wat leuk, je spreekt Nederlands!",
+          "partnerJa": "やあ！すごいね、オランダ語話せるんだ！",
+          "userJa": "オランダ語はまだ勉強中なんです。",
+          "userText": "Ik leer nog Nederlands.",
+          "tip": "イク レール ノッハ ネーデルランツ",
+          "accept": [
+            "ik leer nog nederlands",
+            "ik spreek een beetje nederlands"
+          ]
+        },
+        {
+          "partnerText": "Super knap! Vind je het gezellig in Amsterdam?",
+          "partnerJa": "すごいよ！アムステルダムは居心地いい？",
+          "userJa": "居心地いい！インスタやってる？",
+          "userText": "Gezellig! Heb je Instagram?",
+          "tip": "ヘゼリッヒ！ヘップ イェ インスタグラム？",
+          "accept": [
+            "gezellig heb je instagram",
+            "heb je instagram"
+          ]
+        },
+        {
+          "partnerText": "Tuurlijk! Hier is mijn account. Proost!",
+          "partnerJa": "もちろん！これが私のアカウントだよ。乾杯！",
+          "userJa": "乾杯！今日は本当にめっちゃ楽しかった！",
+          "userText": "Proost! Het was echt super gezellig vandaag!",
+          "tip": "プロースト！ヘット ヴァス エフト スーペル ヘゼリッヒ ファンダーハ！",
+          "accept": [
+            "proost het was echt super gezellig vandaag",
+            "proost"
+          ]
+        }
+      ],
+      "closingText": "We houden contact! Doei!",
+      "closingJa": "また連絡取り合おうね！バイバイ！"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "dialogues": [
+    {
+      "id": "da-cafe",
+      "title": "コペンハーゲンのベーカリーで注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "人気のベーカリー＆カフェでコーヒーとカルダモンロールを注文する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Godmorgen! Hvad må det være?",
+          "partnerJa": "おはようございます！何になさいますか？",
+          "userJa": "コーヒーを1杯、それとカルダモンロールをお願いします。",
+          "userText": "Må jeg få en kop kaffe og en kardemommesnurrer, tak?",
+          "tip": "モー ヤイ フォー エン コップ カッフェ オ エン カルデモムスヌラ、タック？",
+          "accept": [
+            "må jeg få en kop kaffe og en kardemommesnurrer tak",
+            "ma jeg fa en kop kaffe og en kardemommesnurrer tak",
+            "en kop kaffe og en kardemommesnurrer",
+            "må jeg få en kop kaffe"
+          ]
+        },
+        {
+          "partnerText": "Selvfølgelig! Skal det være her eller til at tage med?",
+          "partnerJa": "もちろんです！店内でお召し上がりですか、お持ち帰りですか？",
+          "userJa": "持ち帰りでお願いします。",
+          "userText": "Jeg tager den med.",
+          "tip": "ヤイ ター デン メ",
+          "accept": [
+            "jeg tager den med",
+            "til at tage med",
+            "tage med"
+          ]
+        },
+        {
+          "partnerText": "Værsgo! Det bliver femoghalvfjerds kroner.",
+          "partnerJa": "はい、どうぞ！75クローネになります。",
+          "userJa": "本当にありがとう！良い一日を！",
+          "userText": "Tusind tak! God dag videre!",
+          "tip": "トゥーセン タック！ゴー ダー ヴィーデレ！",
+          "accept": [
+            "tusind tak god dag videre",
+            "god dag videre",
+            "tusind tak"
+          ]
+        }
+      ],
+      "closingText": "Selv tak! Hav en rigtig god dag!",
+      "closingJa": "どういたしまして！素敵な一日を！"
+    },
+    {
+      "id": "da-bike",
+      "title": "自転車レンタル＆街歩きの道を聞く",
+      "scene": "travel",
+      "icon": "🚲",
+      "level": "初級",
+      "setting": "ニューハウン周辺で自転車を借りられる場所と行き方を地元の人に聞く場面。",
+      "partnerName": "地元の人",
+      "turns": [
+        {
+          "partnerText": "Hej! Kan jeg hjælpe med noget?",
+          "partnerJa": "こんにちは！何かお手伝いしましょうか？",
+          "userJa": "すみません、どこで自転車を借りられますか？",
+          "userText": "Undskyld, hvor kan man leje en cykel?",
+          "tip": "ウンスキュル、ヴォー ケン マン ライエ エン スュケル？",
+          "accept": [
+            "undskyld hvor kan man leje en cykel",
+            "hvor kan man leje en cykel",
+            "leje en cykel"
+          ]
+        },
+        {
+          "partnerText": "Der ligger en cykelbutik lige rundt om hjørnet.",
+          "partnerJa": "すぐ角を曲がったところに自転車屋さんがありますよ。",
+          "userJa": "ああ、なるほど！すごく優しいね！",
+          "userText": "Nå, okay! Hvor er du sød!",
+          "tip": "ノー、オーケイ！ヴォー エア ドゥ スード！",
+          "accept": [
+            "nå okay hvor er du sød",
+            "na okay hvor er du sod",
+            "nå okay",
+            "hvor er du sød"
+          ]
+        },
+        {
+          "partnerText": "Det var så lidt! Dejligt vejr til en cykeltur i dag!",
+          "partnerJa": "どういたしまして！今日はサイクリングに最高な天気ですね！",
+          "userJa": "本当だね！ありがとう、さようなら！",
+          "userText": "Helt enig! Tusind tak, hej hej!",
+          "tip": "ヘルト エーニ！トゥーセン タック、ハイ ハイ！",
+          "accept": [
+            "helt enig tusind tak hej hej",
+            "tusind tak hej hej",
+            "hej hej"
+          ]
+        }
+      ],
+      "closingText": "God tur rundt i København! Hej hej!",
+      "closingJa": "コペンハーゲン巡りを楽しんで！バイバイ！"
+    },
+    {
+      "id": "da-friend",
+      "title": "運河沿いのカフェでヒュッゲな交流",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "運河沿いのカフェで意気投合したデンマーク人とインスタ交換する場面。",
+      "partnerName": "ソフィー",
+      "turns": [
+        {
+          "partnerText": "Hej! Du taler virkelig godt dansk!",
+          "partnerJa": "やあ！デンマーク語すごく上手だね！",
+          "userJa": "ありがとう！今デンマーク語を勉強中なんです。",
+          "userText": "Tak! Jeg lærer dansk lige nu.",
+          "tip": "タック！ヤイ レーア ダンスク リー ヌー",
+          "accept": [
+            "tak jeg lærer dansk lige nu",
+            "tak jeg laerer dansk lige nu",
+            "jeg lærer dansk",
+            "jeg laerer dansk"
+          ]
+        },
+        {
+          "partnerText": "Fedt! Er du på Instagram? Skal vi tage en kop kaffe en anden dag?",
+          "partnerJa": "いいね！インスタやってる？今度またコーヒー行かない？",
+          "userJa": "はい、ぜひ！今日すごく楽しかった（ヒュッゲだった）！",
+          "userText": "Ja, meget gerne! Det var super hyggeligt i dag!",
+          "tip": "ヤー、マイエト ゲアネ！デ ヴァ スーペル ヒュッゲリト イ ダー！",
+          "accept": [
+            "ja meget gerne det var super hyggeligt i dag",
+            "ja meget gerne",
+            "det var super hyggeligt"
+          ]
+        },
+        {
+          "partnerText": "Helt enig! Lad os holde kontakten!",
+          "partnerJa": "ほんとそれ！また連絡取り合おうね！",
+          "userJa": "今日はありがとう！またね！",
+          "userText": "Tak for i dag! Vi ses!",
+          "tip": "タック フォー イ ダー！ヴィ セース！",
+          "accept": [
+            "tak for i dag vi ses",
+            "tak for i dag",
+            "vi ses"
+          ]
+        }
+      ],
+      "closingText": "Tak for i dag! Vi ses snart!",
+      "closingJa": "今日はありがとう！またすぐね！"
+    }
+  ]
+}

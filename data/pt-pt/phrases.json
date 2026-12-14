@@ -1,0 +1,1258 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#6366f1",
+      "desc": "リスボンやポルトの街角でよく聞く欧州ポルトガル語の相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#38bdf8",
+      "desc": "Oláの先へ！ポルトガル流の温かな挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "パステラリアでのbica注文・pequeno-almoço・お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "路面電車（elétrico）・市場・写真のお願いなどポルトガル旅表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "se faz favorでスマートに頼む・誘う・断る表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫、をポルトガルらしく伝える表現"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "ミラドウロでの雑談・乾杯・SNS交換で仲良くなる表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "早口の欧州ポルトガル語を聞き返す＆会話をつなぐ表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "pt-pt-r01",
+      "scene": "reactions",
+      "text": "Que fixe!",
+      "ja": "めっちゃいいね！すごい！",
+      "textbook": "Que interessante!",
+      "pronunciationTip": "ク フィッシュ！（xはシュの音）",
+      "nuance": "欧州ポルトガル語を代表する超定番リアクション（ブラジルの legal に相当）。",
+      "casual": 3,
+      "alt": [
+        "É mesmo fixe! (ほんと最高だね！)",
+        "Espetacular! (素晴らしい！)"
+      ]
+    },
+    {
+      "id": "pt-pt-r02",
+      "scene": "reactions",
+      "text": "Está bem!",
+      "ja": "いいよ！了解！",
+      "textbook": "De acordo.",
+      "pronunciationTip": "シュター ベイン！（口語では「ター ベイン！」）",
+      "nuance": "提案や確認に対して「OK、それでいこう」と返す欧州ポルトガル語の定番。",
+      "casual": 2,
+      "alt": [
+        "Tá bem! (いいよ！・カジュアル)",
+        "Combinado! (決まりだね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-r03",
+      "scene": "reactions",
+      "text": "Pois é!",
+      "ja": "ほんとそれ！そうだよね！",
+      "textbook": "É verdade.",
+      "pronunciationTip": "ポイシュ エー！（語末のsはシュ）",
+      "nuance": "ポルトガル人が会話の中で1日何十回も使う相づち。短く Pois... だけでも「だよね／なるほど」。",
+      "casual": 2,
+      "alt": [
+        "Pois! (そうだね！)",
+        "Exatamente! (まさにその通り！)"
+      ]
+    },
+    {
+      "id": "pt-pt-r04",
+      "scene": "reactions",
+      "text": "A sério?!",
+      "ja": "マジで！？本当に！？",
+      "textbook": "É verdade mesmo?",
+      "pronunciationTip": "ア セーリウ？！",
+      "nuance": "驚いたときに反射的に出る定番リアクション。語尾をぐっと上げて言う。",
+      "casual": 2,
+      "alt": [
+        "Não acredito! (信じられない！)",
+        "Achas?! (まさか／そう思う？！)"
+      ]
+    },
+    {
+      "id": "pt-pt-r05",
+      "scene": "reactions",
+      "text": "Que giro!",
+      "ja": "かわいい！素敵だね！",
+      "textbook": "Que bonito!",
+      "pronunciationTip": "ク ジール！（女性名詞には Que gira!）",
+      "nuance": "欧州ポルトガル語特有の褒め言葉。雑貨、カフェ、街並み、服など何でも使える。",
+      "casual": 2,
+      "alt": [
+        "Muito giro! (とても可愛い／素敵！)",
+        "Lindo! (美しい！)"
+      ]
+    },
+    {
+      "id": "pt-pt-r06",
+      "scene": "reactions",
+      "text": "Claro que sim!",
+      "ja": "もちろんそうだよ！",
+      "textbook": "Com certeza.",
+      "pronunciationTip": "クラール ク シン！",
+      "nuance": "快く賛成したり引き受けたりするときの明るい表現。短く Claro! でもOK。",
+      "casual": 2,
+      "alt": [
+        "Claro! (もちろん！)",
+        "Com certeza! (たしかに！もちろん！)"
+      ]
+    },
+    {
+      "id": "pt-pt-r07",
+      "scene": "reactions",
+      "text": "Ah, já percebi!",
+      "ja": "ああ、なるほどわかった！",
+      "textbook": "Compreendo.",
+      "pronunciationTip": "アー、ジャー プルセビー！",
+      "nuance": "欧州ポルトガル語では「わかる」に entender より perceber をよく使う！",
+      "casual": 2,
+      "alt": [
+        "Percebi! (わかった！)",
+        "Faz sentido! (なるほど、納得！)"
+      ]
+    },
+    {
+      "id": "pt-pt-r08",
+      "scene": "reactions",
+      "text": "Não faz mal!",
+      "ja": "大丈夫だよ！気にしないで！",
+      "textbook": "Não tem importância.",
+      "pronunciationTip": "ナウン ファシュ マル！",
+      "nuance": "謝られたときや小さなミスに対して優しく返す、ポルトガル語の超定番フォロー。",
+      "casual": 2,
+      "alt": [
+        "Não há problema! (問題ないよ！)",
+        "Na boa! (全然OKだよ！・カジュアル)"
+      ]
+    },
+    {
+      "id": "pt-pt-r09",
+      "scene": "reactions",
+      "text": "Que pena!",
+      "ja": "それは残念！",
+      "textbook": "É uma pena.",
+      "pronunciationTip": "ク ペーナ！",
+      "nuance": "予定が合わなかったり天気が崩れたりしたときの自然な共感のひと言。",
+      "casual": 2,
+      "alt": [
+        "Que chatice! (うわ、困ったね／残念！)"
+      ]
+    },
+    {
+      "id": "pt-pt-r10",
+      "scene": "reactions",
+      "text": "Que maravilha!",
+      "ja": "最高だね！素晴らしい！",
+      "textbook": "É maravilhoso.",
+      "pronunciationTip": "ク マラヴィーリャ！",
+      "nuance": "美しい夕日や絶品料理、嬉しい知らせに心が動いたときの表現。",
+      "casual": 2,
+      "alt": [
+        "Fantástico! (最高！)",
+        "Adoro! (大好き！最高！)"
+      ]
+    },
+    {
+      "id": "pt-pt-g01",
+      "scene": "greetings",
+      "text": "Olá, tudo bem?",
+      "ja": "こんにちは、元気？",
+      "textbook": "Bom dia, como está?",
+      "pronunciationTip": "オラー、トゥードゥ ベイン？",
+      "nuance": "親しい人からお店の人まで幅広く使える明るい定番挨拶。",
+      "casual": 2,
+      "alt": [
+        "Então, tudo bem? (やあ、調子どう？)",
+        "Como estás? (元気？・tu形)"
+      ]
+    },
+    {
+      "id": "pt-pt-g02",
+      "scene": "greetings",
+      "text": "Tudo ótimo, e contigo?",
+      "ja": "絶好調だよ、そっちは？",
+      "textbook": "Estou bem, obrigado. E você?",
+      "pronunciationTip": "トゥードゥ オーティム、イ コンティーグ？",
+      "nuance": "欧州ポルトガル語では親しい相手に「あなたは？」と返すとき e contigo? を使うのが自然。",
+      "casual": 2,
+      "alt": [
+        "Tudo bem, obrigado! (元気だよ、ありがとう！)",
+        "Vai-se andando! (ぼちぼちだよ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-g03",
+      "scene": "greetings",
+      "text": "Bom dia!",
+      "ja": "おはようございます！",
+      "textbook": "Bom dia.",
+      "pronunciationTip": "ボウン ディーア！（dはブラジル風のヂではなくディ）",
+      "nuance": "ポルトガルでは昼食（12〜13時頃）まで Bom dia、その後は Boa tarde、夕方以降は Boa noite。",
+      "casual": 1,
+      "alt": [
+        "Boa tarde! (こんにちは！・午後)",
+        "Boa noite! (こんばんは！／おやすみ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-g04",
+      "scene": "greetings",
+      "text": "Muito prazer!",
+      "ja": "はじめまして！（お会いできて光栄です）",
+      "textbook": "É um prazer conhecê-lo.",
+      "pronunciationTip": "ムイントゥ プラゼール！",
+      "nuance": "初対面で笑顔と一緒に交わす丁寧で温かい定番表現。",
+      "casual": 1,
+      "alt": [
+        "Prazer em conhecer-te! (会えて嬉しいよ！・親しい相手)"
+      ]
+    },
+    {
+      "id": "pt-pt-g05",
+      "scene": "greetings",
+      "text": "Há quanto tempo!",
+      "ja": "久しぶりだね！",
+      "textbook": "Há muito tempo que não nos vemos.",
+      "pronunciationTip": "アー クワントゥ テンプ！",
+      "nuance": "久しぶりに会った友達にパッと言える自然な表現。",
+      "casual": 2,
+      "alt": [
+        "Que saudades! (すごく会いたかったよ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-g06",
+      "scene": "greetings",
+      "text": "Está um dia lindo, não está?",
+      "ja": "すごくいい天気だね！",
+      "textbook": "Hoje faz um dia muito bonito.",
+      "pronunciationTip": "シュター ウン ディーア リンドゥ、ナウン シュター？",
+      "nuance": "晴天のリスボンやポルトで雑談を始めるときの王道フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Está tanto sol hoje! (今日はすごく太陽が出てるね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-g07",
+      "scene": "greetings",
+      "text": "Resto de um bom dia!",
+      "ja": "残りの一日もよい一日を！",
+      "textbook": "Tenha um bom dia.",
+      "pronunciationTip": "ヘシュトゥ ドゥ ウン ボウン ディーア！",
+      "nuance": "リスボンのお店を出るときによく聞く、ポルトガルらしい丁寧で優しい別れ際の一言。",
+      "casual": 1,
+      "alt": [
+        "Bom fim de semana! (よい週末を！)",
+        "Bom trabalho! (お仕事頑張って！)"
+      ]
+    },
+    {
+      "id": "pt-pt-g08",
+      "scene": "greetings",
+      "text": "Até já!",
+      "ja": "またすぐね！（またあとで！）",
+      "textbook": "Até breve.",
+      "pronunciationTip": "アテー ジャー！",
+      "nuance": "少し後にまた会うときや、気軽な別れ際に毎日使うポルトガル定番表現。",
+      "casual": 2,
+      "alt": [
+        "Até logo! (またあとで！)",
+        "Até amanhã! (また明日！)"
+      ]
+    },
+    {
+      "id": "pt-pt-g09",
+      "scene": "greetings",
+      "text": "Adeus! Beijinhos!",
+      "ja": "さようなら！またね！",
+      "textbook": "Adeus, até à próxima.",
+      "pronunciationTip": "アデウシュ！ベイジーニュシュ！",
+      "nuance": "Adeus は基本のさようなら。親しい友達には Beijinhos（キス／バイバイ）や Um abraço（ハグ）を添える。",
+      "casual": 2,
+      "alt": [
+        "Até à próxima! (また次回ね！)",
+        "Um abraço! (じゃあね！・男性間でも定番)"
+      ]
+    },
+    {
+      "id": "pt-pt-g10",
+      "scene": "greetings",
+      "text": "Boa noite, dorme bem!",
+      "ja": "おやすみ、よく寝てね！",
+      "textbook": "Boa noite, tenha um bom descanso.",
+      "pronunciationTip": "ボーア ノイトゥ、ドルム ベイン！",
+      "nuance": "夜に別れるときや寝る前にかける温かい挨拶。",
+      "casual": 2,
+      "alt": [
+        "Bom descanso! (ゆっくり休んでね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-c01",
+      "scene": "cafe",
+      "text": "Queria uma bica, se faz favor.",
+      "ja": "エスプレッソを1杯お願いします。",
+      "textbook": "Gostaria de pedir um café expresso, por favor.",
+      "pronunciationTip": "クリア ウマ ビーカ、ス ファシュ ファヴォール",
+      "nuance": "bica はリスボン流エスプレッソ（ポルトでは cimbalino）。Queria 〜, se faz favor が注文の黄金パターン！",
+      "casual": 1,
+      "alt": [
+        "Um galão, se faz favor. (カフェラテを1つお願いします)",
+        "Uma meia de leite, se faz favor. (カフェオレを1つお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-c02",
+      "scene": "cafe",
+      "text": "Um pastel de nata, faz favor!",
+      "ja": "エッグタルトを1つお願いします！",
+      "textbook": "Quero um pastel de nata, por favor.",
+      "pronunciationTip": "ウン パシュテル ドゥ ナータ、ファシュ ファヴォール！",
+      "nuance": "ポルトガル名物パステル・デ・ナタ。シナモン（canela）をかけて食べるのが地元流！",
+      "casual": 1,
+      "alt": [
+        "Dois pastéis de nata, se faz favor! (エッグタルトを2つお願いします！)"
+      ]
+    },
+    {
+      "id": "pt-pt-c03",
+      "scene": "cafe",
+      "text": "Onde posso tomar o pequeno-almoço?",
+      "ja": "どこで朝ごはんを食べられますか？",
+      "textbook": "Onde há um bom local para o pequeno-almoço?",
+      "pronunciationTip": "オンドゥ ポッス トゥマール ウ プケーヌ・アルモッス？",
+      "nuance": "欧州ポルトガル語で朝食は pequeno-almoço（ブラジルの café da manhã と明確に違う！）。",
+      "casual": 1,
+      "alt": [
+        "O pequeno-almoço está incluído? (朝食は含まれていますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-c04",
+      "scene": "cafe",
+      "text": "É para levar, se faz favor.",
+      "ja": "テイクアウトでお願いします。",
+      "textbook": "Gostaria de levar para fora.",
+      "pronunciationTip": "エー パラ ルヴァール、ス ファシュ ファヴォール",
+      "nuance": "パン屋やパステラリアで持ち帰りを伝えるシンプル表現。店内なら É para comer aqui。",
+      "casual": 1,
+      "alt": [
+        "É para comer aqui. (店内で食べます)"
+      ]
+    },
+    {
+      "id": "pt-pt-c05",
+      "scene": "cafe",
+      "text": "O que recomenda?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "Qual é a especialidade da casa?",
+      "pronunciationTip": "ウ ク フコメンダ？",
+      "nuance": "タスカ（地元食堂）でタラ料理（bacalhau）や日替わりを尋ねるときに大活躍。",
+      "casual": 1,
+      "alt": [
+        "Qual é o prato do dia? (今日の日替わりランチは何ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-c06",
+      "scene": "cafe",
+      "text": "Bom apetite!",
+      "ja": "召し上がれ！／いただきます！",
+      "textbook": "Tenha um bom apetite.",
+      "pronunciationTip": "ボウン アプティートゥ！",
+      "nuance": "料理が来たときに店員さんも隣席の人も気軽に声をかけ合う挨拶。",
+      "casual": 1,
+      "alt": [
+        "Igualmente! (あなたも召し上がれ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-c07",
+      "scene": "cafe",
+      "text": "A conta, se faz favor!",
+      "ja": "お会計をお願いします！",
+      "textbook": "Pode trazer a conta, por favor?",
+      "pronunciationTip": "ア コンタ、ス ファシュ ファヴォール！",
+      "nuance": "レストランやカフェでお会計を呼ぶときの最短・定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Pode trazer a conta? (お会計を持ってきてもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-c08",
+      "scene": "cafe",
+      "text": "Posso pagar com multibanco?",
+      "ja": "カードで払えますか？",
+      "textbook": "Aceitam pagamento com cartão?",
+      "pronunciationTip": "ポッス パガール コウン ムルティバンク？",
+      "nuance": "ポルトガルではカード決済を Multibanco（ムルティバンク）と呼ぶのが現地流！",
+      "casual": 1,
+      "alt": [
+        "Aceitam cartão? (カードは使えますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-c09",
+      "scene": "cafe",
+      "text": "Estava delicioso!",
+      "ja": "とても美味しかったです！",
+      "textbook": "A refeição estava excelente.",
+      "pronunciationTip": "シュターヴァ ドゥリシオーゾゥ！",
+      "nuance": "食後の感想として最高。カジュアルなら Estava ótimo!（めっちゃ美味しかった！）。",
+      "casual": 1,
+      "alt": [
+        "Estava ótimo! (最高に美味しかったです！)",
+        "Que delícia! (なんて美味しいんだろう！)"
+      ]
+    },
+    {
+      "id": "pt-pt-c10",
+      "scene": "cafe",
+      "text": "Uma imperial, se faz favor!",
+      "ja": "生ビールを1杯お願いします！",
+      "textbook": "Queria uma cerveja de pressão, por favor.",
+      "pronunciationTip": "ウマ インペリアル、ス ファシュ ファヴォール！",
+      "nuance": "リスボンでは生ビールを imperial、ポルトでは fino（フィーヌ）と呼ぶ！知っていると通っぽい！",
+      "casual": 2,
+      "alt": [
+        "Um fino, se faz favor! (生ビールを1杯！・ポルト流)",
+        "Um copo de vinho verde, faz favor. (ヴィーニョ・ヴェルデを1杯お願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-t01",
+      "scene": "travel",
+      "text": "Onde apanho o elétrico 28?",
+      "ja": "28番の路面電車はどこで乗れますか？",
+      "textbook": "Onde fica a paragem do elétrico 28?",
+      "pronunciationTip": "オンドゥ アパーニュ ウ エレトリク ヴィントゥ・イ・オイトゥ？",
+      "nuance": "リスボン名物の黄色い路面電車 elétrico。乗り物に乗る動詞は apanhar（捕まえる）を使うのが欧州流！",
+      "casual": 1,
+      "alt": [
+        "Onde é a paragem do autocarro? (バス停はどこですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-t02",
+      "scene": "travel",
+      "text": "Um bilhete de comboio para o Porto, faz favor.",
+      "ja": "ポルト行きの電車の切符を1枚お願いします。",
+      "textbook": "Gostaria de comprar um bilhete de comboio para o Porto.",
+      "pronunciationTip": "ウン ビリェートゥ ドゥ コンボイウ パラ ウ ポルトゥ、ファシュ ファヴォール",
+      "nuance": "欧州ポルトガル語で電車は comboio（ブラジルは trem）、バスは autocarro（ブラジルは ônibus）。",
+      "casual": 1,
+      "alt": [
+        "Ida e volta, se faz favor. (往復でお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-t03",
+      "scene": "travel",
+      "text": "Onde fica a casa de banho?",
+      "ja": "トイレはどこですか？",
+      "textbook": "Pode dizer-me onde fica a casa de banho?",
+      "pronunciationTip": "オンドゥ フィーカ ア カーザ ドゥ バーニュ？",
+      "nuance": "欧州ポルトガル語でトイレは必ず casa de banho（ブラジルの banheiro ではない）。",
+      "casual": 1,
+      "alt": [
+        "A casa de banho, se faz favor? (トイレはどちらですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-t04",
+      "scene": "travel",
+      "text": "Estou só a ver, obrigado.",
+      "ja": "見ているだけです、ありがとう。",
+      "textbook": "Estou apenas a dar uma vista de olhos.",
+      "pronunciationTip": "シュトウ ソー ア ヴェール、オブリガードゥ（女性は obrigada）",
+      "nuance": "estar a + 不定詞（〜している）は欧州ポルトガル語の現在進行形！お店で気軽に使える。",
+      "casual": 1,
+      "alt": [
+        "Só estou a dar uma vista de olhos. (ちょっと見ているだけです)"
+      ]
+    },
+    {
+      "id": "pt-pt-t05",
+      "scene": "travel",
+      "text": "Pode tirar-nos uma fotografia?",
+      "ja": "私たちの写真を撮っていただけますか？",
+      "textbook": "Importa-se de nos tirar uma fotografia?",
+      "pronunciationTip": "ポードゥ ティラール・ヌシュ ウマ フトゥグラフィア？",
+      "nuance": "アズレージョ（タイル壁）の前や展望台で頼むときの丁寧な一言。短く foto でもOK。",
+      "casual": 1,
+      "alt": [
+        "Pode tirar uma foto, se faz favor? (写真を撮ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-t06",
+      "scene": "travel",
+      "text": "Fica longe daqui a pé?",
+      "ja": "ここから歩いて遠いですか？",
+      "textbook": "É muito longe ir a pé desde aqui?",
+      "pronunciationTip": "フィーカ ロンジュ ダキー ア ペー？",
+      "nuance": "坂道が多いリスボンやポルトで、歩いて行けるか確認するのに超便利。",
+      "casual": 1,
+      "alt": [
+        "Quantos minutos são a pé? (歩いて何分くらいですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-t07",
+      "scene": "travel",
+      "text": "Tem isto noutro tamanho?",
+      "ja": "これの別のサイズはありますか？",
+      "textbook": "Têm este artigo noutro tamanho?",
+      "pronunciationTip": "テイン イシュトゥ ノウトゥル タマーニュ？",
+      "nuance": "コルク雑貨や洋服屋でサイズ違いを尋ねるときの定番表現。",
+      "casual": 1,
+      "alt": [
+        "Posso experimentar? (試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-t08",
+      "scene": "travel",
+      "text": "Vou levar isto!",
+      "ja": "これを買います！（これにします！）",
+      "textbook": "Vou comprar este artigo.",
+      "pronunciationTip": "ヴォウ ルヴァール イシュトゥ！",
+      "nuance": "市場や雑貨屋で購入を決めたときのシンプルで自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Levo este, se faz favor. (これをいただきます)"
+      ]
+    },
+    {
+      "id": "pt-pt-t09",
+      "scene": "travel",
+      "text": "Desculpe, onde fica o miradouro?",
+      "ja": "すみません、展望台はどこですか？",
+      "textbook": "Com licença, pode indicar-me o miradouro?",
+      "pronunciationTip": "ドゥシュクルプ、オンドゥ フィーカ ウ ミラドウロ？",
+      "nuance": "リスボンには素敵な展望台（miradouro）がたくさん！道を聞く基本形としても万能。",
+      "casual": 1,
+      "alt": [
+        "Onde fica a estação de metro? (地下鉄の駅はどこですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-t10",
+      "scene": "travel",
+      "text": "Não preciso de saco, obrigado.",
+      "ja": "袋は要りません、ありがとう。",
+      "textbook": "Não necessito de saco, obrigado.",
+      "pronunciationTip": "ナウン プルシーズ ドゥ サーク、オブリガードゥ",
+      "nuance": "スーパーやショップのレジで必ず聞かれるので覚えておくとスマート。",
+      "casual": 1,
+      "alt": [
+        "Queria um saco, se faz favor. (袋を1つお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-q01",
+      "scene": "requests",
+      "text": "Podes ajudar-me, se faz favor?",
+      "ja": "ちょっと手伝ってくれる？",
+      "textbook": "Pode ajudar-me, por favor?",
+      "pronunciationTip": "ポードゥシュ アジュダール・ム、ス ファシュ ファヴォール？",
+      "nuance": "動詞の後ろにハイフンで -me をつなぐ語順（後置）は欧州ポルトガル語の大きな特徴！",
+      "casual": 2,
+      "alt": [
+        "Pode ajudar-me? (手伝っていただけますか？・丁寧)"
+      ]
+    },
+    {
+      "id": "pt-pt-q02",
+      "scene": "requests",
+      "text": "Vamos tomar um café?",
+      "ja": "コーヒーでも飲みに行かない？",
+      "textbook": "Gostaria de ir tomar um café comigo?",
+      "pronunciationTip": "ヴァームシュ トゥマール ウン カフェー？",
+      "nuance": "ポルトガル人の日常に欠かせないカフェタイムへの一番自然な誘い方。",
+      "casual": 2,
+      "alt": [
+        "Vamos beber um copo? (一杯飲みに行かない？)"
+      ]
+    },
+    {
+      "id": "pt-pt-q03",
+      "scene": "requests",
+      "text": "Queres vir connosco?",
+      "ja": "私たちと一緒に来ない？",
+      "textbook": "Gostaria de nos acompanhar?",
+      "pronunciationTip": "ケールシュ ヴィール コンノシュク？",
+      "nuance": "グループで食事や散策に行くとき、気さくに誘える表現。",
+      "casual": 2,
+      "alt": [
+        "Bora lá! (よし行こうぜ！・若者カジュアル)"
+      ]
+    },
+    {
+      "id": "pt-pt-q04",
+      "scene": "requests",
+      "text": "Boa ideia! Alinho!",
+      "ja": "いいアイデア！私も乗るよ！",
+      "textbook": "Parece-me uma excelente ideia.",
+      "pronunciationTip": "ボーア イデイア！アリーニュ！",
+      "nuance": "alinhar（賛成する・参加する）は欧州ポルトガル語で「ぜひ行く！乗った！」の超ネイティブ表現。",
+      "casual": 3,
+      "alt": [
+        "Por mim está ótimo! (私は全然いいよ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-q05",
+      "scene": "requests",
+      "text": "Desculpa, hoje não consigo.",
+      "ja": "ごめん、今日はちょっと行けないんだ。",
+      "textbook": "Lamento, mas hoje não posso comparecer.",
+      "pronunciationTip": "ドゥシュクルパ、オージュ ナウン コンシーグ",
+      "nuance": "角を立てずに優しく断る定番。Fica para a próxima!（また次回にしよう！）を添えると完璧。",
+      "casual": 2,
+      "alt": [
+        "Fica para a próxima! (また次回にしようね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-q06",
+      "scene": "requests",
+      "text": "Com licença, posso passar?",
+      "ja": "すみません、通してもいいですか？",
+      "textbook": "Dá-me licença para passar?",
+      "pronunciationTip": "コウン リセンサ、ポッス パッサール？",
+      "nuance": "満員の路面電車や狭い路地で人の前を通るときの丁寧なひと言。",
+      "casual": 1,
+      "alt": [
+        "Com licença! (失礼します！)"
+      ]
+    },
+    {
+      "id": "pt-pt-q07",
+      "scene": "requests",
+      "text": "Este lugar está livre?",
+      "ja": "この席は空いていますか？",
+      "textbook": "Este assento encontra-se disponível?",
+      "pronunciationTip": "エシュトゥ ルガール シュター リーヴル？",
+      "nuance": "カフェのテラス席や電車で空席を尋ねるときの定番表現。",
+      "casual": 1,
+      "alt": [
+        "Posso sentar-me aqui? (ここに座ってもいいですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-q08",
+      "scene": "requests",
+      "text": "Depois diz-me alguma coisa!",
+      "ja": "あとで連絡してね！",
+      "textbook": "Avise-me quando puder.",
+      "pronunciationTip": "ドゥポイシュ ディシュ・ム アルグマ コイザ！",
+      "nuance": "予定が決まったら教えてね、というポルトガル人がとてもよく使う優しい結び。",
+      "casual": 2,
+      "alt": [
+        "Manda-me mensagem! (メッセージ送ってね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-q09",
+      "scene": "requests",
+      "text": "Sem pressa, faz com calma.",
+      "ja": "急がなくていいよ、ゆっくりやってね。",
+      "textbook": "Não há pressa, leve o tempo necessário.",
+      "pronunciationTip": "セイン プレッサ、ファシュ コウン カルマ",
+      "nuance": "ポルトガルらしいゆったりした空気感を表す温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Com calma! (焦らずゆっくりね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-q10",
+      "scene": "requests",
+      "text": "Podemos dividir a conta?",
+      "ja": "お会計を割り勘にできますか？",
+      "textbook": "É possível pagar separadamente?",
+      "pronunciationTip": "プデームシュ ディヴィディール ア コンタ？",
+      "nuance": "友達と食事したあとに割り勘をお願いするときのシンプルな表現。",
+      "casual": 1,
+      "alt": [
+        "Cada um paga o seu. (それぞれ自分の分を払います)"
+      ]
+    },
+    {
+      "id": "pt-pt-f01",
+      "scene": "feelings",
+      "text": "Estou super contente!",
+      "ja": "めっちゃ嬉しいよ！",
+      "textbook": "Estou muito feliz.",
+      "pronunciationTip": "シュトウ スーペル コンテントゥ！",
+      "nuance": "素直な喜びを伝える日常表現。Estou tão feliz!（すごく幸せ！）もよく使う。",
+      "casual": 2,
+      "alt": [
+        "Que bom! (よかったね！嬉しい！)"
+      ]
+    },
+    {
+      "id": "pt-pt-f02",
+      "scene": "feelings",
+      "text": "És muito simpático!",
+      "ja": "すごく親切だね！（優しいね！）",
+      "textbook": "Muito obrigado pela sua gentileza.",
+      "pronunciationTip": "エシュ ムイントゥ シンパーティク！（女性には simpática）",
+      "nuance": "道を教えてもらったり親切にされたときに喜ばれる心からの褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Que querido! (なんて優しいの！・親しい間柄)"
+      ]
+    },
+    {
+      "id": "pt-pt-f03",
+      "scene": "feelings",
+      "text": "Desculpa lá!",
+      "ja": "ごめんね！悪かったよ！",
+      "textbook": "Peço desculpa.",
+      "pronunciationTip": "ドゥシュクルパ ラー！",
+      "nuance": "lá を添えることで「ちょっとごめんね」と親しみやすく柔らかい謝罪になる。",
+      "casual": 2,
+      "alt": [
+        "Foi sem querer! (わざとじゃないんだ！)",
+        "Peço imensa desculpa. (大変申し訳ありません・丁寧)"
+      ]
+    },
+    {
+      "id": "pt-pt-f04",
+      "scene": "feelings",
+      "text": "Não te preocupes!",
+      "ja": "心配しないで！大丈夫だよ！",
+      "textbook": "Não se preocupe.",
+      "pronunciationTip": "ナウン トゥ プリオクープシュ！",
+      "nuance": "相手を安心させる優しいフォロー。丁寧には Não se preocupe。",
+      "casual": 2,
+      "alt": [
+        "Vai correr tudo bem! (全部うまくいくよ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-f05",
+      "scene": "feelings",
+      "text": "Mal posso esperar!",
+      "ja": "待ちきれないよ！めっちゃ楽しみ！",
+      "textbook": "Estou muito ansioso por isso.",
+      "pronunciationTip": "マル ポッス シュプラール！",
+      "nuance": "旅行や再会を心待ちにしているときのワクワク感を表す表現。",
+      "casual": 2,
+      "alt": [
+        "Estou ansioso! (すごく楽しみ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-f06",
+      "scene": "feelings",
+      "text": "Estou de rastos!",
+      "ja": "もうヘトヘトだよ！",
+      "textbook": "Estou extremamente cansado.",
+      "pronunciationTip": "シュトウ ドゥ ハシュトゥシュ！",
+      "nuance": "リスボンの坂道を歩き回ったあとにぴったりな「疲れ切った！」のネイティブ表現。",
+      "casual": 3,
+      "alt": [
+        "Estou muito cansado. (すごく疲れたよ)"
+      ]
+    },
+    {
+      "id": "pt-pt-f07",
+      "scene": "feelings",
+      "text": "Boa sorte!",
+      "ja": "頑張ってね！幸運を祈るよ！",
+      "textbook": "Desejo-te muita sorte.",
+      "pronunciationTip": "ボーア ソルトゥ！",
+      "nuance": "応援するときに一番シンプルで温かい定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Força! (ファイト！頑張って！)"
+      ]
+    },
+    {
+      "id": "pt-pt-f08",
+      "scene": "feelings",
+      "text": "As melhoras!",
+      "ja": "お大事にね！早く良くなってね！",
+      "textbook": "Desejo-lhe rápidas melhoras.",
+      "pronunciationTip": "アシュ ムリョーラシュ！",
+      "nuance": "体調を崩した人にかけるポルトガル語の決まり文句。",
+      "casual": 1,
+      "alt": [
+        "Melhoras rápidas! (早く元気になってね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-f09",
+      "scene": "feelings",
+      "text": "Parabéns!",
+      "ja": "おめでとう！",
+      "textbook": "Muitos parabéns.",
+      "pronunciationTip": "パラベインシュ！",
+      "nuance": "誕生日や合格、お祝い事すべてに使える定番の祝福ワード。",
+      "casual": 1,
+      "alt": [
+        "Muitos parabéns! (本当におめでとう！)"
+      ]
+    },
+    {
+      "id": "pt-pt-f10",
+      "scene": "feelings",
+      "text": "Tenho tantas saudades!",
+      "ja": "すごく恋しいよ！会いたいな！",
+      "textbook": "Sinto muita falta.",
+      "pronunciationTip": "テーニュ タンタシュ サウダードゥシュ！",
+      "nuance": "ポルトガル文化の象徴「saudade（懐かしさ・切ない恋しさ）」を伝える美しい表現。",
+      "casual": 2,
+      "alt": [
+        "Que saudades de Lisboa! (リスボンが恋しいな！)"
+      ]
+    },
+    {
+      "id": "pt-pt-s01",
+      "scene": "social",
+      "text": "Saúde!",
+      "ja": "乾杯！",
+      "textbook": "À nossa saúde!",
+      "pronunciationTip": "サウードゥ！",
+      "nuance": "ワインやビールで乾杯するときの定番。くしゃみをした人にも「お大事に」として使う。",
+      "casual": 2,
+      "alt": [
+        "Tchim-tchim! (チンチン！・カジュアルな乾杯)"
+      ]
+    },
+    {
+      "id": "pt-pt-s02",
+      "scene": "social",
+      "text": "Estou a aprender português.",
+      "ja": "ポルトガル語を勉強中なんです。",
+      "textbook": "Ainda estou a estudar língua portuguesa.",
+      "pronunciationTip": "シュトウ ア アプレンデール プルトゥゲーシュ",
+      "nuance": "estar a + 不定詞で言えると「欧州ポルトガル語を学んでるんだ！」と現地の人に大喜びされる！",
+      "casual": 2,
+      "alt": [
+        "Falo um bocadinho de português. (少しだけポルトガル語を話します)"
+      ]
+    },
+    {
+      "id": "pt-pt-s03",
+      "scene": "social",
+      "text": "Tens Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "Posso seguir-te no Instagram?",
+      "pronunciationTip": "テインシュ インスタグラム？",
+      "nuance": "tu 形の Tens 〜? で聞くと一気に距離が縮まる。",
+      "casual": 3,
+      "alt": [
+        "Qual é o teu Instagram? (インスタのアカウント教えて？)"
+      ]
+    },
+    {
+      "id": "pt-pt-s04",
+      "scene": "social",
+      "text": "Foi muito giro hoje!",
+      "ja": "今日めっちゃ楽しかった！",
+      "textbook": "Passei um dia muito agradável hoje.",
+      "pronunciationTip": "フォイ ムイントゥ ジール オージュ！",
+      "nuance": "ポルトガルらしい giro を使って「すごく素敵で楽しかったよ」と伝える別れ際の一言。",
+      "casual": 2,
+      "alt": [
+        "Adorei estar contigo! (一緒にいられて最高だった！)"
+      ]
+    },
+    {
+      "id": "pt-pt-s05",
+      "scene": "social",
+      "text": "O que gostas de fazer nos tempos livres?",
+      "ja": "休みの日は何をするのが好き？",
+      "textbook": "Quais são os teus passatempos?",
+      "pronunciationTip": "ウ ク ゴシュタシュ ドゥ ファゼール ヌシュ テンプシュ リーヴルシュ？",
+      "nuance": "カフェやバーでの雑談を広げる自然な質問。",
+      "casual": 2,
+      "alt": [
+        "O que vais fazer no fim de semana? (週末は何するの？)"
+      ]
+    },
+    {
+      "id": "pt-pt-s06",
+      "scene": "social",
+      "text": "Estou a adorar Lisboa!",
+      "ja": "リスボンが大好きになってきた！（満喫中！）",
+      "textbook": "Estou a gostar muito de Lisboa.",
+      "pronunciationTip": "シュトウ ア アドゥラール リシュボーア！",
+      "nuance": "旅行中に現地の人へ感想を伝えるときの最高のフレーズ。ポルトなら Porto に置き換えるだけ。",
+      "casual": 2,
+      "alt": [
+        "Portugal é lindo! (ポルトガルは本当に美しいね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-s07",
+      "scene": "social",
+      "text": "Gosto imenso da tua camisola!",
+      "ja": "そのニット（トップス）めっちゃいいね！",
+      "textbook": "A tua camisola é muito bonita.",
+      "pronunciationTip": "ゴシュトゥ イメンス ダ トゥア カミゾーラ！",
+      "nuance": "imenso（すごく・たくさん）は欧州ポルトガル語でよく使われる上品でおしゃれな強調語。",
+      "casual": 2,
+      "alt": [
+        "Que gira a tua mala! (そのバッグ可愛いね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-s08",
+      "scene": "social",
+      "text": "Vamos mantendo contacto!",
+      "ja": "また連絡取り合おうね！",
+      "textbook": "Mantenha-se em contacto.",
+      "pronunciationTip": "ヴァームシュ マンテンドゥ コンタクトゥ！",
+      "nuance": "仲良くなった相手との別れ際に自然につながる表現。",
+      "casual": 2,
+      "alt": [
+        "Falamos em breve! (またすぐ話そうね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-s09",
+      "scene": "social",
+      "text": "Recomendas algum sítio para ouvir fado?",
+      "ja": "ファドを聴けるおすすめの場所ある？",
+      "textbook": "Conhece uma boa casa de fado?",
+      "pronunciationTip": "フコメンダシュ アルグン シーティウ パラ オウヴィール ファードゥ？",
+      "nuance": "ポルトガルの伝統音楽ファドを地元の人に聞くと、穴場を嬉しそうに教えてくれる！",
+      "casual": 2,
+      "alt": [
+        "Qual é o teu restaurante favorito? (お気に入りのレストランはどこ？)"
+      ]
+    },
+    {
+      "id": "pt-pt-s10",
+      "scene": "social",
+      "text": "Temos de combinar outra vez!",
+      "ja": "また今度会う約束しようね！",
+      "textbook": "Devemos encontrar-nos novamente em breve.",
+      "pronunciationTip": "テームシュ ドゥ コンビナール オウトゥラ ヴェシュ！",
+      "nuance": "combinar（予定を合わせる・約束する）はポルトガル人の社交で超頻出の動詞。",
+      "casual": 2,
+      "alt": [
+        "Marcamos em breve! (またすぐ予定決めよう！)"
+      ]
+    },
+    {
+      "id": "pt-pt-b01",
+      "scene": "trouble",
+      "text": "Podes repetir, se faz favor?",
+      "ja": "もう一度言ってもらえる？",
+      "textbook": "Pode repetir o que disse, por favor?",
+      "pronunciationTip": "ポードゥシュ フプティール、ス ファシュ ファヴォール？",
+      "nuance": "母音が落ちやすく速く聞こえる欧州ポルトガル語で必須のお守りフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Desculpe, não ouvi bem. (すみません、よく聞こえませんでした)",
+        "Como? (えっ、もう一度？)"
+      ]
+    },
+    {
+      "id": "pt-pt-b02",
+      "scene": "trouble",
+      "text": "Mais devagar, se faz favor.",
+      "ja": "もう少しゆっくりお願いします。",
+      "textbook": "Pode falar um pouco mais devagar?",
+      "pronunciationTip": "マイシュ ドゥヴァガール、ス ファシュ ファヴォール",
+      "nuance": "短くて言いやすい！笑顔で言えばポルトガルの人はとても親切にゆっくり話してくれる。",
+      "casual": 1,
+      "alt": [
+        "Pode falar mais devagar? (もう少しゆっくり話していただけますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-b03",
+      "scene": "trouble",
+      "text": "Deixa-me pensar...",
+      "ja": "ちょっと考えさせて…",
+      "textbook": "Deixe-me refletir um momento.",
+      "pronunciationTip": "デイシャ・ム ペンサール…",
+      "nuance": "言葉を探しているときに沈黙せず自然につなげるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Deixa ver... (ちょっと見てみるね／えーっと…)"
+      ]
+    },
+    {
+      "id": "pt-pt-b04",
+      "scene": "trouble",
+      "text": "Como se diz isto em português?",
+      "ja": "これはポルトガル語で何て言いますか？",
+      "textbook": "Qual é a palavra em português para isto?",
+      "pronunciationTip": "コーム ス ディシュ イシュトゥ エイン プルトゥゲーシュ？",
+      "nuance": "目の前のものを指さしながら単語を覚えられる最強の学習フレーズ。",
+      "casual": 1,
+      "alt": [
+        "O que significa isso? (それはどういう意味ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-b05",
+      "scene": "trouble",
+      "text": "Pronto, é isso...",
+      "ja": "よし、まあそんな感じで…",
+      "textbook": "Bem, é basicamente isso.",
+      "pronunciationTip": "プロントゥ、エー イッス…",
+      "nuance": "Pronto（よし・まあ・それで）はポルトガル人が会話の区切りや繋ぎで無限に使う万能語！",
+      "casual": 3,
+      "alt": [
+        "Olha... (ねえ、あのね…)",
+        "Ou seja... (つまり…)"
+      ]
+    },
+    {
+      "id": "pt-pt-b06",
+      "scene": "trouble",
+      "text": "Não percebi bem.",
+      "ja": "ちょっとよくわかりませんでした。",
+      "textbook": "Não compreendi completamente.",
+      "pronunciationTip": "ナウン プルセビー ベイン",
+      "nuance": "欧州ポルトガル語では Não entendi より Não percebi が圧倒的に自然！",
+      "casual": 1,
+      "alt": [
+        "Não percebo. (わかりません)"
+      ]
+    },
+    {
+      "id": "pt-pt-b07",
+      "scene": "trouble",
+      "text": "Espera um bocadinho!",
+      "ja": "ちょっと待ってね！",
+      "textbook": "Aguarde um momento, por favor.",
+      "pronunciationTip": "シュペーラ ウン ブカディーニュ！",
+      "nuance": "um bocadinho（ちょっと少し）はポルトガル人が大好きな温かい表現（ブラジルの um pouquinho）。",
+      "casual": 2,
+      "alt": [
+        "Só um segundo! (ちょっと1秒だけ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-b08",
+      "scene": "trouble",
+      "text": "Não faço ideia!",
+      "ja": "全然わからないよ！",
+      "textbook": "Não tenho conhecimento disso.",
+      "pronunciationTip": "ナウン ファッス イデイア！",
+      "nuance": "知らないことを聞かれたときに軽く返せるネイティブ表現。",
+      "casual": 2,
+      "alt": [
+        "Não sei. (わかりません)"
+      ]
+    },
+    {
+      "id": "pt-pt-b09",
+      "scene": "trouble",
+      "text": "Olha, já agora...",
+      "ja": "あ、ところでさ…",
+      "textbook": "A propósito...",
+      "pronunciationTip": "オーリャ、ジャー アゴーラ…",
+      "nuance": "já agora（ついでに・ところで）は欧州ポルトガル語で話題を足すときの超自然なつなぎ言葉。",
+      "casual": 2,
+      "alt": [
+        "Já agora... (ついでに言うと…)"
+      ]
+    },
+    {
+      "id": "pt-pt-b10",
+      "scene": "trouble",
+      "text": "Podemos falar em português?",
+      "ja": "ポルトガル語で話してもいいですか？",
+      "textbook": "Importa-se que falemos em português?",
+      "pronunciationTip": "プデームシュ ファラール エイン プルトゥゲーシュ？",
+      "nuance": "リスボンでは英語で返されることも多いので、練習したいときに笑顔で切り出せる一言。",
+      "casual": 1,
+      "alt": [
+        "Quero praticar português! (ポルトガル語を練習したいんです！)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "pt-pt-basic-01",
+      "scene": "basics",
+      "text": "Olá!",
+      "ja": "こんにちは！",
+      "textbook": "Bom dia. / Boa tarde.",
+      "pronunciationTip": "オラー！",
+      "nuance": "時間帯を問わず使える一番親しみやすい基本の挨拶。",
+      "casual": 1,
+      "alt": [
+        "Bom dia! (おはよう！)",
+        "Boa tarde! (こんにちは！・午後)"
+      ]
+    },
+    {
+      "id": "pt-pt-basic-02",
+      "scene": "basics",
+      "text": "Obrigado! / Obrigada!",
+      "ja": "ありがとう！",
+      "textbook": "Muito obrigado.",
+      "pronunciationTip": "オブリガードゥ！（男性）／オブリガーダ！（女性）",
+      "nuance": "話し手が男性なら Obrigado、女性なら Obrigada を使うのがポルトガル語のルール！",
+      "casual": 1,
+      "alt": [
+        "Muito obrigado! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "pt-pt-basic-03",
+      "scene": "basics",
+      "text": "De nada!",
+      "ja": "どういたしまして！",
+      "textbook": "Não tem de quê.",
+      "pronunciationTip": "ドゥ ナーダ！",
+      "nuance": "お礼に対する定番の返し。お店などでより丁寧に言うなら Não tem de quê / Ora essa!",
+      "casual": 1,
+      "alt": [
+        "Ora essa! (いえいえ、とんでもない！)"
+      ]
+    },
+    {
+      "id": "pt-pt-basic-04",
+      "scene": "basics",
+      "text": "Desculpe!",
+      "ja": "すみません！／ごめんなさい！",
+      "textbook": "Peço desculpa.",
+      "pronunciationTip": "ドゥシュクルプ！",
+      "nuance": "道を聞く呼びかけから謝罪まで万能。親しい相手には Desculpa! を使う。",
+      "casual": 1,
+      "alt": [
+        "Com licença! (失礼します！)"
+      ]
+    },
+    {
+      "id": "pt-pt-basic-05",
+      "scene": "basics",
+      "text": "Se faz favor.",
+      "ja": "お願いします。",
+      "textbook": "Por favor.",
+      "pronunciationTip": "ス ファシュ ファヴォール",
+      "nuance": "ポルトガルで一番よく使われる丁寧な「お願いします」（短く Faz favor も頻出）。",
+      "casual": 1,
+      "alt": [
+        "Faz favor. (お願いします・少し軽め)",
+        "Por favor. (お願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-basic-06",
+      "scene": "basics",
+      "text": "Sim, obrigado.",
+      "ja": "はい、ありがとう。",
+      "textbook": "Sim. / Não.",
+      "pronunciationTip": "シン、オブリガードゥ",
+      "nuance": "肯定は Sim（シン）、否定は Não（ナウン）。断るときは Não, obrigado（いいえ、結構です）。",
+      "casual": 1,
+      "alt": [
+        "Não, obrigado. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "pt-pt-basic-07",
+      "scene": "basics",
+      "text": "Está muito bom!",
+      "ja": "とてもおいしいです！",
+      "textbook": "Está delicioso.",
+      "pronunciationTip": "シュター ムイントゥ ボウン！",
+      "nuance": "パステル・デ・ナタや魚料理を食べてすぐ褒められる定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Está delicioso! (絶品です！)"
+      ]
+    },
+    {
+      "id": "pt-pt-basic-08",
+      "scene": "basics",
+      "text": "Quanto custa isto?",
+      "ja": "これいくらですか？",
+      "textbook": "Qual é o preço disto?",
+      "pronunciationTip": "クワントゥ クシュタ イシュトゥ？",
+      "nuance": "市場や雑貨屋で値段を尋ねる一番シンプルで確実な表現。",
+      "casual": 1,
+      "alt": [
+        "Quanto é? (おいくらですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-basic-09",
+      "scene": "basics",
+      "text": "Está tudo bem!",
+      "ja": "大丈夫です！／元気です！",
+      "textbook": "Está tudo em ordem.",
+      "pronunciationTip": "シュター トゥードゥ ベイン！",
+      "nuance": "挨拶の返事としても「問題ないよ」の確認としても使える万能表現。",
+      "casual": 1,
+      "alt": [
+        "Está bem! (OK、大丈夫！)"
+      ]
+    },
+    {
+      "id": "pt-pt-basic-10",
+      "scene": "basics",
+      "text": "Adeus!",
+      "ja": "さようなら！",
+      "textbook": "Adeus, até logo.",
+      "pronunciationTip": "アデウシュ！",
+      "nuance": "別れ際の基本挨拶。お店を出るときは Obrigado, adeus!（ありがとう、さようなら！）が完璧。",
+      "casual": 1,
+      "alt": [
+        "Até já! (またすぐね！)",
+        "Resto de um bom dia! (よい一日を！)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1296 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#6366f1",
+      "desc": "ワルシャワやクラクフの日常でよく聞く自然な相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#38bdf8",
+      "desc": "Dzień dobryの先へ！ポーランド流の挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "カフェ・ミルクバー・ピエロギ店での注文＆お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "旧市街・ポーリッシュポタリー雑貨店・街歩きの表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "角を立てずに頼む・誘う・断るポーランド語表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫、をナチュラルに伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "趣味トークやSNS交換で距離を縮める表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "聞き取れなかったときにスマートにつなぐ表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "pl-r01",
+      "scene": "reactions",
+      "text": "Jasne!",
+      "ja": "もちろん！了解！",
+      "textbook": "Oczywiście.",
+      "pronunciationTip": "ヤスネ！",
+      "nuance": "ポーランド人が「OK！もちろん！」とテンポよく返すときの超定番表現。",
+      "casual": 2,
+      "alt": [
+        "Oczywiście! (もちろんです！・丁寧)",
+        "Pewnie! (きっと！もちろん！)"
+      ]
+    },
+    {
+      "id": "pl-r02",
+      "scene": "reactions",
+      "text": "Serio?!",
+      "ja": "マジで！？本当！？",
+      "textbook": "Naprawdę?",
+      "pronunciationTip": "セリオ？！",
+      "nuance": "友達同士やカジュアルな会話で1日に何度も出てくるリアルな驚き。",
+      "casual": 3,
+      "alt": [
+        "Naprawdę? (本当に？・丁寧)",
+        "Nie żartuj! (冗談でしょ！)"
+      ]
+    },
+    {
+      "id": "pl-r03",
+      "scene": "reactions",
+      "text": "Dokładnie!",
+      "ja": "まさにその通り！",
+      "textbook": "Zgadzam się.",
+      "pronunciationTip": "ドクワドニェ！",
+      "nuance": "相手の言葉に深く納得・同意したときにネイティブが必ず使う相づち。",
+      "casual": 2,
+      "alt": [
+        "Dokładnie tak! (まさにその通り！)",
+        "Masz rację! (君の言う通り！)"
+      ]
+    },
+    {
+      "id": "pl-r04",
+      "scene": "reactions",
+      "text": "Ale super!",
+      "ja": "めっちゃ最高じゃん！",
+      "textbook": "To jest wspaniałe.",
+      "pronunciationTip": "アレ スペル！",
+      "nuance": "Ale（なんて〜！）を前に付けるだけで一気にポーランド語ネイティブ感が出る！",
+      "casual": 2,
+      "alt": [
+        "Świetnie! (素晴らしい！)",
+        "Ekstra! (最高！)"
+      ]
+    },
+    {
+      "id": "pl-r05",
+      "scene": "reactions",
+      "text": "Aha, już rozumiem!",
+      "ja": "あー、なるほど分かった！",
+      "textbook": "Rozumiem.",
+      "pronunciationTip": "アハ、ユシュ ロズミエム！",
+      "nuance": "説明を聞いて「なるほど！」と腑に落ちたときの自然な相づち。",
+      "casual": 2,
+      "alt": [
+        "Aha, jasne! (あ、なるほどね！)",
+        "Wszystko jasne! (全部バッチリ分かった！)"
+      ]
+    },
+    {
+      "id": "pl-r06",
+      "scene": "reactions",
+      "text": "Nie wierzę!",
+      "ja": "信じられない！うそでしょ！",
+      "textbook": "To niemożliwe.",
+      "pronunciationTip": "ニェ ヴィェジェ！",
+      "nuance": "驚きのニュースや素敵なサプライズに出会ったときの感情豊かなリアクション。",
+      "casual": 3,
+      "alt": [
+        "Niemożliwe! (ありえない！)",
+        "Co ty mówisz! (何言ってるの！うそでしょ！)"
+      ]
+    },
+    {
+      "id": "pl-r07",
+      "scene": "reactions",
+      "text": "Brzmi świetnie!",
+      "ja": "それすごくいいね！",
+      "textbook": "To bardzo dobry pomysł.",
+      "pronunciationTip": "ブジミ シフィェトニェ！",
+      "nuance": "カフェや街歩きの提案にノリノリで応える、英語の Sounds great! にあたる表現。",
+      "casual": 2,
+      "alt": [
+        "Super pomysł! (最高のアイデア！)",
+        "Jestem za! (賛成！乗った！)"
+      ]
+    },
+    {
+      "id": "pl-r08",
+      "scene": "reactions",
+      "text": "Spoko!",
+      "ja": "大丈夫！気にしないで！",
+      "textbook": "Nie ma problemu.",
+      "pronunciationTip": "スポコ！",
+      "nuance": "ワルシャワやクラクフの若者が「平気だよ」「いいよ」「クールだね」と何でも使う万能語。",
+      "casual": 3,
+      "alt": [
+        "W porządku! (大丈夫ですよ！・丁寧)",
+        "Nie ma sprawy! (お安い御用だよ！)"
+      ]
+    },
+    {
+      "id": "pl-r09",
+      "scene": "reactions",
+      "text": "Ale pięknie!",
+      "ja": "うわ、すごくきれい！",
+      "textbook": "To jest bardzo piękne.",
+      "pronunciationTip": "アレ ピェンクニェ！",
+      "nuance": "クラクフの中央広場や可愛いポーリッシュポタリーを見たときに思わず出る感嘆詞。",
+      "casual": 2,
+      "alt": [
+        "Cudownie! (うっとりするほど素敵！)",
+        "Ślicznie! (とっても可愛い！)"
+      ]
+    },
+    {
+      "id": "pl-r10",
+      "scene": "reactions",
+      "text": "No właśnie!",
+      "ja": "ほんとそれ！だよね！",
+      "textbook": "Tak, dokładnie.",
+      "pronunciationTip": "ノ ヴワシニェ！",
+      "nuance": "日常会話で「そうそう、それが言いたかったの！」と強く共感するときの定番。",
+      "casual": 3,
+      "alt": [
+        "Właśnie! (まさに！)",
+        "Racja! (その通り！)"
+      ]
+    },
+    {
+      "id": "pl-g01",
+      "scene": "greetings",
+      "text": "Cześć, jak się masz?",
+      "ja": "やあ、元気？",
+      "textbook": "Dzień dobry, jak się pan ma?",
+      "pronunciationTip": "チェシチ、ヤク シェ マシュ？",
+      "nuance": "友達同士で一番よく使う挨拶。Cześć! は会うときも別れるときも使える！",
+      "casual": 3,
+      "alt": [
+        "Hej, co słychać? (やあ、最近どう？)",
+        "Jak leci? (調子どう？・超カジュアル)"
+      ]
+    },
+    {
+      "id": "pl-g02",
+      "scene": "greetings",
+      "text": "Wszystko super, dzięki! A u ciebie?",
+      "ja": "全部順調だよ、ありがとう！そっちは？",
+      "textbook": "Wszystko w porządku, dziękuję.",
+      "pronunciationTip": "フシストコ スペル、ジェンキ！ア ウ チェビェ？",
+      "nuance": "元気を聞かれたときの明るい定番返し。A u pana/pani? にすれば丁寧形になる。",
+      "casual": 2,
+      "alt": [
+        "W porządku, dzięki! (元気だよ、ありがとう！)",
+        "Jakoś leci! (ぼちぼちだよ！)"
+      ]
+    },
+    {
+      "id": "pl-g03",
+      "scene": "greetings",
+      "text": "Dzień dobry!",
+      "ja": "おはようございます！／こんにちは！",
+      "textbook": "Dzień dobry.",
+      "pronunciationTip": "ジェニ ドブルィ！",
+      "nuance": "ポーランドでは朝から夕方まで使える万能挨拶。お店に入ったらまず笑顔で言おう。",
+      "casual": 1,
+      "alt": [
+        "Dobry wieczór! (こんばんは！)",
+        "Hej! (やあ！・友達同士)"
+      ]
+    },
+    {
+      "id": "pl-g04",
+      "scene": "greetings",
+      "text": "Dobry wieczór!",
+      "ja": "こんばんは！",
+      "textbook": "Dobry wieczór.",
+      "pronunciationTip": "ドブルィ ヴィェチュル！",
+      "nuance": "夕方以降にレストランやバー、ホテルに入るときに必ず使いたい丁寧な挨拶。",
+      "casual": 1,
+      "alt": [
+        "Miłego wieczoru! (よい夜を！)",
+        "Dobranoc! (おやすみなさい)"
+      ]
+    },
+    {
+      "id": "pl-g05",
+      "scene": "greetings",
+      "text": "Kopę lat!",
+      "ja": "めちゃくちゃ久しぶり！",
+      "textbook": "Dawno się nie widzieliśmy.",
+      "pronunciationTip": "コペ ラット！",
+      "nuance": "直訳は「何十年も！」。ポーランド人が久しぶりの再会でよく使うユーモラスな挨拶。",
+      "casual": 3,
+      "alt": [
+        "Dawno się nie widzieliśmy! (久しぶりだね！)"
+      ]
+    },
+    {
+      "id": "pl-g06",
+      "scene": "greetings",
+      "text": "Miło mi cię poznać!",
+      "ja": "はじめまして！会えて嬉しいです！",
+      "textbook": "Bardzo mi miło pana poznać.",
+      "pronunciationTip": "ミウォ ミ チェ ポズナチ！",
+      "nuance": "初対面の自己紹介のあとに添える温かいひと言。短く Miło mi! だけでもOK。",
+      "casual": 2,
+      "alt": [
+        "Miło mi! (はじめまして！・万能)",
+        "Bardzo mi miło! (お会いできて光栄です！)"
+      ]
+    },
+    {
+      "id": "pl-g07",
+      "scene": "greetings",
+      "text": "Co u ciebie słychać?",
+      "ja": "最近どう？元気にしてた？",
+      "textbook": "Co słychać?",
+      "pronunciationTip": "ツォ ウ チェビェ スウィハチ？",
+      "nuance": "雑談を始めるときの王道フレーズ。短く Co tam?（最近どう？）もよく使われる。",
+      "casual": 3,
+      "alt": [
+        "Co tam? (最近どう？・超カジュアル)",
+        "Co nowego? (何か新しいことあった？)"
+      ]
+    },
+    {
+      "id": "pl-g08",
+      "scene": "greetings",
+      "text": "Miłego dnia!",
+      "ja": "よい一日を！",
+      "textbook": "Życzę miłego dnia.",
+      "pronunciationTip": "ミウェゴ ドニャ！",
+      "nuance": "カフェや雑貨屋さんを出るときに店員さんに言うと、必ず笑顔が返ってくる魔法のひと言。",
+      "casual": 1,
+      "alt": [
+        "Miłego weekendu! (よい週末を！)",
+        "Miłego wieczoru! (よい夜を！)"
+      ]
+    },
+    {
+      "id": "pl-g09",
+      "scene": "greetings",
+      "text": "Trzymaj się!",
+      "ja": "じゃあね、元気でね！",
+      "textbook": "Do zobaczenia.",
+      "pronunciationTip": "トシマイ シェ！",
+      "nuance": "友達と別れるときの定番。直訳は「しっかりね／元気でね」で、温かみがある。",
+      "casual": 3,
+      "alt": [
+        "Pa, pa! (バイバイ！)",
+        "Do zobaczenia! (またね！)"
+      ]
+    },
+    {
+      "id": "pl-g10",
+      "scene": "greetings",
+      "text": "Na razie, cześć!",
+      "ja": "それじゃまたね、バイバイ！",
+      "textbook": "Do zobaczenia wkrótce.",
+      "pronunciationTip": "ナ ラジェ、チェシチ！",
+      "nuance": "ワルシャワやクラクフの日常で最もよく聞くこなれた別れのあいさつ。",
+      "casual": 3,
+      "alt": [
+        "Do zobaczenia wkrótce! (またすぐね！)",
+        "Na razie! (またね！)"
+      ]
+    },
+    {
+      "id": "pl-c01",
+      "scene": "cafe",
+      "text": "Poproszę kawę z mlekiem.",
+      "ja": "カフェラテ（ミルク入りコーヒー）をお願いします。",
+      "textbook": "Chciałbym zamówić kawę z mlekiem.",
+      "pronunciationTip": "ポプロシェ カヴェ ズ ムレキエム",
+      "nuance": "Poproszę（〜をお願いします）はカフェやパン屋で一番自然で丁寧な注文の型！",
+      "casual": 1,
+      "alt": [
+        "Poproszę cappuccino. (カプチーノをお願いします)",
+        "Poproszę herbatę z cytryną. (レモンティーをお願いします)"
+      ]
+    },
+    {
+      "id": "pl-c02",
+      "scene": "cafe",
+      "text": "Poproszę pierogi ruskie.",
+      "ja": "ピエロギ・ルスキェをお願いします。",
+      "textbook": "Chciałbym zamówić pierogi ruskie.",
+      "pronunciationTip": "ポプロシェ ピエロギ ルスキェ",
+      "nuance": "ポーランド名物・じゃがいもとチーズの水餃子！ミルクバーやレストランの鉄板メニュー。",
+      "casual": 1,
+      "alt": [
+        "Poproszę żurek. (ジュレックをお願いします)",
+        "Poproszę sernik. (チーズケーキをお願いします)"
+      ]
+    },
+    {
+      "id": "pl-c03",
+      "scene": "cafe",
+      "text": "Na wynos, proszę.",
+      "ja": "テイクアウトでお願いします。",
+      "textbook": "Poproszę na wynos.",
+      "pronunciationTip": "ナ ヴィノス、プロシェ",
+      "nuance": "カフェやドーナツ店（ポンチキ）で持ち帰りを伝えるときの必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Na miejscu, proszę. (店内でお願いします)"
+      ]
+    },
+    {
+      "id": "pl-c04",
+      "scene": "cafe",
+      "text": "Czy jest wolny stolik dla dwóch osób?",
+      "ja": "2人用の空いている席はありますか？",
+      "textbook": "Czy mają państwo wolny stolik dla dwóch osób?",
+      "pronunciationTip": "チ イェスト ヴォルヌィ ストリク ドラ ドヴフ オスプ？",
+      "nuance": "クラクフやワルシャワの可愛いカフェやレストランに入ったときに聞く定番。",
+      "casual": 1,
+      "alt": [
+        "Czy tu jest wolne? (ここ空いてますか？)",
+        "Mam rezerwację. (予約しています)"
+      ]
+    },
+    {
+      "id": "pl-c05",
+      "scene": "cafe",
+      "text": "Co pan poleca?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "Co mógłby pan polecić?",
+      "pronunciationTip": "ツォ パン ポレツァ？",
+      "nuance": "店員さんが男性なら Co pan poleca?、女性なら Co pani poleca? を使うのがポーランド流！",
+      "casual": 1,
+      "alt": [
+        "Co pani poleca? (女性店員に聞くとき)",
+        "Co jest dzisiaj dobre? (今日のおすすめは何ですか？)"
+      ]
+    },
+    {
+      "id": "pl-c06",
+      "scene": "cafe",
+      "text": "Wodę niegazowaną, proszę.",
+      "ja": "炭酸なしのお水をお願いします。",
+      "textbook": "Poproszę wodę niegazowaną.",
+      "pronunciationTip": "ヴォデ ニェガゾヴァノン、プロシェ",
+      "nuance": "炭酸入りは gazowaną、炭酸なしは niegazowaną。レストランでよく聞かれる。",
+      "casual": 1,
+      "alt": [
+        "Wodę gazowaną, proszę. (炭酸水をお願いします)"
+      ]
+    },
+    {
+      "id": "pl-c07",
+      "scene": "cafe",
+      "text": "Na zdrowie!",
+      "ja": "乾杯！",
+      "textbook": "Na zdrowie!",
+      "pronunciationTip": "ナ ズドロヴィェ！",
+      "nuance": "ポーランドの乾杯の掛け声！くしゃみをした人への「お大事に！」としても使う。",
+      "casual": 2,
+      "alt": [
+        "Smacznego! (いただきます！／召し上がれ！)"
+      ]
+    },
+    {
+      "id": "pl-c08",
+      "scene": "cafe",
+      "text": "Było przepyszne!",
+      "ja": "めちゃくちゃおいしかったです！",
+      "textbook": "Jedzenie było bardzo smaczne.",
+      "pronunciationTip": "ブィウォ プシェピシュネ！",
+      "nuance": "食後に店員さんに伝えるとすごく喜ばれる、最上級の「おいしい！」表現。",
+      "casual": 1,
+      "alt": [
+        "Bardzo dobre! (すごくおいしい！)",
+        "Pyszne! (おいしい！)"
+      ]
+    },
+    {
+      "id": "pl-c09",
+      "scene": "cafe",
+      "text": "Poproszę rachunek.",
+      "ja": "お会計をお願いします。",
+      "textbook": "Czy mogę prosić o rachunek?",
+      "pronunciationTip": "ポプロシェ ラフネク",
+      "nuance": "レストランでテーブル会計を頼むときのシンプルで丁寧な定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Rachunek, proszę. (お会計お願いします)",
+        "Czy możemy zapłacić osobno? (別々に払えますか？)"
+      ]
+    },
+    {
+      "id": "pl-c10",
+      "scene": "cafe",
+      "text": "Czy mogę zapłacić kartą?",
+      "ja": "カードで払えますか？",
+      "textbook": "Czy przyjmują państwo płatność kartą?",
+      "pronunciationTip": "チ モゲ ザプワチチ カルトン？",
+      "nuance": "ポーランドは超キャッシュレス社会！短く Kartą, proszę.（カードでお願いします）でも通じる。",
+      "casual": 1,
+      "alt": [
+        "Kartą, proszę. (カードでお願いします)",
+        "Gotówką, proszę. (現金でお願いします)"
+      ]
+    },
+    {
+      "id": "pl-t01",
+      "scene": "travel",
+      "text": "Przepraszam, gdzie jest Stare Miasto?",
+      "ja": "すみません、旧市街はどこですか？",
+      "textbook": "Przepraszam, jak dojść na Stare Miasto?",
+      "pronunciationTip": "プシェプラシャム、グジェ イェスト スタレ ミャスト？",
+      "nuance": "ワルシャワでもクラクフでも使える街歩きの基本！地名を入れ替えればどこでも聞ける。",
+      "casual": 1,
+      "alt": [
+        "Gdzie jest Rynek Główny? (中央広場はどこですか？)",
+        "Gdzie jest dworzec główny? (中央駅はどこですか？)"
+      ]
+    },
+    {
+      "id": "pl-t02",
+      "scene": "travel",
+      "text": "Czy ten tramwaj jedzie do centrum?",
+      "ja": "このトラムは中心部へ行きますか？",
+      "textbook": "Czy ten tramwaj jedzie w stronę centrum?",
+      "pronunciationTip": "チ テン トラムヴァイ イェジェ ド ツェントルム？",
+      "nuance": "ワルシャワやクラクフのトラム移動で方向を確認するときの必須表現。",
+      "casual": 1,
+      "alt": [
+        "Gdzie mam wysiąść? (どこで降りればいいですか？)",
+        "Czy to jest dobry kierunek? (この方向で合っていますか？)"
+      ]
+    },
+    {
+      "id": "pl-t03",
+      "scene": "travel",
+      "text": "Poproszę jeden bilet normalny.",
+      "ja": "大人用の切符を1枚お願いします。",
+      "textbook": "Chciałbym kupić jeden bilet normalny.",
+      "pronunciationTip": "ポプロシェ イェデン ビレット ノルマルヌィ",
+      "nuance": "トラムやバス、美術館の窓口で通常料金のチケットを買うときの定番表現。",
+      "casual": 1,
+      "alt": [
+        "Poproszę dwa bilety. (チケットを2枚お願いします)",
+        "Czy jest bilet ulgowy? (割引チケットはありますか？)"
+      ]
+    },
+    {
+      "id": "pl-t04",
+      "scene": "travel",
+      "text": "Ile to kosztuje?",
+      "ja": "これはいくらですか？",
+      "textbook": "Przepraszam, ile to kosztuje?",
+      "pronunciationTip": "イレ ト コシュトゥイェ？",
+      "nuance": "ポーリッシュポタリー（ボレスワヴィエツ陶器）や雑貨店で値段を聞くときの鉄板！",
+      "casual": 1,
+      "alt": [
+        "Ile kosztuje ten kubek? (このマグカップはいくらですか？)",
+        "Wezmę to! (これを買います！)"
+      ]
+    },
+    {
+      "id": "pl-t05",
+      "scene": "travel",
+      "text": "Tylko się rozglądam, dziękuję.",
+      "ja": "見ているだけです、ありがとうございます。",
+      "textbook": "Dziękuję, tylko oglądam.",
+      "pronunciationTip": "ティルコ シェ ロズグロンダム、ジェンクイェ",
+      "nuance": "雑貨屋さんやセレクトショップで店員さんに声をかけられたときのスマートな返し。",
+      "casual": 1,
+      "alt": [
+        "Tylko oglądam, dzięki. (ちょっと見てるだけです)"
+      ]
+    },
+    {
+      "id": "pl-t06",
+      "scene": "travel",
+      "text": "Czy może pan zrobić nam zdjęcie?",
+      "ja": "私たちの写真を撮ってもらえますか？",
+      "textbook": "Czy mógłby pan zrobić nam zdjęcie?",
+      "pronunciationTip": "チ モジェ パン ズロビチ ナム ズジェンチェ？",
+      "nuance": "旧市街のカラフルな街並みで写真をお願いするときの定番（相手が女性なら pani）。",
+      "casual": 1,
+      "alt": [
+        "Czy może pani zrobić nam zdjęcie? (女性にお願いするとき)",
+        "Czy można tu robić zdjęcia? (ここで写真を撮ってもいいですか？)"
+      ]
+    },
+    {
+      "id": "pl-t07",
+      "scene": "travel",
+      "text": "Przepraszam, gdzie jest toaleta?",
+      "ja": "すみません、トイレはどこですか？",
+      "textbook": "Przepraszam, gdzie znajduje się toaleta?",
+      "pronunciationTip": "プシェプラシャム、グジェ イェスト トアレタ？",
+      "nuance": "カフェ・駅・ショッピングモールで必ず役立つ丁寧な基本表現。",
+      "casual": 1,
+      "alt": [
+        "Gdzie jest łazienka? (お手洗いはどこですか？・ややカジュアル)"
+      ]
+    },
+    {
+      "id": "pl-t08",
+      "scene": "travel",
+      "text": "Czy może to pani zapakować na prezent?",
+      "ja": "プレゼント用に包んでもらえますか？",
+      "textbook": "Czy można zapakować to na prezent?",
+      "pronunciationTip": "チ モジェ ト パニ ザパコヴァチ ナ プレゼント？",
+      "nuance": "雑貨や陶器をお土産に買うときに大活躍！壊れ物には dobrze zapakować（しっかり包む）も便利。",
+      "casual": 1,
+      "alt": [
+        "Poproszę reklamówkę. (袋をお願いします)",
+        "Czy ma pani inny kolor? (他の色はありますか？)"
+      ]
+    },
+    {
+      "id": "pl-t09",
+      "scene": "travel",
+      "text": "Czy mogę tu zostawić walizkę?",
+      "ja": "ここにスーツケースを預けられますか？",
+      "textbook": "Czy mogę zostawić tutaj bagaż?",
+      "pronunciationTip": "チ モゲ トゥ ゾスタヴィチ ヴァリスケ？",
+      "nuance": "ホテルのフロントでチェックイン前・後に荷物を預かってもらいたいときの定番。",
+      "casual": 1,
+      "alt": [
+        "Jakie jest hasło do Wi-Fi? (Wi-Fiのパスワードは何ですか？)",
+        "O której jest śniadanie? (朝食は何時ですか？)"
+      ]
+    },
+    {
+      "id": "pl-t10",
+      "scene": "travel",
+      "text": "Przepraszam, czy wysiada pan?",
+      "ja": "すみません、次で降りますか？",
+      "textbook": "Przepraszam, czy pan teraz wysiada?",
+      "pronunciationTip": "プシェプラシャム、チ ヴィシャダ パン？",
+      "nuance": "混雑したトラムやバスで降り口へ進むときに必ず使うポーランド流マナー（女性には pani）。",
+      "casual": 1,
+      "alt": [
+        "Przepraszam, przechodzę! (すみません、通ります！)"
+      ]
+    },
+    {
+      "id": "pl-q01",
+      "scene": "requests",
+      "text": "Mogę cię o coś poprosić?",
+      "ja": "ちょっとお願いしてもいい？",
+      "textbook": "Czy mogę pana o coś poprosić?",
+      "pronunciationTip": "モゲ チェ オ ツォシ ポプロシチ？",
+      "nuance": "友達や親しい人に何か頼みごとをするときの自然な切り出し方。",
+      "casual": 2,
+      "alt": [
+        "Mam małą prośbę. (ちょっとお願いがあるんだけど)"
+      ]
+    },
+    {
+      "id": "pl-q02",
+      "scene": "requests",
+      "text": "Skoczymy na kawę?",
+      "ja": "ちょっとコーヒー飲みに行かない？",
+      "textbook": "Czy chcesz pójść na kawę?",
+      "pronunciationTip": "スコチムィ ナ カヴェ？",
+      "nuance": "直訳は「コーヒーに飛び込まない？」。ワルシャワのカフェ巡りにぴったりのこなれた誘い方！",
+      "casual": 3,
+      "alt": [
+        "Idziemy na kawę? (カフェ行こうか？)",
+        "Wyskoczymy na piwo? (ちょっとビール飲みに行かない？)"
+      ]
+    },
+    {
+      "id": "pl-q03",
+      "scene": "requests",
+      "text": "Kiedy ci pasuje?",
+      "ja": "いつが都合いい？",
+      "textbook": "Kiedy będzie panu pasować?",
+      "pronunciationTip": "キェディ チ パスイェ？",
+      "nuance": "待ち合わせや食事の日程を調整するときの超定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Masz jutro czas? (明日時間ある？)",
+        "Pasuje mi! (私もちょうどいいよ！)"
+      ]
+    },
+    {
+      "id": "pl-q04",
+      "scene": "requests",
+      "text": "Chętnie, ale dzisiaj nie mogę.",
+      "ja": "ぜひ行きたいんだけど、今日は無理なんだ。",
+      "textbook": "Niestety dzisiaj nie mam czasu.",
+      "pronunciationTip": "ヘントニェ、アレ ジシャイ ニェ モゲ",
+      "nuance": "気持ちは前向きであることを伝えつつ、角を立てずに断るスマートな表現。",
+      "casual": 2,
+      "alt": [
+        "Niestety nie dam rady. (残念ながらちょっと難しくて)",
+        "Szkoda, ale mam już plany. (残念だけどもう予定があって)"
+      ]
+    },
+    {
+      "id": "pl-q05",
+      "scene": "requests",
+      "text": "To może następnym razem!",
+      "ja": "じゃあまた今度ね！",
+      "textbook": "Może następnym razem.",
+      "pronunciationTip": "ト モジェ ナステンプヌィム ラゼム！",
+      "nuance": "予定が合わなかったときに明るく次につなげる定番フォロー。",
+      "casual": 2,
+      "alt": [
+        "Innym razem na pewno! (次は絶対にね！)"
+      ]
+    },
+    {
+      "id": "pl-q06",
+      "scene": "requests",
+      "text": "Pomożesz mi z tym?",
+      "ja": "これ手伝ってくれる？",
+      "textbook": "Czy mógłby mi pan w tym pomóc?",
+      "pronunciationTip": "ポモジェシュ ミ ズ ティム？",
+      "nuance": "友達に気軽にヘルプを頼むときの表現。丁寧にするなら Czy może mi pan/pani pomóc?",
+      "casual": 2,
+      "alt": [
+        "Czy może mi pan pomóc? (手伝っていただけますか？・丁寧)"
+      ]
+    },
+    {
+      "id": "pl-q07",
+      "scene": "requests",
+      "text": "Poczekaj chwilkę!",
+      "ja": "ちょっと待ってね！",
+      "textbook": "Proszę chwilę poczekać.",
+      "pronunciationTip": "ポチェカイ フヴィルケ！",
+      "nuance": "相手を少し待たせるときのやわらかい言い方。丁寧形は Chwileczkę, proszę.",
+      "casual": 2,
+      "alt": [
+        "Chwileczkę, proszę! (少々お待ちください！)",
+        "Zaraz wracam! (すぐ戻るね！)"
+      ]
+    },
+    {
+      "id": "pl-q08",
+      "scene": "requests",
+      "text": "Czy mogę tu usiąść?",
+      "ja": "ここに座ってもいいですか？",
+      "textbook": "Czy można tutaj usiąść?",
+      "pronunciationTip": "チ モゲ トゥ ウションシチ？",
+      "nuance": "カフェや電車で隣の席が空いているか確認するときの礼儀正しい表現。",
+      "casual": 1,
+      "alt": [
+        "Czy to miejsce jest wolne? (この席空いてますか？)"
+      ]
+    },
+    {
+      "id": "pl-q09",
+      "scene": "requests",
+      "text": "Śmiało, proszę bardzo!",
+      "ja": "どうぞどうぞ、遠慮しないで！",
+      "textbook": "Oczywiście, proszę bardzo.",
+      "pronunciationTip": "シミャウォ、プロシェ バルゾ！",
+      "nuance": "Śmiało（遠慮なく！）を添えると、とても親切でオープンな響きになる。",
+      "casual": 2,
+      "alt": [
+        "Proszę bardzo! (どうぞ！)",
+        "Jasne, nie ma problemu! (もちろん、問題ないよ！)"
+      ]
+    },
+    {
+      "id": "pl-q10",
+      "scene": "requests",
+      "text": "Wielkie dzięki, jesteś kochany!",
+      "ja": "本当にありがとう、優しすぎる！",
+      "textbook": "Bardzo dziękuję za pomoc.",
+      "pronunciationTip": "ヴィェルキェ ジェンキ、イェステシ コハヌィ！",
+      "nuance": "親切にしてくれた友達への心からの感謝（女性相手なら jesteś kochana!）。",
+      "casual": 3,
+      "alt": [
+        "Wielkie dzięki, jesteś kochana! (女性相手)",
+        "Dzięki wielkie! (ほんとにありがとう！)"
+      ]
+    },
+    {
+      "id": "pl-f01",
+      "scene": "feelings",
+      "text": "Bardzo się cieszę!",
+      "ja": "すごく嬉しいよ！",
+      "textbook": "Jestem bardzo szczęśliwy.",
+      "pronunciationTip": "バルゾ シェ チェシェ！",
+      "nuance": "嬉しい出来事や再会の喜びを素直に伝える、ポーランド語の定番表現。",
+      "casual": 2,
+      "alt": [
+        "Ale fajnie! (わあ、いいね！)",
+        "Super wiadomość! (最高のニュースだね！)"
+      ]
+    },
+    {
+      "id": "pl-f02",
+      "scene": "feelings",
+      "text": "Bardzo przepraszam!",
+      "ja": "本当にごめんなさい！",
+      "textbook": "Najmocniej przepraszam.",
+      "pronunciationTip": "バルゾ プシェプラシャム！",
+      "nuance": "遅刻や失敗をしっかり謝るときの丁寧で誠実な表現。友達同士なら Sorki! も使う。",
+      "casual": 1,
+      "alt": [
+        "Przepraszam za spóźnienie! (遅れてすみません！)",
+        "Sorki! (ごめんね！・超カジュアル)"
+      ]
+    },
+    {
+      "id": "pl-f03",
+      "scene": "feelings",
+      "text": "Przykro mi.",
+      "ja": "それは残念だね…／お気の毒に。",
+      "textbook": "Bardzo mi przykro.",
+      "pronunciationTip": "プシクロ ミ",
+      "nuance": "相手のつらい出来事や失敗にそっと寄り添う、優しくて誠実な共感フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Ale szkoda! (もったいない／残念だね！)"
+      ]
+    },
+    {
+      "id": "pl-f04",
+      "scene": "feelings",
+      "text": "Nic się nie stało!",
+      "ja": "全然大丈夫だよ！気にしないで！",
+      "textbook": "To nic takiego.",
+      "pronunciationTip": "ニツ シェ ニェ スタウォ！",
+      "nuance": "謝られたときに「何事も起きてないよ＝気にしないで！」と明るく返す超定番。",
+      "casual": 2,
+      "alt": [
+        "Nie ma za co przepraszać! (謝る必要ないよ！)",
+        "Spoko, luz! (平気だよ、気楽にいこう！)"
+      ]
+    },
+    {
+      "id": "pl-f05",
+      "scene": "feelings",
+      "text": "Trzymam kciuki!",
+      "ja": "応援してるよ！頑張ってね！",
+      "textbook": "Życzę powodzenia.",
+      "pronunciationTip": "トシマン クチュキ！",
+      "nuance": "直訳は「親指を握っているよ」。試験や大事な予定がある相手へのポーランド流エール！",
+      "casual": 2,
+      "alt": [
+        "Powodzenia! (幸運を祈るよ！)",
+        "Dasz radę! (君ならできるよ！)"
+      ]
+    },
+    {
+      "id": "pl-f06",
+      "scene": "feelings",
+      "text": "Padam ze zmęczenia.",
+      "ja": "もうヘトヘトで倒れそう…。",
+      "textbook": "Jestem bardzo zmęczony.",
+      "pronunciationTip": "パダム ゼ ズメンチェニャ",
+      "nuance": "クラクフやワルシャワを一日中歩き回ったあとにぴったりなネイティブ表現。",
+      "casual": 3,
+      "alt": [
+        "Jestem zmęczony. (疲れたよ・男性)",
+        "Jestem zmęczona. (疲れたよ・女性)"
+      ]
+    },
+    {
+      "id": "pl-f07",
+      "scene": "feelings",
+      "text": "Gratulacje! Super robota!",
+      "ja": "おめでとう！すごいね！",
+      "textbook": "Serdecznie gratuluję.",
+      "pronunciationTip": "グラトゥラツィェ！スペル ロボタ！",
+      "nuance": "相手の成功や頑張りを明るくお祝いするときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Brawo! (ブラボー！すごい！)"
+      ]
+    },
+    {
+      "id": "pl-f08",
+      "scene": "feelings",
+      "text": "Nie mogę się doczekać!",
+      "ja": "もう待ちきれないよ！",
+      "textbook": "Z niecierpliwością na to czekam.",
+      "pronunciationTip": "ニェ モゲ シェ ドチェカチ！",
+      "nuance": "旅行やイベント、カフェ巡りが楽しみでワクワクしているときの定番。",
+      "casual": 2,
+      "alt": [
+        "Już nie mogę się doczekać! (もう待ちきれない！)"
+      ]
+    },
+    {
+      "id": "pl-f09",
+      "scene": "feelings",
+      "text": "Nie martw się, wszystko będzie dobrze.",
+      "ja": "心配しないで、きっとうまくいくよ。",
+      "textbook": "Proszę się nie martwić, wszystko się ułoży.",
+      "pronunciationTip": "ニェ マルトフ シェ、フシストコ ベンジェ ドブジェ",
+      "nuance": "落ち込んでいる友達を温かく励ますときの定番フォロー。",
+      "casual": 2,
+      "alt": [
+        "Będzie dobrze! (きっと大丈夫だよ！)",
+        "Wszystko się ułoży! (全部うまく収まるよ！)"
+      ]
+    },
+    {
+      "id": "pl-f10",
+      "scene": "feelings",
+      "text": "Dzisiaj było super!",
+      "ja": "今日めっちゃ楽しかった！",
+      "textbook": "Dzisiejszy dzień był bardzo udany.",
+      "pronunciationTip": "ジシャイ ブィウォ スペル！",
+      "nuance": "街歩きや食事を楽しんだあとに笑顔で伝えたいシンプルで温かい感想。",
+      "casual": 2,
+      "alt": [
+        "Świetnie się bawiłem! (すごく楽しんだよ！・男性)",
+        "Świetnie się bawiłam! (すごく楽しんだよ！・女性)"
+      ]
+    },
+    {
+      "id": "pl-s01",
+      "scene": "social",
+      "text": "Skąd jesteś?",
+      "ja": "どこの出身なの？",
+      "textbook": "Skąd pan pochodzi?",
+      "pronunciationTip": "スコント イェステシ？",
+      "nuance": "カフェやイベントで新しく知り合った人と話すときの定番の質問。",
+      "casual": 2,
+      "alt": [
+        "Jestem z Japonii. (日本出身です)",
+        "Skąd pan pochodzi? (どちらのご出身ですか？・丁寧)"
+      ]
+    },
+    {
+      "id": "pl-s02",
+      "scene": "social",
+      "text": "Dopiero uczę się polskiego.",
+      "ja": "ポーランド語はまだ勉強中なんです。",
+      "textbook": "Nadal uczę się języka polskiego.",
+      "pronunciationTip": "ドピェロ ウチェ シェ ポルスキェゴ",
+      "nuance": "「ポーランド語上手だね！」と褒められたときに笑顔で返せる鉄板フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Polski jest trudny, ale piękny! (ポーランド語は難しいけど美しいですね！)",
+        "Mówię tylko trochę po polsku. (少しだけ話せます)"
+      ]
+    },
+    {
+      "id": "pl-s03",
+      "scene": "social",
+      "text": "Masz Instagrama?",
+      "ja": "インスタやってる？",
+      "textbook": "Czy korzystasz z Instagrama?",
+      "pronunciationTip": "マシュ インスタグラマ？",
+      "nuance": "ポーランド語では Instagram も格変化して Instagrama になるのがネイティブ流！",
+      "casual": 3,
+      "alt": [
+        "Mogę cię dodać na Instagramie? (インスタ追加してもいい？)",
+        "Masz WhatsAppa? (WhatsAppやってる？)"
+      ]
+    },
+    {
+      "id": "pl-s04",
+      "scene": "social",
+      "text": "Bardzo podoba mi się Kraków!",
+      "ja": "クラクフがすごく気に入りました！",
+      "textbook": "Kraków to bardzo piękne miasto.",
+      "pronunciationTip": "バルゾ ポドバ ミ シェ クラクフ！",
+      "nuance": "Kraków を Warszawa（ワルシャワ）や Polska（ポーランド）に変えても大喜びされる！",
+      "casual": 1,
+      "alt": [
+        "Uwielbiam Warszawę! (ワルシャワ大好き！)",
+        "Polska jest piękna! (ポーランドは美しいですね！)"
+      ]
+    },
+    {
+      "id": "pl-s05",
+      "scene": "social",
+      "text": "Co lubisz robić w wolnym czasie?",
+      "ja": "休みの日は何するのが好き？",
+      "textbook": "Jakie ma pan zainteresowania?",
+      "pronunciationTip": "ツォ ルビシュ ロビチ ヴ ヴォルヌィム チャシェ？",
+      "nuance": "趣味のトークを広げる自然な質問。カフェや旅行の話題につながりやすい。",
+      "casual": 2,
+      "alt": [
+        "Jakie masz hobby? (趣味は何？)"
+      ]
+    },
+    {
+      "id": "pl-s06",
+      "scene": "social",
+      "text": "Polecisz jakąś fajną kawiarnię?",
+      "ja": "おすすめの可愛いカフェってある？",
+      "textbook": "Czy może pan polecić dobrą kawiarnię?",
+      "pronunciationTip": "ポレチシュ ヤコンシ ファイノン カヴィアルニェ？",
+      "nuance": "地元の人お気に入りの隠れ家カフェや雑貨屋を聞き出す最強の雑談フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Gdzie są najlepsze pierogi? (一番おいしいピエロギはどこ？)",
+        "Gdzie warto pójść? (どこに行くのがおすすめ？)"
+      ]
+    },
+    {
+      "id": "pl-s07",
+      "scene": "social",
+      "text": "Masz super styl!",
+      "ja": "ファッションすごくおしゃれだね！",
+      "textbook": "Ma pan świetny styl.",
+      "pronunciationTip": "マシュ スペル スティル！",
+      "nuance": "おしゃれな雑貨やコーディネートをサラッと褒めて会話を弾ませる表現。",
+      "casual": 3,
+      "alt": [
+        "Świetnie wyglądasz! (すごく素敵だね！)",
+        "Ładne zdjęcie! (いい写真だね！)"
+      ]
+    },
+    {
+      "id": "pl-s08",
+      "scene": "social",
+      "text": "Wyślę ci te zdjęcia!",
+      "ja": "あの写真送るね！",
+      "textbook": "Prześlę ci te fotografie.",
+      "pronunciationTip": "ヴィシレ チ テ ズジェンチャ！",
+      "nuance": "一緒に撮った写真をチャットやDMで送る約束をするときの自然なひと言。",
+      "casual": 2,
+      "alt": [
+        "Bądźmy w kontakcie! (また連絡しようね！)",
+        "Odezwij się! (連絡してね！)"
+      ]
+    },
+    {
+      "id": "pl-s09",
+      "scene": "social",
+      "text": "Byłeś kiedyś w Japonii?",
+      "ja": "日本に行ったことある？",
+      "textbook": "Czy był pan kiedyś w Japonii?",
+      "pronunciationTip": "ブィウェシュ キェディシ ヴ ヤポニイ？",
+      "nuance": "親日家が多いポーランドで必ず盛り上がる鉄板質問（女性相手なら Byłaś kiedyś...）。",
+      "casual": 2,
+      "alt": [
+        "Byłaś kiedyś w Japonii? (女性相手)",
+        "Lubisz japońską kuchnię? (日本食は好き？)"
+      ]
+    },
+    {
+      "id": "pl-s10",
+      "scene": "social",
+      "text": "Dzięki za świetny dzień!",
+      "ja": "楽しい一日をありがとう！",
+      "textbook": "Dziękuję za mile spędzony dzień.",
+      "pronunciationTip": "ジェンキ ザ シフィェトヌィ ジェニ！",
+      "nuance": "一緒に街歩きやカフェ巡りをしたあとの別れ際やメッセージにぴったりのひと言。",
+      "casual": 2,
+      "alt": [
+        "Fajnie było się spotkać! (会えてよかったよ！)"
+      ]
+    },
+    {
+      "id": "pl-b01",
+      "scene": "trouble",
+      "text": "Przepraszam, nie rozumiem.",
+      "ja": "すみません、分かりません。",
+      "textbook": "Przepraszam, ale nie rozumiem.",
+      "pronunciationTip": "プシェプラシャム、ニェ ロズミエム",
+      "nuance": "聞き取れなかったときに落ち着いて伝える、一番大切で安心なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Nie dosłyszałem. (よく聞こえませんでした・男性)",
+        "Nie dosłyszałam. (よく聞こえませんでした・女性)"
+      ]
+    },
+    {
+      "id": "pl-b02",
+      "scene": "trouble",
+      "text": "Czy może pan powtórzyć?",
+      "ja": "もう一度言ってもらえますか？",
+      "textbook": "Czy mógłby pan to powtórzyć?",
+      "pronunciationTip": "チ モジェ パン ポフトゥジチ？",
+      "nuance": "もう一回聞きたいときの丁寧な表現（相手が女性なら pani）。短く Jeszcze raz, proszę. も便利。",
+      "casual": 1,
+      "alt": [
+        "Jeszcze raz, proszę. (もう一度お願いします)",
+        "Słucham? (えっ、何とおっしゃいましたか？)"
+      ]
+    },
+    {
+      "id": "pl-b03",
+      "scene": "trouble",
+      "text": "Proszę mówić trochę wolniej.",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Czy może pan mówić nieco wolniej?",
+      "pronunciationTip": "プロシェ ムヴィチ トロヘ ヴォルニェイ",
+      "nuance": "相手の話すスピードが速いときに笑顔で頼めば、親切にゆっくり話してくれる！",
+      "casual": 1,
+      "alt": [
+        "Wolniej, proszę. (ゆっくりお願いします)"
+      ]
+    },
+    {
+      "id": "pl-b04",
+      "scene": "trouble",
+      "text": "Jak to się mówi po polsku?",
+      "ja": "これはポーランド語で何と言いますか？",
+      "textbook": "Jak to się nazywa po polsku?",
+      "pronunciationTip": "ヤク ト シェ ムヴィ ポ ポルスク？",
+      "nuance": "カフェのメニューや雑貨を指さしながら楽しく語彙を増やせる万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Co to znaczy? (それはどういう意味ですか？)"
+      ]
+    },
+    {
+      "id": "pl-b05",
+      "scene": "trouble",
+      "text": "Czy mówi pan po angielsku?",
+      "ja": "英語は話せますか？",
+      "textbook": "Czy zna pan język angielski?",
+      "pronunciationTip": "チ ムヴィ パン ポ アンギェルスク？",
+      "nuance": "困ったときの救世主（女性には pani）。ワルシャワやクラクフの若い世代は英語が堪能な人が多い。",
+      "casual": 1,
+      "alt": [
+        "Czy mówi pani po angielsku? (女性に聞くとき)",
+        "Mówisz po angielsku? (英語話せる？・カジュアル)"
+      ]
+    },
+    {
+      "id": "pl-b06",
+      "scene": "trouble",
+      "text": "No, jakby to powiedzieć...",
+      "ja": "えっと、何て言ったらいいかな…",
+      "textbook": "Proszę dać mi chwilę do namysłu.",
+      "pronunciationTip": "ノ、ヤクブィ ト ポヴィェジェチ…",
+      "nuance": "言葉に詰まったときにネイティブらしく間をつなぐ自然なフィラー表現。",
+      "casual": 2,
+      "alt": [
+        "Chwileczkę, myślę... (ちょっと考えてる…)"
+      ]
+    },
+    {
+      "id": "pl-b07",
+      "scene": "trouble",
+      "text": "W sumie...",
+      "ja": "というか…／結局のところ…",
+      "textbook": "W gruncie rzeczy...",
+      "pronunciationTip": "ヴ スミェ…",
+      "nuance": "ポーランド人の日常会話で1番よく聞くつなぎ言葉！自分の意見を柔らかく言うときに便利。",
+      "casual": 2,
+      "alt": [
+        "Tak przy okazji... (ところで…)",
+        "Właściwie... (実は…)"
+      ]
+    },
+    {
+      "id": "pl-b08",
+      "scene": "trouble",
+      "text": "Zgubiłem się.",
+      "ja": "道に迷ってしまいました。",
+      "textbook": "Przepraszam, zgubiłem drogę.",
+      "pronunciationTip": "ズグビウェム シェ",
+      "nuance": "旧市街の路地で迷ったときにすぐ助けを求められるフレーズ（女性は Zgubiłam się.）。",
+      "casual": 1,
+      "alt": [
+        "Zgubiłam się. (女性形)",
+        "Czy może pan pokazać na mapie? (地図で指してもらえますか？)"
+      ]
+    },
+    {
+      "id": "pl-b09",
+      "scene": "trouble",
+      "text": "Aha, teraz rozumiem! Bardzo dziękuję!",
+      "ja": "あ、分かりました！本当にありがとうございます！",
+      "textbook": "Teraz wszystko rozumiem, dziękuję.",
+      "pronunciationTip": "アハ、テラス ロズミエム！バルゾ ジェンクイェ！",
+      "nuance": "親切に教えてもらって理解できたときに笑顔で返す締めくくりフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Wszystko jasne, dziękuję! (バッチリ分かりました、ありがとう！)"
+      ]
+    },
+    {
+      "id": "pl-b10",
+      "scene": "trouble",
+      "text": "Czy może pan to napisać tutaj?",
+      "ja": "ここに書いてもらえますか？",
+      "textbook": "Czy mógłby pan to tutaj zapisać?",
+      "pronunciationTip": "チ モジェ パン ト ナピサチ トゥタイ？",
+      "nuance": "子音が多くて聞き取りにくい地名や店名をスマホに打ってもらう最強フレーズ（女性には pani）。",
+      "casual": 1,
+      "alt": [
+        "Proszę to zapisać. (書いていただけますか)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "pl-basic-01",
+      "scene": "basics",
+      "text": "Dzień dobry!",
+      "ja": "こんにちは！／おはよう！",
+      "textbook": "Dzień dobry.",
+      "pronunciationTip": "ジェニ ドブルィ！",
+      "nuance": "ポーランドでは小さなお店に入るときも店員さんに必ず Dzień dobry! と挨拶するのがマナー。",
+      "casual": 1,
+      "alt": [
+        "Cześć! (やあ！友達同士)",
+        "Dobry wieczór! (こんばんは)"
+      ]
+    },
+    {
+      "id": "pl-basic-02",
+      "scene": "basics",
+      "text": "Dziękuję!",
+      "ja": "ありがとうございます！",
+      "textbook": "Dziękuję bardzo.",
+      "pronunciationTip": "ジェンクイェ！",
+      "nuance": "感謝の基本フレーズ。より丁寧には Dziękuję bardzo!、友達同士なら Dzięki!（ありがとう！）。",
+      "casual": 1,
+      "alt": [
+        "Dzięki! (ありがとう！・カジュアル)",
+        "Dziękuję bardzo! (本当にありがとう)"
+      ]
+    },
+    {
+      "id": "pl-basic-03",
+      "scene": "basics",
+      "text": "Nie ma za co!",
+      "ja": "どういたしまして！",
+      "textbook": "Proszę bardzo.",
+      "pronunciationTip": "ニェ マ ザ ツォ！",
+      "nuance": "ありがとうに対する定番の返し。お店では Proszę bardzo!（どういたしまして）もよく聞く。",
+      "casual": 1,
+      "alt": [
+        "Proszę bardzo! (どういたしまして・丁寧)"
+      ]
+    },
+    {
+      "id": "pl-basic-04",
+      "scene": "basics",
+      "text": "Przepraszam.",
+      "ja": "すみません。／ごめんなさい。",
+      "textbook": "Przepraszam.",
+      "pronunciationTip": "プシェプラシャム",
+      "nuance": "呼びかけ・道を聞く・人混みを通る・謝罪までこれ1つで全部カバーできる必須ワード。",
+      "casual": 1,
+      "alt": [
+        "Przepraszam bardzo! (本当にすみません！)"
+      ]
+    },
+    {
+      "id": "pl-basic-05",
+      "scene": "basics",
+      "text": "Proszę.",
+      "ja": "お願いします。／どうぞ。",
+      "textbook": "Proszę.",
+      "pronunciationTip": "プロシェ",
+      "nuance": "注文の語尾に添える「お願いします」だけでなく、物を渡すときの「どうぞ」にも使える万能語。",
+      "casual": 1,
+      "alt": [
+        "Poproszę to. (これをください)"
+      ]
+    },
+    {
+      "id": "pl-basic-06",
+      "scene": "basics",
+      "text": "Tak, poproszę.",
+      "ja": "はい、お願いします。",
+      "textbook": "Tak. / Nie.",
+      "pronunciationTip": "タク、ポプロシェ",
+      "nuance": "基本の返事。肯定は Tak（タク）、断るときは Nie, dziękuję.（ニェ、ジェンクイェ）。",
+      "casual": 1,
+      "alt": [
+        "Nie, dziękuję. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "pl-basic-07",
+      "scene": "basics",
+      "text": "Bardzo dobre!",
+      "ja": "とてもおいしいです！",
+      "textbook": "To jest bardzo smaczne.",
+      "pronunciationTip": "バルゾ ドブレ！",
+      "nuance": "ピエロギやケーキ、コーヒーを褒めるときのシンプルで伝わる定番表現。",
+      "casual": 1,
+      "alt": [
+        "Pyszne! (すごくおいしい！)"
+      ]
+    },
+    {
+      "id": "pl-basic-08",
+      "scene": "basics",
+      "text": "Ile to kosztuje?",
+      "ja": "いくらですか？",
+      "textbook": "Ile to kosztuje?",
+      "pronunciationTip": "イレ ト コシュトゥイェ？",
+      "nuance": "マーケットや雑貨店で値段を聞くときのシンプルで自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Ile płacę? (いくら払いますか？)"
+      ]
+    },
+    {
+      "id": "pl-basic-09",
+      "scene": "basics",
+      "text": "Wszystko w porządku!",
+      "ja": "大丈夫です！／問題ないです！",
+      "textbook": "Wszystko jest w porządku.",
+      "pronunciationTip": "フシストコ ヴ ポジョントク！",
+      "nuance": "「元気だよ」「問題ないよ」と伝える安心の定番表現。カジュアルには Spoko!。",
+      "casual": 1,
+      "alt": [
+        "Spoko! (大丈夫だよ！・カジュアル)"
+      ]
+    },
+    {
+      "id": "pl-basic-10",
+      "scene": "basics",
+      "text": "Do widzenia!",
+      "ja": "さようなら！",
+      "textbook": "Do widzenia.",
+      "pronunciationTip": "ド ヴィゼニャ！",
+      "nuance": "お店やホテルを出るときの丁寧な別れの挨拶。Dziękuję, do widzenia! で完璧。",
+      "casual": 1,
+      "alt": [
+        "Miłego dnia! (よい一日を！)",
+        "Cześć! (バイバイ！・友達同士)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "dialogues": [
+    {
+      "id": "ms-cafe",
+      "title": "クアラルンプールのママックでテタレ注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "KLの大衆食堂（ママック）で名物のテタレとナシレマを注文する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Selamat pagi! Nak minum apa?",
+          "partnerJa": "おはようございます！お飲み物は何にしますか？",
+          "userJa": "テタレを1つ、甘さ控えめでください。",
+          "userText": "Nak teh tarik satu, kurang manis.",
+          "tip": "ナッ テ タリッ サトゥ、クラン マニス",
+          "accept": [
+            "nak teh tarik satu kurang manis",
+            "teh tarik satu kurang manis"
+          ]
+        },
+        {
+          "partnerText": "Boleh! Makan sini atau bungkus?",
+          "partnerJa": "了解！店内で食べますか、お持ち帰りですか？",
+          "userJa": "店内で食べます。ナシレマを1つお願いします。",
+          "userText": "Makan sini ya. Nak nasi lemak satu, ya.",
+          "tip": "マカン シニ ヤ。ナッ ナシ ルマッ サトゥ、ヤ",
+          "accept": [
+            "makan sini ya nak nasi lemak satu ya",
+            "makan sini nak nasi lemak satu"
+          ]
+        },
+        {
+          "partnerText": "Ini dia, jemput makan!",
+          "partnerJa": "はいどうぞ、召し上がれ！",
+          "userJa": "とっても美味しかったです、ありがとう！",
+          "userText": "Sedap sangat, terima kasih!",
+          "tip": "スダップ サンガッ、トゥリマ カシ！",
+          "accept": [
+            "sedap sangat terima kasih",
+            "terima kasih"
+          ]
+        }
+      ],
+      "closingText": "Sama-sama! Datang lagi ya!",
+      "closingJa": "どういたしまして！また来てくださいね！"
+    },
+    {
+      "id": "ms-friend",
+      "title": "ブキッビンタンで現地の友達と交流",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "カフェで話が弾んだマレーシア人の友達とインスタ交換する場面。",
+      "partnerName": "アイシャ",
+      "turns": [
+        {
+          "partnerText": "Hai! Awak dari Jepun ke? Pandai cakap Bahasa Melayu!",
+          "partnerJa": "やあ！日本から来たの？マレー語上手だね！",
+          "userJa": "マレー語はまだ勉強中なんです。マレーシアがすごく好きです！",
+          "userText": "Saya baru belajar Bahasa Melayu. Saya suka sangat Malaysia!",
+          "tip": "サヤ バル ブラジャール バハサ ムラユ。サヤ スカ サンガッ マレイシア！",
+          "accept": [
+            "saya baru belajar bahasa melayu saya suka sangat malaysia",
+            "saya suka sangat malaysia"
+          ]
+        },
+        {
+          "partnerText": "Wah, bestnya! Awak ada Instagram tak?",
+          "partnerJa": "わあ、最高だね！インスタやってる？",
+          "userJa": "いいよ！今週末、遊びに行こうよ！",
+          "userText": "Boleh! Jom jalan-jalan hujung minggu ni!",
+          "tip": "ボレー！ジョム ジャランジャラン フジュン ミング ニ！",
+          "accept": [
+            "boleh jom jalan jalan hujung minggu ni",
+            "jom jalan jalan"
+          ]
+        },
+        {
+          "partnerText": "Mestilah! Nanti saya mesej ya!",
+          "partnerJa": "もちろん！あとでメッセージするね！",
+          "userJa": "ありがとう！またね！",
+          "userText": "Terima kasih! Jumpa lagi!",
+          "tip": "トゥリマ カシ！ジュンパ ラギ！",
+          "accept": [
+            "terima kasih jumpa lagi",
+            "jumpa lagi"
+          ]
+        }
+      ],
+      "closingText": "Sama-sama, hati-hati ya!",
+      "closingJa": "どういたしまして、気をつけてね！"
+    },
+    {
+      "id": "ms-market",
+      "title": "KLの夜市（パサールマラム）でお買い物",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "にぎやかな夜市で雑貨やお土産の値段を聞いて買う場面。",
+      "partnerName": "店主",
+      "turns": [
+        {
+          "partnerText": "Mari, mari! Nak cari apa?",
+          "partnerJa": "いらっしゃい！何をお探しですか？",
+          "userJa": "これ何リンギットですか？",
+          "userText": "Berapa ringgit ini?",
+          "tip": "ブラパ リンギッ イニ？",
+          "accept": [
+            "berapa ringgit ini",
+            "ini berapa"
+          ]
+        },
+        {
+          "partnerText": "Ini dua puluh ringgit saja!",
+          "partnerJa": "これは20リンギットだよ！",
+          "userJa": "少し安くしてもらえますか？",
+          "userText": "Boleh kurang sikit?",
+          "tip": "ボレー クラン シキッ？",
+          "accept": [
+            "boleh kurang sikit",
+            "kurang sikit boleh"
+          ]
+        },
+        {
+          "partnerText": "Okey lah, lima belas ringgit untuk awak!",
+          "partnerJa": "いいよ、君には15リンギットにするね！",
+          "userJa": "ありがとう！これを1つください。",
+          "userText": "Terima kasih! Nak yang ini satu.",
+          "tip": "トゥリマ カシ！ナッ ヤン イニ サトゥ",
+          "accept": [
+            "terima kasih nak yang ini satu",
+            "nak yang ini satu"
+          ]
+        }
+      ],
+      "closingText": "Sama-sama! Jumpa lagi!",
+      "closingJa": "どういたしまして！またね！"
+    }
+  ]
+}

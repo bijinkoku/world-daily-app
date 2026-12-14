@@ -1,0 +1,1318 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#0ea5e9",
+      "desc": "クアラルンプールの日常で毎日飛び交うマレー語の自然な相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#06b6d4",
+      "desc": "Apa khabar? や Dah makan? から始まるマレーシア流の挨拶"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・屋台（ママック）",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "テタレ・ナシレマ・お持ち帰り（Bungkus）など現地グルメ注文"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "Grab・夜市（パサールマラム）・値切りなどKL旅の必須表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "Jom! の誘い方や角を立てずに頼む・断るマレー語表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・Takpe（大丈夫）を温かく伝える表現"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "お出かけ（Jalan-jalan）やSNS交換で仲良くなる表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "聞き取れなかったときに丁寧に聞き返す・つなぐフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "ms-r01",
+      "scene": "reactions",
+      "text": "Boleh!",
+      "ja": "いいよ！できるよ！了解！",
+      "textbook": "Ya, boleh.",
+      "pronunciationTip": "ボレー！",
+      "nuance": "マレーシアで最もよく聞く万能ポジティブ語。「OK」「大丈夫」「できる」すべてこれ一言で通じる。",
+      "casual": 2,
+      "alt": [
+        "Boleh saja! (全然いいよ！)",
+        "Okey, boleh! (オッケー、了解！)"
+      ]
+    },
+    {
+      "id": "ms-r02",
+      "scene": "reactions",
+      "text": "Betul ke?",
+      "ja": "本当？マジで？",
+      "textbook": "Adakah itu benar?",
+      "pronunciationTip": "ブトゥル ク？",
+      "nuance": "文末に ke（ク）を付けるとマレーシアらしい自然な疑問文になる。日常会話で超頻出。",
+      "casual": 2,
+      "alt": [
+        "Serius lah? (マジで？)",
+        "Ye ke? (そうなの？)"
+      ]
+    },
+    {
+      "id": "ms-r03",
+      "scene": "reactions",
+      "text": "Betul tu!",
+      "ja": "ほんとそれ！その通り！",
+      "textbook": "Itu sangat betul.",
+      "pronunciationTip": "ブトゥル トゥ！",
+      "nuance": "相手の意見に強く同意するときの定番相づち。tu は itu（それ）の口語形。",
+      "casual": 2,
+      "alt": [
+        "Setuju! (賛成！)",
+        "Memang betul! (まさにその通り！)"
+      ]
+    },
+    {
+      "id": "ms-r04",
+      "scene": "reactions",
+      "text": "Wah, bestnya!",
+      "ja": "わあ、最高だね！楽しそう！",
+      "textbook": "Wah, sangat seronok!",
+      "pronunciationTip": "ワー、ベスニャ！",
+      "nuance": "英語の best にマレー語の -nya を付けた、マレーシア人が1日何回も使うリアルな褒め言葉。",
+      "casual": 3,
+      "alt": [
+        "Hebat lah! (すごいね！)",
+        "Mantap! (最高！イケてる！)"
+      ]
+    },
+    {
+      "id": "ms-r05",
+      "scene": "reactions",
+      "text": "Oh, faham!",
+      "ja": "ああ、なるほど！わかった！",
+      "textbook": "Oh, saya faham.",
+      "pronunciationTip": "オー、ファハム！",
+      "nuance": "説明を聞いて納得したときのクリアな相づち。",
+      "casual": 2,
+      "alt": [
+        "Oh, macam tu! (あ、そういうことね！)",
+        "Faham, faham! (わかった、わかった！)"
+      ]
+    },
+    {
+      "id": "ms-r06",
+      "scene": "reactions",
+      "text": "Bagus!",
+      "ja": "いいね！素晴らしい！",
+      "textbook": "Sangat bagus.",
+      "pronunciationTip": "バグス！",
+      "nuance": "アイデアや結果、料理などを素直に褒めるときに使える丁寧かつ自然なリアクション。",
+      "casual": 1,
+      "alt": [
+        "Bagus sangat! (すごくいいね！)",
+        "Cantik! (きれい！素敵！)"
+      ]
+    },
+    {
+      "id": "ms-r07",
+      "scene": "reactions",
+      "text": "Takpe lah!",
+      "ja": "大丈夫だよ！気にしないで！",
+      "textbook": "Tidak mengapa.",
+      "pronunciationTip": "タッペ ラー！",
+      "nuance": "tidak apa（問題ない）が縮まった takpe に親しみの lah を添えた、KLで超定番の優しい返し。",
+      "casual": 3,
+      "alt": [
+        "Tak apa! (大丈夫だよ！)",
+        "Tak ada hal! (全然問題ないよ！)"
+      ]
+    },
+    {
+      "id": "ms-r08",
+      "scene": "reactions",
+      "text": "Sedap gila!",
+      "ja": "めっちゃ美味しい！ヤバいくらいうまい！",
+      "textbook": "Ini sangat sedap.",
+      "pronunciationTip": "スダップ ギラ！",
+      "nuance": "sedap（おいしい）＋ gila（クレイジーなほど）で「激ウマ！」。屋台や友達との食事で大人気。",
+      "casual": 3,
+      "alt": [
+        "Sedapnya! (おいしい〜！)",
+        "Sedap sangat! (とてもおいしい！)"
+      ]
+    },
+    {
+      "id": "ms-r09",
+      "scene": "reactions",
+      "text": "Mestilah!",
+      "ja": "もちろんだよ！当然！",
+      "textbook": "Sudah tentu.",
+      "pronunciationTip": "ムスティラー！",
+      "nuance": "頼まれごとや質問に力強く「もちろん！」と返すときの気持ちいいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Sudah tentu! (もちろんです！・丁寧)",
+        "Pasti! (間違いないよ！)"
+      ]
+    },
+    {
+      "id": "ms-r10",
+      "scene": "reactions",
+      "text": "Biasa saja.",
+      "ja": "まあ普通かな／ぼちぼちだよ。",
+      "textbook": "Biasa sahaja.",
+      "pronunciationTip": "ビアサ サジャ",
+      "nuance": "調子や感想を聞かれたときに控えめに答える自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Okey lah. (まあ悪くないよ)",
+        "Boleh tahan! (なかなかいいね！)"
+      ]
+    },
+    {
+      "id": "ms-g01",
+      "scene": "greetings",
+      "text": "Apa khabar?",
+      "ja": "お元気ですか？／調子どう？",
+      "textbook": "Apa khabar anda?",
+      "pronunciationTip": "アパ カバール？",
+      "nuance": "マレー語の最も基本的で温かい挨拶。返事は Khabar baik!（元気だよ！）。",
+      "casual": 1,
+      "alt": [
+        "Sihat ke? (元気してる？・カジュアル)",
+        "Khabar baik! (元気です！・返事)"
+      ]
+    },
+    {
+      "id": "ms-g02",
+      "scene": "greetings",
+      "text": "Dah makan ke?",
+      "ja": "もうごはん食べた？",
+      "textbook": "Sudah makan?",
+      "pronunciationTip": "ダー マカン ク？",
+      "nuance": "マレーシアで「元気？」と同じくらいよく使われる愛ある挨拶。返事は Dah!（食べたよ！）か Belum!（まだ！）。",
+      "casual": 2,
+      "alt": [
+        "Sudah makan? (もう食べましたか？)",
+        "Belum lagi! (まだだよ！・返事)"
+      ]
+    },
+    {
+      "id": "ms-g03",
+      "scene": "greetings",
+      "text": "Selamat pagi!",
+      "ja": "おはようございます！",
+      "textbook": "Selamat pagi.",
+      "pronunciationTip": "スラマット パギ！",
+      "nuance": "朝から正午頃までの丁寧な挨拶。ホテルやお店のスタッフに笑顔で言うととても喜ばれる。",
+      "casual": 1,
+      "alt": [
+        "Selamat tengah hari! (こんにちは！・昼)",
+        "Selamat petang! (こんにちは！・午後〜夕方)"
+      ]
+    },
+    {
+      "id": "ms-g04",
+      "scene": "greetings",
+      "text": "Selamat malam!",
+      "ja": "こんばんは！／おやすみなさい！",
+      "textbook": "Selamat malam.",
+      "pronunciationTip": "スラマット マラム！",
+      "nuance": "夜の挨拶と別れ際のおやすみ、どちらにも使える便利な基本挨拶。",
+      "casual": 1,
+      "alt": [
+        "Mimpi indah! (いい夢見てね！)",
+        "Rehat ya! (ゆっくり休んでね！)"
+      ]
+    },
+    {
+      "id": "ms-g05",
+      "scene": "greetings",
+      "text": "Lama tak jumpa!",
+      "ja": "久しぶりだね！",
+      "textbook": "Sudah lama kita tidak berjumpa.",
+      "pronunciationTip": "ラマ タッ ジュンパ！",
+      "nuance": "久しぶりに会った友達への定番フレーズ。jumpa は「会う」。",
+      "casual": 2,
+      "alt": [
+        "Rindu awak! (会いたかったよ！)",
+        "Apa cerita sekarang? (最近どう？)"
+      ]
+    },
+    {
+      "id": "ms-g06",
+      "scene": "greetings",
+      "text": "Nak pergi mana tu?",
+      "ja": "どこ行くところ？",
+      "textbook": "Anda hendak pergi ke mana?",
+      "pronunciationTip": "ナッ プルギ マナ トゥ？",
+      "nuance": "ご近所さんや友達とすれ違ったときのマレーシア定番の挨拶がわり。nak は hendak（〜したい）の口語。",
+      "casual": 3,
+      "alt": [
+        "Pergi mana? (どこ行くの？)",
+        "Jalan-jalan saja! (ちょっとぶらぶらするだけ！・返事)"
+      ]
+    },
+    {
+      "id": "ms-g07",
+      "scene": "greetings",
+      "text": "Panasnya hari ni!",
+      "ja": "今日は暑いね！",
+      "textbook": "Hari ini sangat panas.",
+      "pronunciationTip": "パナスニャ ハリ ニ！",
+      "nuance": "常夏のクアラルンプールで誰でも共感する天気トーク。スコールが来たら Hujan lebat!（すごい雨だね！）。",
+      "casual": 2,
+      "alt": [
+        "Nak hujan ni! (雨降りそうだね！)",
+        "Sejuknya kat sini! (ここ涼しいね！)"
+      ]
+    },
+    {
+      "id": "ms-g08",
+      "scene": "greetings",
+      "text": "Saya dari Jepun.",
+      "ja": "日本から来ました。",
+      "textbook": "Saya berasal dari Jepun.",
+      "pronunciationTip": "サヤ ダリ ジュプン",
+      "nuance": "親日家の多いマレーシアでは「日本から来た」と言うだけで会話が一気に盛り上がる。",
+      "casual": 1,
+      "alt": [
+        "Nama saya... (私の名前は…です)",
+        "Gembira dapat kenal awak! (知り合えて嬉しいです！)"
+      ]
+    },
+    {
+      "id": "ms-g09",
+      "scene": "greetings",
+      "text": "Saya balik dulu ya!",
+      "ja": "お先に帰りますね！",
+      "textbook": "Saya minta diri dahulu.",
+      "pronunciationTip": "サヤ バリッ ドゥル ヤ！",
+      "nuance": "食事会や集まりから先に帰るときの、マレーシアらしい礼儀正しく温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Gerak dulu ya! (そろそろ行くね！)",
+        "Jaga diri! (体に気をつけてね！)"
+      ]
+    },
+    {
+      "id": "ms-g10",
+      "scene": "greetings",
+      "text": "Jumpa lagi!",
+      "ja": "またね！また会いましょう！",
+      "textbook": "Selamat tinggal, jumpa lagi.",
+      "pronunciationTip": "ジュンパ ラギ！",
+      "nuance": "別れ際の明るく自然な挨拶。Hati-hati!（気をつけてね！）を添えるとさらに親切。",
+      "casual": 2,
+      "alt": [
+        "Hati-hati ya! (気をつけてね！)",
+        "Jumpa nanti! (またあとでね！)"
+      ]
+    },
+    {
+      "id": "ms-c01",
+      "scene": "cafe",
+      "text": "Nak teh tarik satu, kurang manis.",
+      "ja": "テタレを1つ、甘さ控えめでください。",
+      "textbook": "Saya mahu satu teh tarik kurang manis.",
+      "pronunciationTip": "ナッ テ タリッ サトゥ、クラン マニス",
+      "nuance": "マレーシア名物のミルクティー「テタレ」。現地はかなり甘いので kurang manis（甘さ控えめ）が必須！",
+      "casual": 2,
+      "alt": [
+        "Teh O ais kosong satu! (無糖アイスティーを1つ！)",
+        "Kopi ais satu! (アイスコーヒーを1つ！)"
+      ]
+    },
+    {
+      "id": "ms-c02",
+      "scene": "cafe",
+      "text": "Makan sini atau bungkus?",
+      "ja": "店内で食べますか、お持ち帰りですか？",
+      "textbook": "Makan di sini atau bawa pulang?",
+      "pronunciationTip": "マカン シニ アタウ ブンクス？",
+      "nuance": "屋台やママック（大衆食堂）で必ず聞かれる言葉。店内なら Makan sini、持ち帰りなら Bungkus!",
+      "casual": 2,
+      "alt": [
+        "Makan sini ya. (ここで食べます)",
+        "Bungkus ya. (持ち帰りでお願いします)"
+      ]
+    },
+    {
+      "id": "ms-c03",
+      "scene": "cafe",
+      "text": "Nak nasi lemak satu, ya.",
+      "ja": "ナシレマを1つお願いします。",
+      "textbook": "Saya ingin memesan satu nasi lemak.",
+      "pronunciationTip": "ナッ ナシ ルマッ サトゥ、ヤ",
+      "nuance": "マレーシアの国民食ナシレマ。語尾に ya（ヤ）を付けると丁寧で柔らかい響きになる。",
+      "casual": 2,
+      "alt": [
+        "Roti canai satu! (ロティチャナイを1つ！)",
+        "Mee goreng satu! (ミーゴレンを1つ！)"
+      ]
+    },
+    {
+      "id": "ms-c04",
+      "scene": "cafe",
+      "text": "Tak nak pedas, boleh?",
+      "ja": "辛くしないでいただけますか？",
+      "textbook": "Boleh buat tidak pedas?",
+      "pronunciationTip": "タッ ナッ プダス、ボレー？",
+      "nuance": "マレーシア料理はサンバルなど辛いものも多い。少し辛めなら Pedas sikit（少し辛く）。",
+      "casual": 2,
+      "alt": [
+        "Pedas sikit saja. (少しだけ辛くしてください)",
+        "Ini pedas ke? (これは辛いですか？)"
+      ]
+    },
+    {
+      "id": "ms-c05",
+      "scene": "cafe",
+      "text": "Air suam satu, ya.",
+      "ja": "白湯（ぬるま湯）を1つください。",
+      "textbook": "Tolong beri saya segelas air suam.",
+      "pronunciationTip": "アイル スアム サトゥ、ヤ",
+      "nuance": "マレーシアの食堂では冷たい水（air sejuk）だけでなく、常温や白湯（air suam）を頼むのも一般的。",
+      "casual": 2,
+      "alt": [
+        "Air kosong satu. (普通のお水を1つ)",
+        "Air ais satu. (氷水を1つ)"
+      ]
+    },
+    {
+      "id": "ms-c06",
+      "scene": "cafe",
+      "text": "Apa yang sedap kat sini?",
+      "ja": "ここは何が美味しいですか？",
+      "textbook": "Apakah makanan yang sedap di sini?",
+      "pronunciationTip": "アパ ヤン スダップ カッ シニ？",
+      "nuance": "屋台やカフェでおすすめを聞くときの自然な聞き方。kat は dekat / di（〜で）の口語。",
+      "casual": 2,
+      "alt": [
+        "Ada menu tak? (メニューはありますか？)",
+        "Apa yang popular? (人気メニューはどれですか？)"
+      ]
+    },
+    {
+      "id": "ms-c07",
+      "scene": "cafe",
+      "text": "Bos, kira!",
+      "ja": "店員さん、お会計お願いします！",
+      "textbook": "Boleh saya minta bil?",
+      "pronunciationTip": "ボス、キラ！",
+      "nuance": "ママックや屋台では店員さんを親しみを込めて Bos（ボス）と呼び、kira（計算して）でお会計を頼む！",
+      "casual": 3,
+      "alt": [
+        "Minta bil, ya. (お会計をお願いします・丁寧)",
+        "Berapa semua? (全部でいくらですか？)"
+      ]
+    },
+    {
+      "id": "ms-c08",
+      "scene": "cafe",
+      "text": "Boleh bayar guna kad?",
+      "ja": "カードで払えますか？",
+      "textbook": "Boleh saya bayar menggunakan kad?",
+      "pronunciationTip": "ボレー バヤール グナ カッド？",
+      "nuance": "カフェやレストランでの支払い確認。マレーシアはQR決済（DuitNow QR）も大人気。",
+      "casual": 2,
+      "alt": [
+        "Boleh guna QR? (QR決済できますか？)",
+        "Bayar tunai saja ke? (現金のみですか？)"
+      ]
+    },
+    {
+      "id": "ms-c09",
+      "scene": "cafe",
+      "text": "Tambahkan nasi sikit, boleh?",
+      "ja": "ごはんを少し足してもらえますか？",
+      "textbook": "Boleh tambah sedikit nasi?",
+      "pronunciationTip": "タンバーカン ナシ シキッ、ボレー？",
+      "nuance": "追加注文の便利フレーズ。tambah（追加する）を覚えておくとおかわりも簡単。",
+      "casual": 2,
+      "alt": [
+        "Nak tambah lagi satu! (もう1つ追加したいです！)",
+        "Tak nak sayur. (野菜抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "ms-c10",
+      "scene": "cafe",
+      "text": "Sedap sangat, terima kasih!",
+      "ja": "とっても美味しかったです、ありがとう！",
+      "textbook": "Makanan ini sangat sedap, terima kasih.",
+      "pronunciationTip": "スダップ サンガッ、トゥリマ カシ！",
+      "nuance": "食後にお店の人に伝えると、とびきりの笑顔が返ってくる最高の感謝フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Kenyang sangat! (お腹いっぱい！)",
+        "Nanti saya datang lagi! (また来ますね！)"
+      ]
+    },
+    {
+      "id": "ms-t01",
+      "scene": "travel",
+      "text": "Berapa ringgit ini?",
+      "ja": "これ何リンギットですか？",
+      "textbook": "Berapakah harga barang ini?",
+      "pronunciationTip": "ブラパ リンギッ イニ？",
+      "nuance": "マレーシアの通貨はリンギット（RM）。夜市（パサールマラム）やお土産屋さんで必須！",
+      "casual": 2,
+      "alt": [
+        "Ini berapa? (これいくら？)",
+        "Semua sekali berapa? (全部でいくらですか？)"
+      ]
+    },
+    {
+      "id": "ms-t02",
+      "scene": "travel",
+      "text": "Boleh kurang sikit?",
+      "ja": "少し安くしてもらえますか？",
+      "textbook": "Bolehkah kurangkan sedikit harganya?",
+      "pronunciationTip": "ボレー クラン シキッ？",
+      "nuance": "セントラルマーケットやチャイナタウンで笑顔で使える、感じの良い値切りフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Mahal sikit lah... (ちょっと高いなぁ…)",
+        "Bagi diskaun sikit! (ちょっと割引して！)"
+      ]
+    },
+    {
+      "id": "ms-t03",
+      "scene": "travel",
+      "text": "Tandas kat mana ya?",
+      "ja": "トイレはどこですか？",
+      "textbook": "Di manakah tandas?",
+      "pronunciationTip": "タンダス カッ マナ ヤ？",
+      "nuance": "モールや駅でよく使う必須フレーズ。マレー語ではトイレは tandas（タンダス）。",
+      "casual": 2,
+      "alt": [
+        "Di mana tandas? (トイレはどこですか？・丁寧)",
+        "Surau kat mana? (礼拝室はどこですか？)"
+      ]
+    },
+    {
+      "id": "ms-t04",
+      "scene": "travel",
+      "text": "Saya nak pergi ke KLCC.",
+      "ja": "KLCCに行きたいです。",
+      "textbook": "Saya hendak pergi ke KLCC.",
+      "pronunciationTip": "サヤ ナッ プルギ ク ケーエルシーシー",
+      "nuance": "Grabの運転手さんや駅員さんに行き先を伝えるときの基本形。",
+      "casual": 1,
+      "alt": [
+        "Berhenti kat depan ni, ya. (この前で止めてください)",
+        "Jauh lagi ke? (まだ遠いですか？)"
+      ]
+    },
+    {
+      "id": "ms-t05",
+      "scene": "travel",
+      "text": "Tengok-tengok dulu ya.",
+      "ja": "ちょっと見ているだけです。",
+      "textbook": "Saya cuma mahu melihat-lihat dahulu.",
+      "pronunciationTip": "テンゴッ テンゴッ ドゥル ヤ",
+      "nuance": "お店で店員さんに声をかけられたときの柔らかい定番返し。tengok は「見る」。",
+      "casual": 2,
+      "alt": [
+        "Jalan-jalan saja. (ぶらぶらしてるだけです)",
+        "Nanti saya panggil ya. (あとで呼びますね)"
+      ]
+    },
+    {
+      "id": "ms-t06",
+      "scene": "travel",
+      "text": "Boleh tolong ambil gambar?",
+      "ja": "写真を撮ってもらえますか？",
+      "textbook": "Bolehkah anda tolong mengambil gambar saya?",
+      "pronunciationTip": "ボレー トロン アンビル ガンバール？",
+      "nuance": "ペトロナスツインタワーやバトゥ洞窟で写真をお願いするときの丁寧なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Ambil gambar sekali lagi, boleh? (もう1枚撮ってもらえますか？)",
+        "Satu, dua, tiga! (いち、に、さん！)"
+      ]
+    },
+    {
+      "id": "ms-t07",
+      "scene": "travel",
+      "text": "Ada saiz lain tak?",
+      "ja": "他のサイズはありますか？",
+      "textbook": "Adakah anda mempunyai saiz lain?",
+      "pronunciationTip": "アダ サイズ ライン タッ？",
+      "nuance": "洋服屋さんや靴屋さんでサイズ・色違いを聞くときの定番。",
+      "casual": 2,
+      "alt": [
+        "Ada warna lain? (他の色はありますか？)",
+        "Boleh cuba tak? (試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "ms-t08",
+      "scene": "travel",
+      "text": "Stesen LRT dekat mana?",
+      "ja": "LRTの駅はどこですか？",
+      "textbook": "Di manakah stesen LRT yang terdekat?",
+      "pronunciationTip": "ステセン エルアールティー ドゥカッ マナ？",
+      "nuance": "クアラルンプールの電車（LRT / MRT / モノレール）を探すときに大活躍。",
+      "casual": 2,
+      "alt": [
+        "Boleh jalan kaki ke? (歩いて行けますか？)",
+        "Naik tren mana? (どの電車に乗ればいいですか？)"
+      ]
+    },
+    {
+      "id": "ms-t09",
+      "scene": "travel",
+      "text": "Tak perlu beg plastik, terima kasih.",
+      "ja": "レジ袋はいりません、ありがとう。",
+      "textbook": "Saya tidak memerlukan beg plastik.",
+      "pronunciationTip": "タッ プルル ベッグ プラスティック、トゥリマ カシ",
+      "nuance": "KLのスーパーやコンビニではレジ袋が有料のことが多いので、マイバッグ派に便利な一言。",
+      "casual": 1,
+      "alt": [
+        "Saya ada beg sendiri. (マイバッグがあります)",
+        "Tak payah resit. (レシートは大丈夫です)"
+      ]
+    },
+    {
+      "id": "ms-t10",
+      "scene": "travel",
+      "text": "Boleh simpan beg saya kat sini?",
+      "ja": "ここに荷物を預けられますか？",
+      "textbook": "Bolehkah saya menyimpan beg saya di sini?",
+      "pronunciationTip": "ボレー シンパン ベッグ サヤ カッ シニ？",
+      "nuance": "ホテルのチェックイン前後に荷物を預けたいときの便利なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Pukul berapa check-out? (チェックアウトは何時ですか？)",
+        "Ada Wi-Fi tak? (Wi-Fiはありますか？)"
+      ]
+    },
+    {
+      "id": "ms-q01",
+      "scene": "requests",
+      "text": "Jom pergi minum!",
+      "ja": "飲みに行こうよ！（お茶しよ！）",
+      "textbook": "Mari kita pergi minum.",
+      "pronunciationTip": "ジョム プルギ ミヌム！",
+      "nuance": "Jom!（行こう！）はマレーシア人が愛してやまない誘い言葉。カフェでもママックでも毎日使う。",
+      "casual": 3,
+      "alt": [
+        "Jom makan! (ごはん行こう！)",
+        "Jom lepak! (ダラダラおしゃべりしよ！)"
+      ]
+    },
+    {
+      "id": "ms-q02",
+      "scene": "requests",
+      "text": "Boleh tolong saya sekejap?",
+      "ja": "ちょっと手伝ってもらえますか？",
+      "textbook": "Bolehkah anda membantu saya sebentar?",
+      "pronunciationTip": "ボレー トロン サヤ スクジャップ？",
+      "nuance": "tolong（助けて・お願い）＋ sekejap（ちょっとだけ）で、とても丁寧かつ親しみやすい頼み方。",
+      "casual": 1,
+      "alt": [
+        "Tolong sikit boleh? (ちょっと手伝ってくれる？)",
+        "Terima kasih banyak! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "ms-q03",
+      "scene": "requests",
+      "text": "Boleh saya duduk sini?",
+      "ja": "ここに座ってもいいですか？",
+      "textbook": "Bolehkah saya duduk di sini?",
+      "pronunciationTip": "ボレー サヤ ドゥドゥッ シニ？",
+      "nuance": "フードコートやカフェで相席・空席確認をするときの丁寧なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Ada orang tak kat sini? (ここ誰かいますか？)",
+        "Silakan! (どうぞ！・返事)"
+      ]
+    },
+    {
+      "id": "ms-q04",
+      "scene": "requests",
+      "text": "Maaf, hari ni saya tak dapat ikut.",
+      "ja": "ごめん、今日は参加できないんだ。",
+      "textbook": "Maaf, hari ini saya tidak dapat menyertai anda.",
+      "pronunciationTip": "マアフ、ハリ ニ サヤ タッ ダパッ イクッ",
+      "nuance": "誘いを丁寧に断るときの表現。ikut は「一緒に行く・参加する」。",
+      "casual": 2,
+      "alt": [
+        "Lain kali ya! (また今度ね！)",
+        "Saya sibuk sikit hari ni. (今日はちょっと忙しくて)"
+      ]
+    },
+    {
+      "id": "ms-q05",
+      "scene": "requests",
+      "text": "Jom, saya belanja!",
+      "ja": "いいよ、私がおごるよ！",
+      "textbook": "Mari, saya yang bayar.",
+      "pronunciationTip": "ジョム、サヤ ブランジャ！",
+      "nuance": "belanja（おごる）はマレーシアの温かいもてなし文化でよく飛び交う言葉。",
+      "casual": 2,
+      "alt": [
+        "Hari ni saya belanja! (今日は私のおごり！)",
+        "Eh, tak payah susah-susah! (いや、お気遣いなく！・返し)"
+      ]
+    },
+    {
+      "id": "ms-q06",
+      "scene": "requests",
+      "text": "Tunggu sekejap ya!",
+      "ja": "ちょっと待っててね！",
+      "textbook": "Sila tunggu sebentar.",
+      "pronunciationTip": "トゥング スクジャップ ヤ！",
+      "nuance": "友達や店員さんに少し待ってもらいたいときの定番。口語では Kejap ya! だけでも通じる。",
+      "casual": 2,
+      "alt": [
+        "Kejap ya! (ちょっと待ってね！)",
+        "Sekejap lagi saya sampai! (もうすぐ着くよ！)"
+      ]
+    },
+    {
+      "id": "ms-q07",
+      "scene": "requests",
+      "text": "Boleh kita jumpa pukul tiga?",
+      "ja": "3時に会える？",
+      "textbook": "Bolehkah kita berjumpa pada pukul tiga?",
+      "pronunciationTip": "ボレー キタ ジュンパ プクル ティガ？",
+      "nuance": "待ち合わせの時間を提案するときのシンプルな表現。pukul は「〜時」。",
+      "casual": 2,
+      "alt": [
+        "Awak free bila? (いつ空いてる？)",
+        "Jumpa kat sana ya! (そこで会おうね！)"
+      ]
+    },
+    {
+      "id": "ms-q08",
+      "scene": "requests",
+      "text": "Bagitahu saya kalau perlukan apa-apa.",
+      "ja": "何か必要なら教えてね。",
+      "textbook": "Beritahu saya jika anda memerlukan apa-apa.",
+      "pronunciationTip": "バギタフ サヤ カラウ プルカン アパアパ",
+      "nuance": "bagitahu（教える）は日常会話で超頻出。親切に申し出るときの温かい表現。",
+      "casual": 2,
+      "alt": [
+        "Kalau ada apa-apa, mesej je! (何かあったらメッセージしてね！)",
+        "Jangan segan ya! (遠慮しないでね！)"
+      ]
+    },
+    {
+      "id": "ms-q09",
+      "scene": "requests",
+      "text": "Boleh saya rasa sikit?",
+      "ja": "ちょっと味見してもいい？",
+      "textbook": "Bolehkah saya merasai sedikit?",
+      "pronunciationTip": "ボレー サヤ ラサ シキッ？",
+      "nuance": "友達と料理をシェアしたり、市場でフルーツを試食したりするときの可愛らしい一言。",
+      "casual": 2,
+      "alt": [
+        "Nak cuba sikit! (ちょっと試してみたい！)",
+        "Kongsi jom! (シェアしよう！)"
+      ]
+    },
+    {
+      "id": "ms-q10",
+      "scene": "requests",
+      "text": "Jangan lupa ya!",
+      "ja": "忘れないでね！",
+      "textbook": "Jangan lupa.",
+      "pronunciationTip": "ジャンガン ルパ ヤ！",
+      "nuance": "約束や持ち物を優しくリマインドするときの定番。jangan は「〜しないで」。",
+      "casual": 2,
+      "alt": [
+        "Ingat ya! (覚えててね！)",
+        "Okey, tak lupa! (オッケー、忘れないよ！・返事)"
+      ]
+    },
+    {
+      "id": "ms-f01",
+      "scene": "feelings",
+      "text": "Seronoknya hari ni!",
+      "ja": "今日はすごく楽しかった！",
+      "textbook": "Hari ini sangat menyeronokkan.",
+      "pronunciationTip": "スロノッニャ ハリ ニ！",
+      "nuance": "seronok（楽しい）に感嘆の -nya を付けた、マレーシアらしい喜びの表現。",
+      "casual": 2,
+      "alt": [
+        "Best sangat hari ni! (今日めっちゃ最高だった！)",
+        "Gembira sangat! (すごく嬉しい！)"
+      ]
+    },
+    {
+      "id": "ms-f02",
+      "scene": "feelings",
+      "text": "Penatnya!",
+      "ja": "疲れた〜！",
+      "textbook": "Saya berasa sangat penat.",
+      "pronunciationTip": "プナッニャ！",
+      "nuance": "観光で歩き回ったあとや仕事終わりに思わず出るリアルな一言。",
+      "casual": 3,
+      "alt": [
+        "Saya penat sangat. (すごく疲れました)",
+        "Nak rehat kejap. (ちょっと休みたいな)"
+      ]
+    },
+    {
+      "id": "ms-f03",
+      "scene": "feelings",
+      "text": "Alamak! Saya lupa!",
+      "ja": "しまった！忘れちゃった！",
+      "textbook": "Oh tidak, saya terlupa.",
+      "pronunciationTip": "アラマッ！サヤ ルパ！",
+      "nuance": "Alamak!（うわっ／しまった！）はマレーシア・シンガポールを象徴する超有名な感嘆詞！",
+      "casual": 3,
+      "alt": [
+        "Aduh, lupa lah! (あちゃー、忘れた！)",
+        "Maaf ya, saya terlupa! (ごめんね、うっかり忘れてた！)"
+      ]
+    },
+    {
+      "id": "ms-f04",
+      "scene": "feelings",
+      "text": "Maaf, saya lambat sikit!",
+      "ja": "ごめん、ちょっと遅れちゃった！",
+      "textbook": "Maaf kerana saya terlewat sedikit.",
+      "pronunciationTip": "マアフ、サヤ ランバッ シキッ！",
+      "nuance": "KLの渋滞（jem）で遅れたときの定番謝罪。Maaf の代わりに Sorry もよく使う。",
+      "casual": 2,
+      "alt": [
+        "Jalan jem teruk! (道がひどく渋滞してて！)",
+        "Takpe, saya pun baru sampai! (大丈夫、私も着いたばっかり！・返し)"
+      ]
+    },
+    {
+      "id": "ms-f05",
+      "scene": "feelings",
+      "text": "Kesiannya...",
+      "ja": "かわいそうに…／それは大変だったね。",
+      "textbook": "Kasihan kamu.",
+      "pronunciationTip": "クシアンニャ…",
+      "nuance": "相手の失敗や苦労に寄り添う優しい共感ワード。マレーシアの日常でよく聞く。",
+      "casual": 2,
+      "alt": [
+        "Sabar ya! (落ち着いてね／がんばってね！)",
+        "Semoga cepat sembuh! (早く良くなりますように！)"
+      ]
+    },
+    {
+      "id": "ms-f06",
+      "scene": "feelings",
+      "text": "Jangan risau!",
+      "ja": "心配しないで！大丈夫だよ！",
+      "textbook": "Jangan bimbang.",
+      "pronunciationTip": "ジャンガン リサウ！",
+      "nuance": "不安そうな相手を安心させる温かいフォローフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Semua okey! (全部大丈夫だよ！)",
+        "Relaks je! (リラックスして！)"
+      ]
+    },
+    {
+      "id": "ms-f07",
+      "scene": "feelings",
+      "text": "Saya suka sangat Malaysia!",
+      "ja": "マレーシアがすごく好きです！",
+      "textbook": "Saya amat menyukai Malaysia.",
+      "pronunciationTip": "サヤ スカ サンガッ マレイシア！",
+      "nuance": "現地の人に伝えると心から喜んでもらえる最強のポジティブ表現。",
+      "casual": 1,
+      "alt": [
+        "Makanan Malaysia sedap sangat! (マレーシア料理すごく美味しいです！)",
+        "Orang sini baik sangat! (ここの人みんなすごく優しい！)"
+      ]
+    },
+    {
+      "id": "ms-f08",
+      "scene": "feelings",
+      "text": "Tak sabarnya!",
+      "ja": "待ちきれない！すごく楽しみ！",
+      "textbook": "Saya tidak sabar menantikannya.",
+      "pronunciationTip": "タッ サバールニャ！",
+      "nuance": "旅行や週末のイベント前のワクワクを伝える自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Teruja sangat! (すごくワクワクしてる！)",
+        "Mesti seronok! (絶対楽しいよ！)"
+      ]
+    },
+    {
+      "id": "ms-f09",
+      "scene": "feelings",
+      "text": "Terima kasih banyak, sangat membantu!",
+      "ja": "本当にありがとう、すごく助かりました！",
+      "textbook": "Terima kasih banyak, anda sangat membantu.",
+      "pronunciationTip": "トゥリマ カシ バニャッ、サンガッ ムンバントゥ！",
+      "nuance": "道案内やトラブル対応をしてもらったときの丁寧で心のこもったお礼。",
+      "casual": 1,
+      "alt": [
+        "Baiknya awak! (なんて優しいの！)",
+        "Terhutang budi! (恩に着ます！)"
+      ]
+    },
+    {
+      "id": "ms-f10",
+      "scene": "feelings",
+      "text": "Tahniah!",
+      "ja": "おめでとう！",
+      "textbook": "Tahniah saya ucapkan.",
+      "pronunciationTip": "タニア！",
+      "nuance": "合格・昇進・結婚など嬉しい報告へのお祝いワード。誕生日は Selamat hari jadi!",
+      "casual": 1,
+      "alt": [
+        "Selamat hari jadi! (お誕生日おめでとう！)",
+        "Tumpang gembira! (私まで嬉しいよ！)"
+      ]
+    },
+    {
+      "id": "ms-s01",
+      "scene": "social",
+      "text": "Jom jalan-jalan hujung minggu ni!",
+      "ja": "今週末、遊びに行こうよ！",
+      "textbook": "Mari kita berjalan-jalan pada hujung minggu ini.",
+      "pronunciationTip": "ジョム ジャランジャラン フジュン ミング ニ！",
+      "nuance": "jalan-jalan（ぶらぶら歩く・お出かけする）はマレー語ならではの可愛くて超頻出な表現。",
+      "casual": 2,
+      "alt": [
+        "Hujung minggu ni ada plan? (今週末予定ある？)",
+        "Jom pergi pasar malam! (夜市に行こうよ！)"
+      ]
+    },
+    {
+      "id": "ms-s02",
+      "scene": "social",
+      "text": "Awak ada Instagram tak?",
+      "ja": "インスタやってる？",
+      "textbook": "Adakah anda mempunyai akaun Instagram?",
+      "pronunciationTip": "アワッ アダ インスタグラム タッ？",
+      "nuance": "仲良くなった現地の友達とSNSを交換する定番フレーズ。WhatsAppもマレーシアでは必須。",
+      "casual": 2,
+      "alt": [
+        "Boleh tukar WhatsApp? (WhatsApp交換できる？)",
+        "Nanti saya follow ya! (あとでフォローするね！)"
+      ]
+    },
+    {
+      "id": "ms-s03",
+      "scene": "social",
+      "text": "Jom lepak kat kedai mamak!",
+      "ja": "ママック（食堂）でゆっくり語ろうよ！",
+      "textbook": "Mari kita bersantai di kedai mamak.",
+      "pronunciationTip": "ジョム レパッ カッ クダイ ママッ！",
+      "nuance": "lepak（のんびり過ごす・たむろする）はマレーシアの大切な文化。深夜のママックでの語らいは最高！",
+      "casual": 3,
+      "alt": [
+        "Jom minum teh tarik! (テタレ飲みに行こう！)",
+        "Jom borak! (おしゃべりしよう！)"
+      ]
+    },
+    {
+      "id": "ms-s04",
+      "scene": "social",
+      "text": "Apa hobi awak?",
+      "ja": "趣味は何ですか？",
+      "textbook": "Apakah hobi anda?",
+      "pronunciationTip": "アパ ホビ アワッ？",
+      "nuance": "初対面の会話で気軽に距離を縮められる質問。食・カフェ巡り・旅行の話が盛り上がる。",
+      "casual": 2,
+      "alt": [
+        "Suka melancong ke? (旅行好き？)",
+        "Suka makan apa? (何を食べるのが好き？)"
+      ]
+    },
+    {
+      "id": "ms-s05",
+      "scene": "social",
+      "text": "Awak asal dari mana?",
+      "ja": "出身はどちらですか？",
+      "textbook": "Anda berasal dari mana?",
+      "pronunciationTip": "アワッ アサル ダリ マナ？",
+      "nuance": "クアラルンプールにはペナン・マラッカ・サバなど各地から人が集まっているので出身トークが鉄板。",
+      "casual": 2,
+      "alt": [
+        "Tinggal kat KL ke? (KLに住んでるの？)",
+        "Pernah pergi Jepun? (日本に行ったことある？)"
+      ]
+    },
+    {
+      "id": "ms-s06",
+      "scene": "social",
+      "text": "Ada kafe best nak rekomen?",
+      "ja": "おすすめのいいカフェある？",
+      "textbook": "Adakah kafe menarik yang boleh anda cadangkan?",
+      "pronunciationTip": "アダ カフェ ベス ナッ レコメン？",
+      "nuance": "カフェ巡りが大人気のKLで、地元の人から穴場を聞き出す自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Mana tempat makan sedap? (美味しいお店どこ？)",
+        "Nanti bawa saya pergi ya! (今度連れてってね！)"
+      ]
+    },
+    {
+      "id": "ms-s07",
+      "scene": "social",
+      "text": "Jom ambil gambar sama-sama!",
+      "ja": "一緒に写真を撮ろうよ！",
+      "textbook": "Mari kita bergambar bersama-sama.",
+      "pronunciationTip": "ジョム アンビル ガンバール サマサマ！",
+      "nuance": "写真好きが多いマレーシアでは、一緒に撮ろうと誘うととても喜ばれる。",
+      "casual": 2,
+      "alt": [
+        "Jom selfie! (自撮りしよう！)",
+        "Hantar gambar tu nanti ya! (あとでその写真送ってね！)"
+      ]
+    },
+    {
+      "id": "ms-s08",
+      "scene": "social",
+      "text": "Cantik sangat gambar ni!",
+      "ja": "この写真すごく素敵だね！",
+      "textbook": "Gambar ini sangat cantik.",
+      "pronunciationTip": "チャンティッ サンガッ ガンバール ニ！",
+      "nuance": "インスタや撮った写真を褒めるときの定番ワード。cantik（美しい・きれい）。",
+      "casual": 2,
+      "alt": [
+        "Lawa gila! (めっちゃおしゃれ！)",
+        "Pandai awak ambil gambar! (写真撮るの上手だね！)"
+      ]
+    },
+    {
+      "id": "ms-s09",
+      "scene": "social",
+      "text": "Nanti kita jumpa lagi ya!",
+      "ja": "また今度会おうね！",
+      "textbook": "Kita berjumpa lagi pada masa akan datang.",
+      "pronunciationTip": "ナンティ キタ ジュンパ ラギ ヤ！",
+      "nuance": "楽しい時間の終わりに次の約束へつなぐ温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Mesej saya nanti! (あとでメッセージしてね！)",
+        "Jom buat lagi lain kali! (また今度やろうね！)"
+      ]
+    },
+    {
+      "id": "ms-s10",
+      "scene": "social",
+      "text": "Terima kasih sebab ajak saya!",
+      "ja": "誘ってくれてありがとう！",
+      "textbook": "Terima kasih kerana menjemput saya.",
+      "pronunciationTip": "トゥリマ カシ スバッ アジャッ サヤ！",
+      "nuance": "食事やイベントに誘ってもらったときの感謝表現。ajak は「誘う」。",
+      "casual": 2,
+      "alt": [
+        "Seronok dapat lepak hari ni! (今日一緒に過ごせて楽しかった！)",
+        "Sampai rumah bagitahu ya! (家に着いたら教えてね！)"
+      ]
+    },
+    {
+      "id": "ms-x01",
+      "scene": "trouble",
+      "text": "Maaf, boleh ulang sekali lagi?",
+      "ja": "すみません、もう一度言っていただけますか？",
+      "textbook": "Maaf, bolehkah anda mengulanginya sekali lagi?",
+      "pronunciationTip": "マアフ、ボレー ウラン スカリ ラギ？",
+      "nuance": "聞き取れなかったときに丁寧に聞き返す基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Sekali lagi, boleh? (もう一回いいですか？)",
+        "Saya tak dengar tadi. (さっき聞こえませんでした)"
+      ]
+    },
+    {
+      "id": "ms-x02",
+      "scene": "trouble",
+      "text": "Boleh cakap pelan-pelan sikit?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Bolehkah anda bercakap dengan lebih perlahan?",
+      "pronunciationTip": "ボレー チャカッ プランプラン シキッ？",
+      "nuance": "pelan-pelan（ゆっくり）は口語で超定番。マレーシアの人はとても親切に言い直してくれる。",
+      "casual": 2,
+      "alt": [
+        "Saya baru belajar Bahasa Melayu. (マレー語はまだ勉強中なんです)",
+        "Faham sikit-sikit saja. (少しだけわかります)"
+      ]
+    },
+    {
+      "id": "ms-x03",
+      "scene": "trouble",
+      "text": "Apa maksud perkataan tu?",
+      "ja": "その言葉はどういう意味ですか？",
+      "textbook": "Apakah maksud perkataan itu?",
+      "pronunciationTip": "アパ マッスッ プルカタアン トゥ？",
+      "nuance": "知らないマレー語が出てきたときに会話しながら学べる便利フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Itu apa? (それは何ですか？)",
+        "Macam mana nak sebut ni? (これどう発音するの？)"
+      ]
+    },
+    {
+      "id": "ms-x04",
+      "scene": "trouble",
+      "text": "Dalam Bahasa Melayu panggil apa?",
+      "ja": "マレー語でこれは何と言いますか？",
+      "textbook": "Apakah nama ini dalam Bahasa Melayu?",
+      "pronunciationTip": "ダラム バハサ ムラユ パンギル アパ？",
+      "nuance": "屋台の料理や果物を指さしながら名前を覚えるときに大活躍！",
+      "casual": 2,
+      "alt": [
+        "Ini panggil apa? (これ何て呼ぶの？)",
+        "Boleh tulis kat sini? (ここに書いてもらえますか？)"
+      ]
+    },
+    {
+      "id": "ms-x05",
+      "scene": "trouble",
+      "text": "Kejap ya, saya fikir dulu...",
+      "ja": "ちょっと待ってね、考えさせて…",
+      "textbook": "Sebentar ya, biar saya berfikir dahulu.",
+      "pronunciationTip": "クジャップ ヤ、サヤ フィキール ドゥル…",
+      "nuance": "言葉を探しているときに自然に間をつなぐフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Hmm, macam mana nak cakap ya... (うーん、何て言おうかな…)",
+        "Tunggu kejap! (ちょっと待って！)"
+      ]
+    },
+    {
+      "id": "ms-x06",
+      "scene": "trouble",
+      "text": "Maksudnya macam ni ke?",
+      "ja": "つまりこういう意味ですか？",
+      "textbook": "Adakah maksud anda begini?",
+      "pronunciationTip": "マッスッニャ マチャム ニ ク？",
+      "nuance": "相手の言ったことを自分の理解で確認するときの自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Betul tak? (合ってますか？)",
+        "Oh, baru faham! (あ、今わかりました！)"
+      ]
+    },
+    {
+      "id": "ms-x07",
+      "scene": "trouble",
+      "text": "Maaf, saya tak faham.",
+      "ja": "すみません、わかりませんでした。",
+      "textbook": "Maaf, saya tidak faham.",
+      "pronunciationTip": "マアフ、サヤ タッ ファハム",
+      "nuance": "わからないことを素直に伝える基本フレーズ。笑顔で言えば相手が英語やジェスチャーで助けてくれる。",
+      "casual": 1,
+      "alt": [
+        "Kurang faham sikit. (ちょっとよくわからなくて)",
+        "Boleh tunjuk kat peta? (地図で指してもらえますか？)"
+      ]
+    },
+    {
+      "id": "ms-x08",
+      "scene": "trouble",
+      "text": "Boleh cakap Bahasa Inggeris?",
+      "ja": "英語を話せますか？",
+      "textbook": "Bolehkah anda berbahasa Inggeris?",
+      "pronunciationTip": "ボレー チャカッ バハサ イングリス？",
+      "nuance": "KLでは英語も広く通じるので、困ったときの心強い切り替えフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Boleh guna aplikasi terjemah? (翻訳アプリ使ってもいいですか？)",
+        "Terima kasih sebab bersabar! (辛抱強く聞いてくれてありがとう！)"
+      ]
+    },
+    {
+      "id": "ms-x09",
+      "scene": "trouble",
+      "text": "Saya sesat jalan, boleh tolong?",
+      "ja": "道に迷ってしまって、助けてもらえますか？",
+      "textbook": "Saya sesat, bolehkah anda membantu saya?",
+      "pronunciationTip": "サヤ スサッ ジャラン、ボレー トロン？",
+      "nuance": "道に迷ったときの素直なSOS。sesat は「道に迷う」。",
+      "casual": 1,
+      "alt": [
+        "Ikut arah mana ya? (どっちの方向ですか？)",
+        "Dekat lagi ke? (もうすぐですか？)"
+      ]
+    },
+    {
+      "id": "ms-x10",
+      "scene": "trouble",
+      "text": "Eh, tadi kita cakap pasal apa?",
+      "ja": "あれ、さっき何の話してたっけ？",
+      "textbook": "Apakah yang kita bincangkan tadi?",
+      "pronunciationTip": "エー、タディ キタ チャカッ パサル アパ？",
+      "nuance": "おしゃべりが脱線したときに元の話題へ戻す自然なつなぎ表現。",
+      "casual": 3,
+      "alt": [
+        "Oh ya, lupa nak cakap! (あそうだ、言い忘れてた！)",
+        "Sambung balik! (続きを話そう！)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "ms-basic-01",
+      "scene": "basics",
+      "text": "Hai! Apa khabar?",
+      "ja": "こんにちは！お元気ですか？",
+      "textbook": "Helo, apa khabar?",
+      "pronunciationTip": "ハイ！アパ カバール？",
+      "nuance": "時間帯を問わず使えるマレーシアの親しみやすい基本挨拶。",
+      "casual": 1,
+      "alt": [
+        "Selamat pagi! (おはようございます！)",
+        "Khabar baik! (元気です！・返事)"
+      ]
+    },
+    {
+      "id": "ms-basic-02",
+      "scene": "basics",
+      "text": "Terima kasih!",
+      "ja": "ありがとうございます！",
+      "textbook": "Terima kasih banyak-banyak.",
+      "pronunciationTip": "トゥリマ カシ！",
+      "nuance": "マレー語で一番大切な感謝の言葉。丁寧にするなら Terima kasih banyak!",
+      "casual": 1,
+      "alt": [
+        "Terima kasih banyak! (本当にありがとうございます！)",
+        "Time kasih! (ありがとう！・口語)"
+      ]
+    },
+    {
+      "id": "ms-basic-03",
+      "scene": "basics",
+      "text": "Sama-sama!",
+      "ja": "どういたしまして！",
+      "textbook": "Sama-sama.",
+      "pronunciationTip": "サマサマ！",
+      "nuance": "Terima kasih に対する定番の返事。響きも覚えやすくて温かい。",
+      "casual": 1,
+      "alt": [
+        "Takpe! (いいんだよ！・カジュアル)"
+      ]
+    },
+    {
+      "id": "ms-basic-04",
+      "scene": "basics",
+      "text": "Maaf / Tumpang lalu.",
+      "ja": "すみません／通してください。",
+      "textbook": "Maafkan saya.",
+      "pronunciationTip": "マアフ／トゥンパン ラル",
+      "nuance": "謝罪や呼びかけは Maaf、人混みを通るときは Tumpang lalu（ちょっと通ります）がマレーシア流。",
+      "casual": 1,
+      "alt": [
+        "Maaf ya! (すみませんね！)"
+      ]
+    },
+    {
+      "id": "ms-basic-05",
+      "scene": "basics",
+      "text": "Nak yang ini satu.",
+      "ja": "これを1つください。",
+      "textbook": "Saya mahu satu yang ini.",
+      "pronunciationTip": "ナッ ヤン イニ サトゥ",
+      "nuance": "屋台やお店で指さしながら注文できる万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Boleh bagi ini satu? (これ1ついただけますか？)"
+      ]
+    },
+    {
+      "id": "ms-basic-06",
+      "scene": "basics",
+      "text": "Ya. / Tidak, terima kasih.",
+      "ja": "はい。／いいえ、結構です。",
+      "textbook": "Ya. / Tidak.",
+      "pronunciationTip": "ヤ／ティダッ、トゥリマ カシ",
+      "nuance": "基本の返事。カジュアルな「いいえ」は Tak や Takpe（大丈夫です）。",
+      "casual": 1,
+      "alt": [
+        "Takpe, terima kasih! (大丈夫です、ありがとう！)"
+      ]
+    },
+    {
+      "id": "ms-basic-07",
+      "scene": "basics",
+      "text": "Sedap!",
+      "ja": "おいしい！",
+      "textbook": "Makanan ini sedap.",
+      "pronunciationTip": "スダップ！",
+      "nuance": "マレーシアで料理を褒める最強の一言。屋台のおじちゃん・おばちゃんが笑顔になる魔法の言葉。",
+      "casual": 2,
+      "alt": [
+        "Sedap sangat! (とってもおいしい！)",
+        "Sedapnya! (おいしい〜！)"
+      ]
+    },
+    {
+      "id": "ms-basic-08",
+      "scene": "basics",
+      "text": "Berapa harga ini?",
+      "ja": "これいくらですか？",
+      "textbook": "Berapakah harga ini?",
+      "pronunciationTip": "ブラパ ハルガ イニ？",
+      "nuance": "お土産屋やマーケットで値段を聞くときの基本フレーズ。短く Ini berapa? でもOK。",
+      "casual": 1,
+      "alt": [
+        "Ini berapa? (これいくら？)"
+      ]
+    },
+    {
+      "id": "ms-basic-09",
+      "scene": "basics",
+      "text": "Boleh! / Tak apa!",
+      "ja": "いいよ！／大丈夫！",
+      "textbook": "Boleh. / Tidak mengapa.",
+      "pronunciationTip": "ボレー！／タッ アパ！",
+      "nuance": "承諾の Boleh! とフォローの Tak apa!（口語：Takpe!）は毎日必ず使う基本セット。",
+      "casual": 2,
+      "alt": [
+        "Okey, takpe! (オッケー、大丈夫！)"
+      ]
+    },
+    {
+      "id": "ms-basic-10",
+      "scene": "basics",
+      "text": "Jumpa lagi!",
+      "ja": "またね！さようなら！",
+      "textbook": "Selamat tinggal.",
+      "pronunciationTip": "ジュンパ ラギ！",
+      "nuance": "明るく自然な別れの挨拶。Terima kasih, jumpa lagi!（ありがとう、またね！）でお店を出れば完璧。",
+      "casual": 1,
+      "alt": [
+        "Hati-hati ya! (気をつけてね！)",
+        "Bye-bye! (バイバイ！)"
+      ]
+    }
+  ]
+}

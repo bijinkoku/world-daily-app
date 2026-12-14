@@ -5,7 +5,7 @@
       "id": "global",
       "title": "世界共通（定番）",
       "icon": "🌍",
-      "desc": "世界中で通じるベース言語（アメリカ・イギリス）"
+      "desc": "世界中で通じる英語の地域バリエーション（アメリカ・イギリス・オーストラリア）"
     },
     {
       "id": "east-asia",
@@ -17,7 +17,19 @@
       "id": "europe",
       "title": "ヨーロッパ",
       "icon": "🇪🇺",
-      "desc": "観光・食・アート・デザインに人気の王道4言語"
+      "desc": "観光・食・アート・街歩きで人気のヨーロッパ言語"
+    },
+    {
+      "id": "nordic",
+      "title": "北欧",
+      "icon": "❄️",
+      "desc": "オーロラ・デザイン・サウナ旅で人気の北欧言語"
+    },
+    {
+      "id": "central-europe",
+      "title": "中欧",
+      "icon": "🏰",
+      "desc": "プラハ・ワルシャワ・ブダペストなど中欧の街歩き言語"
     },
     {
       "id": "latin-america",
@@ -29,7 +41,7 @@
       "id": "southeast-asia",
       "title": "東南アジア",
       "icon": "🌴",
-      "desc": "旅・グルメ・街歩きで笑顔が生まれる5言語"
+      "desc": "旅・グルメ・移住・街歩きで笑顔が生まれる東南アジア言語"
     }
   ],
   "languages": [
@@ -673,6 +685,501 @@
             "badge": "おすすめ",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_KM_DailyPhrases90.mp3",
             "filename": "WorldDaily_KM_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-au",
+      "area": "global",
+      "group": "英語",
+      "name": "オーストラリア英語",
+      "shortName": "豪州英語",
+      "nativeName": "English (AU)",
+      "region": "シドニー / メルボルン",
+      "flag": "🇦🇺",
+      "speechLang": "en-AU",
+      "preferredVoices": [
+        "Karen",
+        "Lee",
+        "Google Australian English",
+        "Natasha",
+        "William"
+      ],
+      "accent": "#2f6d5d",
+      "accent2": "#478776",
+      "scriptType": "latin",
+      "tagline": "ちょうどいいオージー英語 × 略語スラング × 発音チェック",
+      "textbookLabel": "標準英語",
+      "searchPlaceholder": "英語・日本語で検索（例：フラットホワイト、ノーウォリーズ、メイト）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「オーストラリア英語 → 日本語（控えめ）→ オーストラリア英語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "オージー基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "G'dayやNo worriesなどの超基本10選からシドニー・メルボルン日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_EN-AU_DailyPhrases90.mp3",
+            "filename": "WorldDaily_EN-AU_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ms",
+      "area": "southeast-asia",
+      "group": "マレー語",
+      "name": "マレー語",
+      "shortName": "マレー語",
+      "nativeName": "Bahasa Melayu",
+      "region": "クアラルンプール / 標準",
+      "flag": "🇲🇾",
+      "speechLang": "ms-MY",
+      "preferredVoices": [
+        "Yasmin",
+        "Osman",
+        "Google Bahasa Melayu"
+      ],
+      "accent": "#8f6a20",
+      "accent2": "#ab8438",
+      "scriptType": "latin",
+      "tagline": "ちょうどいいマレー語 × ローカル屋台表現 × 発音チェック",
+      "textbookLabel": "丁寧・書き言葉",
+      "searchPlaceholder": "マレー語・日本語で検索（例：テタレ、ありがとう、いくら）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「マレー語 → 日本語（控えめ）→ マレー語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からクアラルンプール日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_MS_DailyPhrases90.mp3",
+            "filename": "WorldDaily_MS_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tr",
+      "area": "europe",
+      "group": "トルコ語",
+      "name": "トルコ語",
+      "shortName": "トルコ語",
+      "nativeName": "Türkçe",
+      "region": "イスタンブール / 標準",
+      "flag": "🇹🇷",
+      "speechLang": "tr-TR",
+      "preferredVoices": [
+        "Yelda",
+        "Emel",
+        "Ahmet",
+        "Google Türkçe"
+      ],
+      "accent": "#963448",
+      "accent2": "#b54c61",
+      "scriptType": "latin",
+      "tagline": "ちょうどいいトルコ語 × チャイ文化の挨拶 × 発音チェック",
+      "textbookLabel": "フォーマル表現",
+      "searchPlaceholder": "トルコ語・日本語で検索（例：チャイ、ありがとう、おいしい）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「トルコ語 → 日本語（控えめ）→ トルコ語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からイスタンブール日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_TR_DailyPhrases90.mp3",
+            "filename": "WorldDaily_TR_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nl",
+      "area": "europe",
+      "group": "オランダ語",
+      "name": "オランダ語",
+      "shortName": "オランダ語",
+      "nativeName": "Nederlands",
+      "region": "アムステルダム / 標準",
+      "flag": "🇳🇱",
+      "speechLang": "nl-NL",
+      "preferredVoices": [
+        "Xander",
+        "Claire",
+        "Fenna",
+        "Maarten",
+        "Google Nederlands"
+      ],
+      "accent": "#b05a28",
+      "accent2": "#cc7440",
+      "scriptType": "latin",
+      "tagline": "ちょうどいいオランダ語 × 心地よいGezellig表現 × 発音チェック",
+      "textbookLabel": "フォーマル表現",
+      "searchPlaceholder": "オランダ語・日本語で検索（例：コーヒー、ありがとう、楽しい）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「オランダ語 → 日本語（控えめ）→ オランダ語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からアムステルダム日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_NL_DailyPhrases90.mp3",
+            "filename": "WorldDaily_NL_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt-pt",
+      "area": "europe",
+      "group": "ポルトガル語",
+      "name": "ポルトガル語（ポルトガル）",
+      "shortName": "欧州ポルトガル語",
+      "nativeName": "Português (PT)",
+      "region": "リスボン / ポルト",
+      "flag": "🇵🇹",
+      "speechLang": "pt-PT",
+      "preferredVoices": [
+        "Joana",
+        "Raquel",
+        "Duarte",
+        "Google Português"
+      ],
+      "accent": "#2d6847",
+      "accent2": "#458561",
+      "scriptType": "latin",
+      "tagline": "ちょうどいい欧州ポルトガル語 × リスボン街歩き × 発音チェック",
+      "textbookLabel": "フォーマル表現",
+      "searchPlaceholder": "ポルトガル語・日本語で検索（例：ビカ、ありがとう、おいしい）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「ポルトガル語 → 日本語（控えめ）→ ポルトガル語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からリスボン・ポルト日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_PT-PT_DailyPhrases90.mp3",
+            "filename": "WorldDaily_PT-PT_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "el",
+      "area": "europe",
+      "group": "ギリシャ語",
+      "name": "ギリシャ語",
+      "shortName": "ギリシャ語",
+      "nativeName": "Ελληνικά",
+      "region": "アテネ / サントリーニ",
+      "flag": "🇬🇷",
+      "speechLang": "el-GR",
+      "preferredVoices": [
+        "Melina",
+        "Athina",
+        "Nestoras",
+        "Google Ελληνικά"
+      ],
+      "accent": "#255d8a",
+      "accent2": "#3d78a8",
+      "scriptType": "other",
+      "tagline": "ちょうどいいギリシャ語 × カタカナ読みガイド × 発音チェック",
+      "textbookLabel": "丁寧表現",
+      "searchPlaceholder": "ギリシャ語・日本語で検索（例：ヤサス、ありがとう、おいしい）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「ギリシャ語 → 日本語（控えめ）→ ギリシャ語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からアテネ・エーゲ海日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_EL_DailyPhrases90.mp3",
+            "filename": "WorldDaily_EL_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fi",
+      "area": "nordic",
+      "group": "フィンランド語",
+      "name": "フィンランド語",
+      "shortName": "フィンランド語",
+      "nativeName": "Suomi",
+      "region": "ヘルシンキ / 標準",
+      "flag": "🇫🇮",
+      "speechLang": "fi-FI",
+      "preferredVoices": [
+        "Satu",
+        "Noora",
+        "Harri",
+        "Google Suomi"
+      ],
+      "accent": "#3b6285",
+      "accent2": "#547da1",
+      "scriptType": "latin",
+      "tagline": "ちょうどいいフィンランド語 × カフェ＆サウナ旅 × 発音チェック",
+      "textbookLabel": "書き言葉（標準語）",
+      "searchPlaceholder": "フィンランド語・日本語で検索（例：キートス、コーヒー、サウナ）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「フィンランド語 → 日本語（控えめ）→ フィンランド語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からヘルシンキ日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_FI_DailyPhrases90.mp3",
+            "filename": "WorldDaily_FI_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sv",
+      "area": "nordic",
+      "group": "スウェーデン語",
+      "name": "スウェーデン語",
+      "shortName": "スウェーデン語",
+      "nativeName": "Svenska",
+      "region": "ストックホルム / 標準",
+      "flag": "🇸🇪",
+      "speechLang": "sv-SE",
+      "preferredVoices": [
+        "Alva",
+        "Sofie",
+        "Mattias",
+        "Google Svenska"
+      ],
+      "accent": "#324b7a",
+      "accent2": "#4c6799",
+      "scriptType": "latin",
+      "tagline": "ちょうどいいスウェーデン語 × フィーカ＆北欧旅 × 発音チェック",
+      "textbookLabel": "フォーマル表現",
+      "searchPlaceholder": "スウェーデン語・日本語で検索（例：タック、フィーカ、すごい）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「スウェーデン語 → 日本語（控えめ）→ スウェーデン語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からストックホルム日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_SV_DailyPhrases90.mp3",
+            "filename": "WorldDaily_SV_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nb",
+      "area": "nordic",
+      "group": "ノルウェー語",
+      "name": "ノルウェー語",
+      "shortName": "ノルウェー語",
+      "nativeName": "Norsk (Bokmål)",
+      "region": "オスロ / 標準",
+      "flag": "🇳🇴",
+      "speechLang": "nb-NO",
+      "preferredVoices": [
+        "Nora",
+        "Pernille",
+        "Finn",
+        "Google Norsk"
+      ],
+      "accent": "#524a7d",
+      "accent2": "#6c6499",
+      "scriptType": "latin",
+      "tagline": "ちょうどいいノルウェー語 × フィヨルド＆街歩き × 発音チェック",
+      "textbookLabel": "フォーマル表現",
+      "searchPlaceholder": "ノルウェー語・日本語で検索（例：タック、こんにちは、ありがとう）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「ノルウェー語 → 日本語（控えめ）→ ノルウェー語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からオスロ日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_NB_DailyPhrases90.mp3",
+            "filename": "WorldDaily_NB_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "da",
+      "area": "nordic",
+      "group": "デンマーク語",
+      "name": "デンマーク語",
+      "shortName": "デンマーク語",
+      "nativeName": "Dansk",
+      "region": "コペンハーゲン / 標準",
+      "flag": "🇩🇰",
+      "speechLang": "da-DK",
+      "preferredVoices": [
+        "Sara",
+        "Christel",
+        "Jeppe",
+        "Google Dansk"
+      ],
+      "accent": "#9e4438",
+      "accent2": "#ba5d50",
+      "scriptType": "latin",
+      "tagline": "ちょうどいいデンマーク語 × ヒュッゲ＆デザイン旅 × 発音チェック",
+      "textbookLabel": "フォーマル表現",
+      "searchPlaceholder": "デンマーク語・日本語で検索（例：ヒュッゲ、ありがとう、おいしい）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「デンマーク語 → 日本語（控えめ）→ デンマーク語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からコペンハーゲン日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_DA_DailyPhrases90.mp3",
+            "filename": "WorldDaily_DA_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cs",
+      "area": "central-europe",
+      "group": "チェコ語",
+      "name": "チェコ語",
+      "shortName": "チェコ語",
+      "nativeName": "Čeština",
+      "region": "プラハ / 標準",
+      "flag": "🇨🇿",
+      "speechLang": "cs-CZ",
+      "preferredVoices": [
+        "Zuzana",
+        "Vlasta",
+        "Antonin",
+        "Google Čeština"
+      ],
+      "accent": "#6b4573",
+      "accent2": "#875e8f",
+      "scriptType": "latin",
+      "tagline": "ちょうどいいチェコ語 × プラハのカフェ＆街歩き × 発音チェック",
+      "textbookLabel": "丁寧表現",
+      "searchPlaceholder": "チェコ語・日本語で検索（例：デクユ、ビール、ありがとう）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「チェコ語 → 日本語（控えめ）→ チェコ語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からプラハ日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_CS_DailyPhrases90.mp3",
+            "filename": "WorldDaily_CS_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pl",
+      "area": "central-europe",
+      "group": "ポーランド語",
+      "name": "ポーランド語",
+      "shortName": "ポーランド語",
+      "nativeName": "Polski",
+      "region": "ワルシャワ / クラクフ",
+      "flag": "🇵🇱",
+      "speechLang": "pl-PL",
+      "preferredVoices": [
+        "Zosia",
+        "Zofia",
+        "Marek",
+        "Google Polski"
+      ],
+      "accent": "#8a3b64",
+      "accent2": "#a8537e",
+      "scriptType": "latin",
+      "tagline": "ちょうどいいポーランド語 × 街歩き＆雑貨旅 × 発音チェック",
+      "textbookLabel": "丁寧表現",
+      "searchPlaceholder": "ポーランド語・日本語で検索（例：ジェンクイェ、ありがとう、おいしい）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「ポーランド語 → 日本語（控えめ）→ ポーランド語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からワルシャワ・クラクフ日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_PL_DailyPhrases90.mp3",
+            "filename": "WorldDaily_PL_DailyPhrases90.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hu",
+      "area": "central-europe",
+      "group": "ハンガリー語",
+      "name": "ハンガリー語",
+      "shortName": "ハンガリー語",
+      "nativeName": "Magyar",
+      "region": "ブダペスト / 標準",
+      "flag": "🇭🇺",
+      "speechLang": "hu-HU",
+      "preferredVoices": [
+        "Mariska",
+        "Noemi",
+        "Tamas",
+        "Google Magyar"
+      ],
+      "accent": "#586b2f",
+      "accent2": "#728746",
+      "scriptType": "latin",
+      "tagline": "ちょうどいいハンガリー語 × ブダペスト温泉＆旅 × 発音チェック",
+      "textbookLabel": "丁寧表現",
+      "searchPlaceholder": "ハンガリー語・日本語で検索（例：クスヌム、ありがとう、おいしい）",
+      "statusLabel": "90選",
+      "mp3": {
+        "note": "冒頭説明なし・チャイムなし。「ハンガリー語 → 日本語（控えめ）→ ハンガリー語×2」のリズムで聞き流しに最適化したネイティブ男女2話者音声です。",
+        "tracks": [
+          {
+            "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
+            "desc": "ゼロからの「まずはこれだけ！超基本10選」からブダペスト日常8シーンまで一気に聞き流し",
+            "duration": "約18分",
+            "size": "約25MB",
+            "badge": "おすすめ",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_HU_DailyPhrases90.mp3",
+            "filename": "WorldDaily_HU_DailyPhrases90.mp3"
           }
         ]
       }

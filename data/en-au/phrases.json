@@ -1,0 +1,1319 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#0284c7",
+      "desc": "シドニーやメルボルンで毎日飛び交うオージー流の気さくな相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#06b6d4",
+      "desc": "G'day! や How ya going? から始まるオーストラリア流の挨拶"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "フラットホワイトやブレッキーなど豪州カフェ文化の注文表現"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "トラム・ビーチ・スーパーなどオーストラリア旅で使える表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "フレンドリーかつ丁寧に頼む・誘う・断るオージー英語"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "No worries! に代表されるおおらかで温かい共感＆フォロー表現"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "BBQ（バービー）や週末の予定、SNS交換で距離を縮める表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "独特のオージー訛りや略語を聞き返すときの自然なフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "au-r01",
+      "scene": "reactions",
+      "text": "No worries!",
+      "ja": "大丈夫だよ！／どういたしまして！／了解！",
+      "textbook": "You're welcome. / No problem.",
+      "pronunciationTip": "ノウ ワリーズ！",
+      "nuance": "オーストラリアで1日に何十回も聞く国民的フレーズ。お礼への返事にも承諾にも使える万能表現。",
+      "casual": 2,
+      "alt": [
+        "No dramas! (全然問題ないよ！)",
+        "Too easy! (お安い御用だよ！)"
+      ]
+    },
+    {
+      "id": "au-r02",
+      "scene": "reactions",
+      "text": "Too easy!",
+      "ja": "了解！お安い御用だよ！",
+      "textbook": "Sure, I can do that easily.",
+      "pronunciationTip": "トゥー イージー！",
+      "nuance": "お願いを引き受けるときや店員さんが注文を受けたときに笑顔で返す、最高にオージーらしい相づち。",
+      "casual": 2,
+      "alt": [
+        "Easy! (オッケー！)",
+        "No worries at all! (全然いいよ！)"
+      ]
+    },
+    {
+      "id": "au-r03",
+      "scene": "reactions",
+      "text": "Sweet as!",
+      "ja": "最高じゃん！めっちゃいいね！",
+      "textbook": "That sounds great!",
+      "pronunciationTip": "スウィート アズ！",
+      "nuance": "語尾に as を付けるオージー＆キウイ特有のカジュアルな褒め言葉。予定が決まったときの返事にも◎。",
+      "casual": 3,
+      "alt": [
+        "Heaps good! (めっちゃいい！)",
+        "Awesome! (最高！)"
+      ]
+    },
+    {
+      "id": "au-r04",
+      "scene": "reactions",
+      "text": "Good on ya!",
+      "ja": "よくやったね！えらいね！",
+      "textbook": "Well done! / Good for you!",
+      "pronunciationTip": "グッド オン ヤ！",
+      "nuance": "相手のがんばりや良い決断を温かく称えるオーストラリアの定番リアクション。",
+      "casual": 2,
+      "alt": [
+        "Good on you! (よくやったね！・やや丁寧)",
+        "Legend! (さすが！最高！)"
+      ]
+    },
+    {
+      "id": "au-r05",
+      "scene": "reactions",
+      "text": "Fair enough.",
+      "ja": "なるほどね、わかるよ。",
+      "textbook": "That makes sense.",
+      "pronunciationTip": "フェア イナフ",
+      "nuance": "相手の理由や意見に納得したときによく使う相づち。豪州では日常的に頻出。",
+      "casual": 2,
+      "alt": [
+        "Makes sense. (納得だよ)",
+        "Fair call. (それも一理あるね)"
+      ]
+    },
+    {
+      "id": "au-r06",
+      "scene": "reactions",
+      "text": "You reckon?",
+      "ja": "そう思う？本当に？",
+      "textbook": "Do you think so?",
+      "pronunciationTip": "ユー レコン？",
+      "nuance": "think の代わりに reckon を使うのがオージー流。軽い驚きや確認の相づちとして大活躍。",
+      "casual": 2,
+      "alt": [
+        "Reckon? (そうなの？)",
+        "Really? (本当に？)"
+      ]
+    },
+    {
+      "id": "au-r07",
+      "scene": "reactions",
+      "text": "Heaps good!",
+      "ja": "めちゃくちゃいいね！",
+      "textbook": "Very good!",
+      "pronunciationTip": "ヒープス グッド！",
+      "nuance": "heaps は very / a lot の意味で使うオージー定番語。料理や映画の感想にぴったり。",
+      "casual": 3,
+      "alt": [
+        "So good! (めっちゃいい！)",
+        "Ripper! (最高だね！)"
+      ]
+    },
+    {
+      "id": "au-r08",
+      "scene": "reactions",
+      "text": "Spot on!",
+      "ja": "ドンピシャ！まさにその通り！",
+      "textbook": "That is exactly right.",
+      "pronunciationTip": "スポット オン！",
+      "nuance": "意見が完全に一致したときや、おすすめが大当たりだったときに使う爽快な相づち。",
+      "casual": 2,
+      "alt": [
+        "Dead right! (まったくその通り！)",
+        "Exactly! (まさに！)"
+      ]
+    },
+    {
+      "id": "au-r09",
+      "scene": "reactions",
+      "text": "Cheers, mate!",
+      "ja": "ありがとう！助かるよ！",
+      "textbook": "Thank you very much!",
+      "pronunciationTip": "チアーズ、メイト！",
+      "nuance": "感謝の Cheers に親しみの mate を添えた黄金コンビ。お店でも友達同士でも毎日使える。",
+      "casual": 2,
+      "alt": [
+        "Ta! (ありがと！・超カジュアル)",
+        "Thanks heaps! (ほんとありがとう！)"
+      ]
+    },
+    {
+      "id": "au-r10",
+      "scene": "reactions",
+      "text": "Yeah, nah.",
+      "ja": "うん、いや、まあ違うかな。",
+      "textbook": "Well, actually no.",
+      "pronunciationTip": "イェア、ナー",
+      "nuance": "オージー英語の象徴的フレーズ。最初に Yeah で受け止めてから、後ろの nah でやんわり否定する。",
+      "casual": 3,
+      "alt": [
+        "Nah, yeah! (いや、うん、そうだね！)",
+        "Not really. (そうでもないかな)"
+      ]
+    },
+    {
+      "id": "au-g01",
+      "scene": "greetings",
+      "text": "G'day, how ya going?",
+      "ja": "やあ、元気にしてる？",
+      "textbook": "Hello, how are you?",
+      "pronunciationTip": "グダイ、ハウ ヤ ゴウイン？",
+      "nuance": "オーストラリアを代表する気さくな挨拶。Good day が縮まった G'day は昼夜問わず使える。",
+      "casual": 3,
+      "alt": [
+        "How's it going? (調子どう？)",
+        "G'day, mate! (やあ！)"
+      ]
+    },
+    {
+      "id": "au-g02",
+      "scene": "greetings",
+      "text": "Good, thanks! Yourself?",
+      "ja": "元気だよ、ありがとう！そっちは？",
+      "textbook": "I'm fine, thank you. And you?",
+      "pronunciationTip": "グッド、サンクス！ユアセルフ？",
+      "nuance": "How ya going? と聞かれたときの最も自然な返し方。お店のレジでもよく交わされる。",
+      "casual": 2,
+      "alt": [
+        "Not bad, you? (悪くないよ、君は？)",
+        "Pretty good, cheers! (かなりいいよ、ありがとう！)"
+      ]
+    },
+    {
+      "id": "au-g03",
+      "scene": "greetings",
+      "text": "Hey, how's your day going?",
+      "ja": "こんにちは、今日は調子どう？",
+      "textbook": "Hello, how are you today?",
+      "pronunciationTip": "ヘイ、ハウズ ユア デイ ゴウイン？",
+      "nuance": "シドニーやメルボルンのカフェ店員さんとの挨拶で1番よく使われるフレンドリーな一言。",
+      "casual": 2,
+      "alt": [
+        "Having a good day? (いい一日過ごしてる？)",
+        "How's your morning? (今朝は調子どう？)"
+      ]
+    },
+    {
+      "id": "au-g04",
+      "scene": "greetings",
+      "text": "What's happening?",
+      "ja": "最近どう？何か面白いことある？",
+      "textbook": "What have you been doing lately?",
+      "pronunciationTip": "ワッツ ハプニン？",
+      "nuance": "友達や同僚に会ったときに気軽に話を始めるオージー流の雑談スターター。",
+      "casual": 3,
+      "alt": [
+        "What've you been up to? (最近何してた？)",
+        "How's things? (調子どう？)"
+      ]
+    },
+    {
+      "id": "au-g05",
+      "scene": "greetings",
+      "text": "Lovely weather today, isn't it?",
+      "ja": "今日はいい天気だね！",
+      "textbook": "The weather is very nice today.",
+      "pronunciationTip": "ラヴリー ウェザー トゥデイ、イズント イット？",
+      "nuance": "特に天気がコロコロ変わるメルボルンでは、天気の話が最強の雑談ネタ。",
+      "casual": 1,
+      "alt": [
+        "Gorgeous day out there! (外めっちゃいい天気だね！)",
+        "Bit chilly today, eh? (今日ちょっと肌寒いね)"
+      ]
+    },
+    {
+      "id": "au-g06",
+      "scene": "greetings",
+      "text": "Long time no see!",
+      "ja": "久しぶりだね！",
+      "textbook": "I haven't seen you for a long time.",
+      "pronunciationTip": "ロング タイム ノウ シー！",
+      "nuance": "久しぶりに会った友達への定番。続けて How've ya been? と聞くと会話が弾む。",
+      "casual": 2,
+      "alt": [
+        "Been ages! (めちゃくちゃ久しぶり！)",
+        "Good to see ya! (会えて嬉しいよ！)"
+      ]
+    },
+    {
+      "id": "au-g07",
+      "scene": "greetings",
+      "text": "Any plans for the weekend?",
+      "ja": "週末は何か予定ある？",
+      "textbook": "What are you going to do this weekend?",
+      "pronunciationTip": "エニー プランズ フォー ザ ウィークエンド？",
+      "nuance": "木曜・金曜のオフィスやカフェで必ず聞かれる王道のスモールトーク。",
+      "casual": 2,
+      "alt": [
+        "Up to much this weekend? (週末は何かするの？)",
+        "Got a busy weekend? (週末は忙しい？)"
+      ]
+    },
+    {
+      "id": "au-g08",
+      "scene": "greetings",
+      "text": "See ya this arvo!",
+      "ja": "また今日の午後にね！",
+      "textbook": "See you this afternoon!",
+      "pronunciationTip": "シー ヤ ディス アーヴォ！",
+      "nuance": "arvo（アーヴォ）は afternoon のオージー定番略語。現地でさらっと言えると一気に距離が縮まる。",
+      "casual": 3,
+      "alt": [
+        "Catch ya later! (またあとでね！)",
+        "See ya around! (またね！)"
+      ]
+    },
+    {
+      "id": "au-g09",
+      "scene": "greetings",
+      "text": "Have a good one!",
+      "ja": "よい一日を！／またね！",
+      "textbook": "Have a nice day!",
+      "pronunciationTip": "ハヴ ア グッド ワン！",
+      "nuance": "時間帯を問わずお店を出るときや別れ際に使える、オーストラリアで最もポピュラーな挨拶。",
+      "casual": 2,
+      "alt": [
+        "Have a ripper day! (最高の一日を！)",
+        "Take it easy! (気楽にね！またね！)"
+      ]
+    },
+    {
+      "id": "au-g10",
+      "scene": "greetings",
+      "text": "Catch ya later!",
+      "ja": "またね！じゃあね！",
+      "textbook": "Goodbye, see you later.",
+      "pronunciationTip": "キャッチ ヤ レイター！",
+      "nuance": "友達との別れ際の定番。軽く手を上げながら笑顔で言うのがオージー流。",
+      "casual": 3,
+      "alt": [
+        "Hooroo! (じゃあね！・少しレトロな豪州語)",
+        "See ya soon! (またすぐね！)"
+      ]
+    },
+    {
+      "id": "au-c01",
+      "scene": "cafe",
+      "text": "Can I grab a flat white, please?",
+      "ja": "フラットホワイトを1つもらえますか？",
+      "textbook": "I would like a flat white, please.",
+      "pronunciationTip": "キャン アイ グラブ ア フラット ホワイト、プリーズ？",
+      "nuance": "オーストラリア発祥のカフェ定番「フラットホワイト」。注文時は grab を使うと超ネイティブ。",
+      "casual": 2,
+      "alt": [
+        "Could I get a regular flat white? (レギュラーのフラットホワイトをください)",
+        "A long black, please. (ロングブラックをください)"
+      ]
+    },
+    {
+      "id": "au-c02",
+      "scene": "cafe",
+      "text": "Just takeaway, thanks.",
+      "ja": "持ち帰りでお願いします。",
+      "textbook": "To go, please.",
+      "pronunciationTip": "ジャスト テイクアウェイ、サンクス",
+      "nuance": "豪州では to go ではなく takeaway を使う。店内飲食は Having here, thanks.",
+      "casual": 2,
+      "alt": [
+        "Having here, please. (店内でいただきます)",
+        "In a keep cup, please. (マイカップでお願いします)"
+      ]
+    },
+    {
+      "id": "au-c03",
+      "scene": "cafe",
+      "text": "Can I swap to oat milk?",
+      "ja": "オーツミルクに変更できますか？",
+      "textbook": "Could you please use oat milk instead?",
+      "pronunciationTip": "キャン アイ スワップ トゥ オウト ミルク？",
+      "nuance": "カフェ文化が発達したメルボルン・シドニーではミルクの種類変更がとても一般的。",
+      "casual": 2,
+      "alt": [
+        "With soy milk, please. (ソイミルクでお願いします)",
+        "Extra hot, please. (熱めでお願いします)"
+      ]
+    },
+    {
+      "id": "au-c04",
+      "scene": "cafe",
+      "text": "Let's grab some brekkie!",
+      "ja": "朝ごはん食べに行こうよ！",
+      "textbook": "Let's go get some breakfast.",
+      "pronunciationTip": "レッツ グラブ サム ブレッキー！",
+      "nuance": "brekkie（ブレッキー）は breakfast の愛称。週末のカフェモーニングは豪州の大切な文化。",
+      "casual": 3,
+      "alt": [
+        "Fancy some brekkie? (朝ごはんどう？)",
+        "Let's get a cuppa! (お茶／コーヒーしよ！)"
+      ]
+    },
+    {
+      "id": "au-c05",
+      "scene": "cafe",
+      "text": "I'll have the smashed avo on toast.",
+      "ja": "スマッシュドアボカドトーストにします。",
+      "textbook": "I would like to order avocado toast.",
+      "pronunciationTip": "アイル ハヴ ザ スマッシュト アヴォ オン トウスト",
+      "nuance": "オーストラリアのカフェの看板メニュー。avocado は短く avo（アヴォ）と呼ぶのが定番。",
+      "casual": 2,
+      "alt": [
+        "Can I get a bacon and egg roll? (ベーコンエッグロールをください)",
+        "What's your recommendation? (おすすめはどれですか？)"
+      ]
+    },
+    {
+      "id": "au-c06",
+      "scene": "cafe",
+      "text": "I'll shout you this one!",
+      "ja": "ここは私のおごりだよ！",
+      "textbook": "It's on me this time.",
+      "pronunciationTip": "アイル シャウト ユー ディス ワン！",
+      "nuance": "shout は豪州英語で「おごる」の意味。パブやカフェで割り勘にせず順番におごり合う文化で必須。",
+      "casual": 2,
+      "alt": [
+        "My shout! (私のおごり！)",
+        "It's on me! (おごるよ！)"
+      ]
+    },
+    {
+      "id": "au-c07",
+      "scene": "cafe",
+      "text": "Can we grab a table for two?",
+      "ja": "2人用の席をお願いできますか？",
+      "textbook": "Do you have a table for two?",
+      "pronunciationTip": "キャン ウィ グラブ ア テイブル フォー トゥー？",
+      "nuance": "カフェやパブで席を案内してもらうときの自然で丁寧なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Can we sit outside? (外の席に座れますか？)",
+        "Just two of us. (2人です)"
+      ]
+    },
+    {
+      "id": "au-c08",
+      "scene": "cafe",
+      "text": "Can I just tap?",
+      "ja": "タッチ決済で払えますか？",
+      "textbook": "Can I pay by contactless card?",
+      "pronunciationTip": "キャン アイ ジャスト タップ？",
+      "nuance": "キャッシュレス先進国のオーストラリアでは、カードやスマホのタッチ決済（tap）が基本。",
+      "casual": 2,
+      "alt": [
+        "Card, please. (カードでお願いします)",
+        "Can we split the bill? (割り勘にできますか？)"
+      ]
+    },
+    {
+      "id": "au-c09",
+      "scene": "cafe",
+      "text": "Could we get some tap water, please?",
+      "ja": "お水をいただけますか？",
+      "textbook": "May we have some water, please?",
+      "pronunciationTip": "クッド ウィ ゲット サム タップ ウォーター、プリーズ？",
+      "nuance": "豪州のレストランでは水道水（tap water）が無料。ボトル水と区別するために tap を付けるのがコツ。",
+      "casual": 1,
+      "alt": [
+        "Just still water, thanks. (普通のお水で結構です)",
+        "A jug of water, please. (ピッチャーでお水をください)"
+      ]
+    },
+    {
+      "id": "au-c10",
+      "scene": "cafe",
+      "text": "This coffee is heaps good!",
+      "ja": "このコーヒー、めちゃくちゃ美味しいね！",
+      "textbook": "This coffee tastes really delicious.",
+      "pronunciationTip": "ディス コーヒー イズ ヒープス グッド！",
+      "nuance": "バリスタや店員さんに伝えるととても喜ばれる、オージーらしい褒め方。",
+      "casual": 2,
+      "alt": [
+        "Best flat white ever! (今までで一番のフラットホワイト！)",
+        "That was delicious, cheers! (美味しかったです、ありがとう！)"
+      ]
+    },
+    {
+      "id": "au-t01",
+      "scene": "travel",
+      "text": "Does this tram go to the city?",
+      "ja": "このトラムは市内中心部に行きますか？",
+      "textbook": "Does this tram go to the city centre?",
+      "pronunciationTip": "ダズ ディス トラム ゴウ トゥ ザ シティ？",
+      "nuance": "メルボルンの路面電車（tram）やシドニーのライトレールで超頻出。中心部は the city や CBD と呼ぶ。",
+      "casual": 1,
+      "alt": [
+        "Is this the free tram zone? (ここは無料トラム区間ですか？)",
+        "Which stop for the beach? (ビーチはどの停留所ですか？)"
+      ]
+    },
+    {
+      "id": "au-t02",
+      "scene": "travel",
+      "text": "Where can I top up my card?",
+      "ja": "交通カードはどこでチャージできますか？",
+      "textbook": "Where can I recharge my transit card?",
+      "pronunciationTip": "ウェア キャン アイ トップ アップ マイ カード？",
+      "nuance": "チャージは top up を使う（シドニーは Opal / タッチ決済、メルボルンは myki）。",
+      "casual": 1,
+      "alt": [
+        "Can I tap on with my credit card? (クレカでタッチ乗車できますか？)",
+        "Where's the nearest station? (一番近い駅はどこですか？)"
+      ]
+    },
+    {
+      "id": "au-t03",
+      "scene": "travel",
+      "text": "Could you take a quick photo for us?",
+      "ja": "ちょっと写真を撮ってもらえますか？",
+      "textbook": "Would you mind taking a picture of us?",
+      "pronunciationTip": "クッド ユー テイク ア クイック フォウトウ フォー アス？",
+      "nuance": "オペラハウスやボンダイビーチで気軽に頼める表現。quick を入れると頼みやすい。",
+      "casual": 1,
+      "alt": [
+        "Mind taking a pic for us? (写真撮ってもらってもいい？)",
+        "One more, please! (もう1枚お願いします！)"
+      ]
+    },
+    {
+      "id": "au-t04",
+      "scene": "travel",
+      "text": "Just having a look, thanks!",
+      "ja": "ちょっと見ているだけです、ありがとう！",
+      "textbook": "I'm just browsing, thank you.",
+      "pronunciationTip": "ジャスト ハヴィング ア ルック、サンクス！",
+      "nuance": "雑貨屋やブティックで店員さんに声をかけられたときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Just browsing, cheers! (見てるだけです、ありがとう！)",
+        "I'll let you know if I need help. (何かあったら声かけますね)"
+      ]
+    },
+    {
+      "id": "au-t05",
+      "scene": "travel",
+      "text": "Where's the nearest servo?",
+      "ja": "一番近いガソリンスタンドはどこですか？",
+      "textbook": "Where is the nearest gas station?",
+      "pronunciationTip": "ウェアズ ザ ニアレスト サーヴォ？",
+      "nuance": "servo（サーヴォ）は service station の略。ロードトリップではコンビニ代わりにも大活躍。",
+      "casual": 3,
+      "alt": [
+        "Is there a bottle-o nearby? (近くに酒屋はありますか？)",
+        "Where's the chemist? (薬局はどこですか？)"
+      ]
+    },
+    {
+      "id": "au-t06",
+      "scene": "travel",
+      "text": "Where are the toilets, please?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Excuse me, where is the restroom?",
+      "pronunciationTip": "ウェア アー ザ トイレッツ、プリーズ？",
+      "nuance": "オーストラリアでは restroom より toilets や bathrooms が一般的。",
+      "casual": 1,
+      "alt": [
+        "Where's the bathroom? (トイレはどこですか？)",
+        "Is there a loo around here? (この辺にトイレある？・カジュアル)"
+      ]
+    },
+    {
+      "id": "au-t07",
+      "scene": "travel",
+      "text": "Do I need sunnies and thongs?",
+      "ja": "サングラスとビーサンは必要かな？",
+      "textbook": "Do I need sunglasses and flip-flops?",
+      "pronunciationTip": "ドゥ アイ ニード サニーズ アンド ソングズ？",
+      "nuance": "豪州英語の超有名単語！sunnies＝サングラス、thongs＝ビーチサンダル（下着ではないので安心！）。",
+      "casual": 3,
+      "alt": [
+        "Don't forget your sunscreen! (日焼け止め忘れないでね！)",
+        "It's a bit glary outside. (外ちょっと眩しいね)"
+      ]
+    },
+    {
+      "id": "au-t08",
+      "scene": "travel",
+      "text": "Is it walking distance from here?",
+      "ja": "ここから歩いて行ける距離ですか？",
+      "textbook": "Can I walk there from here?",
+      "pronunciationTip": "イズ イット ウォーキング ディスタンス フロム ヒア？",
+      "nuance": "観光スポットやカフェまでの距離感を聞くときの便利な定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "How far is it on foot? (徒歩でどれくらいですか？)",
+        "Should I grab an Uber? (Uber呼んだほうがいいかな？)"
+      ]
+    },
+    {
+      "id": "au-t09",
+      "scene": "travel",
+      "text": "Can I try this on in a medium?",
+      "ja": "これのMサイズを試着できますか？",
+      "textbook": "May I try on this item in size medium?",
+      "pronunciationTip": "キャン アイ トライ ディス オン イン ア ミディアム？",
+      "nuance": "セレクトショップやマーケットで服を試着したいときの自然な聞き方。",
+      "casual": 1,
+      "alt": [
+        "Where are the change rooms? (試着室はどこですか？)",
+        "Do you have this in another colour? (色違いはありますか？)"
+      ]
+    },
+    {
+      "id": "au-t10",
+      "scene": "travel",
+      "text": "No bag needed, thanks!",
+      "ja": "袋はいらないです、ありがとう！",
+      "textbook": "I don't need a shopping bag, thank you.",
+      "pronunciationTip": "ノウ バッグ ニーディッド、サンクス！",
+      "nuance": "Woolworths や Coles などのスーパーではマイバッグ持参が基本。レジでさらっと言えるとスマート。",
+      "casual": 2,
+      "alt": [
+        "I've got my own bag, cheers! (マイバッグあります、ありがとう！)",
+        "No receipt, thanks. (レシートは大丈夫です)"
+      ]
+    },
+    {
+      "id": "au-q01",
+      "scene": "requests",
+      "text": "Could you give us a hand?",
+      "ja": "ちょっと手を貸してもらえますか？",
+      "textbook": "Could you please help me?",
+      "pronunciationTip": "クッド ユー ギヴ アス ア ハンド？",
+      "nuance": "豪州では1人のときでも親しみを込めて us と言うことが多い（give us a hand）。",
+      "casual": 2,
+      "alt": [
+        "Mind giving me a hand? (ちょっと手伝ってくれる？)",
+        "Could you help me out for a sec? (一瞬助けてくれる？)"
+      ]
+    },
+    {
+      "id": "au-q02",
+      "scene": "requests",
+      "text": "Keen for a coffee later?",
+      "ja": "あとでコーヒー飲みに行かない？",
+      "textbook": "Would you like to get coffee later?",
+      "pronunciationTip": "キーン フォー ア コーヒー レイター？",
+      "nuance": "keen（乗り気だ）はオージーが誘うときも返事するとき（I'm keen!）も毎日使う必須ワード。",
+      "casual": 3,
+      "alt": [
+        "Fancy a cuppa? (お茶／コーヒーどう？)",
+        "Wanna grab a drink? (一杯どう？)"
+      ]
+    },
+    {
+      "id": "au-q03",
+      "scene": "requests",
+      "text": "Yeah, I'm super keen!",
+      "ja": "うん、めっちゃ行きたい！",
+      "textbook": "Yes, I would love to!",
+      "pronunciationTip": "イェア、アイム スーパー キーン！",
+      "nuance": "誘われたときのポジティブでノリのいい返事。Count me in! もよく使う。",
+      "casual": 3,
+      "alt": [
+        "Sounds awesome, I'm in! (いいね、行くよ！)",
+        "Definitely! (もちろん！)"
+      ]
+    },
+    {
+      "id": "au-q04",
+      "scene": "requests",
+      "text": "Mind if I sit here?",
+      "ja": "ここに座ってもいいですか？",
+      "textbook": "Do you mind if I sit here?",
+      "pronunciationTip": "マインド イフ アイ シット ヒア？",
+      "nuance": "カフェや電車で隣の席が空いているか聞くときの軽やかで丁寧な聞き方。",
+      "casual": 2,
+      "alt": [
+        "Is anyone sitting here? (ここ誰か座ってますか？)",
+        "All yours! (どうぞ！・返事)"
+      ]
+    },
+    {
+      "id": "au-q05",
+      "scene": "requests",
+      "text": "Sorry, I might have to pass this time.",
+      "ja": "ごめん、今回はパスしとくね。",
+      "textbook": "I'm sorry, I cannot join this time.",
+      "pronunciationTip": "ソーリー、アイ マイト ハヴ トゥ パス ディス タイム",
+      "nuance": "角を立てずにやんわり断るときのオージー流表現。might を使うことで柔らかくなる。",
+      "casual": 2,
+      "alt": [
+        "Maybe next time! (また今度ね！)",
+        "I'll have to take a rain check. (また別の機会にさせてね)"
+      ]
+    },
+    {
+      "id": "au-q06",
+      "scene": "requests",
+      "text": "Just give me a yell if you need anything.",
+      "ja": "何かあったら気軽に声かけてね。",
+      "textbook": "Please let me know if you need any help.",
+      "pronunciationTip": "ジャスト ギヴ ミー ア イェル イフ ユー ニード エニシング",
+      "nuance": "give me a yell（叫ぶ＝声かける）はオーストラリアらしい温かく気さくな申し出。",
+      "casual": 2,
+      "alt": [
+        "Just sing out if you need me! (必要なら声かけてね！)",
+        "Let me know! (教えてね！)"
+      ]
+    },
+    {
+      "id": "au-q07",
+      "scene": "requests",
+      "text": "Can I pinch one of these?",
+      "ja": "これ1つもらってもいい？",
+      "textbook": "May I take one of these?",
+      "pronunciationTip": "キャン アイ ピンチ ワン オヴ ディーズ？",
+      "nuance": "お菓子やポテトを1つもらうときの可愛くてカジュアルな表現。",
+      "casual": 3,
+      "alt": [
+        "Mind if I grab one? (1つもらってもいい？)",
+        "Help yourself! (自由に取ってね！・返事)"
+      ]
+    },
+    {
+      "id": "au-q08",
+      "scene": "requests",
+      "text": "Any chance we could push it back a bit?",
+      "ja": "待ち合わせ少し遅らせることできる？",
+      "textbook": "Could we possibly reschedule for a later time?",
+      "pronunciationTip": "エニー チャンス ウィ クッド プッシュ イット バック ア ビット？",
+      "nuance": "Any chance ~? を使うと、無理強いしない丁寧な交渉表現になる。",
+      "casual": 2,
+      "alt": [
+        "Running a bit late, sorry! (ちょっと遅れてます、ごめん！)",
+        "Is 3 o'clock alright? (3時でも大丈夫？)"
+      ]
+    },
+    {
+      "id": "au-q09",
+      "scene": "requests",
+      "text": "Would you mind turning it down a bit?",
+      "ja": "少し音を小さくしてもらえますか？",
+      "textbook": "Please lower the volume a little.",
+      "pronunciationTip": "ウッド ユー マインド ターニング イット ダウン ア ビット？",
+      "nuance": "シェアハウスなどで相手を傷つけずにお願いするときの大人な表現。",
+      "casual": 1,
+      "alt": [
+        "Could you keep it down a touch? (ちょっと静かにしてもらえる？)",
+        "Appreciate it! (助かります！)"
+      ]
+    },
+    {
+      "id": "au-q10",
+      "scene": "requests",
+      "text": "Let's tee something up soon!",
+      "ja": "また近いうちに予定合わせようね！",
+      "textbook": "Let's arrange to meet again soon.",
+      "pronunciationTip": "レッツ ティー サムシング アップ スーン！",
+      "nuance": "tee up（段取りする・予定を組む）は豪州のビジネスでも友達同士でも大人気の表現。",
+      "casual": 2,
+      "alt": [
+        "Let's catch up soon! (近いうちにまた会おう！)",
+        "Flick me a message! (メッセージ送ってね！)"
+      ]
+    },
+    {
+      "id": "au-f01",
+      "scene": "feelings",
+      "text": "She'll be right!",
+      "ja": "なんとかなるよ！大丈夫だって！",
+      "textbook": "Everything will be alright.",
+      "pronunciationTip": "シール ビー ライト！",
+      "nuance": "オーストラリア人の楽観的な国民性を象徴する名フレーズ。困っている友達を励ますときに最高。",
+      "casual": 3,
+      "alt": [
+        "All good, mate! (大丈夫だよ！)",
+        "Don't stress! (気にしすぎないで！)"
+      ]
+    },
+    {
+      "id": "au-f02",
+      "scene": "feelings",
+      "text": "I'm stoked!",
+      "ja": "めっちゃ嬉しい！テンション上がる！",
+      "textbook": "I am really excited and happy!",
+      "pronunciationTip": "アイム ストウクト！",
+      "nuance": "サーファー文化から広まった豪州の定番。嬉しいニュースや旅のワクワクを伝えるのにぴったり。",
+      "casual": 3,
+      "alt": [
+        "So wrapped! (めっちゃ嬉しい！・豪州表現)",
+        "Over the moon! (天にも昇る気持ち！)"
+      ]
+    },
+    {
+      "id": "au-f03",
+      "scene": "feelings",
+      "text": "I'm knackered.",
+      "ja": "もうヘトヘトだよ。",
+      "textbook": "I am completely exhausted.",
+      "pronunciationTip": "アイム ナッカード",
+      "nuance": "仕事終わりや長時間の観光後に使うリアルな「疲れた」。",
+      "casual": 3,
+      "alt": [
+        "I'm buggered. (もうクタクタ・超カジュアル)",
+        "So tired today. (今日はめっちゃ疲れた)"
+      ]
+    },
+    {
+      "id": "au-f04",
+      "scene": "feelings",
+      "text": "My bad, totally forgot!",
+      "ja": "ごめん私のミス、すっかり忘れてた！",
+      "textbook": "I apologize, I completely forgot.",
+      "pronunciationTip": "マイ バッド、トウタリー フォゴット！",
+      "nuance": "軽いミスを素直に認めるときのカジュアルな謝罪。",
+      "casual": 3,
+      "alt": [
+        "Sorry about that! (それごめんね！)",
+        "Oops, my mistake! (おっと、間違えた！)"
+      ]
+    },
+    {
+      "id": "au-f05",
+      "scene": "feelings",
+      "text": "Ah, that's a bummer.",
+      "ja": "うわ、それは残念だね…。",
+      "textbook": "Oh, that is very unfortunate.",
+      "pronunciationTip": "アー、ザッツ ア バマー",
+      "nuance": "雨が降った、電車を逃したなど、相手のちょっとした不運に寄り添う共感フレーズ。",
+      "casual": 3,
+      "alt": [
+        "What a shame! (残念だね！)",
+        "That's rough, mate. (それはきついね)"
+      ]
+    },
+    {
+      "id": "au-f06",
+      "scene": "feelings",
+      "text": "No stress at all!",
+      "ja": "全然気にしないで！焦らなくていいよ！",
+      "textbook": "Please do not worry about it at all.",
+      "pronunciationTip": "ノウ ストレス アット オール！",
+      "nuance": "相手が遅刻したり謝ったりしたときに安心させる優しいフォロー。",
+      "casual": 2,
+      "alt": [
+        "Don't even worry about it! (ほんと気にしないで！)",
+        "All good! (大丈夫だよ！)"
+      ]
+    },
+    {
+      "id": "au-f07",
+      "scene": "feelings",
+      "text": "I'm feeling a bit under the weather.",
+      "ja": "ちょっと体調がいまいちなんだ。",
+      "textbook": "I am not feeling very well today.",
+      "pronunciationTip": "アイム フィーリング ア ビット アンダー ザ ウェザー",
+      "nuance": "風邪気味やだるいときに使える定番の慣用句。",
+      "casual": 2,
+      "alt": [
+        "Feeling a bit crooky. (ちょっと具合悪い・豪州語)",
+        "Hope you feel better soon! (お大事にね！・返し)"
+      ]
+    },
+    {
+      "id": "au-f08",
+      "scene": "feelings",
+      "text": "I can't wait!",
+      "ja": "待ちきれないよ！すごく楽しみ！",
+      "textbook": "I am very much looking forward to it.",
+      "pronunciationTip": "アイ カーント ウェイト！",
+      "nuance": "豪州英語の can't は「カーント」と長めに発音するのが特徴。旅行やイベント前に大活躍。",
+      "casual": 2,
+      "alt": [
+        "Looking forward to it! (楽しみにしてるよ！)",
+        "Gonna be heaps of fun! (絶対めっちゃ楽しいよ！)"
+      ]
+    },
+    {
+      "id": "au-f09",
+      "scene": "feelings",
+      "text": "You're a lifesaver!",
+      "ja": "ほんと命の恩人だよ！助かった！",
+      "textbook": "Thank you so much for helping me.",
+      "pronunciationTip": "ユア ア ライフセイヴァー！",
+      "nuance": "困っているときに助けてくれた相手への最大級の感謝表現。",
+      "casual": 2,
+      "alt": [
+        "You're a legend! (マジで神！最高！)",
+        "Thanks a million! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "au-f10",
+      "scene": "feelings",
+      "text": "I'm so glad I came!",
+      "ja": "来て本当によかった！",
+      "textbook": "I am very happy that I came here.",
+      "pronunciationTip": "アイム ソウ グラッド アイ ケイム！",
+      "nuance": "ホームパーティーやBBQ、旅の終わりに言うと相手がすごく喜ぶ一言。",
+      "casual": 2,
+      "alt": [
+        "Had a blast today! (今日めっちゃ楽しかった！)",
+        "Such a good vibe! (雰囲気最高だね！)"
+      ]
+    },
+    {
+      "id": "au-s01",
+      "scene": "social",
+      "text": "We're having a barbie this arvo!",
+      "ja": "今日の午後、バーベキューやるんだよ！",
+      "textbook": "We are having a barbecue this afternoon.",
+      "pronunciationTip": "ウィア ハヴィング ア バービー ディス アーヴォ！",
+      "nuance": "barbie（バービー）はBBQの豪州略語。公園の無料BBQコンロで集まるのはオーストラリアの日常。",
+      "casual": 3,
+      "alt": [
+        "Bring a plate! (一品持ち寄りでね！)",
+        "BYO drinks! (飲み物は各自持参で！)"
+      ]
+    },
+    {
+      "id": "au-s02",
+      "scene": "social",
+      "text": "Are you on Insta?",
+      "ja": "インスタやってる？",
+      "textbook": "Do you have an Instagram account?",
+      "pronunciationTip": "アー ユー オン インスタ？",
+      "nuance": "仲良くなった友達とSNSを交換するときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Let's swap Instas! (インスタ交換しよ！)",
+        "What's your handle? (アカウント名なに？)"
+      ]
+    },
+    {
+      "id": "au-s03",
+      "scene": "social",
+      "text": "Flick me a message when you're free!",
+      "ja": "空いてる時にメッセージ送ってね！",
+      "textbook": "Please send me a text message when you are free.",
+      "pronunciationTip": "フリック ミー ア メッセージ ウェン ユア フリー！",
+      "nuance": "send の代わりに flick（サッと送る）を使うのが最高にオージーらしい表現。",
+      "casual": 3,
+      "alt": [
+        "Text me later! (あとで連絡してね！)",
+        "Hit me up anytime! (いつでも声かけてね！)"
+      ]
+    },
+    {
+      "id": "au-s04",
+      "scene": "social",
+      "text": "What do you get up to on weekends?",
+      "ja": "週末は普段どんなことしてるの？",
+      "textbook": "What are your hobbies on weekends?",
+      "pronunciationTip": "ワット ドゥ ユー ゲット アップ トゥ オン ウィークエンズ？",
+      "nuance": "初対面の相手や語学学校のクラスメイトと趣味トークを広げる定番質問。",
+      "casual": 2,
+      "alt": [
+        "Into surfing or hiking? (サーフィンとかハイキング好き？)",
+        "Do you go to the beach much? (ビーチよく行くの？)"
+      ]
+    },
+    {
+      "id": "au-s05",
+      "scene": "social",
+      "text": "Whereabouts in Australia are you from?",
+      "ja": "オーストラリアのどの辺り出身なの？",
+      "textbook": "Which part of Australia are you from?",
+      "pronunciationTip": "ウェアラバウツ イン オストレイリア アー ユー フロム？",
+      "nuance": "whereabouts を使うと「どのあたり？」と柔らかく聞ける。",
+      "casual": 2,
+      "alt": [
+        "Did you grow up in Sydney? (シドニー育ちなの？)",
+        "I'm over here from Japan! (日本から来てるんだ！)"
+      ]
+    },
+    {
+      "id": "au-s06",
+      "scene": "social",
+      "text": "I'm a big fan of Melbourne's coffee scene.",
+      "ja": "メルボルンのカフェ文化が大好きなんだ。",
+      "textbook": "I really like the cafes in Melbourne.",
+      "pronunciationTip": "アイム ア ビッグ ファン オヴ メルボンズ コーヒー シーン",
+      "nuance": "Melbourne は「メルボン」と r を発音しないのが現地流！オージーとの会話が一気に盛り上がる話題。",
+      "casual": 2,
+      "alt": [
+        "Got any local café recs? (おすすめの地元カフェある？)",
+        "The brunch here is unreal! (ここのブランチ最高だね！)"
+      ]
+    },
+    {
+      "id": "au-s07",
+      "scene": "social",
+      "text": "Fancy going for a bushwalk?",
+      "ja": "ハイキング（ブッシュウォーク）に行かない？",
+      "textbook": "Would you like to go hiking?",
+      "pronunciationTip": "ファンシー ゴウイング フォー ア ブッシュウォーク？",
+      "nuance": "豪州では自然散策・ハイキングを bushwalk と呼ぶのが一般的。",
+      "casual": 2,
+      "alt": [
+        "Let's hit the beach! (ビーチ行こうよ！)",
+        "Keen for a road trip? (ドライブ旅行行かない？)"
+      ]
+    },
+    {
+      "id": "au-s08",
+      "scene": "social",
+      "text": "Who do you go for in the footy?",
+      "ja": "フットボールはどのチーム応援してるの？",
+      "textbook": "Which football team do you support?",
+      "pronunciationTip": "フー ドゥ ユー ゴウ フォー イン ザ フッティ？",
+      "nuance": "メルボルン周辺では AFL、シドニー周辺では NRL を footy と呼ぶ。最強の地元トークネタ。",
+      "casual": 3,
+      "alt": [
+        "Did you catch the game last night? (昨日の試合見た？)",
+        "I'm still learning the rules! (まだルール勉強中なんだ！)"
+      ]
+    },
+    {
+      "id": "au-s09",
+      "scene": "social",
+      "text": "Let's grab a quick selfie!",
+      "ja": "サクッと自撮りしようよ！",
+      "textbook": "Let's take a photo together.",
+      "pronunciationTip": "レッツ グラブ ア クイック セルフィー！",
+      "nuance": "「セルフィー」という言葉自体も実はオーストラリア発祥！気さくに記念撮影を誘える。",
+      "casual": 3,
+      "alt": [
+        "Tag me in that! (それタグ付けしてね！)",
+        "Send me that pic! (その写真送ってね！)"
+      ]
+    },
+    {
+      "id": "au-s10",
+      "scene": "social",
+      "text": "Thanks for having me!",
+      "ja": "呼んでくれてありがとう！お邪魔しました！",
+      "textbook": "Thank you for inviting me to your home.",
+      "pronunciationTip": "サンクス フォー ハヴィング ミー！",
+      "nuance": "ホームパーティーやBBQの帰り際に欠かせない温かい感謝の挨拶。",
+      "casual": 2,
+      "alt": [
+        "Such a great night! (すごく楽しい夜だったよ！)",
+        "Let's do it again soon! (またすぐ集まろうね！)"
+      ]
+    },
+    {
+      "id": "au-x01",
+      "scene": "trouble",
+      "text": "Sorry, didn't quite catch that!",
+      "ja": "ごめん、ちょっと聞き取れなかった！",
+      "textbook": "Excuse me, could you repeat that please?",
+      "pronunciationTip": "ソーリー、ディドゥント クワイト キャッチ ザット！",
+      "nuance": "オージー英語の早口や略語が聞き取れなかったときに最も自然で感じの良い聞き返し方。",
+      "casual": 2,
+      "alt": [
+        "Come again? (もう一回言ってくれる？)",
+        "Sorry, say that again? (ごめん、もう一度いい？)"
+      ]
+    },
+    {
+      "id": "au-x02",
+      "scene": "trouble",
+      "text": "What does that slang mean?",
+      "ja": "そのスラングってどういう意味？",
+      "textbook": "Could you explain the meaning of that word?",
+      "pronunciationTip": "ワット ダズ ザット スラング ミーン？",
+      "nuance": "arvo や servo など知らないオージー略語が出たとき、素直に聞くと喜んで教えてくれる。",
+      "casual": 2,
+      "alt": [
+        "Is that an Aussie word? (それってオーストラリア語？)",
+        "How do you spell that? (スペルはどう書くの？)"
+      ]
+    },
+    {
+      "id": "au-x03",
+      "scene": "trouble",
+      "text": "Could you speak a bit slower, please?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Please speak more slowly.",
+      "pronunciationTip": "クッド ユー スピーク ア ビット スロウアー、プリーズ？",
+      "nuance": "丁寧にお願いすればオージーはとても親切にゆっくり言い直してくれる。",
+      "casual": 1,
+      "alt": [
+        "I'm still getting used to the Aussie accent! (オージー訛りにまだ慣れ中で！)",
+        "One more time, please? (もう一回お願いします)"
+      ]
+    },
+    {
+      "id": "au-x04",
+      "scene": "trouble",
+      "text": "Hang on a sec!",
+      "ja": "ちょっと待ってね！",
+      "textbook": "Please wait a moment.",
+      "pronunciationTip": "ハング オン ア セック！",
+      "nuance": "財布を出すときや言葉を探すときにサッと使える便利なつなぎ表現。",
+      "casual": 2,
+      "alt": [
+        "Just a sec! (ちょっと待って！)",
+        "Bear with me! (少々お待ちくださいね)"
+      ]
+    },
+    {
+      "id": "au-x05",
+      "scene": "trouble",
+      "text": "How do you say this in English?",
+      "ja": "これって英語でなんて言うの？",
+      "textbook": "What is the English word for this?",
+      "pronunciationTip": "ハウ ドゥ ユー セイ ディス イン イングリッシュ？",
+      "nuance": "単語が出てこないときに会話をつなぐ万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "What do you call this here? (こっちではこれ何て呼ぶの？)",
+        "I forgot the word! (単語ど忘れしちゃった！)"
+      ]
+    },
+    {
+      "id": "au-x06",
+      "scene": "trouble",
+      "text": "Wait, let me think...",
+      "ja": "えっと、ちょっと考えさせて…",
+      "textbook": "Let me think for a moment.",
+      "pronunciationTip": "ウェイト、レット ミー シンク…",
+      "nuance": "沈黙を気まずくしないための自然な時間稼ぎフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Hmm, good question! (うーん、いい質問だね！)",
+        "Let's see... (えっとね…)"
+      ]
+    },
+    {
+      "id": "au-x07",
+      "scene": "trouble",
+      "text": "Do you mean like this?",
+      "ja": "こういうことって意味？",
+      "textbook": "Is this what you mean?",
+      "pronunciationTip": "ドゥ ユー ミーン ライク ディス？",
+      "nuance": "相手の言ったことを自分の理解で確認するときに役立つフレーズ。",
+      "casual": 2,
+      "alt": [
+        "So basically...? (つまり…ってこと？)",
+        "Gotcha! (なるほど、わかった！)"
+      ]
+    },
+    {
+      "id": "au-x08",
+      "scene": "trouble",
+      "text": "It's on the tip of my tongue!",
+      "ja": "喉まで出かかってるのに出てこない！",
+      "textbook": "I almost remember the word.",
+      "pronunciationTip": "イッツ オン ザ ティップ オヴ マイ タング！",
+      "nuance": "言いたい単語をど忘れしたときに笑いに変えられるネイティブ表現。",
+      "casual": 2,
+      "alt": [
+        "My brain just froze! (頭真っ白になっちゃった！)",
+        "What's the word again? (あれ何て言葉だっけ？)"
+      ]
+    },
+    {
+      "id": "au-x09",
+      "scene": "trouble",
+      "text": "I'm a bit lost, could you help?",
+      "ja": "ちょっと迷っちゃって、助けてもらえますか？",
+      "textbook": "Excuse me, I am lost. Could you help me?",
+      "pronunciationTip": "アイム ア ビット ロスト、クッド ユー ヘルプ？",
+      "nuance": "道に迷ったときも話についていけなくなったときも使える素直なSOS表現。",
+      "casual": 1,
+      "alt": [
+        "Could you point me in the right direction? (どっち方向か教えてもらえますか？)",
+        "Am I heading the right way? (この方向で合ってますか？)"
+      ]
+    },
+    {
+      "id": "au-x10",
+      "scene": "trouble",
+      "text": "Anyway, what were we saying?",
+      "ja": "ところで、何の話してたっけ？",
+      "textbook": "Anyway, let's return to our topic.",
+      "pronunciationTip": "エニウェイ、ワット ワー ウィ セイング？",
+      "nuance": "話が脱線したあと自然に本題へ戻すときのスマートなつなぎ言葉。",
+      "casual": 2,
+      "alt": [
+        "Where were we? (どこまで話したっけ？)",
+        "Back to what you were saying... (さっきの話に戻るけど…)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "au-basic-01",
+      "scene": "basics",
+      "text": "G'day!",
+      "ja": "こんにちは！／やあ！",
+      "textbook": "Hello!",
+      "pronunciationTip": "グダイ！",
+      "nuance": "オーストラリアで最も親しまれている挨拶。笑顔で言うだけで一気に打ち解けられる。",
+      "casual": 2,
+      "alt": [
+        "Hey there! (やあ！)",
+        "Morning! (おはよう！)"
+      ]
+    },
+    {
+      "id": "au-basic-02",
+      "scene": "basics",
+      "text": "Cheers!",
+      "ja": "ありがとう！／乾杯！",
+      "textbook": "Thank you!",
+      "pronunciationTip": "チアーズ！",
+      "nuance": "感謝の定番。カフェやレジ、メールの結びまで幅広く使われる。",
+      "casual": 2,
+      "alt": [
+        "Thanks heaps! (本当にありがとう！)",
+        "Ta! (ありがと！)"
+      ]
+    },
+    {
+      "id": "au-basic-03",
+      "scene": "basics",
+      "text": "No worries!",
+      "ja": "どういたしまして！／大丈夫！",
+      "textbook": "You're welcome.",
+      "pronunciationTip": "ノウ ワリーズ！",
+      "nuance": "お礼への返事・謝罪へのフォロー・依頼の承諾すべてに使える豪州最強フレーズ。",
+      "casual": 2,
+      "alt": [
+        "All good! (大丈夫だよ！)",
+        "Anytime! (いつでもどうぞ！)"
+      ]
+    },
+    {
+      "id": "au-basic-04",
+      "scene": "basics",
+      "text": "Excuse me!",
+      "ja": "すみません！",
+      "textbook": "Excuse me.",
+      "pronunciationTip": "イクスキューズ ミー！",
+      "nuance": "店員さんを呼ぶとき、人混みを通るとき、道を聞くときの基本の呼びかけ。",
+      "casual": 1,
+      "alt": [
+        "Sorry, just sneaking past! (すみません、ちょっと通りますね！)"
+      ]
+    },
+    {
+      "id": "au-basic-05",
+      "scene": "basics",
+      "text": "This one, please.",
+      "ja": "これをください。",
+      "textbook": "I would like this one, please.",
+      "pronunciationTip": "ディス ワン、プリーズ",
+      "nuance": "カフェのショーケースやマーケットで指さしながら注文するときのシンプル定番。",
+      "casual": 1,
+      "alt": [
+        "Can I grab this one? (これもらえますか？)"
+      ]
+    },
+    {
+      "id": "au-basic-06",
+      "scene": "basics",
+      "text": "Yes, please. / No, thanks.",
+      "ja": "はい、お願いします。／いいえ、結構です。",
+      "textbook": "Yes, please. / No, thank you.",
+      "pronunciationTip": "イェス、プリーズ／ノウ、サンクス",
+      "nuance": "レシートや袋、ミルクの有無を聞かれたときにサッと返せる基本セット。",
+      "casual": 1,
+      "alt": [
+        "I'm all good, thanks! (大丈夫です、ありがとう！)"
+      ]
+    },
+    {
+      "id": "au-basic-07",
+      "scene": "basics",
+      "text": "It's delicious!",
+      "ja": "おいしいです！",
+      "textbook": "This is very delicious.",
+      "pronunciationTip": "イッツ デリシャス！",
+      "nuance": "カフェの料理やコーヒーを褒めるときの基本表現。カジュアルには Heaps good!",
+      "casual": 1,
+      "alt": [
+        "So good! (めっちゃおいしい！)",
+        "Heaps good! (めちゃくちゃおいしい！)"
+      ]
+    },
+    {
+      "id": "au-basic-08",
+      "scene": "basics",
+      "text": "How much is this?",
+      "ja": "これいくらですか？",
+      "textbook": "How much does this cost?",
+      "pronunciationTip": "ハウ マッチ イズ ディス？",
+      "nuance": "週末マーケットや雑貨屋で値段を聞くときの王道フレーズ。",
+      "casual": 1,
+      "alt": [
+        "How much for this one? (これはいくらですか？)"
+      ]
+    },
+    {
+      "id": "au-basic-09",
+      "scene": "basics",
+      "text": "I'm good, thanks!",
+      "ja": "元気だよ、ありがとう！／大丈夫です！",
+      "textbook": "I am fine, thank you.",
+      "pronunciationTip": "アイム グッド、サンクス！",
+      "nuance": "挨拶の返事としても、「追加の注文は大丈夫です」と断るときにも使える便利表現。",
+      "casual": 2,
+      "alt": [
+        "All good! (大丈夫だよ！)"
+      ]
+    },
+    {
+      "id": "au-basic-10",
+      "scene": "basics",
+      "text": "See ya! Have a good one!",
+      "ja": "またね！よい一日を！",
+      "textbook": "Goodbye! Have a nice day!",
+      "pronunciationTip": "シー ヤ！ハヴ ア グッド ワン！",
+      "nuance": "オーストラリアで一番自然な別れ際の挨拶。お店でも友達にも毎日使える。",
+      "casual": 2,
+      "alt": [
+        "Catch ya later! (またあとでね！)",
+        "Cheers, bye! (ありがとう、バイバイ！)"
+      ]
+    }
+  ]
+}

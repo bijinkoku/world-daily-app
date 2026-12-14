@@ -1,0 +1,149 @@
+{
+  "dialogues": [
+    {
+      "id": "pt-pt-cafe",
+      "title": "リスボンのパステラリアでビッカ注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "バイシャ地区の老舗パステラリアでエスプレッソ（bica）とエッグタルトを注文する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Bom dia! O que vai querer?",
+          "partnerJa": "おはようございます！何になさいますか？",
+          "userJa": "エスプレッソを1杯お願いします。",
+          "userText": "Queria uma bica, se faz favor.",
+          "tip": "クリア ウマ ビーカ、ス ファシュ ファヴォール",
+          "accept": [
+            "queria uma bica se faz favor",
+            "uma bica se faz favor",
+            "uma bica"
+          ]
+        },
+        {
+          "partnerText": "Com certeza! Mais alguma coisa?",
+          "partnerJa": "かしこまりました！他に何かいかがですか？",
+          "userJa": "エッグタルトを1つお願いします！",
+          "userText": "Um pastel de nata, faz favor!",
+          "tip": "ウン パシュテル ドゥ ナータ、ファシュ ファヴォール！",
+          "accept": [
+            "um pastel de nata faz favor",
+            "um pastel de nata se faz favor",
+            "um pastel de nata"
+          ]
+        },
+        {
+          "partnerText": "Aqui tem! Bom apetite!",
+          "partnerJa": "はい、どうぞ！召し上がれ！",
+          "userJa": "ありがとう！とてもおいしいです！",
+          "userText": "Obrigado! Está muito bom!",
+          "tip": "オブリガードゥ！シュター ムイントゥ ボウン！（女性は Obrigada!）",
+          "accept": [
+            "obrigado esta muito bom",
+            "obrigada esta muito bom",
+            "obrigado",
+            "obrigada"
+          ]
+        }
+      ],
+      "closingText": "De nada! Resto de um bom dia!",
+      "closingJa": "どういたしまして！残りの一日もよい一日を！"
+    },
+    {
+      "id": "pt-pt-shop",
+      "title": "ポルトの雑貨屋でお買い物",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "ポルトのリベイラ地区でアズレージョ柄の雑貨の値段を聞いて買う場面。",
+      "partnerName": "店主",
+      "turns": [
+        {
+          "partnerText": "Boa tarde! Posso ajudar?",
+          "partnerJa": "こんにちは！何かお手伝いしましょうか？",
+          "userJa": "これいくらですか？",
+          "userText": "Quanto custa isto?",
+          "tip": "クワントゥ クシュタ イシュトゥ？",
+          "accept": [
+            "quanto custa isto",
+            "quanto e"
+          ]
+        },
+        {
+          "partnerText": "São oito euros, é feito à mão aqui no Porto!",
+          "partnerJa": "8ユーロだよ、ここポルトの手作りなんだ！",
+          "userJa": "かわいい！これを買います！カードで払えますか？",
+          "userText": "Que giro! Vou levar isto! Posso pagar com multibanco?",
+          "tip": "ク ジール！ヴォウ ルヴァール イシュトゥ！ポッス パガール コウン ムルティバンク？",
+          "accept": [
+            "que giro vou levar isto",
+            "vou levar isto",
+            "posso pagar com multibanco"
+          ]
+        },
+        {
+          "partnerText": "Claro que sim! Muito obrigado!",
+          "partnerJa": "もちろん！ありがとうございます！",
+          "userJa": "ありがとう！よい一日を！",
+          "userText": "Obrigado! Resto de um bom dia!",
+          "tip": "オブリガードゥ！ヘシュトゥ ドゥ ウン ボウン ディーア！",
+          "accept": [
+            "obrigado resto de um bom dia",
+            "obrigada resto de um bom dia",
+            "adeus"
+          ]
+        }
+      ],
+      "closingText": "Igualmente, adeus!",
+      "closingJa": "あなたもね、さようなら！"
+    },
+    {
+      "id": "pt-pt-social",
+      "title": "リスボンの展望台で友達と交流",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "サンタ・ルジア展望台（ミラドウロ）で夕日を見ながら地元の人と仲良くなる場面。",
+      "partnerName": "イネス",
+      "turns": [
+        {
+          "partnerText": "Olá! Que fixe, falas português!",
+          "partnerJa": "やあ！すごいね、ポルトガル語話せるんだ！",
+          "userJa": "ポルトガル語を勉強中なんです。",
+          "userText": "Estou a aprender português.",
+          "tip": "シュトウ ア アプレンデール プルトゥゲーシュ",
+          "accept": [
+            "estou a aprender portugues",
+            "falo um bocadinho de portugues"
+          ]
+        },
+        {
+          "partnerText": "Estás a falar muito bem! Estás a gostar de Lisboa?",
+          "partnerJa": "すごく上手だよ！リスボンは楽しんでる？",
+          "userJa": "リスボンを満喫中！インスタやってる？",
+          "userText": "Estou a adorar Lisboa! Tens Instagram?",
+          "tip": "シュトウ ア アドゥラール リシュボーア！テインシュ インスタグラム？",
+          "accept": [
+            "estou a adorar lisboa tens instagram",
+            "tens instagram"
+          ]
+        },
+        {
+          "partnerText": "Claro que sim! Vamos mantendo contacto!",
+          "partnerJa": "もちろん！また連絡取り合おうね！",
+          "userJa": "いいよ！今日めっちゃ楽しかった！またすぐね！",
+          "userText": "Está bem! Foi muito giro hoje! Até já!",
+          "tip": "シュター ベイン！フォイ ムイントゥ ジール オージュ！アテー ジャー！",
+          "accept": [
+            "esta bem foi muito giro hoje ate ja",
+            "foi muito giro hoje",
+            "ate ja"
+          ]
+        }
+      ],
+      "closingText": "Beijinhos, até breve!",
+      "closingJa": "バイバイ、またすぐね！"
+    }
+  ]
+}

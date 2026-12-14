@@ -1,0 +1,1283 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#6366f1",
+      "desc": "ブダペストの日常でよく聞くテンポよく自然な相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#38bdf8",
+      "desc": "Jó napotの先へ！ハンガリー流の挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "ブダペストの老舗カフェ・レストランの注文＆お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "温泉（セーチェーニ）・ドナウ川夜景・トラム移動の旅表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "角を立てずに頼む・誘う・断るハンガリー語表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫、をナチュラルに伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "趣味トークやSNS交換で距離を縮める表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "聞き取れなかったときにスマートにつなぐ表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "hu-r01",
+      "scene": "reactions",
+      "text": "Persze!",
+      "ja": "もちろん！了解！",
+      "textbook": "Természetesen.",
+      "pronunciationTip": "ペルシェ！",
+      "nuance": "ハンガリー人が「もちろん！いいよ！」とテンポよく返すときの超定番表現。",
+      "casual": 2,
+      "alt": [
+        "Természetesen! (もちろんです！・丁寧)",
+        "Naná! (そりゃそうだよ！・超カジュアル)"
+      ]
+    },
+    {
+      "id": "hu-r02",
+      "scene": "reactions",
+      "text": "Komolyan?!",
+      "ja": "マジで！？本当に！？",
+      "textbook": "Tényleg?",
+      "pronunciationTip": "コモヤン？！",
+      "nuance": "友達同士やカジュアルな会話で毎日のように飛び交うリアルな驚き。",
+      "casual": 3,
+      "alt": [
+        "Tényleg? (本当に？)",
+        "Ne már! (うそでしょ！やめてよ！)"
+      ]
+    },
+    {
+      "id": "hu-r03",
+      "scene": "reactions",
+      "text": "Pontosan!",
+      "ja": "まさにその通り！",
+      "textbook": "Egyetértek.",
+      "pronunciationTip": "ポントシャン！",
+      "nuance": "相手の意見に強く同意するときにネイティブが必ず使うかっこいい相づち。",
+      "casual": 2,
+      "alt": [
+        "Így van! (その通り！)",
+        "Igazad van! (君の言う通り！)"
+      ]
+    },
+    {
+      "id": "hu-r04",
+      "scene": "reactions",
+      "text": "De szuper!",
+      "ja": "めっちゃ最高じゃん！",
+      "textbook": "Ez nagyszerű.",
+      "pronunciationTip": "デ スペール！",
+      "nuance": "De（なんて〜！）を前に付けると感情がこもって一気にハンガリー語ネイティブ風に！",
+      "casual": 2,
+      "alt": [
+        "Király! (最高！イケてる！・若者言葉)",
+        "Fantasztikus! (素晴らしい！)"
+      ]
+    },
+    {
+      "id": "hu-r05",
+      "scene": "reactions",
+      "text": "Aha, már értem!",
+      "ja": "あー、なるほど分かった！",
+      "textbook": "Értem.",
+      "pronunciationTip": "アハ、マール エールテム！",
+      "nuance": "説明を聞いて「なるほど！」と納得したときの自然な相づち。",
+      "casual": 2,
+      "alt": [
+        "Aha, világos! (あ、はっきり分かった！)",
+        "Értem, köszi! (分かった、ありがとう！)"
+      ]
+    },
+    {
+      "id": "hu-r06",
+      "scene": "reactions",
+      "text": "Nem hiszem el!",
+      "ja": "信じられない！うそでしょ！",
+      "textbook": "Ez hihetetlen.",
+      "pronunciationTip": "ネム ヒセム エル！",
+      "nuance": "驚きのニュースや絶景に出会ったときに思わず飛び出すリアクション。",
+      "casual": 3,
+      "alt": [
+        "Hihetetlen! (信じられない！)",
+        "Ugyan már! (またまた〜！)"
+      ]
+    },
+    {
+      "id": "hu-r07",
+      "scene": "reactions",
+      "text": "Jól hangzik!",
+      "ja": "それすごくいいね！",
+      "textbook": "Ez egy jó ötlet.",
+      "pronunciationTip": "ヨール ハングズィク！",
+      "nuance": "温泉やカフェの提案にノリノリで応える、英語の Sounds good! にあたる定番表現。",
+      "casual": 2,
+      "alt": [
+        "Szuper ötlet! (最高のアイデア！)",
+        "Benne vagyok! (乗ったよ！)"
+      ]
+    },
+    {
+      "id": "hu-r08",
+      "scene": "reactions",
+      "text": "Semmi gond!",
+      "ja": "大丈夫だよ！問題ないよ！",
+      "textbook": "Nincs semmi probléma.",
+      "pronunciationTip": "シェンミ ゴンド！",
+      "nuance": "「平気だよ」「気にしないで」「お安い御用だよ」まで何でもこなす万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Semmi baj! (大丈夫だよ！)",
+        "Rendben van! (OKだよ！)"
+      ]
+    },
+    {
+      "id": "hu-r09",
+      "scene": "reactions",
+      "text": "De gyönyörű!",
+      "ja": "うわ、なんて美しいの！",
+      "textbook": "Ez nagyon szép.",
+      "pronunciationTip": "デ ジョニョリュー！",
+      "nuance": "ドナウ川の国会議事堂の夜景や漁夫の砦の絶景を見たときに必ず使いたい感嘆詞！",
+      "casual": 2,
+      "alt": [
+        "Gyönyörű a kilátás! (景色が絶景ですね！)",
+        "Nagyon szép! (とてもきれい！)"
+      ]
+    },
+    {
+      "id": "hu-r10",
+      "scene": "reactions",
+      "text": "Hát igen!",
+      "ja": "ほんとそうだよねー！",
+      "textbook": "Igen, valóban.",
+      "pronunciationTip": "ハート イゲン！",
+      "nuance": "ハンガリー人の日常会話でよく聞く、しみじみと共感するこなれた相づち。",
+      "casual": 3,
+      "alt": [
+        "Tényleg! (ほんとだね！)",
+        "Bizony! (まさにそうだね！)"
+      ]
+    },
+    {
+      "id": "hu-g01",
+      "scene": "greetings",
+      "text": "Szia, hogy vagy?",
+      "ja": "やあ、元気？",
+      "textbook": "Jó napot, hogy van?",
+      "pronunciationTip": "スィア、ホジ ヴァジ？",
+      "nuance": "ハンガリーで友達同士が一番使う挨拶。Szia! は会うときも別れるときも使える！",
+      "casual": 3,
+      "alt": [
+        "Sziasztok! (みんな、やあ！・複数相手)",
+        "Mizu? (最近どう？・超カジュアル)"
+      ]
+    },
+    {
+      "id": "hu-g02",
+      "scene": "greetings",
+      "text": "Köszi, jól vagyok! És te?",
+      "ja": "ありがとう、元気だよ！そっちは？",
+      "textbook": "Köszönöm, jól vagyok. És ön?",
+      "pronunciationTip": "コスィ、ヨール ヴァジョク！エーシュ テ？",
+      "nuance": "元気を聞かれたときの明るく自然な返し。丁寧にするなら És ön? に変える。",
+      "casual": 2,
+      "alt": [
+        "Minden rendben, köszi! (全部順調だよ、ありがとう！)",
+        "Szuperül vagyok! (絶好調だよ！)"
+      ]
+    },
+    {
+      "id": "hu-g03",
+      "scene": "greetings",
+      "text": "Jó reggelt!",
+      "ja": "おはようございます！",
+      "textbook": "Jó reggelt kívánok!",
+      "pronunciationTip": "ヨー レッゲルト！",
+      "nuance": "朝のホテルやベーカリーで交わす爽やかな挨拶。より丁寧には Jó reggelt kívánok!。",
+      "casual": 1,
+      "alt": [
+        "Jó napot! (こんにちは！・日中万能)"
+      ]
+    },
+    {
+      "id": "hu-g04",
+      "scene": "greetings",
+      "text": "Jó estét!",
+      "ja": "こんばんは！",
+      "textbook": "Jó estét kívánok!",
+      "pronunciationTip": "ヨー エシュテート！",
+      "nuance": "夕方以降にレストランや夜景クルーズに乗るときに必ず使いたい丁寧な挨拶。",
+      "casual": 1,
+      "alt": [
+        "Szép estét! (よい夜を！)",
+        "Jó éjszakát! (おやすみなさい)"
+      ]
+    },
+    {
+      "id": "hu-g05",
+      "scene": "greetings",
+      "text": "Rég nem láttalak!",
+      "ja": "久しぶりだね！",
+      "textbook": "Régen találkoztunk.",
+      "pronunciationTip": "レーグ ネム ラッタラク！",
+      "nuance": "しばらく会っていなかった友達との再会にぴったりの温かいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "De jó, hogy látlak! (会えて嬉しいよ！)"
+      ]
+    },
+    {
+      "id": "hu-g06",
+      "scene": "greetings",
+      "text": "Örvendek!",
+      "ja": "はじめまして！お会いできて嬉しいです！",
+      "textbook": "Nagyon örülök, hogy megismerhetem.",
+      "pronunciationTip": "オルヴェンデク！",
+      "nuance": "初対面の自己紹介で添えるスマートなひと言。カジュアルには Örülök, hogy megismertelek!。",
+      "casual": 1,
+      "alt": [
+        "Örülök! (よろしくお願いします！・カジュアル)"
+      ]
+    },
+    {
+      "id": "hu-g07",
+      "scene": "greetings",
+      "text": "Mi újság?",
+      "ja": "最近どう？何か新しいことあった？",
+      "textbook": "Mi történt mostanában?",
+      "pronunciationTip": "ミ ウイシャーグ？",
+      "nuance": "直訳は「何のニュースがある？」。雑談スタートの超定番フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Hogy telik a napod? (今日どう過ごしてる？)",
+        "Minden oké? (全部順調？)"
+      ]
+    },
+    {
+      "id": "hu-g08",
+      "scene": "greetings",
+      "text": "Szép napot!",
+      "ja": "よい一日を！",
+      "textbook": "Szép napot kívánok!",
+      "pronunciationTip": "セープ ナポト！",
+      "nuance": "カフェやショップを出るときに店員さんと交わす、ブダペストで一番気持ちいいひと言。",
+      "casual": 1,
+      "alt": [
+        "Jó hétvégét! (よい週末を！)",
+        "Szép estét! (よい夜を！)"
+      ]
+    },
+    {
+      "id": "hu-g09",
+      "scene": "greetings",
+      "text": "Vigyázz magadra!",
+      "ja": "気をつけてね、元気でね！",
+      "textbook": "Viszontlátásra.",
+      "pronunciationTip": "ヴィジャーズ マガドラ！",
+      "nuance": "友達と別れるときに添える思いやりあふれる定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Szia, majd találkozunk! (バイバイ、また会おうね！)"
+      ]
+    },
+    {
+      "id": "hu-g10",
+      "scene": "greetings",
+      "text": "Akkor szia, később találkozunk!",
+      "ja": "それじゃまたね、バイバイ！",
+      "textbook": "A mielőbbi viszontlátásra.",
+      "pronunciationTip": "アッコル スィア、ケーシェーブ タラールコズンク！",
+      "nuance": "また近いうちに会う予定の友達との別れ際の自然なカジュアル表現。",
+      "casual": 3,
+      "alt": [
+        "Szia, puszi! (バイバイ！・親しい友達同士)",
+        "Viszlát! (またね！・やや丁寧)"
+      ]
+    },
+    {
+      "id": "hu-c01",
+      "scene": "cafe",
+      "text": "Egy kapucsínót kérek szépen.",
+      "ja": "カプチーノを1つお願いします。",
+      "textbook": "Szeretnék egy kapucsínót kérni.",
+      "pronunciationTip": "エジ カプチーノート ケーレク セーペン",
+      "nuance": "ブダペストの豪華な老舗カフェでも街角カフェでも使える、丁寧で自然な注文の型！",
+      "casual": 1,
+      "alt": [
+        "Egy eszpresszót kérek. (エスプレッソを1つお願いします)",
+        "Egy tejeskávét kérek. (カフェラテを1つお願いします)"
+      ]
+    },
+    {
+      "id": "hu-c02",
+      "scene": "cafe",
+      "text": "Egy gulyáslevest kérek.",
+      "ja": "グヤーシュスープを1つお願いします。",
+      "textbook": "Szeretnék egy gulyáslevest rendelni.",
+      "pronunciationTip": "エジ グヤーシュレヴェシュト ケーレク",
+      "nuance": "ハンガリー名物のパプリカスープ！デザートには kürtőskalács（煙突ケーキ）も人気。",
+      "casual": 1,
+      "alt": [
+        "Egy lángost kérek. (ラーンゴシュを1つお願いします)",
+        "Egy pohár tokaji bort kérek. (トカイワインを1杯お願いします)"
+      ]
+    },
+    {
+      "id": "hu-c03",
+      "scene": "cafe",
+      "text": "Elvitelre kérem.",
+      "ja": "テイクアウトでお願いします。",
+      "textbook": "Elvitelre szeretném kérni.",
+      "pronunciationTip": "エルヴィテルレ ケーレム",
+      "nuance": "カフェやパン屋で持ち帰りを伝えるときの超便利な定番表現。",
+      "casual": 1,
+      "alt": [
+        "Helyben fogyasztom. (店内でいただきます)"
+      ]
+    },
+    {
+      "id": "hu-c04",
+      "scene": "cafe",
+      "text": "Van szabad asztaluk két főre?",
+      "ja": "2人用の空いている席はありますか？",
+      "textbook": "Elnézést, van szabad asztal két személyre?",
+      "pronunciationTip": "ヴァン サバド アスタルク ケート フェーレ？",
+      "nuance": "人気のレストランやカフェに入ったときに最初に聞く定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Szabad ez a hely? (ここ空いてますか？)",
+        "Van asztalfoglalásom. (予約しています)"
+      ]
+    },
+    {
+      "id": "hu-c05",
+      "scene": "cafe",
+      "text": "Mit ajánl?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "Melyik ételt tudná ajánlani?",
+      "pronunciationTip": "ミト アヤーンル？",
+      "nuance": "ハンガリー料理やワインに迷ったときにウェイターさんへ聞くシンプルで自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Mi a napi ajánlat? (今日のおすすめは何ですか？)",
+        "Mi a legnépszerűbb? (一番人気は何ですか？)"
+      ]
+    },
+    {
+      "id": "hu-c06",
+      "scene": "cafe",
+      "text": "Egy mentes vizet kérek.",
+      "ja": "炭酸なしのお水をお願いします。",
+      "textbook": "Szénsavmentes ásványvizet kérek.",
+      "pronunciationTip": "エジ メンテシュ ヴィゼット ケーレク",
+      "nuance": "ハンガリーでは mentes（無炭酸）と savas（炭酸入り）の2語を覚えておくと超便利！",
+      "casual": 2,
+      "alt": [
+        "Szénsavmentes vizet kérek. (無炭酸水をお願いします・丁寧)",
+        "Savas vizet kérek. (炭酸水をお願いします)"
+      ]
+    },
+    {
+      "id": "hu-c07",
+      "scene": "cafe",
+      "text": "Egészségedre!",
+      "ja": "乾杯！",
+      "textbook": "Egészségére!",
+      "pronunciationTip": "エゲーシュシェーゲドレ！",
+      "nuance": "ハンガリーの乾杯！相手が複数なら Egészségetekre!、丁寧形は Egészségére!。",
+      "casual": 2,
+      "alt": [
+        "Jó étvágyat! (いただきます！／召し上がれ！)"
+      ]
+    },
+    {
+      "id": "hu-c08",
+      "scene": "cafe",
+      "text": "Nagyon finom volt!",
+      "ja": "すごくおいしかったです！",
+      "textbook": "Az étel rendkívül ízletes volt.",
+      "pronunciationTip": "ナジョン フィノム ヴォルト！",
+      "nuance": "食後に店員さんへ笑顔で伝えるととても喜ばれる定番の褒め言葉。",
+      "casual": 1,
+      "alt": [
+        "Isteni volt! (神レベルにおいしかった！)",
+        "Nagyon finom! (すごくおいしい！)"
+      ]
+    },
+    {
+      "id": "hu-c09",
+      "scene": "cafe",
+      "text": "Fizetni szeretnék.",
+      "ja": "お会計をお願いします。",
+      "textbook": "Elnézést, a számlát kérném.",
+      "pronunciationTip": "フィゼトニ セレトネーク",
+      "nuance": "テーブル会計が基本のブダペストで、店員さんを呼んでお会計を頼む定番表現。",
+      "casual": 1,
+      "alt": [
+        "A számlát kérem szépen. (お会計をお願いします)",
+        "Külön szeretnénk fizetni. (別々に払いたいです)"
+      ]
+    },
+    {
+      "id": "hu-c10",
+      "scene": "cafe",
+      "text": "Tudok kártyával fizetni?",
+      "ja": "カードで払えますか？",
+      "textbook": "Lehet bankkártyával fizetni?",
+      "pronunciationTip": "トゥドク カールチャーヴァル フィゼトニ？",
+      "nuance": "ブダペストはカード決済が広く普及。Kártyával, kérem.（カードでお願いします）も便利。",
+      "casual": 1,
+      "alt": [
+        "Kártyával fizetek. (カードで払います)",
+        "Készpénzzel fizetek. (現金で払います)"
+      ]
+    },
+    {
+      "id": "hu-t01",
+      "scene": "travel",
+      "text": "Elnézést, hol van a Széchenyi fürdő?",
+      "ja": "すみません、セーチェーニ温泉はどこですか？",
+      "textbook": "Elnézést, merre található a Széchenyi gyógyfürdő?",
+      "pronunciationTip": "エルネーゼーシュト、ホル ヴァン ア セーチェーニ フュルデー？",
+      "nuance": "ブダペスト観光のハイライト・温泉への道を聞く定番！場所名を変えればどこでも使える。",
+      "casual": 1,
+      "alt": [
+        "Hol van a Parlament? (国会議事堂はどこですか？)",
+        "Hol van a metró? (地下鉄はどこですか？)"
+      ]
+    },
+    {
+      "id": "hu-t02",
+      "scene": "travel",
+      "text": "Ez a villamos a belvárosba megy?",
+      "ja": "このトラムは中心部へ行きますか？",
+      "textbook": "Ez a villamos a városközpont felé közlekedik?",
+      "pronunciationTip": "エズ ア ヴィッラモシュ ア ベルヴァーロシュバ メジ？",
+      "nuance": "ドナウ川沿いを走る2番トラムなど、ブダペストのトラム移動で大活躍する表現。",
+      "casual": 1,
+      "alt": [
+        "Hol kell leszállnom? (どこで降りればいいですか？)",
+        "Melyik busz megy a várba? (ブダ城へ行くのはどのバスですか？)"
+      ]
+    },
+    {
+      "id": "hu-t03",
+      "scene": "travel",
+      "text": "Két felnőtt belépőt kérek kabinnal.",
+      "ja": "個室更衣室付きの大人入場券を2枚お願いします。",
+      "textbook": "Szeretnék két felnőtt jegyet kérni kabinnal.",
+      "pronunciationTip": "ケート フェルネーット ベレーペート ケーレク カビンナル",
+      "nuance": "ブダペストの温泉ではロッカー（szekrény）か個室（kabin）を選ぶのが定番！",
+      "casual": 1,
+      "alt": [
+        "Egy belépőt kérek szekrénnyel. (ロッカー付き入場券を1枚)",
+        "Egy napijegyet kérek. (1日乗車券を1枚お願いします)"
+      ]
+    },
+    {
+      "id": "hu-t04",
+      "scene": "travel",
+      "text": "Mennyibe kerül ez?",
+      "ja": "これはいくらですか？",
+      "textbook": "Elnézést, mennyibe kerül ez a termék?",
+      "pronunciationTip": "メンニベ ケリュル エズ？",
+      "nuance": "中央市場のパプリカや刺繍雑貨、お土産屋さんで値段を聞くときの鉄板表現。",
+      "casual": 1,
+      "alt": [
+        "Ezt elviszem! (これを買います！)"
+      ]
+    },
+    {
+      "id": "hu-t05",
+      "scene": "travel",
+      "text": "Csak nézelődöm, köszönöm.",
+      "ja": "見ているだけです、ありがとうございます。",
+      "textbook": "Köszönöm, csak körülnézek.",
+      "pronunciationTip": "チャク ネーゼレーデム、コソノム",
+      "nuance": "中央市場や雑貨店で店員さんに声をかけられたときのスマートで丁寧な返し。",
+      "casual": 1,
+      "alt": [
+        "Köszönöm, csak nézelődök. (見ているだけです・やや口語)"
+      ]
+    },
+    {
+      "id": "hu-t06",
+      "scene": "travel",
+      "text": "Készítene rólunk egy fotót?",
+      "ja": "私たちの写真を撮ってもらえますか？",
+      "textbook": "Megkérhetném, hogy készítsen rólunk egy fényképet?",
+      "pronunciationTip": "ケースィーテネ ロールンク エジ フォトート？",
+      "nuance": "漁夫の砦や鎖橋、ドナウ川の夜景スポットで写真をお願いするときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Lehet itt fotózni? (ここで写真を撮ってもいいですか？)"
+      ]
+    },
+    {
+      "id": "hu-t07",
+      "scene": "travel",
+      "text": "Elnézést, hol van a mosdó?",
+      "ja": "すみません、お手洗いはどこですか？",
+      "textbook": "Elnézést, merre található a mosdó?",
+      "pronunciationTip": "エルネーゼーシュト、ホル ヴァン ア モシュドー？",
+      "nuance": "カフェ・温泉施設・駅で必ず使える丁寧な表現。mosdó が一番スマート。",
+      "casual": 1,
+      "alt": [
+        "Hol van a WC? (トイレはどこですか？)"
+      ]
+    },
+    {
+      "id": "hu-t08",
+      "scene": "travel",
+      "text": "Mikor indul a következő hajó?",
+      "ja": "次の船（クルーズ）は何時に出発しますか？",
+      "textbook": "Mikor indul a következő hajójárat?",
+      "pronunciationTip": "ミコル インドゥル ア コヴェトケゼー ハヨー？",
+      "nuance": "大人気のドナウ川ナイトクルーズの乗り場で出発時間を聞くときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Mikor zárnak? (何時に閉まりますか？)",
+        "Két jegyet kérek a hajóra. (クルーズのチケットを2枚お願いします)"
+      ]
+    },
+    {
+      "id": "hu-t09",
+      "scene": "travel",
+      "text": "Itt hagyhatom a bőröndömet?",
+      "ja": "ここにスーツケースを預けられますか？",
+      "textbook": "Megőrzésre itt hagyhatom a csomagomat?",
+      "pronunciationTip": "イット ハジハトム ア ベーレンデメト？",
+      "nuance": "ホテルのフロントでチェックイン前・後に荷物を預けたいときの定番。",
+      "casual": 1,
+      "alt": [
+        "Mi a Wi-Fi jelszó? (Wi-Fiのパスワードは何ですか？)",
+        "Mikor van a reggeli? (朝食は何時ですか？)"
+      ]
+    },
+    {
+      "id": "hu-t10",
+      "scene": "travel",
+      "text": "Elnézést, leszáll itt?",
+      "ja": "すみません、ここで降りますか？",
+      "textbook": "Elnézést, a következő megállónál leszáll?",
+      "pronunciationTip": "エルネーゼーシュト、レサール イット？",
+      "nuance": "混雑したトラムや地下鉄で出口へ向かうときに必ず使うブダペスト流マナー。",
+      "casual": 1,
+      "alt": [
+        "Elnézést, átengedne? (すみません、通していただけますか？)"
+      ]
+    },
+    {
+      "id": "hu-q01",
+      "scene": "requests",
+      "text": "Kérhetek tőled egy szívességet?",
+      "ja": "ちょっとお願いしてもいい？",
+      "textbook": "Kérhetek öntől egy szívességet?",
+      "pronunciationTip": "ケールヘテク テーレド エジ スィーヴェシュシェーゲト？",
+      "nuance": "友達や親しい人に頼みごとを切り出すときのやわらかい前置き。",
+      "casual": 2,
+      "alt": [
+        "Lenne egy kis kérésem. (ちょっとお願いがあるんだけど)"
+      ]
+    },
+    {
+      "id": "hu-q02",
+      "scene": "requests",
+      "text": "Nincs kedved meginni egy kávét?",
+      "ja": "コーヒーでも飲みに行かない？",
+      "textbook": "Szeretne velem meginni egy kávét?",
+      "pronunciationTip": "ニンチ ケドヴェド メグインニ エジ カーヴェート？",
+      "nuance": "直訳は「コーヒーを飲む気分じゃない？」。ハンガリーで一番自然で気軽な誘い方！",
+      "casual": 3,
+      "alt": [
+        "Menjünk el egy kávéra! (カフェ行こうよ！)",
+        "Nincs kedved elmenni a fürdőbe? (温泉行かない？)"
+      ]
+    },
+    {
+      "id": "hu-q03",
+      "scene": "requests",
+      "text": "Mikor érsz rá?",
+      "ja": "いつ時間ある？／いつが都合いい？",
+      "textbook": "Mikor lenne önnek alkalmas?",
+      "pronunciationTip": "ミコル エールス ラー？",
+      "nuance": "待ち合わせや食事の予定を決めるときにサラッと使える超定番表現。",
+      "casual": 2,
+      "alt": [
+        "Holnap ráérsz? (明日時間ある？)",
+        "Nekem tökéletes! (私もちょうどいいよ！)"
+      ]
+    },
+    {
+      "id": "hu-q04",
+      "scene": "requests",
+      "text": "Szívesen mennék, de ma nem érek rá.",
+      "ja": "ぜひ行きたいんだけど、今日は時間がなくて。",
+      "textbook": "Sajnos ma nem tudok elmenni.",
+      "pronunciationTip": "スィーヴェシェン メンネーク、デ マ ネム エーレク ラー",
+      "nuance": "前向きな気持ちを伝えつつ、角を立てずに断るハンガリー流のスマートな表現。",
+      "casual": 2,
+      "alt": [
+        "Sajnos ma nem jó nekem. (残念ながら今日は都合が悪くて)"
+      ]
+    },
+    {
+      "id": "hu-q05",
+      "scene": "requests",
+      "text": "Akkor majd legközelebb!",
+      "ja": "じゃあまた今度ね！",
+      "textbook": "Talán legközelebb.",
+      "pronunciationTip": "アッコル マイド レグコゼレッブ！",
+      "nuance": "予定が合わなかったときに明るく次へつなげる定番フォロー。",
+      "casual": 2,
+      "alt": [
+        "Legközelebb biztosan! (次は絶対にね！)"
+      ]
+    },
+    {
+      "id": "hu-q06",
+      "scene": "requests",
+      "text": "Tudnál nekem segíteni ebben?",
+      "ja": "これちょっと手伝ってくれる？",
+      "textbook": "Tudna nekem segíteni ebben?",
+      "pronunciationTip": "トゥドナール ネケム シェギーテニ エッベン？",
+      "nuance": "友達に助けを求めるときの自然な表現。丁寧形は Tudna nekem segíteni?。",
+      "casual": 2,
+      "alt": [
+        "Tudna segíteni, kérem? (助けていただけますか？・丁寧)"
+      ]
+    },
+    {
+      "id": "hu-q07",
+      "scene": "requests",
+      "text": "Várj egy pillanatot!",
+      "ja": "ちょっとだけ待ってね！",
+      "textbook": "Kérem, várjon egy pillanatot.",
+      "pronunciationTip": "ヴァーリ エジ ピッラナトト！",
+      "nuance": "相手を少し待たせるときのやわらかい言い方。丁寧形は Egy pillanat, kérem!。",
+      "casual": 2,
+      "alt": [
+        "Egy pillanat, kérem! (少々お待ちください！)",
+        "Mindjárt jövök! (すぐ行くよ！)"
+      ]
+    },
+    {
+      "id": "hu-q08",
+      "scene": "requests",
+      "text": "Leülhetek ide?",
+      "ja": "ここに座ってもいいですか？",
+      "textbook": "Megengedi, hogy ide üljek?",
+      "pronunciationTip": "レユルヘテク イデ？",
+      "nuance": "カフェやトラムで隣の席が空いているか確認するときのシンプルで丁寧な表現。",
+      "casual": 1,
+      "alt": [
+        "Szabad ez a hely? (この席空いてますか？)"
+      ]
+    },
+    {
+      "id": "hu-q09",
+      "scene": "requests",
+      "text": "Nyugodtan, parancsolj!",
+      "ja": "どうぞどうぞ、遠慮しないで！",
+      "textbook": "Természetesen, parancsoljon.",
+      "pronunciationTip": "ニュゴッタン、パランチョリ！",
+      "nuance": "Nyugodtan（安心して／遠慮なく）を添えると、とても親切で温かい印象になる。",
+      "casual": 2,
+      "alt": [
+        "Parancsoljon! (どうぞ！・丁寧)",
+        "Persze, nyugodtan! (もちろん、どうぞ！)"
+      ]
+    },
+    {
+      "id": "hu-q10",
+      "scene": "requests",
+      "text": "Nagyon köszi, nagyon kedves vagy!",
+      "ja": "本当にありがとう、すごく優しいね！",
+      "textbook": "Nagyon köszönöm a segítségét.",
+      "pronunciationTip": "ナジョン コスィ、ナジョン ケドヴェシュ ヴァジ！",
+      "nuance": "助けてくれた相手に感謝と褒め言葉をセットで伝える、ハンガリーらしい温かいひと言。",
+      "casual": 2,
+      "alt": [
+        "Ezer hála! (本当にありがとう！・感謝たっぷり)"
+      ]
+    },
+    {
+      "id": "hu-f01",
+      "scene": "feelings",
+      "text": "Nagyon örülök!",
+      "ja": "すごく嬉しいよ！",
+      "textbook": "Nagyon boldog vagyok.",
+      "pronunciationTip": "ナジョン オリュロク！",
+      "nuance": "良いニュースや嬉しい出来事を聞いたときに素直に喜びを伝える定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "De jó hír! (なんていいニュース！)",
+        "Annyira örülök! (めちゃくちゃ嬉しい！)"
+      ]
+    },
+    {
+      "id": "hu-f02",
+      "scene": "feelings",
+      "text": "Nagyon sajnálom!",
+      "ja": "本当にごめんなさい！",
+      "textbook": "Őszintén sajnálom.",
+      "pronunciationTip": "ナジョン シャイナーロム！",
+      "nuance": "謝罪だけでなく「それは残念だね」という同情の意味でも使える大切なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Bocsánat a késésért! (遅れてすみません！)",
+        "Bocs! (ごめん！・超カジュアル)"
+      ]
+    },
+    {
+      "id": "hu-f03",
+      "scene": "feelings",
+      "text": "De kár!",
+      "ja": "それは残念だね…／もったいない！",
+      "textbook": "Ez nagyon sajnálatos.",
+      "pronunciationTip": "デ カール！",
+      "nuance": "雨で夜景が見えないときや予定がキャンセルになったときに思わず出る共感表現。",
+      "casual": 2,
+      "alt": [
+        "Nagyon sajnálom! (それはお気の毒に…)"
+      ]
+    },
+    {
+      "id": "hu-f04",
+      "scene": "feelings",
+      "text": "Semmi baj, ne aggódj!",
+      "ja": "大丈夫だよ、気にしないで！",
+      "textbook": "Semmi probléma, kérem ne aggódjon.",
+      "pronunciationTip": "シェンミ バイ、ネ アッゴージ！",
+      "nuance": "謝られたときに「全然平気だよ、心配しないで！」と優しくフォローする超定番。",
+      "casual": 2,
+      "alt": [
+        "Ugyan, semmi baj! (いいんだよ、全然平気！)"
+      ]
+    },
+    {
+      "id": "hu-f05",
+      "scene": "feelings",
+      "text": "Szurkolok neked!",
+      "ja": "応援してるよ！頑張ってね！",
+      "textbook": "Sok sikert kívánok!",
+      "pronunciationTip": "スルコロク ネケド！",
+      "nuance": "試験や挑戦を控えた友達に「全力で応援してるよ！」と送るハンガリー流エール。",
+      "casual": 2,
+      "alt": [
+        "Sok sikert! (成功を祈るよ！)",
+        "Sikerülni fog! (きっとうまくいくよ！)"
+      ]
+    },
+    {
+      "id": "hu-f06",
+      "scene": "feelings",
+      "text": "Teljesen elfáradtam.",
+      "ja": "もうすっかりヘトヘトだよ…。",
+      "textbook": "Nagyon fáradt vagyok.",
+      "pronunciationTip": "テリェシェン エルファーラッタム",
+      "nuance": "ブダの丘を歩き回ったあと、温泉に入る前にぴったりなリアルなひとこと。",
+      "casual": 2,
+      "alt": [
+        "Nagyon fáradt vagyok. (すごく疲れたよ)",
+        "Jól esne egy kis pihenés. (ちょっと休みたいな)"
+      ]
+    },
+    {
+      "id": "hu-f07",
+      "scene": "feelings",
+      "text": "Gratulálok! Ügyes vagy!",
+      "ja": "おめでとう！すごいね！",
+      "textbook": "Szívből gratulálok!",
+      "pronunciationTip": "グラトゥラーロク！ウジェシュ ヴァジ！",
+      "nuance": "相手の成功や頑張りを温かく称えるハンガリーの定番お祝いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Gratulálok! (おめでとう！)"
+      ]
+    },
+    {
+      "id": "hu-f08",
+      "scene": "feelings",
+      "text": "Alig várom!",
+      "ja": "もう待ちきれないよ！",
+      "textbook": "Nagyon várom már.",
+      "pronunciationTip": "アリグ ヴァーロム！",
+      "nuance": "温泉や夜景クルーズ、旅行が楽しみでワクワクしているときの定番表現。",
+      "casual": 2,
+      "alt": [
+        "Már nagyon várom! (すごく楽しみにしてるよ！)"
+      ]
+    },
+    {
+      "id": "hu-f09",
+      "scene": "feelings",
+      "text": "Ne aggódj, minden rendben lesz.",
+      "ja": "心配しないで、きっと全部うまくいくよ。",
+      "textbook": "Ne aggódjon, minden megoldódik.",
+      "pronunciationTip": "ネ アッゴージ、ミンデン レンドベン レス",
+      "nuance": "不安そうな友達を落ち着かせて励ますときの温かいフォロー表現。",
+      "casual": 2,
+      "alt": [
+        "Minden jó lesz! (きっと大丈夫だよ！)"
+      ]
+    },
+    {
+      "id": "hu-f10",
+      "scene": "feelings",
+      "text": "Nagyon jó volt a mai nap!",
+      "ja": "今日はすごく楽しい一日だった！",
+      "textbook": "A mai nap igazán csodálatos volt.",
+      "pronunciationTip": "ナジョン ヨー ヴォルト ア マイ ナップ！",
+      "nuance": "ブダペスト観光や友達とのお出かけの終わりに笑顔で伝えたい感想。",
+      "casual": 2,
+      "alt": [
+        "Szuper nap volt! (最高の一日だった！)"
+      ]
+    },
+    {
+      "id": "hu-s01",
+      "scene": "social",
+      "text": "Honnan jöttél?",
+      "ja": "どこから来たの？",
+      "textbook": "Honnan származik?",
+      "pronunciationTip": "ホンナン ヨッテール？",
+      "nuance": "廃墟バーやカフェで新しく知り合った人と仲良くなる最初の質問。",
+      "casual": 2,
+      "alt": [
+        "Japánból jöttem. (日本から来ました)",
+        "Japán vagyok. (日本人です)"
+      ]
+    },
+    {
+      "id": "hu-s02",
+      "scene": "social",
+      "text": "Még csak tanulok magyarul.",
+      "ja": "ハンガリー語はまだ勉強中なんです。",
+      "textbook": "Még csak most tanulom a magyar nyelvet.",
+      "pronunciationTip": "メーグ チャク タヌロク マジャルル",
+      "nuance": "難しいハンガリー語を少しでも話すと地元の人は大喜び！謙遜しつつ笑顔で返そう。",
+      "casual": 1,
+      "alt": [
+        "Csak egy kicsit beszélek magyarul. (ハンガリー語は少しだけ話せます)",
+        "A magyar nagyon szép nyelv! (ハンガリー語はとても美しい言語ですね！)"
+      ]
+    },
+    {
+      "id": "hu-s03",
+      "scene": "social",
+      "text": "Fent vagy Instán?",
+      "ja": "インスタやってる？",
+      "textbook": "Használsz Instagramot?",
+      "pronunciationTip": "フェント ヴァジ インシュターン？",
+      "nuance": "ブダペストの若者が「インスタいる？」と聞くときの超リアルなネイティブ表現。",
+      "casual": 3,
+      "alt": [
+        "Bekövethetlek Instán? (インスタフォローしてもいい？)",
+        "Van WhatsAppod? (WhatsAppやってる？)"
+      ]
+    },
+    {
+      "id": "hu-s04",
+      "scene": "social",
+      "text": "Nagyon tetszik Budapest!",
+      "ja": "ブダペストがすごく気に入りました！",
+      "textbook": "Budapest egy lenyűgöző város.",
+      "pronunciationTip": "ナジョン テッツィク ブダペシュト！",
+      "nuance": "地元の人に街の感想を聞かれたときにこう言うと、誇らしそうに笑顔になってくれる！",
+      "casual": 1,
+      "alt": [
+        "Imádom Budapestet! (ブダペスト大好き！)",
+        "Gyönyörű ez a város! (この街は本当に美しいですね！)"
+      ]
+    },
+    {
+      "id": "hu-s05",
+      "scene": "social",
+      "text": "Mit szeretsz csinálni szabadidődben?",
+      "ja": "休みの日は何するのが好き？",
+      "textbook": "Mi a hobbija?",
+      "pronunciationTip": "ミト セレツ チナールニ サバディデードベン？",
+      "nuance": "趣味の話題を広げる定番質問。音楽やカフェ、温泉トークに発展しやすい。",
+      "casual": 2,
+      "alt": [
+        "Mi a hobbid? (趣味は何？)"
+      ]
+    },
+    {
+      "id": "hu-s06",
+      "scene": "social",
+      "text": "Tudsz ajánlani egy jó kávézót?",
+      "ja": "おすすめのカフェってある？",
+      "textbook": "Tudna ajánlani egy jó kávézót?",
+      "pronunciationTip": "トゥズ アヤーンラニ エジ ヨー カーヴェーゾート？",
+      "nuance": "地元の人おすすめの隠れ家カフェや穴場温泉を聞き出す最強の雑談フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Melyik fürdőt ajánlod? (どの温泉がおすすめ？)",
+        "Hol van a legjobb lángos? (一番おいしいラーンゴシュはどこ？)"
+      ]
+    },
+    {
+      "id": "hu-s07",
+      "scene": "social",
+      "text": "Nagyon jó a stílusod!",
+      "ja": "ファッションすごくおしゃれだね！",
+      "textbook": "Nagyon jó az ízlése.",
+      "pronunciationTip": "ナジョン ヨー ア シュティールショド！",
+      "nuance": "相手の服装や持ち物をサラッと褒めて会話を弾ませるネイティブ表現。",
+      "casual": 3,
+      "alt": [
+        "Nagyon jól nézel ki! (すごく素敵だね！)",
+        "Jó kép lett! (いい写真になったね！)"
+      ]
+    },
+    {
+      "id": "hu-s08",
+      "scene": "social",
+      "text": "Átküldöm a fotókat!",
+      "ja": "写真送るね！",
+      "textbook": "Elküldöm majd a fényképeket.",
+      "pronunciationTip": "アートキュルデム ア フォトカート！",
+      "nuance": "夜景スポットなどで一緒に撮った写真を送る約束をするときの自然なひと言。",
+      "casual": 2,
+      "alt": [
+        "Tartsuk a kapcsolatot! (また連絡しようね！)",
+        "Írj majd! (またメッセージしてね！)"
+      ]
+    },
+    {
+      "id": "hu-s09",
+      "scene": "social",
+      "text": "Jártál már Japánban?",
+      "ja": "日本に行ったことある？",
+      "textbook": "Volt már valaha Japánban?",
+      "pronunciationTip": "ヤールタール マール ヤパーンバン？",
+      "nuance": "日本文化や温泉好きが多いハンガリーで高確率で盛り上がる鉄板トーク！",
+      "casual": 2,
+      "alt": [
+        "Szereted a japán ételeket? (日本食は好き？)"
+      ]
+    },
+    {
+      "id": "hu-s10",
+      "scene": "social",
+      "text": "Köszi ezt a szuper napot!",
+      "ja": "楽しい一日をありがとう！",
+      "textbook": "Köszönöm ezt a csodálatos napot.",
+      "pronunciationTip": "コスィ エスト ア スペール ナポト！",
+      "nuance": "一緒に観光やカフェを楽しんだあとの別れ際やメッセージにぴったりのひと言。",
+      "casual": 2,
+      "alt": [
+        "Nagyon jó volt találkozni! (会えてすごくよかったよ！)"
+      ]
+    },
+    {
+      "id": "hu-b01",
+      "scene": "trouble",
+      "text": "Elnézést, nem értem.",
+      "ja": "すみません、分かりません。",
+      "textbook": "Elnézést kérek, de nem értem.",
+      "pronunciationTip": "エルネーゼーシュト、ネム エールテム",
+      "nuance": "聞き取れなかったときに焦らず丁寧に伝える、一番頼りになる基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Nem értettem. (聞き取れませんでした)"
+      ]
+    },
+    {
+      "id": "hu-b02",
+      "scene": "trouble",
+      "text": "Megismételné, kérem?",
+      "ja": "もう一度言ってもらえますか？",
+      "textbook": "Megkérhetném, hogy ismételje meg?",
+      "pronunciationTip": "メグイシュメーテルネー、ケーレム？",
+      "nuance": "店員さんや駅員の言葉をもう一回聞きたいときの丁寧な聞き返し。",
+      "casual": 1,
+      "alt": [
+        "Még egyszer, kérem. (もう一度お願いします)",
+        "Tessék? (えっ、何とおっしゃいましたか？)"
+      ]
+    },
+    {
+      "id": "hu-b03",
+      "scene": "trouble",
+      "text": "Tudna kicsit lassabban beszélni?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Kérem, beszéljen egy kicsit lassabban.",
+      "pronunciationTip": "トゥドナ キチト ラッシャッバン ベセールニ？",
+      "nuance": "相手の話すスピードが速いとき、笑顔でお願いすればみんなゆっくり話してくれる！",
+      "casual": 1,
+      "alt": [
+        "Lassabban, kérem. (ゆっくりお願いします)"
+      ]
+    },
+    {
+      "id": "hu-b04",
+      "scene": "trouble",
+      "text": "Hogy mondják ezt magyarul?",
+      "ja": "これはハンガリー語で何と言いますか？",
+      "textbook": "Mi ennek a neve magyarul?",
+      "pronunciationTip": "ホジ モンジャーク エスト マジャルル？",
+      "nuance": "料理や市場の食材を指さしながら楽しく語彙を増やせる最強の学習フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Mit jelent ez? (これはどういう意味ですか？)"
+      ]
+    },
+    {
+      "id": "hu-b05",
+      "scene": "trouble",
+      "text": "Beszél angolul?",
+      "ja": "英語は話せますか？",
+      "textbook": "Elnézést, beszél angolul?",
+      "pronunciationTip": "ベセール アンゴルル？",
+      "nuance": "困ったときの救世主。ブダペスト中心部のカフェや温泉、ホテルでは英語がよく通じる。",
+      "casual": 1,
+      "alt": [
+        "Beszélsz angolul? (英語話せる？・カジュアル)"
+      ]
+    },
+    {
+      "id": "hu-b06",
+      "scene": "trouble",
+      "text": "Hát, hogy is mondjam...",
+      "ja": "えっと、何て言ったらいいかな…",
+      "textbook": "Egy pillanat, gondolkodom.",
+      "pronunciationTip": "ハート、ホジ イシュ モンジャム…",
+      "nuance": "言葉を探している間にネイティブらしく間をつなぐ自然なフィラー表現。",
+      "casual": 2,
+      "alt": [
+        "Szóval... (つまり…／えっと…)"
+      ]
+    },
+    {
+      "id": "hu-b07",
+      "scene": "trouble",
+      "text": "Igazából...",
+      "ja": "実は…／本当は…",
+      "textbook": "Valójában...",
+      "pronunciationTip": "イガザーボール…",
+      "nuance": "ハンガリー人の日常会話で超頻出のつなぎ言葉！本音や補足をやわらかく切り出せる。",
+      "casual": 2,
+      "alt": [
+        "Egyébként... (ところで…)",
+        "Amúgy... (ちなみに…・カジュアル)"
+      ]
+    },
+    {
+      "id": "hu-b08",
+      "scene": "trouble",
+      "text": "Eltévedtem.",
+      "ja": "道に迷ってしまいました。",
+      "textbook": "Elnézést, eltévedtem, tudna segíteni?",
+      "pronunciationTip": "エルテーヴェッテム",
+      "nuance": "ブダ地区の坂道や路地で迷ったときにすぐ助けを求められるシンプルな表現。",
+      "casual": 1,
+      "alt": [
+        "Meg tudná mutatni a térképen? (地図で指してもらえますか？)"
+      ]
+    },
+    {
+      "id": "hu-b09",
+      "scene": "trouble",
+      "text": "Aha, már értem! Köszönöm szépen!",
+      "ja": "あ、分かりました！本当にありがとうございます！",
+      "textbook": "Most már értem, köszönöm.",
+      "pronunciationTip": "アハ、マール エールテム！コソノム セーペン！",
+      "nuance": "親切に教えてもらって理解できたときに明るく感謝を伝える締めくくり。",
+      "casual": 1,
+      "alt": [
+        "Most már világos, köszönöm! (バッチリ分かりました、ありがとう！)"
+      ]
+    },
+    {
+      "id": "hu-b10",
+      "scene": "trouble",
+      "text": "Le tudná írni ide, kérem?",
+      "ja": "ここに書いてもらえますか？",
+      "textbook": "Megkérhetném, hogy írja le ide?",
+      "pronunciationTip": "レ トゥドナー イールニ イデ、ケーレム？",
+      "nuance": "長い駅名や通り名が聞き取れないとき、スマホに打ってもらう最強の救世主フレーズ！",
+      "casual": 1,
+      "alt": [
+        "Kérem, írja le! (書いていただけますか)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "hu-basic-01",
+      "scene": "basics",
+      "text": "Jó napot!",
+      "ja": "こんにちは！",
+      "textbook": "Jó napot kívánok!",
+      "pronunciationTip": "ヨー ナポト！",
+      "nuance": "ブダペストではお店に入るときも店員さんに必ず Jó napot! と挨拶するのがマナー。",
+      "casual": 1,
+      "alt": [
+        "Szia! (やあ！友達同士)",
+        "Jó estét! (こんばんは)"
+      ]
+    },
+    {
+      "id": "hu-basic-02",
+      "scene": "basics",
+      "text": "Köszönöm!",
+      "ja": "ありがとうございます！",
+      "textbook": "Köszönöm szépen.",
+      "pronunciationTip": "コソノム！",
+      "nuance": "感謝の基本フレーズ。より丁寧には Köszönöm szépen!、カジュアルには Köszi!（ありがとう！）。",
+      "casual": 1,
+      "alt": [
+        "Köszi! (ありがとう！・カジュアル)",
+        "Köszönöm szépen! (本当にありがとう)"
+      ]
+    },
+    {
+      "id": "hu-basic-03",
+      "scene": "basics",
+      "text": "Szívesen!",
+      "ja": "どういたしまして！",
+      "textbook": "Nagyon szívesen.",
+      "pronunciationTip": "スィーヴェシェン！",
+      "nuance": "ありがとうに対する定番の返し。より丁寧には Nagyon szívesen!（どういたしまして）。",
+      "casual": 1,
+      "alt": [
+        "Nagyon szívesen! (どういたしまして・丁寧)"
+      ]
+    },
+    {
+      "id": "hu-basic-04",
+      "scene": "basics",
+      "text": "Elnézést!",
+      "ja": "すみません。",
+      "textbook": "Elnézést kérek.",
+      "pronunciationTip": "エルネーゼーシュト！",
+      "nuance": "呼びかけ・道を聞く・人混みを通るときの丁寧な基本表現。謝罪には Bocsánat! も使う。",
+      "casual": 1,
+      "alt": [
+        "Bocsánat! (ごめんなさい・すみません)"
+      ]
+    },
+    {
+      "id": "hu-basic-05",
+      "scene": "basics",
+      "text": "Kérem szépen.",
+      "ja": "お願いします。",
+      "textbook": "Kérem szépen.",
+      "pronunciationTip": "ケーレム セーペン",
+      "nuance": "注文やお願いの語尾に添える丁寧ワード。物を渡すときは Tessék!（どうぞ！）。",
+      "casual": 1,
+      "alt": [
+        "Ezt kérem. (これをください)"
+      ]
+    },
+    {
+      "id": "hu-basic-06",
+      "scene": "basics",
+      "text": "Igen, kérem.",
+      "ja": "はい、お願いします。",
+      "textbook": "Igen. / Nem.",
+      "pronunciationTip": "イゲン、ケーレム",
+      "nuance": "基本の返事。肯定は Igen（イゲン）、断るときは Nem, köszönöm.（いいえ、結構です）。",
+      "casual": 1,
+      "alt": [
+        "Nem, köszönöm. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "hu-basic-07",
+      "scene": "basics",
+      "text": "Nagyon finom!",
+      "ja": "とてもおいしいです！",
+      "textbook": "Ez nagyon finom.",
+      "pronunciationTip": "ナジョン フィノム！",
+      "nuance": "グヤーシュやケーキ、トカイワインを褒めるときの基本表現。",
+      "casual": 1,
+      "alt": [
+        "Isteni! (絶品！)"
+      ]
+    },
+    {
+      "id": "hu-basic-08",
+      "scene": "basics",
+      "text": "Mennyibe kerül?",
+      "ja": "いくらですか？",
+      "textbook": "Mennyibe kerül ez?",
+      "pronunciationTip": "メンニベ ケリュル？",
+      "nuance": "中央市場やショップで値段を聞くときのシンプルで確実な表現。",
+      "casual": 1,
+      "alt": [
+        "Mennyit fizetek? (いくら払いますか？)"
+      ]
+    },
+    {
+      "id": "hu-basic-09",
+      "scene": "basics",
+      "text": "Minden rendben!",
+      "ja": "大丈夫です！／問題ないです！",
+      "textbook": "Minden rendben van.",
+      "pronunciationTip": "ミンデン レンドベン！",
+      "nuance": "「元気だよ」「順調だよ」「問題ないよ」と安心させるときに使える万能表現。",
+      "casual": 1,
+      "alt": [
+        "Semmi baj! (大丈夫だよ！)"
+      ]
+    },
+    {
+      "id": "hu-basic-10",
+      "scene": "basics",
+      "text": "Viszontlátásra!",
+      "ja": "さようなら！",
+      "textbook": "Viszontlátásra.",
+      "pronunciationTip": "ヴィソントラーターシュラ！",
+      "nuance": "お店やホテルを出るときの丁寧な別れの挨拶。少し短く Viszlát! もよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Viszlát! (さようなら！・やや手軽)",
+        "Szia! (バイバイ！・友達同士)"
+      ]
+    }
+  ]
+}

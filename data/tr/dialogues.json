@@ -1,0 +1,142 @@
+{
+  "dialogues": [
+    {
+      "id": "tr-cafe",
+      "title": "イスタンブールのカフェでチャイ注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "ボスポラス海峡を望むカフェでチャイとトルココーヒーを注文する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Hoş geldiniz! Ne alırsınız?",
+          "partnerJa": "いらっしゃいませ！何になさいますか？",
+          "userJa": "お邪魔します！チャイを1杯いただけますか？",
+          "userText": "Hoş bulduk! Bir çay alabilir miyim?",
+          "tip": "ホシュ ブルドゥク！ビル チャイ アラビリル ミイム？",
+          "accept": [
+            "hos bulduk bir cay alabilir miyim",
+            "bir cay alabilir miyim"
+          ]
+        },
+        {
+          "partnerText": "Tabii ki! Yanında Türk kahvesi de ister misiniz?",
+          "partnerJa": "もちろんです！ご一緒にトルココーヒーもいかがですか？",
+          "userJa": "はい！中くらいの甘さのトルココーヒーをお願いします。",
+          "userText": "Evet! Orta şekerli Türk kahvesi lütfen.",
+          "tip": "エヴェット！オルタ シェケルリ テュルク カフヴェシ リュトフェン",
+          "accept": [
+            "evet orta sekerli turk kahvesi lutfen",
+            "orta sekerli turk kahvesi lutfen"
+          ]
+        },
+        {
+          "partnerText": "Buyurun, afiyet olsun!",
+          "partnerJa": "はいどうぞ、召し上がれ！",
+          "userJa": "ありがとうございます！ごちそうさまでした！",
+          "userText": "Teşekkür ederim! Elinize sağlık!",
+          "tip": "テシェッキュル エデリム！エリニゼ サールク！",
+          "accept": [
+            "tesekkur ederim elinize saglik",
+            "elinize saglik"
+          ]
+        }
+      ],
+      "closingText": "Rica ederim! Yine bekleriz!",
+      "closingJa": "どういたしまして！またお待ちしております！"
+    },
+    {
+      "id": "tr-friend",
+      "title": "カドゥキョイのカフェで現地の友達と交流",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "おしゃれなカフェで話が弾んだトルコ人の友達とインスタ交換する場面。",
+      "partnerName": "エリス",
+      "turns": [
+        {
+          "partnerText": "Selam! Türkçen çok güzel!",
+          "partnerJa": "やあ！トルコ語すごく上手だね！",
+          "userJa": "私のトルコ語はまだあまり上手じゃないんです。イスタンブールが大好きになりました！",
+          "userText": "Türkçem henüz çok iyi değil. İstanbul'u çok sevdim!",
+          "tip": "テュルクチェム ヘニュズ チョク イー デイル。イスタンブル チョク セヴディム！",
+          "accept": [
+            "turkcem henuz cok iyi degil istanbulu cok sevdim",
+            "istanbulu cok sevdim"
+          ]
+        },
+        {
+          "partnerText": "Harika! Instagram'ın var mı?",
+          "partnerJa": "素晴らしい！インスタやってる？",
+          "userJa": "もちろんです！またチャイでも飲みに行かない？",
+          "userText": "Tabii ki! Bir çay içelim mi?",
+          "tip": "タビー キ！ビル チャイ イチェリム ミ？",
+          "accept": [
+            "tabii ki bir cay icelim mi",
+            "bir cay icelim mi"
+          ]
+        },
+        {
+          "partnerText": "Aynen, çok güzel olur! Haberleşiriz!",
+          "partnerJa": "ほんとそれ、すごくいいね！また連絡しようね！",
+          "userJa": "また近いうちに会おうね！またね！",
+          "userText": "Yakında tekrar görüşelim! Görüşürüz!",
+          "tip": "ヤクンダ テクラル ギョリュシェリム！ギョリュシュリュズ！",
+          "accept": [
+            "yakinda tekrar goruselim gorusuruz",
+            "gorusuruz"
+          ]
+        }
+      ],
+      "closingText": "Görüşürüz, kendine iyi bak!",
+      "closingJa": "またね、体に気をつけてね！"
+    },
+    {
+      "id": "tr-bazaar",
+      "title": "グランドバザールでお買い物",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "イスタンブールのグランドバザールで陶器の小皿の値段を聞いて買う場面。",
+      "partnerName": "店主",
+      "turns": [
+        {
+          "partnerText": "Merhaba, hoş geldiniz! Buyurun!",
+          "partnerJa": "こんにちは、いらっしゃいませ！どうぞ！",
+          "userJa": "お疲れさまです！これはいくらですか？",
+          "userText": "Kolay gelsin! Bu ne kadar?",
+          "tip": "コライ ゲルシン！ブ ネ カダル？",
+          "accept": [
+            "kolay gelsin bu ne kadar",
+            "bu ne kadar"
+          ]
+        },
+        {
+          "partnerText": "Bu üç yüz lira! Japonya'dan mı geliyorsun?",
+          "partnerJa": "これは300リラだよ！日本から来たの？",
+          "userJa": "はい、日本から来ました。少し割引してもらえますか？",
+          "userText": "Evet, Japonya'dan geliyorum. Biraz indirim olur mu?",
+          "tip": "エヴェット、ジャポンヤダン ゲリヨルム。ビラズ インディリム オルル ム？",
+          "accept": [
+            "evet japonyadan geliyorum biraz indirim olur mu",
+            "biraz indirim olur mu"
+          ]
+        },
+        {
+          "partnerText": "Senin için iki yüz elli lira olsun!",
+          "partnerJa": "君のために250リラにしてあげるよ！",
+          "userJa": "オッケー！本当にありがとうございます！よい一日を！",
+          "userText": "Tamam! Çok teşekkür ederim! İyi günler!",
+          "tip": "タマム！チョク テシェッキュル エデリム！イー ギュンレル！",
+          "accept": [
+            "tamam cok tesekkur ederim iyi gunler",
+            "cok tesekkur ederim iyi gunler"
+          ]
+        }
+      ],
+      "closingText": "Rica ederim, güle güle!",
+      "closingJa": "どういたしまして、さようなら！"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "dialogues": [
+    {
+      "id": "pl-cafe",
+      "title": "ワルシャワのカフェでコーヒー注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "ワルシャワ旧市街のおしゃれなカフェでカフェラテを注文する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Dzień dobry! Co podać?",
+          "partnerJa": "こんにちは！何になさいますか？",
+          "userJa": "カフェラテをお願いします。",
+          "userText": "Poproszę kawę z mlekiem.",
+          "tip": "ポプロシェ カヴェ ズ ムレキエム",
+          "accept": [
+            "poprosze kawe z mlekiem",
+            "kawe z mlekiem"
+          ]
+        },
+        {
+          "partnerText": "Na miejscu czy na wynos?",
+          "partnerJa": "店内ですか、お持ち帰りですか？",
+          "userJa": "テイクアウトでお願いします。",
+          "userText": "Na wynos, proszę.",
+          "tip": "ナ ヴィノス、プロシェ",
+          "accept": [
+            "na wynos prosze",
+            "na wynos"
+          ]
+        },
+        {
+          "partnerText": "Proszę bardzo! Kartą czy gotówką?",
+          "partnerJa": "はい、どうぞ！カードですか、現金ですか？",
+          "userJa": "カードでお願いします。ありがとう、よい一日を！",
+          "userText": "Kartą, proszę. Dziękuję, miłego dnia!",
+          "tip": "カルトン、プロシェ。ジェンクイェ、ミウェゴ ドニャ！",
+          "accept": [
+            "karta prosze dziekuje milego dnia",
+            "karta prosze",
+            "milego dnia"
+          ]
+        }
+      ],
+      "closingText": "Dziękuję, nawzajem! Do widzenia!",
+      "closingJa": "ありがとう、あなたもよい一日を！さようなら！"
+    },
+    {
+      "id": "pl-shop",
+      "title": "クラクフの雑貨店で陶器を買う",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "クラクフの旧市街で可愛いポーリッシュポタリーのマグカップを選ぶ場面。",
+      "partnerName": "店主",
+      "turns": [
+        {
+          "partnerText": "Dzień dobry! W czym mogę pomóc?",
+          "partnerJa": "こんにちは！何かお探しですか？",
+          "userJa": "これはいくらですか？",
+          "userText": "Ile to kosztuje?",
+          "tip": "イレ ト コシュトゥイェ？",
+          "accept": [
+            "ile to kosztuje"
+          ]
+        },
+        {
+          "partnerText": "Ten kubek kosztuje sześćdziesiąt złotych.",
+          "partnerJa": "このマグカップは60ズウォティです。",
+          "userJa": "うわ、すごくきれい！これを買います！",
+          "userText": "Ale pięknie! Wezmę to!",
+          "tip": "アレ ピェンクニェ！ヴェズメ ト！",
+          "accept": [
+            "ale pieknie wezme to",
+            "wezme to"
+          ]
+        },
+        {
+          "partnerText": "Oczywiście, już pakuję!",
+          "partnerJa": "もちろんです、今お包みしますね！",
+          "userJa": "本当にありがとうございます！よい一日を！",
+          "userText": "Dziękuję bardzo! Miłego dnia!",
+          "tip": "ジェンクイェ バルゾ！ミウェゴ ドニャ！",
+          "accept": [
+            "dziekuje bardzo milego dnia",
+            "dziekuje bardzo"
+          ]
+        }
+      ],
+      "closingText": "Dziękuję również, do widzenia!",
+      "closingJa": "こちらこそありがとうございます、さようなら！"
+    },
+    {
+      "id": "pl-friend",
+      "title": "クラクフのカフェで友達と交流",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "クラクフのイベントで意気投合したポーランド人とインスタを交換する場面。",
+      "partnerName": "アンナ",
+      "turns": [
+        {
+          "partnerText": "Cześć! Bardzo dobrze mówisz po polsku!",
+          "partnerJa": "やあ！ポーランド語すごく上手だね！",
+          "userJa": "ポーランド語はまだ勉強中なんです。",
+          "userText": "Dopiero uczę się polskiego.",
+          "tip": "ドピェロ ウチェ シェ ポルスキェゴ",
+          "accept": [
+            "dopiero ucze sie polskiego",
+            "ucze sie polskiego"
+          ]
+        },
+        {
+          "partnerText": "Ale super! Podoba ci się Kraków?",
+          "partnerJa": "めっちゃすごいね！クラクフは気に入った？",
+          "userJa": "クラクフがすごく気に入りました！今日めっちゃ楽しかった！",
+          "userText": "Bardzo podoba mi się Kraków! Dzisiaj było super!",
+          "tip": "バルゾ ポドバ ミ シェ クラクフ！ジシャイ ブィウォ スペル！",
+          "accept": [
+            "bardzo podoba mi sie krakow dzisiaj bylo super",
+            "bardzo podoba mi sie krakow"
+          ]
+        },
+        {
+          "partnerText": "Masz Instagrama? Bądźmy w kontakcie!",
+          "partnerJa": "インスタやってる？また連絡しようよ！",
+          "userJa": "もちろん！それじゃまたね、バイバイ！",
+          "userText": "Jasne! Na razie, cześć!",
+          "tip": "ヤスネ！ナ ラジェ、チェシチ！",
+          "accept": [
+            "jasne na razie czesc",
+            "jasne"
+          ]
+        }
+      ],
+      "closingText": "Super, trzymaj się! Pa!",
+      "closingJa": "最高、元気でね！バイバイ！"
+    }
+  ]
+}

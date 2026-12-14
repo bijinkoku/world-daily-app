@@ -27,7 +27,6 @@ import time
 import wave
 from pathlib import Path
 
-import edge_tts
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -41,7 +40,7 @@ SAMPLE_RATE = 44100
 WIDTH = 1920
 HEIGHT = 1080
 FPS = 30
-WORKERS = 4
+WORKERS = 6
 
 FONT_LATIN_BOLD = ("/System/Library/Fonts/Avenir Next.ttc", 0)
 FONT_LATIN_DEMI = ("/System/Library/Fonts/Avenir Next.ttc", 2)
@@ -74,6 +73,19 @@ LANG_CONFIGS: dict[str, dict] = {
     "id":    {"title": "ちょうどいいインドネシア語フレーズ", "pill": "ID", "vf": "id-ID-GadisNeural", "vm": "id-ID-ArdiNeural", "font": "latin"},
     "fil":   {"title": "ちょうどいいフィリピン語フレーズ", "pill": "PH", "vf": "fil-PH-BlessicaNeural", "vm": "fil-PH-AngeloNeural", "font": "latin"},
     "km":    {"title": "ちょうどいいカンボジア語フレーズ", "pill": "KH", "vf": "km-KH-SreymomNeural", "vm": "km-KH-PisethNeural", "font": "khmer"},
+    "en-au": {"title": "ちょうどいいオーストラリア英語", "pill": "AU", "vf": "en-AU-NatashaNeural", "vm": "en-AU-WilliamMultilingualNeural", "font": "latin"},
+    "ms":    {"title": "ちょうどいいマレー語フレーズ", "pill": "MY", "vf": "ms-MY-YasminNeural", "vm": "ms-MY-OsmanNeural", "font": "latin"},
+    "tr":    {"title": "ちょうどいいトルコ語フレーズ", "pill": "TR", "vf": "tr-TR-EmelNeural", "vm": "tr-TR-AhmetNeural", "font": "latin"},
+    "nl":    {"title": "ちょうどいいオランダ語フレーズ", "pill": "NL", "vf": "nl-NL-FennaNeural", "vm": "nl-NL-MaartenNeural", "font": "latin"},
+    "pt-pt": {"title": "ちょうどいい欧州ポルトガル語", "pill": "PT", "vf": "pt-PT-RaquelNeural", "vm": "pt-PT-DuarteNeural", "font": "latin"},
+    "el":    {"title": "ちょうどいいギリシャ語フレーズ", "pill": "GR", "vf": "el-GR-AthinaNeural", "vm": "el-GR-NestorasNeural", "font": "uni"},
+    "fi":    {"title": "ちょうどいいフィンランド語フレーズ", "pill": "FI", "vf": "fi-FI-NooraNeural", "vm": "fi-FI-HarriNeural", "font": "latin"},
+    "sv":    {"title": "ちょうどいいスウェーデン語フレーズ", "pill": "SE", "vf": "sv-SE-SofieNeural", "vm": "sv-SE-MattiasNeural", "font": "latin"},
+    "nb":    {"title": "ちょうどいいノルウェー語フレーズ", "pill": "NO", "vf": "nb-NO-PernilleNeural", "vm": "nb-NO-FinnNeural", "font": "latin"},
+    "da":    {"title": "ちょうどいいデンマーク語フレーズ", "pill": "DK", "vf": "da-DK-ChristelNeural", "vm": "da-DK-JeppeNeural", "font": "latin"},
+    "cs":    {"title": "ちょうどいいチェコ語フレーズ", "pill": "CZ", "vf": "cs-CZ-VlastaNeural", "vm": "cs-CZ-AntoninNeural", "font": "latin"},
+    "pl":    {"title": "ちょうどいいポーランド語フレーズ", "pill": "PL", "vf": "pl-PL-ZofiaNeural", "vm": "pl-PL-MarekNeural", "font": "latin"},
+    "hu":    {"title": "ちょうどいいハンガリー語フレーズ", "pill": "HU", "vf": "hu-HU-NoemiNeural", "vm": "hu-HU-TamasNeural", "font": "latin"},
 }
 
 
@@ -114,7 +126,7 @@ def is_special_script(ch: str, font_kind: str) -> bool:
     if font_kind == "khmer":
         return 0x1780 <= cp <= 0x17FF
     if font_kind == "uni":
-        return (0x0E00 <= cp <= 0x0E7F) or (0x1E00 <= cp <= 0x1EFF)
+        return (0x0E00 <= cp <= 0x0E7F) or (0x1E00 <= cp <= 0x1EFF) or (0x0370 <= cp <= 0x03FF) or (0x1F00 <= cp <= 0x1FFF)
     return False
 
 
@@ -162,7 +174,85 @@ def fit_mixed(draw: ImageDraw.ImageDraw, text: str, ja_spec: tuple[str, int], sp
     return load_font(ja_spec, min_size), load_font(sp_spec, min_size)
 
 
+def char_class(ch: str) -> str:
+    cp = ord(ch)
+    if 0x30A0 <= cp <= 0x30FF or ch == "ー":
+        return "kata"
+    if 0x3040 <= cp <= 0x309F:
+        return "hira"
+    if 0x4E00 <= cp <= 0x9FFF:
+        return "kanji"
+    if ch.isascii() and (ch.isalnum() or ch in "'-"):
+        return "ascii"
+    return "other"
+
+
+def split_balanced_primary(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont, max_width: int) -> list[str]:
+    if draw.textlength(text, font=font) <= max_width:
+        return [text]
+    words = text.split()
+    if len(words) < 2:
+        return [text]
+    best: list[str] | None = None
+    best_diff = 1e9
+    for i in range(1, len(words)):
+        l1 = " ".join(words[:i])
+        l2 = " ".join(words[i:])
+        w1 = draw.textlength(l1, font=font)
+        w2 = draw.textlength(l2, font=font)
+        if w1 <= max_width and w2 <= max_width:
+            diff = abs(w1 - w2)
+            if diff < best_diff:
+                best_diff = diff
+                best = [l1, l2]
+    if best:
+        return best
+    mid = len(words) // 2
+    return [" ".join(words[:mid]), " ".join(words[mid:])]
+
+
 def wrap_mixed(draw: ImageDraw.ImageDraw, text: str, ja_f: ImageFont.FreeTypeFont, sp_f: ImageFont.FreeTypeFont, font_kind: str, max_width: int, max_lines: int = 2) -> list[str]:
+    text = text.strip()
+    if not text:
+        return []
+    if measure_mixed(draw, text, ja_f, sp_f, font_kind) <= max_width:
+        return [text]
+    if max_lines == 2:
+        best: list[str] | None = None
+        best_score = 1e9
+        for i in range(4, len(text) - 2):
+            l1 = text[:i].rstrip()
+            l2 = text[i:].lstrip()
+            if not l1 or not l2:
+                continue
+            w1 = measure_mixed(draw, l1, ja_f, sp_f, font_kind)
+            w2 = measure_mixed(draw, l2, ja_f, sp_f, font_kind)
+            if w1 <= max_width and w2 <= max_width:
+                c_prev = char_class(l1[-1])
+                c_next = char_class(l2[0])
+                penalty = 0.0
+                # カタカナ語や英単語の途中切断を強く抑制
+                if c_prev == c_next and c_prev in ("kata", "ascii"):
+                    penalty += 2000.0
+                # 行頭禁則（助詞や句読点・閉じ括弧が2行目の先頭に来ない）
+                if l2[0] in "はがをにでとのもへ、。！？!?,.)）]」』・":
+                    penalty += 1800.0
+                # 句読点・閉じ括弧の直後や開き括弧の直前を最優先
+                if l1.endswith(("。", "！", "？", "!", "?", "、", "）", ")")):
+                    penalty -= 450.0
+                elif l2.startswith(("（", "(")):
+                    penalty -= 320.0
+                elif l1[-1] in "はがをにでとのもへ" and c_next != "hira":
+                    penalty -= 240.0
+                elif c_prev == "hira" and c_next in ("kanji", "kata", "ascii"):
+                    penalty -= 120.0
+                score = abs(w1 - w2) + penalty
+                if score < best_score:
+                    best_score = score
+                    best = [l1, l2]
+        if best:
+            return best
+
     lines: list[str] = []
     cur = ""
     for ch in text:
@@ -199,6 +289,34 @@ def clean_ja_text(text: str) -> str:
     return text
 
 
+def get_short_ja(item: dict) -> str:
+    """音声・動画用の「一言日本語訳」を返す（jaShort優先、未設定時は自動一言化）"""
+    explicit = (item.get("jaShort") or "").strip()
+    if explicit:
+        return explicit
+    ja = (item.get("ja") or "").strip()
+    # 括弧内の補足説明を除去
+    s = re.sub(r"\s*[（(][^）)]*[）)]\s*", "", ja).strip()
+    # スラッシュ区切りの併記は前半を採用
+    s = re.split(r"\s*[／/]\s*", s)[0].strip()
+    # 2文以上（！・？・。の後に別文が続く）場合は最初の1文を採用
+    m = re.match(r"^([^。！？!?]+[。！？!?]+)\s*\S+", s)
+    if m:
+        s = m.group(1).strip()
+    return s or ja
+
+
+def split_katakana_and_note(tip: str) -> tuple[str, str]:
+    """'サウンズ グッ（dの音を軽く止める）' -> ('サウンズ グッ', 'dの音を軽く止める')"""
+    tip = (tip or "").strip()
+    if not tip:
+        return "", ""
+    m = re.match(r"^(.*?)\s*[（(]([^）)]+)[）)]\s*$", tip)
+    if m:
+        return m.group(1).strip(), m.group(2).strip()
+    return tip, ""
+
+
 def clean_target_text(text: str, lang_id: str) -> str:
     if "/" not in text and "／" not in text:
         return text
@@ -230,6 +348,7 @@ async def ensure_tts_wav(cache_dir: Path, text: str, voice: str, sem: asyncio.Se
     if wav_path.exists() and wav_path.stat().st_size > 1000:
         return wav_path
 
+    import edge_tts
     mp3_tmp = cache_dir / f"{h}.raw.mp3"
     async with sem:
         voices_to_try = [voice] + ([fallback_voice] if fallback_voice and fallback_voice != voice else [])
@@ -371,38 +490,88 @@ def render_scene_chunk(task: dict) -> dict:
     p_spec = primary_font_spec(font_kind)
     s_spec = secondary_font_spec(font_kind)
 
-    f_brand = load_font(FONT_JA_W6, 26)
-    f_scene = load_font(FONT_JA_W4, 24)
+    f_scene = load_font(FONT_JA_W6, 24)
     f_counter = load_font(FONT_LATIN_DEMI, 28)
     f_pill = load_font(FONT_JA_W6, 20)
-    f_label = load_font(FONT_JA_W6, 21)
-    f_reading = load_font(FONT_LATIN_MED, 28)
-    f_nuance_ja = load_font(FONT_JA_W3, 24)
-    f_nuance_sp = load_font(s_spec, 24)
+    f_kata_ja_lg = load_font(FONT_JA_W4, 38)
+    f_kata_sp_lg = load_font(s_spec, 38)
+    f_kata_ja_sm = load_font(FONT_JA_W4, 33)
+    f_kata_sp_sm = load_font(s_spec, 33)
+    f_note_ja = load_font(FONT_JA_W4, 28)
+    f_note_sp = load_font(s_spec, 28)
+    f_nuance_ja_lg = load_font(FONT_JA_W4, 29)
+    f_nuance_sp_lg = load_font(s_spec, 29)
+    f_nuance_ja_sm = load_font(FONT_JA_W4, 26)
+    f_nuance_sp_sm = load_font(s_spec, 26)
 
     tmp_draw = ImageDraw.Draw(Image.new("RGB", (10, 10)))
-    brand_w = int(tmp_draw.textlength(brand_title, font=f_brand))
-    sep_x = 124 + brand_w + 26
 
     layout_cache = {}
     for e in entries:
         item = e["item"]
         pid = item["id"]
-        main_font = fit_text_font(tmp_draw, item["text"], p_spec, 104, 52, 1520, step=4)
-        ja_font = fit_text_font(tmp_draw, item["ja"], FONT_JA_W4, 42, 28, 1520, step=2)
-        tip_ja_f, tip_sp_f = fit_mixed(tmp_draw, item["pronunciationTip"], FONT_JA_W4, s_spec, font_kind, 25, 17, 1035, step=1)
-        alts = item.get("alt") or []
-        alt_str = "  /  ".join(alts[:2]) if alts else ""
-        alt_ja_f, alt_sp_f = fit_mixed(tmp_draw, alt_str, FONT_JA_W4, s_spec, font_kind, 22, 16, 1035, step=1) if alt_str else (load_font(FONT_JA_W4, 22), load_font(s_spec, 22))
-        nuance_lines = wrap_mixed(tmp_draw, item["nuance"], f_nuance_ja, f_nuance_sp, font_kind, 1035, max_lines=2)
+        reading_val = (item.get("reading") or "").strip()
+        has_reading = bool(reading_val)
+        ja_disp = (item.get("ja") or "").strip()
+        kata_txt, pron_note = split_katakana_and_note(item.get("pronunciationTip") or "")
+
+        # メインフレーズ：単行最大128px（readingありは118px）、長文は自然に2行改行
+        base_main_sz = 118 if has_reading else 128
+        f_single = load_font(p_spec, base_main_sz)
+        if tmp_draw.textlength(item["text"], font=f_single) <= 1480:
+            main_font = f_single
+            main_lines = [item["text"]]
+        elif " " in item["text"].strip():
+            main_font = load_font(p_spec, 96)
+            main_lines = split_balanced_primary(tmp_draw, item["text"], main_font, 1460)
+            while any(tmp_draw.textlength(ln, font=main_font) > 1520 for ln in main_lines) and main_font.size > 64:
+                main_font = load_font(p_spec, main_font.size - 4)
+                main_lines = split_balanced_primary(tmp_draw, item["text"], main_font, 1520)
+        else:
+            main_font = fit_text_font(tmp_draw, item["text"], p_spec, base_main_sz, 64, 1520, step=4)
+            main_lines = [item["text"]]
+
+        # カタカナ（メインフレーズの上・ふりがな感覚）
+        kata_ja_f, kata_sp_f = f_kata_ja_lg, f_kata_sp_lg
+        kata_lines = wrap_mixed(tmp_draw, kata_txt, kata_ja_f, kata_sp_f, font_kind, 1380, max_lines=2) if kata_txt else []
+        if len(kata_lines) > 1:
+            if measure_mixed(tmp_draw, kata_txt, f_kata_ja_sm, f_kata_sp_sm, font_kind) <= 1460:
+                kata_ja_f, kata_sp_f = f_kata_ja_sm, f_kata_sp_sm
+                kata_lines = [kata_txt]
+            else:
+                kata_ja_f, kata_sp_f = f_kata_ja_sm, f_kata_sp_sm
+                kata_lines = wrap_mixed(tmp_draw, kata_txt, kata_ja_f, kata_sp_f, font_kind, 1440, max_lines=2)
+
+        reading_font = fit_text_font(tmp_draw, reading_val, FONT_LATIN_DEMI, 36, 26, 1360, step=2) if has_reading else None
+        ja_font = fit_text_font(tmp_draw, ja_disp, FONT_JA_W6, 48, 34, 1360, step=2)
+
+        # 発音のコツ（カッコ内から分離したもの）
+        note_lines = wrap_mixed(tmp_draw, f"発音のコツ：{pron_note}", f_note_ja, f_note_sp, font_kind, 1280, max_lines=1) if pron_note else []
+
+        # ニュアンス（29px → 収まらなければ26px）
+        nuance_txt = (item.get("nuance") or "").strip()
+        nuance_ja_f, nuance_sp_f = f_nuance_ja_lg, f_nuance_sp_lg
+        nuance_lines = wrap_mixed(tmp_draw, nuance_txt, nuance_ja_f, nuance_sp_f, font_kind, 1220, max_lines=2)
+        if nuance_lines and nuance_lines[-1].endswith("…"):
+            nuance_ja_f, nuance_sp_f = f_nuance_ja_sm, f_nuance_sp_sm
+            nuance_lines = wrap_mixed(tmp_draw, nuance_txt, nuance_ja_f, nuance_sp_f, font_kind, 1320, max_lines=2)
+
         layout_cache[pid] = {
+            "has_reading": has_reading,
+            "reading_val": reading_val,
+            "ja_disp": ja_disp,
             "main_font": main_font,
+            "main_lines": main_lines,
+            "kata_ja_f": kata_ja_f,
+            "kata_sp_f": kata_sp_f,
+            "kata_lines": kata_lines,
+            "reading_font": reading_font,
             "ja_font": ja_font,
-            "tip_ja_f": tip_ja_f,
-            "tip_sp_f": tip_sp_f,
-            "alt_str": alt_str,
-            "alt_ja_f": alt_ja_f,
-            "alt_sp_f": alt_sp_f,
+            "note_ja_f": f_note_ja,
+            "note_sp_f": f_note_sp,
+            "note_lines": note_lines,
+            "nuance_ja_f": nuance_ja_f,
+            "nuance_sp_f": nuance_sp_f,
             "nuance_lines": nuance_lines,
         }
 
@@ -410,7 +579,7 @@ def render_scene_chunk(task: dict) -> dict:
         FFMPEG, "-y", "-hide_banner", "-loglevel", "error",
         "-f", "rawvideo", "-vcodec", "rawvideo", "-pix_fmt", "rgb24",
         "-s", f"{WIDTH}x{HEIGHT}", "-r", str(FPS), "-i", "-",
-        "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+        "-an", "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-pix_fmt", "yuv420p",
         str(chunk_mp4),
     ]
     proc = subprocess.Popen(ffmpeg_cmd, stdin=subprocess.PIPE)
@@ -448,8 +617,9 @@ def render_scene_chunk(task: dict) -> dict:
                 cur_step = k
                 break
 
-        ja_alpha = ease_out_cubic((t - (steps["ja"][0] - 0.15)) / 0.30)
-        note_alpha = ease_out_cubic((t - (steps["t2"][0] - 0.25)) / 0.40)
+        # フレーズ開始と同時に日本語訳・カタカナ発音・ニュアンスをすべてパッと表示し続ける
+        ja_alpha = enter_alpha
+        sub_alpha = enter_alpha
 
         frame = base_bg.copy()
         ox1 = int(280 + math.sin(t * 0.28) * 110)
@@ -462,23 +632,15 @@ def render_scene_chunk(task: dict) -> dict:
         overlay = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
         od = ImageDraw.Draw(overlay)
 
-        # 上部ヘッダー
-        od.ellipse([92, 74, 108, 90], fill=(*accent_rgb, 235))
-        od.text((124, 67), brand_title, font=f_brand, fill=(235, 240, 247, 235))
-        od.line([(sep_x, 70), (sep_x, 94)], fill=(255, 255, 255, 45), width=2)
-        od.text((sep_x + 22, 69), f"{scene_idx:02d}  {scene_info['title']}", font=f_scene, fill=(168, 180, 198, 220))
+        # 上部1行統合ヘッダー（左：シーン名 / 中央：ステップタブ / 右：カウンター）
+        od.ellipse([80, 52, 95, 67], fill=(*accent_rgb, 235))
+        od.text((112, 46), f"{scene_idx:02d}  {scene_info['title']}", font=f_scene, fill=(205, 216, 230, 225))
 
-        counter_txt = f"{active['index']:02d}  /  {active['total']:02d}"
-        cb = od.textbbox((0, 0), counter_txt, font=f_counter)
-        od.text((WIDTH - 92 - (cb[2] - cb[0]), 66), counter_txt, font=f_counter, fill=(185, 196, 212, 225))
-        od.line([(92, 126), (WIDTH - 92, 126)], fill=(255, 255, 255, 18), width=1)
-
-        # ステップピル
         step_defs = [("t1", f"{pill_prefix} 1"), ("ja", "日本語"), ("t2", f"{pill_prefix} 2"), ("t3", f"{pill_prefix} 3")]
-        pill_w, pill_h, pill_gap = 126, 40, 18
+        pill_w, pill_h, pill_gap = 124, 38, 16
         total_pw = len(step_defs) * pill_w + (len(step_defs) - 1) * pill_gap
         px0 = (WIDTH - total_pw) // 2
-        py0 = 192
+        py0 = 40
 
         for s_i, (s_key, s_label) in enumerate(step_defs):
             px = px0 + s_i * (pill_w + pill_gap)
@@ -487,89 +649,155 @@ def render_scene_chunk(task: dict) -> dict:
             if is_cur:
                 fill_col = (*accent_rgb, 48) if s_key != "ja" else (148, 163, 184, 52)
                 border_col = (*accent_rgb, 230) if s_key != "ja" else (203, 213, 225, 210)
-                txt_col = (248, 250, 252, 255)
+                txt_col = (248, 252, 255, 255)
             elif is_done:
-                fill_col, border_col, txt_col = (255, 255, 255, 14), (255, 255, 255, 42), (180, 192, 208, 195)
+                fill_col, border_col, txt_col = (255, 255, 255, 12), (255, 255, 255, 36), (185, 196, 212, 195)
             else:
-                fill_col, border_col, txt_col = (255, 255, 255, 7), (255, 255, 255, 24), (120, 134, 152, 150)
+                fill_col, border_col, txt_col = (255, 255, 255, 6), (255, 255, 255, 20), (125, 140, 158, 155)
 
-            od.rounded_rectangle([px, py0, px + pill_w, py0 + pill_h], radius=20, fill=fill_col, outline=border_col, width=2 if is_cur else 1)
+            od.rounded_rectangle([px, py0, px + pill_w, py0 + pill_h], radius=19, fill=fill_col, outline=border_col, width=2 if is_cur else 1)
             tb = od.textbbox((0, 0), s_label, font=f_pill)
             od.text((px + (pill_w - (tb[2] - tb[0])) // 2, py0 + (pill_h - (tb[3] - tb[1])) // 2 - 2), s_label, font=f_pill, fill=txt_col)
 
-        # メインフレーズ（ピンイン等 reading がある場合は上に少し寄せて併記）
-        reading_val = item.get("reading")
-        has_reading = isinstance(reading_val, str) and bool(reading_val.strip())
+        counter_txt = f"{active['index']:02d}  /  {active['total']:02d}"
+        cb = od.textbbox((0, 0), counter_txt, font=f_counter)
+        od.text((WIDTH - 80 - (cb[2] - cb[0]), 44), counter_txt, font=f_counter, fill=(195, 206, 222, 220))
+        od.line([(80, 102), (WIDTH - 80, 102)], fill=(255, 255, 255, 15), width=1)
+
+        # 中央ヒーローブロック（上：カタカナ / 中央：メインフレーズ / 下：ピンイン・ローマ字）
+        has_reading = lay["has_reading"]
         main_font = lay["main_font"]
-        main_text = item["text"]
-        mb = od.textbbox((0, 0), main_text, font=main_font)
-        mx = (WIDTH - (mb[2] - mb[0])) // 2
-        my = (296 if has_reading else 326) + (104 - main_font.size) // 2 + slide_y
+        main_lines = lay["main_lines"]
+        kata_lines = lay["kata_lines"]
+        kata_jf, kata_sf = lay["kata_ja_f"], lay["kata_sp_f"]
+
+        line_step_m = int(main_font.size * 1.22)
+        main_block_h = main_font.size + (len(main_lines) - 1) * line_step_m
+        hero_center_y = 408
+        if len(main_lines) == 2:
+            hero_center_y -= 12
+        if has_reading:
+            hero_center_y -= 12
+        main_top_base = int(hero_center_y - main_block_h / 2)
+
+        # 上部ヘッダー（y=102）にカタカナが被らないようセーフガード
+        if kata_lines:
+            kata_lh = int(kata_jf.size * 1.32)
+            kata_h = kata_jf.size + (len(kata_lines) - 1) * kata_lh
+            kata_top_base = main_top_base - 32 - kata_h
+            if kata_top_base < 134:
+                shift = 134 - kata_top_base
+                kata_top_base += shift
+                main_top_base += shift
+            kata_alpha = int((232 if not has_reading else 228) * enter_alpha)
+            kata_col = (*accent_rgb, kata_alpha) if not has_reading else (206, 220, 236, kata_alpha)
+            for li, ln in enumerate(kata_lines):
+                lw = measure_mixed(od, ln, kata_jf, kata_sf, font_kind)
+                lx = int(round((WIDTH - lw) / 2.0))
+                draw_mixed(od, (lx, kata_top_base + li * kata_lh + slide_y), ln, kata_jf, kata_sf, font_kind, kata_col)
 
         en_a = int(255 * enter_alpha)
-        if cur_step in ("t1", "t2", "t3"):
-            od.text((mx, my + 3), main_text, font=main_font, fill=(*accent_rgb, int(45 * enter_alpha)))
-            od.text((mx, my), main_text, font=main_font, fill=(250, 252, 255, en_a))
-        else:
-            od.text((mx, my), main_text, font=main_font, fill=(224, 232, 242, en_a))
+        last_main_bottom = main_top_base + slide_y
+        for idx_m, ln in enumerate(main_lines):
+            mb = od.textbbox((0, 0), ln, font=main_font)
+            mx = (WIDTH - (mb[2] - mb[0])) // 2
+            my = main_top_base + idx_m * line_step_m + slide_y
+            if cur_step in ("t1", "t2", "t3"):
+                od.text((mx, my + 4), ln, font=main_font, fill=(*accent_rgb, int(42 * enter_alpha)))
+                od.text((mx, my), ln, font=main_font, fill=(252, 254, 255, en_a))
+            else:
+                od.text((mx, my), ln, font=main_font, fill=(224, 234, 246, en_a))
+            last_main_bottom = my + mb[3]
 
-        if has_reading:
-            rt = item["reading"]
-            rb = od.textbbox((0, 0), rt, font=f_reading)
+        cursor_y = last_main_bottom - slide_y
+
+        if has_reading and lay["reading_font"] is not None:
+            rt = lay["reading_val"]
+            rf = lay["reading_font"]
+            rb = od.textbbox((0, 0), rt, font=rf)
             rx = (WIDTH - (rb[2] - rb[0])) // 2
-            od.text((rx, 424 + slide_y), rt, font=f_reading, fill=(*accent_rgb, int(215 * enter_alpha)))
+            ry = cursor_y + 20
+            od.text((rx, ry + slide_y), rt, font=rf, fill=(*accent_rgb, int(235 * enter_alpha)))
+            cursor_y = ry + rb[3]
 
-        # 日本語訳
-        if ja_alpha > 0.01:
-            ja_font = lay["ja_font"]
-            ja_text = item["ja"]
-            jb = od.textbbox((0, 0), ja_text, font=ja_font)
-            jx = (WIDTH - (jb[2] - jb[0])) // 2
-            jy = (488 if has_reading else 486) + (42 - ja_font.size) // 2 + int((1.0 - ja_alpha) * 14)
-            ja_color = (226, 234, 244, int(230 * ja_alpha)) if cur_step == "ja" else (164, 178, 196, int(205 * ja_alpha))
-            od.text((jx, jy), ja_text, font=ja_font, fill=ja_color)
+        # 日本語訳（メインフレーズ直下のコア意味表示）
+        ja_disp = lay["ja_disp"]
+        ja_font = lay["ja_font"]
+        jb = od.textbbox((0, 0), ja_disp, font=ja_font)
+        gap_to_ja = 34 if has_reading else (44 if len(main_lines) == 1 else 36)
+        jy_base = cursor_y + gap_to_ja
+        jx = (WIDTH - (jb[2] - jb[0])) // 2
+        ja_color = (250, 252, 255, int(255 * ja_alpha)) if cur_step == "ja" else (228, 236, 248, int(242 * ja_alpha))
+        od.text((jx, jy_base + slide_y), ja_disp, font=ja_font, fill=ja_color)
+        cursor_y = jy_base + jb[3]
 
-        # 音声ビジュアライザー
+        # 控えめな音声ビジュアライザー（日本語訳の下：コア表示と補足説明エリアの仕切り）
         amp = float(envelopes[frame_idx - f_start])
-        n_bars, bar_w, bar_gap = 29, 5, 11
+        n_bars, bar_w, bar_gap = 25, 4, 10
         vx0 = (WIDTH - (n_bars * bar_w + (n_bars - 1) * bar_gap)) // 2
-        vy_center = 604
+        vy_center = max(632, cursor_y + 52)
+
+        # 下部補足エリア（発音のコツ → ニュアンス解説）
+        note_lines = lay["note_lines"]
+        nuance_lines = lay["nuance_lines"]
+        note_jf, note_sf = lay["note_ja_f"], lay["note_sp_f"]
+        nua_jf, nua_sf = lay["nuance_ja_f"], lay["nuance_sp_f"]
+
+        note_lh = int(note_jf.size * 1.38)
+        nua_lh = int(nua_jf.size * 1.50)
+        note_h = (len(note_lines) * note_jf.size) if note_lines else 0
+        nua_h = (nua_jf.size + max(0, len(nuance_lines) - 1) * nua_lh) if nuance_lines else 0
+
+        gap_note_nua = 24 if (note_lines and nuance_lines) else 0
+        gap_after_wave = 46
+
+        # 縦はみ出し防止セーフガード（プログレスバー y=988 の手前 y=948 以内に収める）
+        total_sub_h = note_h + gap_note_nua + nua_h
+        max_sub_bottom = 948
+        pred_bottom = vy_center + gap_after_wave + total_sub_h
+        if pred_bottom > max_sub_bottom:
+            overflow = pred_bottom - max_sub_bottom
+            shrink_wave = min(overflow, max(0, vy_center - (cursor_y + 34)))
+            vy_center -= shrink_wave
+            overflow -= shrink_wave
+            if overflow > 0:
+                shrink_gap = min(overflow, max(0, gap_after_wave - 30))
+                gap_after_wave -= shrink_gap
+                overflow -= shrink_gap
+            if overflow > 0 and gap_note_nua > 14:
+                gap_note_nua = max(14, gap_note_nua - overflow)
+
         bar_rgb = ja_accent_rgb if cur_step == "ja" else accent_rgb
         for b_i in range(n_bars):
             dist = abs(b_i - (n_bars - 1) / 2.0) / ((n_bars - 1) / 2.0)
             bell = math.cos(dist * math.pi * 0.5) ** 1.4
             wave_mod = 0.68 + 0.32 * math.sin(t * 11.0 + b_i * 0.72)
-            bh = int(6 + (54 * amp * bell * wave_mod))
+            bh = int(5 + (28 * amp * bell * wave_mod))
             bx = vx0 + b_i * (bar_w + bar_gap)
-            alpha_b = int(65 + 165 * min(1.0, amp * 1.4) * bell)
-            od.rounded_rectangle([bx, vy_center - bh // 2, bx + bar_w, vy_center + bh // 2], radius=3, fill=(*bar_rgb, alpha_b))
+            alpha_b = int(58 + 158 * min(1.0, amp * 1.4) * bell)
+            od.rounded_rectangle([bx, vy_center - bh // 2, bx + bar_w, vy_center + bh // 2], radius=2, fill=(*bar_rgb, alpha_b))
 
-        # 下部キュレーションカード
-        if note_alpha > 0.01:
-            card_w, card_h = 1280, 236
-            cx0 = (WIDTH - card_w) // 2
-            cy0 = 684 + int((1.0 - note_alpha) * 18)
-            od.rounded_rectangle([cx0, cy0, cx0 + card_w, cy0 + card_h], radius=22, fill=(24, 31, 43, int(195 * note_alpha)), outline=(255, 255, 255, int(28 * note_alpha)), width=1)
-            od.rounded_rectangle([cx0 + 24, cy0 + 28, cx0 + 29, cy0 + card_h - 28], radius=3, fill=(*accent_rgb, int(210 * note_alpha)))
+        if total_sub_h > 0 and sub_alpha > 0.01:
+            cy_sub = vy_center + gap_after_wave + slide_y
+            if note_lines:
+                note_col = (204, 218, 236, int(230 * sub_alpha))
+                for li, line in enumerate(note_lines):
+                    lw = measure_mixed(od, line, note_jf, note_sf, font_kind)
+                    lx = int(round((WIDTH - lw) / 2.0))
+                    draw_mixed(od, (lx, cy_sub + li * note_lh), line, note_jf, note_sf, font_kind, note_col)
+                cy_sub += note_h + gap_note_nua
 
-            od.text((cx0 + 54, cy0 + 28), "発音のコツ", font=f_label, fill=(*accent_rgb, int(235 * note_alpha)))
-            tip_ja_f, tip_sp_f = lay["tip_ja_f"], lay["tip_sp_f"]
-            draw_mixed(od, (cx0 + 186, cy0 + 26 + (25 - tip_ja_f.size) // 2), item["pronunciationTip"], tip_ja_f, tip_sp_f, font_kind, (235, 241, 248, int(240 * note_alpha)))
-
-            od.line([(cx0 + 54, cy0 + 76), (cx0 + card_w - 44, cy0 + 76)], fill=(255, 255, 255, int(18 * note_alpha)), width=1)
-            od.text((cx0 + 54, cy0 + 96), "ニュアンス", font=f_label, fill=(168, 182, 200, int(225 * note_alpha)))
-            for li, line in enumerate(lay["nuance_lines"]):
-                draw_mixed(od, (cx0 + 186, cy0 + 94 + li * 34), line, f_nuance_ja, f_nuance_sp, font_kind, (203, 213, 225, int(230 * note_alpha)))
-
-            if lay["alt_str"]:
-                alt_ja_f, alt_sp_f = lay["alt_ja_f"], lay["alt_sp_f"]
-                od.text((cx0 + 54, cy0 + 178), "別の言い方", font=f_label, fill=(148, 163, 184, int(205 * note_alpha)))
-                draw_mixed(od, (cx0 + 186, cy0 + 178 + (22 - alt_ja_f.size) // 2), lay["alt_str"], alt_ja_f, alt_sp_f, font_kind, (186, 200, 218, int(220 * note_alpha)))
+            if nuance_lines:
+                nua_col = (168, 182, 202, int(216 * sub_alpha))
+                for li, line in enumerate(nuance_lines):
+                    lw = measure_mixed(od, line, nua_jf, nua_sf, font_kind)
+                    lx = int(round((WIDTH - lw) / 2.0))
+                    draw_mixed(od, (lx, cy_sub + li * nua_lh), line, nua_jf, nua_sf, font_kind, nua_col)
 
         # プログレスバー
-        pbar_w = 420
+        pbar_w = 400
         pbar_x = (WIDTH - pbar_w) // 2
-        pbar_y = 976
+        pbar_y = 988
         p_prog = max(0.0, min(1.0, (t - p_start) / p_dur))
         od.rounded_rectangle([pbar_x, pbar_y, pbar_x + pbar_w, pbar_y + 6], radius=3, fill=(255, 255, 255, 24))
         if p_prog > 0.01:
@@ -591,7 +819,7 @@ def render_scene_chunk(task: dict) -> dict:
     return {"scene_idx": scene_idx, "title": scene_info["title"], "frames": f_end - f_start, "elapsed": time.time() - t0_wall}
 
 
-async def run_for_language(lang_id: str, audio_only: bool = False) -> None:
+async def run_for_language(lang_id: str, audio_only: bool = False, video_only: bool = False) -> None:
     if lang_id not in LANG_CONFIGS:
         raise ValueError(f"Unsupported lang_id: {lang_id}")
     cfg = LANG_CONFIGS[lang_id]
@@ -625,58 +853,60 @@ async def run_for_language(lang_id: str, audio_only: bool = False) -> None:
     tasks = []
     for p in phrases:
         tgt_text = clean_target_text(p["text"], lang_id)
+        ja_spoken = clean_ja_text(p["ja"])
         tasks.append(ensure_tts_wav(cache_dir, tgt_text, cfg["vf"], sem, is_japanese=False, rate="-5%", fallback_voice=cfg["vm"]))
-        tasks.append(ensure_tts_wav(cache_dir, clean_ja_text(p["ja"]), VOICE_JA_F, sem, is_japanese=True, rate="+0%"))
+        tasks.append(ensure_tts_wav(cache_dir, ja_spoken, VOICE_JA_F, sem, is_japanese=True, rate="+0%"))
         tasks.append(ensure_tts_wav(cache_dir, tgt_text, cfg["vm"], sem, is_japanese=False, rate="+0%", fallback_voice=cfg["vf"]))
     wav_results = await asyncio.gather(*tasks)
     phrase_wavs = {p["id"]: (wav_results[i * 3], wav_results[i * 3 + 1], wav_results[i * 3 + 2]) for i, p in enumerate(phrases)}
 
     # 1. Build MP3s (8 scenes + full 80) + timeline JSON
-    with tempfile.TemporaryDirectory(prefix=f"wd_mp3_{lang_id}_") as td:
-        tmp = Path(td)
-        sil_lead, sil_45, sil_70, sil_110, sil_end = tmp / "s030.wav", tmp / "s045.wav", tmp / "s070.wav", tmp / "s110.wav", tmp / "s050.wav"
-        make_silence(sil_lead, 0.30)
-        make_silence(sil_45, 0.45)
-        make_silence(sil_70, 0.70)
-        make_silence(sil_110, 1.10)
-        make_silence(sil_end, 0.50)
+    if not video_only:
+        with tempfile.TemporaryDirectory(prefix=f"wd_mp3_{lang_id}_") as td:
+            tmp = Path(td)
+            sil_lead, sil_45, sil_70, sil_110, sil_end = tmp / "s030.wav", tmp / "s045.wav", tmp / "s070.wav", tmp / "s110.wav", tmp / "s050.wav"
+            make_silence(sil_lead, 0.30)
+            make_silence(sil_45, 0.45)
+            make_silence(sil_70, 0.70)
+            make_silence(sil_110, 1.10)
+            make_silence(sil_end, 0.50)
 
-        all_wavs: list[Path] = [sil_lead]
-        timeline_items = []
-        cursor = 0.30
+            all_wavs: list[Path] = [sil_lead]
+            timeline_items = []
+            cursor = 0.30
 
-        for s_idx, sc in enumerate(scenes, start=1):
-            sc_phrases = [p for p in phrases if p["scene"] == sc["id"]]
-            sc_wavs: list[Path] = [sil_lead]
-            for p_idx, p in enumerate(sc_phrases):
-                wf, wj, wm = phrase_wavs[p["id"]]
-                df, dj, dm = get_wav_duration(wf), get_wav_duration(wj), get_wav_duration(wm)
-                seq = [wf, sil_45, wj, sil_45, wm, sil_70, wf]
-                dur = df + 0.45 + dj + 0.45 + dm + 0.70 + df
-                sc_wavs.extend(seq)
-                if p_idx < len(sc_phrases) - 1:
-                    sc_wavs.append(sil_110)
-                timeline_items.append({
-                    "id": p["id"], "scene": sc["id"], "sceneTitle": sc["title"],
-                    "text": p["text"], "ja": p["ja"], "start": round(cursor, 3), "end": round(cursor + dur, 3),
-                })
-                all_wavs.extend(seq)
-                all_wavs.append(sil_110)
-                cursor += dur + 1.10
+            for s_idx, sc in enumerate(scenes, start=1):
+                sc_phrases = [p for p in phrases if p["scene"] == sc["id"]]
+                sc_wavs: list[Path] = [sil_lead]
+                for p_idx, p in enumerate(sc_phrases):
+                    wf, wj, wm = phrase_wavs[p["id"]]
+                    df, dj, dm = get_wav_duration(wf), get_wav_duration(wj), get_wav_duration(wm)
+                    seq = [wf, sil_45, wj, sil_45, wm, sil_70, wf]
+                    dur = df + 0.45 + dj + 0.45 + dm + 0.70 + df
+                    sc_wavs.extend(seq)
+                    if p_idx < len(sc_phrases) - 1:
+                        sc_wavs.append(sil_110)
+                    timeline_items.append({
+                        "id": p["id"], "scene": sc["id"], "sceneTitle": sc["title"],
+                        "text": p["text"], "ja": p["ja"], "start": round(cursor, 3), "end": round(cursor + dur, 3),
+                    })
+                    all_wavs.extend(seq)
+                    all_wavs.append(sil_110)
+                    cursor += dur + 1.10
 
-            sc_wavs.append(sil_end)
-            sc_out = audio_out_dir / f"{s_idx:02d}_{sc['id']}.mp3"
-            concat_mp3(sc_wavs, sc_out, f"{s_idx:02d} {sc['title']}", cfg["title"], f"{s_idx}/{len(scenes)}")
+                sc_wavs.append(sil_end)
+                sc_out = audio_out_dir / f"{s_idx:02d}_{sc['id']}.mp3"
+                concat_mp3(sc_wavs, sc_out, f"{s_idx:02d} {sc['title']}", cfg["title"], f"{s_idx}/{len(scenes)}")
 
-        all_wavs.append(sil_end)
-        cursor += 0.50
-        all_mp3 = audio_out_dir / f"00_daily_phrases_all_{total_count}.mp3"
-        concat_mp3(all_wavs, all_mp3, f"{cfg['title']} 全{total_count}選", cfg["title"], f"0/{total_scenes}")
-        (audio_out_dir / f"00_daily_phrases_all_{total_count}_timeline.json").write_text(
-            json.dumps({"lang": lang_id, "audioFile": all_mp3.name, "totalDurationSec": round(cursor, 3), "items": timeline_items}, ensure_ascii=False, indent=2),
-            encoding="utf-8",
-        )
-        print(f"[{lang_id}] MP3s ready in {time.time() - t0:.1f}s -> {all_mp3} ({cursor/60:.2f} min)", flush=True)
+            all_wavs.append(sil_end)
+            cursor += 0.50
+            all_mp3 = audio_out_dir / f"00_daily_phrases_all_{total_count}.mp3"
+            concat_mp3(all_wavs, all_mp3, f"{cfg['title']} 全{total_count}選", cfg["title"], f"0/{total_scenes}")
+            (audio_out_dir / f"00_daily_phrases_all_{total_count}_timeline.json").write_text(
+                json.dumps({"lang": lang_id, "audioFile": all_mp3.name, "totalDurationSec": round(cursor, 3), "items": timeline_items}, ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+            print(f"[{lang_id}] MP3s ready in {time.time() - t0:.1f}s -> {all_mp3} ({cursor/60:.2f} min)", flush=True)
 
     if audio_only:
         return
@@ -729,7 +959,7 @@ async def run_for_language(lang_id: str, audio_only: bool = False) -> None:
     total_frames = int(math.ceil(total_sec * FPS))
     envelopes = compute_audio_envelopes(full_audio, total_frames)
 
-    snap_dir = Path(f"/Users/arasuke/.gemini/antigravity/brain/5feb4ee0-0f58-4a60-919c-9d1006ede783/scratch/verify_{lang_id}")
+    snap_dir = PROJECT_DIR / ".cache/verify" / lang_id
     snap_dir.mkdir(parents=True, exist_ok=True)
 
     with tempfile.TemporaryDirectory(prefix=f"wd_vid_{lang_id}_") as td:
@@ -788,10 +1018,16 @@ async def run_for_language(lang_id: str, audio_only: bool = False) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--lang", required=True, help="Language ID (e.g. es-mx, zh-tw, zh-cn, th, vi, km...)")
+    ap.add_argument("--lang", help="Language ID (e.g. en, es-mx, zh-tw, zh-cn, th, vi, km...)")
+    ap.add_argument("--all", action="store_true", help="Run for all configured languages sequentially")
     ap.add_argument("--audio-only", action="store_true", help="Generate MP3s only (skip video)")
+    ap.add_argument("--video-only", action="store_true", help="Generate video only (reuse TTS WAV cache, skip MP3s)")
     args = ap.parse_args()
-    asyncio.run(run_for_language(args.lang, audio_only=args.audio_only))
+    if not args.all and not args.lang:
+        ap.error("Specify --lang <id> or --all")
+    langs = list(LANG_CONFIGS.keys()) if args.all else [args.lang]
+    for lid in langs:
+        asyncio.run(run_for_language(lid, audio_only=args.audio_only, video_only=args.video_only))
 
 
 if __name__ == "__main__":

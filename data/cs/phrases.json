@@ -1,0 +1,1305 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#6366f1",
+      "desc": "プラハの日常でよく聞くテンポよく自然な相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#38bdf8",
+      "desc": "Dobrý denの先へ！チェコ流の挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "プラハのカフェ・ビアホール（ホスポダ）の注文＆お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "旧市街・カレル橋・トラム移動で使えるチェコ旅表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "角を立てずに頼む・誘う・断るチェコ語表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫、をナチュラルに伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "趣味トークやSNS交換で距離を縮める表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "聞き取れなかったときにスマートにつなぐ表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "cs-r01",
+      "scene": "reactions",
+      "text": "Jasně!",
+      "ja": "もちろん！了解！",
+      "textbook": "Samozřejmě.",
+      "pronunciationTip": "ヤスニェ！",
+      "nuance": "チェコ人が「OK！もちろん！」と軽く返すときの超定番リアクション。",
+      "casual": 2,
+      "alt": [
+        "Jasná věc! (もちろんだよ！)",
+        "Určitě! (絶対に！)"
+      ]
+    },
+    {
+      "id": "cs-r02",
+      "scene": "reactions",
+      "text": "Fakt?!",
+      "ja": "マジで！？本当に！？",
+      "textbook": "Opravdu?",
+      "pronunciationTip": "ファクト？！",
+      "nuance": "友達同士やカジュアルな会話で毎日のように飛び交うリアルな驚き。",
+      "casual": 3,
+      "alt": [
+        "Opravdu? (本当に？・丁寧)",
+        "Vážně? (本気で？)"
+      ]
+    },
+    {
+      "id": "cs-r03",
+      "scene": "reactions",
+      "text": "Přesně tak!",
+      "ja": "まさにその通り！",
+      "textbook": "Souhlasím s vámi.",
+      "pronunciationTip": "プルジェスニェ タク！",
+      "nuance": "相手の意見に強く同意するときにネイティブが必ず使うかっこいい相づち。",
+      "casual": 2,
+      "alt": [
+        "Přesně! (まさに！)",
+        "Máš pravdu! (君の言う通り！)"
+      ]
+    },
+    {
+      "id": "cs-r04",
+      "scene": "reactions",
+      "text": "To je super!",
+      "ja": "それ最高じゃん！すごいね！",
+      "textbook": "To je výborné.",
+      "pronunciationTip": "ト イェ スペル！",
+      "nuance": "嬉しいニュースや素敵な提案に対する明るく万能なリアクション。",
+      "casual": 2,
+      "alt": [
+        "Paráda! (最高！お見事！)",
+        "Skvělé! (素晴らしい！)"
+      ]
+    },
+    {
+      "id": "cs-r05",
+      "scene": "reactions",
+      "text": "Aha, už chápu!",
+      "ja": "あー、なるほど分かった！",
+      "textbook": "Rozumím.",
+      "pronunciationTip": "アハ、ウシュ ハープ！",
+      "nuance": "説明を聞いて「なるほど！」と納得したときの自然な相づち。",
+      "casual": 2,
+      "alt": [
+        "Aha, jasně! (あ、なるほどね！)",
+        "Už tomu rozumím. (もう分かりました)"
+      ]
+    },
+    {
+      "id": "cs-r06",
+      "scene": "reactions",
+      "text": "To snad ne!",
+      "ja": "うそでしょ！まさか！",
+      "textbook": "To není možné.",
+      "pronunciationTip": "ト スナト ネ！",
+      "nuance": "信じられない話を聞いたときの、感情たっぷりのリアクション。",
+      "casual": 3,
+      "alt": [
+        "Nekecej! (うそつけ！・超カジュアル)",
+        "To není možné! (ありえない！)"
+      ]
+    },
+    {
+      "id": "cs-r07",
+      "scene": "reactions",
+      "text": "To zní skvěle!",
+      "ja": "それすごくいいね！",
+      "textbook": "To je dobrý nápad.",
+      "pronunciationTip": "ト ズニー スクヴィェレ！",
+      "nuance": "カフェや観光のプランを聞いたときに返す、英語の Sounds great! にあたる表現。",
+      "casual": 2,
+      "alt": [
+        "To je dobrý nápad! (いいアイデアだね！)",
+        "Jdu do toho! (乗ったよ！)"
+      ]
+    },
+    {
+      "id": "cs-r08",
+      "scene": "reactions",
+      "text": "V pohodě!",
+      "ja": "大丈夫だよ！気にしないで！",
+      "textbook": "To nevadí.",
+      "pronunciationTip": "フ ポホジェ！",
+      "nuance": "「問題ないよ」「いいよ」「元気だよ」まで何でもこなすプラハ最強フレーズ。",
+      "casual": 3,
+      "alt": [
+        "To nic! (気にしないで！)",
+        "Žádný problém! (問題ないよ！)"
+      ]
+    },
+    {
+      "id": "cs-r09",
+      "scene": "reactions",
+      "text": "To je krása!",
+      "ja": "うわ、すごくきれい！",
+      "textbook": "To je velmi krásné.",
+      "pronunciationTip": "ト イェ クラーサ！",
+      "nuance": "プラハの旧市街や夜景、素敵な雑貨を見たときに思わずこぼれる感嘆のひと言。",
+      "casual": 2,
+      "alt": [
+        "Nádhera! (絶景！なんて美しいの！)",
+        "To je nádherné! (本当に美しい！)"
+      ]
+    },
+    {
+      "id": "cs-r10",
+      "scene": "reactions",
+      "text": "No jo, přesně!",
+      "ja": "だよねー、ほんとそれ！",
+      "textbook": "Ano, máte pravdu.",
+      "pronunciationTip": "ノ ヨ、プルジェスニェ！",
+      "nuance": "チェコ語の口語らしい「No jo（だよね〜）」を添えた親しみやすい共感。",
+      "casual": 3,
+      "alt": [
+        "To teda! (ほんとそれな！)",
+        "Přesně! (まさに！)"
+      ]
+    },
+    {
+      "id": "cs-g01",
+      "scene": "greetings",
+      "text": "Ahoj, jak se máš?",
+      "ja": "やあ、元気？",
+      "textbook": "Dobrý den, jak se máte?",
+      "pronunciationTip": "アホイ、ヤク セ マーシュ？",
+      "nuance": "友達同士や同世代で一番よく使うカジュアルな挨拶。会うときも別れるときも Ahoj! が使える。",
+      "casual": 3,
+      "alt": [
+        "Čau, jak to jde? (やあ、調子どう？)",
+        "Jak se máte? (お元気ですか？・丁寧)"
+      ]
+    },
+    {
+      "id": "cs-g02",
+      "scene": "greetings",
+      "text": "Mám se skvěle, díky! A ty?",
+      "ja": "めっちゃ元気だよ、ありがとう！そっちは？",
+      "textbook": "Mám se dobře, děkuji. A vy?",
+      "pronunciationTip": "マーム セ スクヴィェレ、ジーキ！ア ティ？",
+      "nuance": "元気を聞かれたときの明るく自然な返し。丁寧にするなら A vy? に変える。",
+      "casual": 2,
+      "alt": [
+        "Jde to, díky! (まあまあだよ、ありがとう！)",
+        "Všechno v pohodě! (全部順調だよ！)"
+      ]
+    },
+    {
+      "id": "cs-g03",
+      "scene": "greetings",
+      "text": "Dobré ráno!",
+      "ja": "おはようございます！",
+      "textbook": "Dobré ráno.",
+      "pronunciationTip": "ドブレー ラーノ！",
+      "nuance": "朝のホテルやカフェで笑顔で交わす気持ちのいい挨拶。午前9〜10時ごろまで使う。",
+      "casual": 1,
+      "alt": [
+        "Dobré dopoledne! (午前中の挨拶)",
+        "Dobrý den! (こんにちは・日中万能)"
+      ]
+    },
+    {
+      "id": "cs-g04",
+      "scene": "greetings",
+      "text": "Dobrý večer!",
+      "ja": "こんばんは！",
+      "textbook": "Dobrý večer.",
+      "pronunciationTip": "ドブリー ヴェチェル！",
+      "nuance": "夕方以降にレストランやビアホールに入るときに必ず言いたい丁寧な挨拶。",
+      "casual": 1,
+      "alt": [
+        "Hezký večer! (よい夜を！)",
+        "Dobrou noc! (おやすみなさい)"
+      ]
+    },
+    {
+      "id": "cs-g05",
+      "scene": "greetings",
+      "text": "Dlouho jsme se neviděli!",
+      "ja": "久しぶりだね！",
+      "textbook": "Dlouho jsme se neviděli.",
+      "pronunciationTip": "ドロウホ イスメ セ ネヴィジェリ！",
+      "nuance": "しばらく会っていなかった友達や知り合いと再会したときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Rád tě zase vidím! (また会えて嬉しい！・男性)",
+        "Ráda tě zase vidím! (また会えて嬉しい！・女性)"
+      ]
+    },
+    {
+      "id": "cs-g06",
+      "scene": "greetings",
+      "text": "Těší mě!",
+      "ja": "はじめまして！よろしくお願いします！",
+      "textbook": "Velmi mě těší.",
+      "pronunciationTip": "チェシー ムニェ！",
+      "nuance": "初対面で名前を名乗り合ったときに必ず添える、温かくて自然な挨拶。",
+      "casual": 1,
+      "alt": [
+        "Moc mě těší! (お会いできてとても嬉しいです！)"
+      ]
+    },
+    {
+      "id": "cs-g07",
+      "scene": "greetings",
+      "text": "Co je nového?",
+      "ja": "最近どう？何か新しいことあった？",
+      "textbook": "Jak se vám daří?",
+      "pronunciationTip": "ツォ イェ ノヴェーホ？",
+      "nuance": "雑談のきっかけにぴったりな定番トークスターター。",
+      "casual": 3,
+      "alt": [
+        "Jak jde život? (最近調子どう？)",
+        "Co děláš? (何してるの？)"
+      ]
+    },
+    {
+      "id": "cs-g08",
+      "scene": "greetings",
+      "text": "Hezký den!",
+      "ja": "よい一日を！",
+      "textbook": "Přeji vám hezký den.",
+      "pronunciationTip": "ヘスキー デン！",
+      "nuance": "カフェやショップを出るときに店員さんと交わす、プラハで一番気持ちいい別れのひと言。",
+      "casual": 1,
+      "alt": [
+        "Krásný den! (素敵な一日を！)",
+        "Hezký víkend! (よい週末を！)"
+      ]
+    },
+    {
+      "id": "cs-g09",
+      "scene": "greetings",
+      "text": "Měj se hezky!",
+      "ja": "じゃあね、元気でね！",
+      "textbook": "Na shledanou.",
+      "pronunciationTip": "ミェイ セ ヘスキ！",
+      "nuance": "友達と別れるときの定番。Měj se!（じゃあね！）と短く言うのも超ネイティブ。",
+      "casual": 3,
+      "alt": [
+        "Měj se! (じゃあね！)",
+        "Mějte se hezky! (お元気で！・丁寧)"
+      ]
+    },
+    {
+      "id": "cs-g10",
+      "scene": "greetings",
+      "text": "Tak zatím, čau!",
+      "ja": "それじゃまたね、バイバイ！",
+      "textbook": "Uvidíme se později.",
+      "pronunciationTip": "タク ザチーム、チャウ！",
+      "nuance": "プラハの若者が別れ際にさらっと言うこなれたカジュアル表現。",
+      "casual": 3,
+      "alt": [
+        "Uvidíme se brzy! (またすぐ会おうね！)",
+        "Ahoj! (バイバイ！)"
+      ]
+    },
+    {
+      "id": "cs-c01",
+      "scene": "cafe",
+      "text": "Jedno pivo, prosím.",
+      "ja": "ビールを1杯お願いします。",
+      "textbook": "Dal bych si jedno pivo, prosím.",
+      "pronunciationTip": "イェドノ ピヴォ、プロシーム",
+      "nuance": "チェコのビアホール（ホスポダ）で必ず使う王道フレーズ！大ジョッキは velké、小は malé。",
+      "casual": 1,
+      "alt": [
+        "Jednu plzeň, prosím. (ピルスナー・ウルケルを1杯)",
+        "Malé pivo, prosím. (小ビールを1杯)"
+      ]
+    },
+    {
+      "id": "cs-c02",
+      "scene": "cafe",
+      "text": "Dám si cappuccino, prosím.",
+      "ja": "カプチーノをお願いします。",
+      "textbook": "Chtěl bych si objednat cappuccino.",
+      "pronunciationTip": "ダーム シ カプチーノ、プロシーム",
+      "nuance": "カフェやレストランで「〜にします」と自然に注文できる定番の型。男女問わず使える！",
+      "casual": 1,
+      "alt": [
+        "Jedno espresso, prosím. (エスプレッソを1つ)",
+        "Dám si kávu s mlékem. (カフェラテにします)"
+      ]
+    },
+    {
+      "id": "cs-c03",
+      "scene": "cafe",
+      "text": "S sebou, prosím.",
+      "ja": "テイクアウトでお願いします。",
+      "textbook": "Vezmu si to s sebou.",
+      "pronunciationTip": "ス セボウ、プロシーム",
+      "nuance": "プラハのカフェやベーカリーで持ち帰りを伝えるときの超便利なひと言。",
+      "casual": 1,
+      "alt": [
+        "Tady, prosím. (店内でお願いします)",
+        "Na místě. (店内で)"
+      ]
+    },
+    {
+      "id": "cs-c04",
+      "scene": "cafe",
+      "text": "Máte volný stůl pro dva?",
+      "ja": "2人用の空いている席はありますか？",
+      "textbook": "Máte prosím stůl pro dvě osoby?",
+      "pronunciationTip": "マーテ ヴォルニー ストゥール プロ ドヴァ？",
+      "nuance": "人気のレストランやホスポダに入ったときに最初に聞く定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Je tu volno? (ここ空いてますか？)",
+        "Mám rezervaci. (予約しています)"
+      ]
+    },
+    {
+      "id": "cs-c05",
+      "scene": "cafe",
+      "text": "Co byste mi doporučil?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "Jaké jídlo byste mi doporučil?",
+      "pronunciationTip": "ツォ ビステ ミ ドポルチル？",
+      "nuance": "伝統料理（スヴィーチコヴァーやグラーシュ）に迷ったときに店員さんに聞く定番表現。",
+      "casual": 1,
+      "alt": [
+        "Co je tady nejlepší? (ここで一番おいしいのは何ですか？)",
+        "Co je dnešní specialita? (今日のおすすめは？)"
+      ]
+    },
+    {
+      "id": "cs-c06",
+      "scene": "cafe",
+      "text": "Vodu bez bublinek, prosím.",
+      "ja": "炭酸なしのお水をお願いします。",
+      "textbook": "Prosím si neperlivou vodu.",
+      "pronunciationTip": "ヴォドゥ ベズ ブブリネク、プロシーム",
+      "nuance": "チェコでは水を頼むと炭酸入りか聞かれることが多い。炭酸なしは bez bublinek / neperlivou。",
+      "casual": 2,
+      "alt": [
+        "Neperlivou vodu, prosím. (無炭酸水をください)",
+        "Kohoutkovou vodu, prosím. (水道水をお願いします)"
+      ]
+    },
+    {
+      "id": "cs-c07",
+      "scene": "cafe",
+      "text": "Na zdraví!",
+      "ja": "乾杯！",
+      "textbook": "Na zdraví!",
+      "pronunciationTip": "ナ ズドラヴィー！",
+      "nuance": "チェコの乾杯は相手の目を見ながらグラスを合わせるのがマナー！",
+      "casual": 2,
+      "alt": [
+        "Dobrou chuť! (いただきます！／召し上がれ！)"
+      ]
+    },
+    {
+      "id": "cs-c08",
+      "scene": "cafe",
+      "text": "Moc mi to chutnalo!",
+      "ja": "すごくおいしかったです！",
+      "textbook": "Jídlo bylo velmi dobré.",
+      "pronunciationTip": "モツ ミ ト フツナロ！",
+      "nuance": "食後に店員さんへ笑顔で伝えるととても喜ばれる、チェコならではの表現。",
+      "casual": 1,
+      "alt": [
+        "Bylo to výborné! (絶品でした！)",
+        "Je to moc dobré! (すごくおいしい！)"
+      ]
+    },
+    {
+      "id": "cs-c09",
+      "scene": "cafe",
+      "text": "Zaplatím, prosím.",
+      "ja": "お会計をお願いします。",
+      "textbook": "Mohl bych prosím zaplatit?",
+      "pronunciationTip": "ザプラチーム、プロシーム",
+      "nuance": "テーブル会計が基本のチェコで、店員さんを呼んでお会計を頼むときの定番。",
+      "casual": 1,
+      "alt": [
+        "Účet, prosím. (お会計をお願いします)",
+        "Můžeme platit zvlášť? (別々に払えますか？)"
+      ]
+    },
+    {
+      "id": "cs-c10",
+      "scene": "cafe",
+      "text": "Můžu platit kartou?",
+      "ja": "カードで払えますか？",
+      "textbook": "Mohu zaplatit platební kartou?",
+      "pronunciationTip": "ムージュ プラチット カルトウ？",
+      "nuance": "プラハはキャッシュレスが進んでいるが、老舗ホスポダなどでは念のため聞くと安心。",
+      "casual": 1,
+      "alt": [
+        "Berete karty? (カード使えますか？)",
+        "Hotově, prosím. (現金でお願いします)"
+      ]
+    },
+    {
+      "id": "cs-t01",
+      "scene": "travel",
+      "text": "Promiňte, kde je Karlův most?",
+      "ja": "すみません、カレル橋はどこですか？",
+      "textbook": "Promiňte, jak se dostanu na Karlův most?",
+      "pronunciationTip": "プロミニテ、グデ イェ カルルーフ モスト？",
+      "nuance": "旧市街の石畳で道に迷ったとき、地名を入れ替えるだけでどこでも使える基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Kde je metro? (地下鉄はどこですか？)",
+        "Kde je Staroměstské náměstí? (旧市街広場はどこですか？)"
+      ]
+    },
+    {
+      "id": "cs-t02",
+      "scene": "travel",
+      "text": "Jede tahle tramvaj do centra?",
+      "ja": "このトラムは中心部へ行きますか？",
+      "textbook": "Jede tato tramvaj do centra města?",
+      "pronunciationTip": "イェデ タフレ トラムヴァイ ド ツェントラ？",
+      "nuance": "プラハ観光の要であるトラムの乗り場で、方向を確認するときに大活躍する表現。",
+      "casual": 1,
+      "alt": [
+        "Která tramvaj jede na hrad? (プラハ城へ行くのはどのトラムですか？)",
+        "Kde mám vystoupit? (どこで降りればいいですか？)"
+      ]
+    },
+    {
+      "id": "cs-t03",
+      "scene": "travel",
+      "text": "Jednu jízdenku na třicet minut, prosím.",
+      "ja": "30分券を1枚お願いします。",
+      "textbook": "Chtěl bych si koupit jízdenku na třicet minut.",
+      "pronunciationTip": "イェドヌ イーズデンク ナ トルジツェット ミヌット、プロシーム",
+      "nuance": "プラハの公共交通は時間制（30分・90分・24時間）。窓口や売店で買うときの定番。",
+      "casual": 1,
+      "alt": [
+        "Jednu jízdenku na dvacet čtyři hodin, prosím. (24時間券を1枚)",
+        "Kde si můžu koupit jízdenku? (切符はどこで買えますか？)"
+      ]
+    },
+    {
+      "id": "cs-t04",
+      "scene": "travel",
+      "text": "Kolik to stojí?",
+      "ja": "これはいくらですか？",
+      "textbook": "Kolik prosím stojí tato věc?",
+      "pronunciationTip": "コリク ト ストイー？",
+      "nuance": "ボヘミアガラスや雑貨、マーケットで値段を聞くときのシンプルで自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Kolik stojí tohle? (これいくらですか？)",
+        "Vezmu si tohle. (これをいただきます)"
+      ]
+    },
+    {
+      "id": "cs-t05",
+      "scene": "travel",
+      "text": "Jen se dívám, děkuji.",
+      "ja": "見ているだけです、ありがとう。",
+      "textbook": "Děkuji, jen se rozhlížím.",
+      "pronunciationTip": "イェン セ ジーヴァーム、ジェクイ",
+      "nuance": "ブティックやお土産屋さんで店員さんに声をかけられたときのスマートな返し。",
+      "casual": 1,
+      "alt": [
+        "Jen se koukám, díky. (ちょっと見てるだけです・ややカジュアル)"
+      ]
+    },
+    {
+      "id": "cs-t06",
+      "scene": "travel",
+      "text": "Můžete mě prosím vyfotit?",
+      "ja": "写真を撮ってもらえますか？",
+      "textbook": "Mohl byste mě prosím vyfotografovat?",
+      "pronunciationTip": "ムージェテ ムニェ プロシーム ヴィフォチット？",
+      "nuance": "プラハ城やカレル橋の絶景スポットで写真をお願いするときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Můžete nás prosím vyfotit? (私たちの写真を撮ってもらえますか？)",
+        "Můžu tady fotit? (ここで写真を撮ってもいいですか？)"
+      ]
+    },
+    {
+      "id": "cs-t07",
+      "scene": "travel",
+      "text": "Kde jsou tady toalety?",
+      "ja": "トイレはどこですか？",
+      "textbook": "Promiňte, kde najdu toalety?",
+      "pronunciationTip": "グデ イソウ タディ トアレティ？",
+      "nuance": "カフェや駅、美術館で丁寧にトイレを聞く表現。カジュアルには záchod とも言う。",
+      "casual": 1,
+      "alt": [
+        "Kde je prosím WC? (お手洗いはどこですか？)"
+      ]
+    },
+    {
+      "id": "cs-t08",
+      "scene": "travel",
+      "text": "Dvě vstupenky pro dospělé, prosím.",
+      "ja": "大人2枚のチケットをお願いします。",
+      "textbook": "Prosím si dvě vstupenky pro dospělé.",
+      "pronunciationTip": "ドヴィェ フストゥペンキ プロ ドスピェレー、プロシーム",
+      "nuance": "美術館やプラハ城、天文時計の塔のチケット売り場でそのまま使えるフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Jednu vstupenku, prosím. (チケットを1枚お願いします)",
+        "Máte studentskou slevu? (学割はありますか？)"
+      ]
+    },
+    {
+      "id": "cs-t09",
+      "scene": "travel",
+      "text": "Můžu si tady nechat kufr?",
+      "ja": "ここにスーツケースを預けられますか？",
+      "textbook": "Mohu si zde prosím uložit zavazadlo?",
+      "pronunciationTip": "ムージュ シ タディ ネハット クフル？",
+      "nuance": "チェックイン前やチェックアウト後にホテルのフロントで荷物を預けたいときの定番。",
+      "casual": 1,
+      "alt": [
+        "Máte tady Wi-Fi? (ここにWi-Fiはありますか？)",
+        "Kdy je snídaně? (朝食は何時ですか？)"
+      ]
+    },
+    {
+      "id": "cs-t10",
+      "scene": "travel",
+      "text": "S dovolením!",
+      "ja": "ちょっと通りますよ！（失礼します）",
+      "textbook": "S dovolením, projdu.",
+      "pronunciationTip": "ス ドヴォレニーム！",
+      "nuance": "混雑したトラムから降りるときや旧市街の人混みを通るときの、超チェコらしい礼儀正しいひと言。",
+      "casual": 1,
+      "alt": [
+        "Vystupujete? (次、降りますか？・トラム定番)",
+        "Pardon! (すみません！)"
+      ]
+    },
+    {
+      "id": "cs-q01",
+      "scene": "requests",
+      "text": "Můžu tě o něco poprosit?",
+      "ja": "ちょっとお願いしてもいい？",
+      "textbook": "Mohu vás o něco požádat?",
+      "pronunciationTip": "ムージュ チェ オ ニェツォ ポプロシット？",
+      "nuance": "友達や親しい人に頼みごとを切り出すときのやわらかい前置き。",
+      "casual": 2,
+      "alt": [
+        "Můžu vás o něco poprosit? (少しお願いできますか？・丁寧)"
+      ]
+    },
+    {
+      "id": "cs-q02",
+      "scene": "requests",
+      "text": "Nezajdeme na pivo?",
+      "ja": "ビール飲みに行かない？",
+      "textbook": "Nechcete jít na pivo?",
+      "pronunciationTip": "ネザイデメ ナ ピヴォ？",
+      "nuance": "チェコで一番親しみやすい誘い方！na kafe（カフェ）に変えてもそのまま使える。",
+      "casual": 3,
+      "alt": [
+        "Nezajdeme na kafe? (カフェ行かない？)",
+        "Nechceš jít na večeři? (夜ごはん行かない？)"
+      ]
+    },
+    {
+      "id": "cs-q03",
+      "scene": "requests",
+      "text": "Kdy se ti to hodí?",
+      "ja": "いつが都合いい？",
+      "textbook": "Kdy by se vám to hodilo?",
+      "pronunciationTip": "グディ セ チ ト ホジー？",
+      "nuance": "待ち合わせや予定を決めるときにサラッと使える便利な表現。",
+      "casual": 2,
+      "alt": [
+        "Máš zítra čas? (明日時間ある？)",
+        "Kdy se vám to hodí? (いつがご都合よろしいですか？・丁寧)"
+      ]
+    },
+    {
+      "id": "cs-q04",
+      "scene": "requests",
+      "text": "Moc rád bych, ale dneska nemůžu.",
+      "ja": "すごく行きたいんだけど、今日は無理なんだ。",
+      "textbook": "Bohužel dnes nemohu přijít.",
+      "pronunciationTip": "モツ ラート ビフ、アレ ドネスカ ネムージュ",
+      "nuance": "誘いを角を立てずに断る定番表現。女性の場合は Moc ráda bych... に変える。",
+      "casual": 2,
+      "alt": [
+        "Moc ráda bych, ale nemůžu. (女性形)",
+        "Bohužel nemám čas. (残念ながら時間がなくて)"
+      ]
+    },
+    {
+      "id": "cs-q05",
+      "scene": "requests",
+      "text": "Tak třeba příště!",
+      "ja": "じゃあまた今度ね！",
+      "textbook": "Možná příště.",
+      "pronunciationTip": "タク トルジェバ プルジーシュチェ！",
+      "nuance": "断ったあとや予定が合わなかったときに明るくフォローする決まり文句。",
+      "casual": 2,
+      "alt": [
+        "Domluvíme se jindy! (また別の日に決めよう！)",
+        "Příště určitě! (次は絶対に！)"
+      ]
+    },
+    {
+      "id": "cs-q06",
+      "scene": "requests",
+      "text": "Mohl bys mi s tím pomoct?",
+      "ja": "これちょっと手伝ってくれる？",
+      "textbook": "Mohl byste mi s tím prosím pomoci?",
+      "pronunciationTip": "モフル ビス ミ ス チーム ポモツト？",
+      "nuance": "友達に助けを求めるときの自然な表現。相手が女性なら Mohla bys... にする。",
+      "casual": 2,
+      "alt": [
+        "Můžete mi prosím pomoct? (助けていただけますか？・丁寧)"
+      ]
+    },
+    {
+      "id": "cs-q07",
+      "scene": "requests",
+      "text": "Počkej chvilku, prosím.",
+      "ja": "ちょっとだけ待ってね。",
+      "textbook": "Počkejte prosím okamžik.",
+      "pronunciationTip": "ポチケイ フヴィルク、プロシーム",
+      "nuance": "荷物を整えたりスマホを見たりするときに使うやわらかい表現。丁寧形は Počkejte chvilku.",
+      "casual": 2,
+      "alt": [
+        "Moment, prosím! (少々お待ちください！)",
+        "Hned jsem tam! (すぐ行くよ！)"
+      ]
+    },
+    {
+      "id": "cs-q08",
+      "scene": "requests",
+      "text": "Můžu si sednout tady?",
+      "ja": "ここに座ってもいいですか？",
+      "textbook": "Smím se zde posadit?",
+      "pronunciationTip": "ムージュ シ セドノウト タディ？",
+      "nuance": "ホスポダで相席するときやトラム・カフェで席を譲り合うときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Je tady volno? (ここ空いてますか？)"
+      ]
+    },
+    {
+      "id": "cs-q09",
+      "scene": "requests",
+      "text": "Klidně, jen do toho!",
+      "ja": "どうぞどうぞ、遠慮しないで！",
+      "textbook": "Samozřejmě, prosím.",
+      "pronunciationTip": "クリドニェ、イェン ド トホ！",
+      "nuance": "「〜してもいい？」と聞かれたときに快くOKするときのネイティブ表現。",
+      "casual": 2,
+      "alt": [
+        "Klidně! (どうぞ気軽に！)",
+        "Určitě, žádný problém! (もちろん、問題ないよ！)"
+      ]
+    },
+    {
+      "id": "cs-q10",
+      "scene": "requests",
+      "text": "Díky moc, jsi zlatý!",
+      "ja": "ほんとにありがとう、神すぎる！",
+      "textbook": "Velmi vám děkuji za pomoc.",
+      "pronunciationTip": "ジーキ モツ、イシ ズラティー！",
+      "nuance": "直訳は「君は黄金みたいだ」。助けてくれた相手に感謝を伝えるチェコらしい温かい褒め言葉（女性には zlatá）。",
+      "casual": 3,
+      "alt": [
+        "Díky moc, jsi zlatá! (女性相手)",
+        "Moc děkuju! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "cs-f01",
+      "scene": "feelings",
+      "text": "To mám radost!",
+      "ja": "わあ、嬉しいな！",
+      "textbook": "Jsem velmi rád.",
+      "pronunciationTip": "ト マーム ラドスト！",
+      "nuance": "良い知らせを聞いたときやプレゼントをもらったときに自然にこぼれる喜び。",
+      "casual": 2,
+      "alt": [
+        "To je skvělá zpráva! (素晴らしいニュースだね！)",
+        "Moc se těším! (すごく楽しみ！)"
+      ]
+    },
+    {
+      "id": "cs-f02",
+      "scene": "feelings",
+      "text": "Moc se omlouvám!",
+      "ja": "本当にごめんなさい！",
+      "textbook": "Velmi se omlouvám.",
+      "pronunciationTip": "モツ セ オムロウヴァーム！",
+      "nuance": "遅刻したときやミスをしてしまったときに誠意を込めて謝る定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Promiň! (ごめんね！・友達同士)",
+        "Omlouvám se za zpoždění. (遅れてすみません)"
+      ]
+    },
+    {
+      "id": "cs-f03",
+      "scene": "feelings",
+      "text": "To mě mrzí.",
+      "ja": "それは残念だね…／つらいね。",
+      "textbook": "Je mi to velmi líto.",
+      "pronunciationTip": "ト ムニェ ムルジー",
+      "nuance": "相手の失敗や悲しい出来事に寄り添う、優しくて誠実な共感フレーズ。",
+      "casual": 1,
+      "alt": [
+        "To je škoda! (もったいない／残念だね！)",
+        "Je mi to líto. (お気の毒に／ごめんなさい)"
+      ]
+    },
+    {
+      "id": "cs-f04",
+      "scene": "feelings",
+      "text": "Nic se neděje!",
+      "ja": "気にしないで！何ともないよ！",
+      "textbook": "To vůbec nevadí.",
+      "pronunciationTip": "ニツ セ ネジェイェ！",
+      "nuance": "謝られたときに「全然大丈夫だよ！」と明るくフォローする超定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "To nevadí! (大丈夫だよ！)",
+        "V pohodě, fakt! (マジで平気だよ！)"
+      ]
+    },
+    {
+      "id": "cs-f05",
+      "scene": "feelings",
+      "text": "Držím palce!",
+      "ja": "応援してるよ！頑張ってね！",
+      "textbook": "Přeji vám hodně štěstí.",
+      "pronunciationTip": "ドルジーム パルツェ！",
+      "nuance": "直訳は「親指を握っているよ」。試験や仕事に挑む相手へのチェコ流エール！",
+      "casual": 2,
+      "alt": [
+        "Hodně štěstí! (幸運を祈るよ！)",
+        "Zvládneš to! (君ならできるよ！)"
+      ]
+    },
+    {
+      "id": "cs-f06",
+      "scene": "feelings",
+      "text": "Jsem úplně vyřízený.",
+      "ja": "もうヘトヘトだよ…。",
+      "textbook": "Jsem velmi unavený.",
+      "pronunciationTip": "イセム ウープルニェ ヴィルジーゼニー",
+      "nuance": "プラハの石畳を一日中歩き回ったあとにぴったりなリアル表現（女性は vyřízená）。",
+      "casual": 3,
+      "alt": [
+        "Jsem úplně vyřízená. (女性形)",
+        "Jsem unavený. (疲れたよ)"
+      ]
+    },
+    {
+      "id": "cs-f07",
+      "scene": "feelings",
+      "text": "Mám z toho radost!",
+      "ja": "それがすごく嬉しいんだ！",
+      "textbook": "Mám z toho velkou radost.",
+      "pronunciationTip": "マーム ズ トホ ラドスト！",
+      "nuance": "自分のことのように相手の成功や良い結果を喜ぶときに使える温かいひと言。",
+      "casual": 2,
+      "alt": [
+        "Gratuluji! (おめでとう！)",
+        "Moc ti to přeju! (よかったね！心から祝うよ！)"
+      ]
+    },
+    {
+      "id": "cs-f08",
+      "scene": "feelings",
+      "text": "Už se nemůžu dočkat!",
+      "ja": "もう待ちきれないよ！",
+      "textbook": "Velmi se na to těším.",
+      "pronunciationTip": "ウシュ セ ネムージュ ドチカット！",
+      "nuance": "旅行やイベント、友達との再会が楽しみで仕方ないときのワクワク表現。",
+      "casual": 2,
+      "alt": [
+        "Moc se těším! (すごく楽しみ！)"
+      ]
+    },
+    {
+      "id": "cs-f09",
+      "scene": "feelings",
+      "text": "Neboj, všechno dobře dopadne.",
+      "ja": "心配しないで、きっとうまくいくよ。",
+      "textbook": "Nebojte se, vše bude v pořádku.",
+      "pronunciationTip": "ネボイ、フシェフノ ドブルジェ ドパドネ",
+      "nuance": "不安そうな友達を励ますときの、温かくて頼もしいフォロー表現。",
+      "casual": 2,
+      "alt": [
+        "To bude dobré! (きっと大丈夫だよ！)",
+        "Klid, to zvládneš! (落ち着いて、できるよ！)"
+      ]
+    },
+    {
+      "id": "cs-f10",
+      "scene": "feelings",
+      "text": "Dneska to bylo boží!",
+      "ja": "今日めっちゃ最高だった！",
+      "textbook": "Dnešní den byl skvělý.",
+      "pronunciationTip": "ドネスカ ト ビロ ボジー！",
+      "nuance": "boží（神レベルに最高！）はプラハの日常でよく聞くポジティブな褒め言葉。",
+      "casual": 3,
+      "alt": [
+        "Dneska to bylo super! (今日すごく楽しかった！)",
+        "Užil jsem si to! (楽しんだよ！)"
+      ]
+    },
+    {
+      "id": "cs-s01",
+      "scene": "social",
+      "text": "Odkud jsi?",
+      "ja": "どこの出身なの？",
+      "textbook": "Odkud pocházíte?",
+      "pronunciationTip": "オトクット イシ？",
+      "nuance": "カフェや交流イベントで仲良くなる最初の質問。丁寧にするなら Odkud jste?",
+      "casual": 2,
+      "alt": [
+        "Jsem z Japonska. (日本出身です)",
+        "Odkud jste? (どちらのご出身ですか？・丁寧)"
+      ]
+    },
+    {
+      "id": "cs-s02",
+      "scene": "social",
+      "text": "Teprve se učím česky.",
+      "ja": "チェコ語はまだ勉強中なんです。",
+      "textbook": "Stále se učím český jazyk.",
+      "pronunciationTip": "テプルヴェ セ ウチーム チェスキ",
+      "nuance": "「チェコ語上手だね！」と褒められたときに謙遜しつつ笑顔で返す鉄板フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Čeština je těžká, ale krásná! (チェコ語は難しいけど美しいですね！)",
+        "Mluvím jen trochu česky. (チェコ語は少しだけ話せます)"
+      ]
+    },
+    {
+      "id": "cs-s03",
+      "scene": "social",
+      "text": "Máš Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "Používáš sociální síť Instagram?",
+      "pronunciationTip": "マーシュ インスタグラム？",
+      "nuance": "仲良くなった現地の人や旅行仲間と連絡先を交換するときの定番。",
+      "casual": 3,
+      "alt": [
+        "Můžu si tě přidat na Instagramu? (インスタ追加してもいい？)",
+        "Máš WhatsApp? (WhatsAppやってる？)"
+      ]
+    },
+    {
+      "id": "cs-s04",
+      "scene": "social",
+      "text": "Praha se mi moc líbí!",
+      "ja": "プラハがすごく気に入りました！",
+      "textbook": "Praha je velmi krásné město.",
+      "pronunciationTip": "プラハ セ ミ モツ リービー！",
+      "nuance": "地元の人に街の感想を聞かれたときにこう返すと、一気に距離が縮まる！",
+      "casual": 1,
+      "alt": [
+        "Miluju Prahu! (プラハ大好き！)",
+        "Česko je nádherné! (チェコは素晴らしいですね！)"
+      ]
+    },
+    {
+      "id": "cs-s05",
+      "scene": "social",
+      "text": "Co rád děláš ve volném čase?",
+      "ja": "休みの日は何するのが好き？",
+      "textbook": "Jaké máte koníčky?",
+      "pronunciationTip": "ツォ ラート ジェラーシュ ヴェ ヴォルネーム チャセ？",
+      "nuance": "趣味の話題を広げる定番質問。女性相手なら Co ráda děláš... にする。",
+      "casual": 2,
+      "alt": [
+        "Co ráda děláš ve volném čase? (女性相手)",
+        "Jaké máš koníčky? (趣味は何？)"
+      ]
+    },
+    {
+      "id": "cs-s06",
+      "scene": "social",
+      "text": "Máš nějaký tip na dobrou kavárnu?",
+      "ja": "おすすめのカフェってある？",
+      "textbook": "Můžete mi doporučit nějakou dobrou kavárnu?",
+      "pronunciationTip": "マーシュ ニェヤキー ティップ ナ ドブロウ カヴァールヌ？",
+      "nuance": "地元の人ならではの穴場カフェやホスポダを聞き出す最強の雑談フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Kde mají nejlepší pivo? (一番おいしいビールはどこ？)",
+        "Kam chodí místní? (地元の人はどこに行くの？)"
+      ]
+    },
+    {
+      "id": "cs-s07",
+      "scene": "social",
+      "text": "To máš super styl!",
+      "ja": "ファッションすごくおしゃれだね！",
+      "textbook": "Máte velmi pěkný styl.",
+      "pronunciationTip": "ト マーシュ スペル スティル！",
+      "nuance": "相手の服装や持ち物をサラッと褒めて会話を楽しむネイティブ表現。",
+      "casual": 3,
+      "alt": [
+        "Moc ti to sluší! (すごく似合ってるよ！)",
+        "Pěkná fotka! (素敵な写真だね！)"
+      ]
+    },
+    {
+      "id": "cs-s08",
+      "scene": "social",
+      "text": "Pošlu ti ty fotky!",
+      "ja": "あの写真送るね！",
+      "textbook": "Pošlu vám ty fotografie.",
+      "pronunciationTip": "ポシュル チ ティ フォトキ！",
+      "nuance": "一緒に撮った写真をSNSやチャットで送る約束をするときの自然なひと言。",
+      "casual": 2,
+      "alt": [
+        "Napiš mi pak! (あとで連絡してね！)",
+        "Zůstaneme v kontaktu! (また連絡しようね！)"
+      ]
+    },
+    {
+      "id": "cs-s09",
+      "scene": "social",
+      "text": "Byl jsi někdy v Japonsku?",
+      "ja": "日本に行ったことある？",
+      "textbook": "Navštívil jste někdy Japonsko?",
+      "pronunciationTip": "ビル イシ ニェグディ フ ヤポンスク？",
+      "nuance": "日本好きが多いチェコで高確率で盛り上がる鉄板トーク（女性相手なら Byla jsi...）。",
+      "casual": 2,
+      "alt": [
+        "Byla jsi někdy v Japonsku? (女性相手)",
+        "Znáš nějaké japonské jídlo? (日本食知ってる？)"
+      ]
+    },
+    {
+      "id": "cs-s10",
+      "scene": "social",
+      "text": "Díky za super den!",
+      "ja": "楽しい一日をありがとう！",
+      "textbook": "Děkuji za krásně strávený den.",
+      "pronunciationTip": "ジーキ ザ スペル デン！",
+      "nuance": "一緒に街歩きやカフェを楽しんだあとの別れ際やメッセージにぴったりのひと言。",
+      "casual": 2,
+      "alt": [
+        "Bylo to s tebou fajn! (君といて楽しかったよ！)",
+        "Ozvi se zase! (また連絡してね！)"
+      ]
+    },
+    {
+      "id": "cs-b01",
+      "scene": "trouble",
+      "text": "Promiňte, nerozumím.",
+      "ja": "すみません、分かりません。",
+      "textbook": "Omlouvám se, ale nerozumím.",
+      "pronunciationTip": "プロミニテ、ネロズミーム",
+      "nuance": "聞き取れなかったときに焦らず丁寧に伝える、一番頼りになる基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Nerozuměl jsem. (聞き取れませんでした・男性)",
+        "Nerozuměla jsem. (聞き取れませんでした・女性)"
+      ]
+    },
+    {
+      "id": "cs-b02",
+      "scene": "trouble",
+      "text": "Můžete to prosím zopakovat?",
+      "ja": "もう一度言ってもらえますか？",
+      "textbook": "Mohl byste to prosím zopakovat?",
+      "pronunciationTip": "ムージェテ ト プロシーム ゾパコヴァット？",
+      "nuance": "店員さんや案内係の言葉をもう一回聞きたいときの丁寧な聞き返し。",
+      "casual": 1,
+      "alt": [
+        "Ještě jednou, prosím. (もう一度お願いします)",
+        "Jak prosím? (えっ、何とおっしゃいましたか？)"
+      ]
+    },
+    {
+      "id": "cs-b03",
+      "scene": "trouble",
+      "text": "Můžete mluvit trochu pomaleji?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Mohl byste prosím hovořit pomaleji?",
+      "pronunciationTip": "ムージェテ ムルヴィット トロフ ポマレイ？",
+      "nuance": "ネイティブの早口についていけないとき、笑顔でお願いすればみんなゆっくり話してくれる！",
+      "casual": 1,
+      "alt": [
+        "Pomaleji, prosím. (ゆっくりお願いします)"
+      ]
+    },
+    {
+      "id": "cs-b04",
+      "scene": "trouble",
+      "text": "Jak se to řekne česky?",
+      "ja": "これはチェコ語で何と言いますか？",
+      "textbook": "Jak se to řekne v českém jazyce?",
+      "pronunciationTip": "ヤク セ ト ルジェクネ チェスキ？",
+      "nuance": "目の前のものや料理を指さしながら語彙を増やせる最強の学習フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Co to znamená? (それはどういう意味ですか？)"
+      ]
+    },
+    {
+      "id": "cs-b05",
+      "scene": "trouble",
+      "text": "Mluvíte anglicky?",
+      "ja": "英語は話せますか？",
+      "textbook": "Hovoříte anglicky?",
+      "pronunciationTip": "ムルヴィーテ アングリツキ？",
+      "nuance": "どうしても困ったときの救世主。プラハ中心部では英語が通じることが多い。",
+      "casual": 1,
+      "alt": [
+        "Mluvíš anglicky? (英語話せる？・カジュアル)"
+      ]
+    },
+    {
+      "id": "cs-b06",
+      "scene": "trouble",
+      "text": "No, jak bych to řekl...",
+      "ja": "えっと、何て言ったらいいかな…",
+      "textbook": "Nechte mě přemýšlet.",
+      "pronunciationTip": "ノ、ヤク ビフ ト ルジェクル…",
+      "nuance": "言葉を探している間に無言にならずに済む、チェコ人らしいつなぎ表現（女性は řekla）。",
+      "casual": 2,
+      "alt": [
+        "Jak bych to řekla... (女性形)",
+        "Moment, přemýšlím... (ちょっと考えてる…)"
+      ]
+    },
+    {
+      "id": "cs-b07",
+      "scene": "trouble",
+      "text": "Vlastně...",
+      "ja": "実は…／というか…",
+      "textbook": "Ve skutečnosti...",
+      "pronunciationTip": "ヴラストニェ…",
+      "nuance": "会話の途中で補足したり話を少し方向転換したいときの便利なつなぎ言葉。",
+      "casual": 2,
+      "alt": [
+        "Mimochodem... (ところで…)",
+        "Takže... (つまり…／それで…)"
+      ]
+    },
+    {
+      "id": "cs-b08",
+      "scene": "trouble",
+      "text": "Ztratil jsem se.",
+      "ja": "道に迷ってしまいました。",
+      "textbook": "Zabloudil jsem, můžete mi pomoci?",
+      "pronunciationTip": "ストラチル イセム セ",
+      "nuance": "旧市街の細い路地で迷ったときにすぐ助けを求められる表現（女性は Ztratila jsem se.）。",
+      "casual": 1,
+      "alt": [
+        "Ztratila jsem se. (女性形)",
+        "Můžete mi ukázat na mapě? (地図で指してもらえますか？)"
+      ]
+    },
+    {
+      "id": "cs-b09",
+      "scene": "trouble",
+      "text": "Aha, už rozumím! Děkuji moc!",
+      "ja": "あ、分かりました！本当にありがとうございます！",
+      "textbook": "Nyní již rozumím, děkuji.",
+      "pronunciationTip": "アハ、ウシュ ロズミーム！ジェクイ モツ！",
+      "nuance": "丁寧に説明してもらって理解できたときに明るく感謝を伝える締めくくり。",
+      "casual": 1,
+      "alt": [
+        "Teď už je to jasné! (もうバッチリ分かりました！)"
+      ]
+    },
+    {
+      "id": "cs-b10",
+      "scene": "trouble",
+      "text": "Můžete mi to prosím napsat?",
+      "ja": "ここに書いてもらえますか？",
+      "textbook": "Mohl byste mi to prosím napsat?",
+      "pronunciationTip": "ムージェテ ミ ト プロシーム ナプサット？",
+      "nuance": "特殊文字や地名の綴りが聞き取れないとき、スマホに打ってもらう最強フレーズ！",
+      "casual": 1,
+      "alt": [
+        "Napište mi to sem, prosím. (ここに書いてください)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "cs-basic-01",
+      "scene": "basics",
+      "text": "Dobrý den!",
+      "ja": "こんにちは！",
+      "textbook": "Dobrý den.",
+      "pronunciationTip": "ドブリー デン！",
+      "nuance": "チェコではお店やエレベーターに入るときも必ず Dobrý den! と挨拶するのが大切なマナー。",
+      "casual": 1,
+      "alt": [
+        "Ahoj! (やあ！友達同士)",
+        "Dobrý večer! (こんばんは)"
+      ]
+    },
+    {
+      "id": "cs-basic-02",
+      "scene": "basics",
+      "text": "Děkuji!",
+      "ja": "ありがとうございます！",
+      "textbook": "Děkuji vám.",
+      "pronunciationTip": "ジェクイ！",
+      "nuance": "感謝の基本フレーズ。口語では Děkuju! や Díky!（ありがとう！）もよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Díky! (ありがとう！・カジュアル)",
+        "Moc děkuji! (本当にありがとう)"
+      ]
+    },
+    {
+      "id": "cs-basic-03",
+      "scene": "basics",
+      "text": "Není zač!",
+      "ja": "どういたしまして！",
+      "textbook": "Není zač.",
+      "pronunciationTip": "ネニー ザチ！",
+      "nuance": "ありがとうに対する定番の返し。お店では Prosím!（どういたしまして）もよく聞く。",
+      "casual": 1,
+      "alt": [
+        "Rádo se stalo! (喜んで！)"
+      ]
+    },
+    {
+      "id": "cs-basic-04",
+      "scene": "basics",
+      "text": "Promiňte.",
+      "ja": "すみません。",
+      "textbook": "Promiňte.",
+      "pronunciationTip": "プロミニテ",
+      "nuance": "呼びかけ・道を聞く・ちょっとした謝罪まで幅広く使える丁寧な基本表現。",
+      "casual": 1,
+      "alt": [
+        "Promiň! (ごめん！・友達同士)",
+        "Pardon! (すみません！)"
+      ]
+    },
+    {
+      "id": "cs-basic-05",
+      "scene": "basics",
+      "text": "Prosím.",
+      "ja": "お願いします。／どうぞ。",
+      "textbook": "Prosím.",
+      "pronunciationTip": "プロシーム",
+      "nuance": "「お願いします」「どうぞ」「どういたしまして」「何ですか？」の4役をこなす万能ワード！",
+      "casual": 1,
+      "alt": [
+        "Tohle, prosím. (これをください)"
+      ]
+    },
+    {
+      "id": "cs-basic-06",
+      "scene": "basics",
+      "text": "Ano, prosím.",
+      "ja": "はい、お願いします。",
+      "textbook": "Ano. / Ne.",
+      "pronunciationTip": "アノ、プロシーム",
+      "nuance": "基本の返事。口語では Jo（うん）もよく聞く。断るときは Ne, děkuji.（いいえ、結構です）。",
+      "casual": 1,
+      "alt": [
+        "Ne, děkuji. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "cs-basic-07",
+      "scene": "basics",
+      "text": "Je to moc dobré!",
+      "ja": "すごくおいしいです！",
+      "textbook": "Je to velmi dobré.",
+      "pronunciationTip": "イェ ト モツ ドブレー！",
+      "nuance": "料理やケーキ、ビールを褒めるときの基本表現。",
+      "casual": 1,
+      "alt": [
+        "Výborné! (絶品！)"
+      ]
+    },
+    {
+      "id": "cs-basic-08",
+      "scene": "basics",
+      "text": "Kolik to stojí?",
+      "ja": "いくらですか？",
+      "textbook": "Kolik to stojí?",
+      "pronunciationTip": "コリク ト ストイー？",
+      "nuance": "マーケットやショップで値段を聞くときのシンプルで確実な表現。",
+      "casual": 1,
+      "alt": [
+        "Kolik platím? (いくら払いますか？)"
+      ]
+    },
+    {
+      "id": "cs-basic-09",
+      "scene": "basics",
+      "text": "Všechno v pořádku!",
+      "ja": "大丈夫です！／問題ないです！",
+      "textbook": "Vše je v pořádku.",
+      "pronunciationTip": "フシェフノ フ ポルジャートク！",
+      "nuance": "「問題ないよ」「順調だよ」と安心させるときに使える便利な定番表現。",
+      "casual": 1,
+      "alt": [
+        "V pohodě! (大丈夫だよ！・カジュアル)"
+      ]
+    },
+    {
+      "id": "cs-basic-10",
+      "scene": "basics",
+      "text": "Na shledanou!",
+      "ja": "さようなら！",
+      "textbook": "Na shledanou.",
+      "pronunciationTip": "ナ スフレダノウ！",
+      "nuance": "お店やホテルを出るときの丁寧な別れの挨拶。Děkuji, na shledanou! で完璧。",
+      "casual": 1,
+      "alt": [
+        "Hezký den! (よい一日を！)",
+        "Ahoj! (バイバイ！・友達同士)"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'world-daily-v9';
+const CACHE_NAME = 'world-daily-v10';
 const ASSETS = [
   '/',
   '/index.html',

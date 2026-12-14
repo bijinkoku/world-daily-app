@@ -1,0 +1,142 @@
+{
+  "dialogues": [
+    {
+      "id": "hu-bath",
+      "title": "セーチェーニ温泉でチケット購入",
+      "scene": "travel",
+      "icon": "♨️",
+      "level": "初級",
+      "setting": "ブダペスト名物・セーチェーニ温泉の窓口で個室更衣室付きチケットを買う場面。",
+      "partnerName": "受付スタッフ",
+      "turns": [
+        {
+          "partnerText": "Jó napot kívánok! Miben segíthetek?",
+          "partnerJa": "こんにちは！どのようなご用件でしょうか？",
+          "userJa": "個室更衣室付きの大人入場券を2枚お願いします。",
+          "userText": "Két felnőtt belépőt kérek kabinnal.",
+          "tip": "ケート フェルネーット ベレーペート ケーレク カビンナル",
+          "accept": [
+            "ket felnott belepot kerek kabinnal",
+            "ket belepot kerek kabinnal"
+          ]
+        },
+        {
+          "partnerText": "Rendben! Kártyával vagy készpénzzel fizet?",
+          "partnerJa": "かしこまりました！カードですか、現金ですか？",
+          "userJa": "カードで払えますか？",
+          "userText": "Tudok kártyával fizetni?",
+          "tip": "トゥドク カールチャーヴァル フィゼトニ？",
+          "accept": [
+            "tudok kartyaval fizetni",
+            "kartyaval"
+          ]
+        },
+        {
+          "partnerText": "Persze, itt vannak a karórák! Jó pihenést!",
+          "partnerJa": "もちろんです、こちらがリストバンドです！ごゆっくり！",
+          "userJa": "本当にありがとうございます！よい一日を！",
+          "userText": "Köszönöm szépen! Szép napot!",
+          "tip": "コソノム セーペン！セープ ナポト！",
+          "accept": [
+            "koszonom szepen szep napot",
+            "koszonom szepen"
+          ]
+        }
+      ],
+      "closingText": "Szívesen, kellemes fürdőzést!",
+      "closingJa": "どういたしまして、素敵な温泉タイムを！"
+    },
+    {
+      "id": "hu-cafe",
+      "title": "ブダペストの老舗カフェで注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "歴史ある美しいカフェでカプチーノとケーキを楽しみ、お会計をする場面。",
+      "partnerName": "ウェイター",
+      "turns": [
+        {
+          "partnerText": "Jó napot! Mit parancsol?",
+          "partnerJa": "こんにちは！何になさいますか？",
+          "userJa": "カプチーノを1つお願いします。",
+          "userText": "Egy kapucsínót kérek szépen.",
+          "tip": "エジ カプチーノート ケーレク セーペン",
+          "accept": [
+            "egy kapucsinot kerek szepen",
+            "egy kapucsinot kerek"
+          ]
+        },
+        {
+          "partnerText": "Parancsoljon! Ízlett a kávé?",
+          "partnerJa": "どうぞ！コーヒーはいかがでしたか？",
+          "userJa": "すごくおいしかったです！お会計をお願いします。",
+          "userText": "Nagyon finom volt! Fizetni szeretnék.",
+          "tip": "ナジョン フィノム ヴォルト！フィゼトニ セレトネーク",
+          "accept": [
+            "nagyon finom volt fizetni szeretnek",
+            "fizetni szeretnek"
+          ]
+        },
+        {
+          "partnerText": "Máris hozom a számlát!",
+          "partnerJa": "ただいまお会計をお持ちしますね！",
+          "userJa": "本当にありがとうございます！さようなら！",
+          "userText": "Köszönöm szépen! Viszontlátásra!",
+          "tip": "コソノム セーペン！ヴィソントラーターシュラ！",
+          "accept": [
+            "koszonom szepen viszontlatasra",
+            "viszontlatasra"
+          ]
+        }
+      ],
+      "closingText": "Köszönjük, szép napot kívánok!",
+      "closingJa": "ありがとうございました、よい一日を！"
+    },
+    {
+      "id": "hu-night",
+      "title": "ドナウ川夜景スポットで友達と交流",
+      "scene": "social",
+      "icon": "🌃",
+      "level": "初級〜中級",
+      "setting": "漁夫の砦で国会議事堂の夜景を見ながら、地元のハンガリー人と仲良くなる場面。",
+      "partnerName": "エスター",
+      "turns": [
+        {
+          "partnerText": "Szia! Nagyon szépen beszélsz magyarul!",
+          "partnerJa": "やあ！ハンガリー語すごく上手だね！",
+          "userJa": "ハンガリー語はまだ勉強中なんです。",
+          "userText": "Még csak tanulok magyarul.",
+          "tip": "メーグ チャク タヌロク マジャルル",
+          "accept": [
+            "meg csak tanulok magyarul",
+            "tanulok magyarul"
+          ]
+        },
+        {
+          "partnerText": "De szuper! Tetszik a budapesti éjszaka?",
+          "partnerJa": "めっちゃすごいね！ブダペストの夜景は気に入った？",
+          "userJa": "うわ、なんて美しいの！ブダペストがすごく気に入りました！",
+          "userText": "De gyönyörű! Nagyon tetszik Budapest!",
+          "tip": "デ ジョニョリュー！ナジョン テッツィク ブダペシュト！",
+          "accept": [
+            "de gyonyoru nagyon tetszik budapest",
+            "nagyon tetszik budapest"
+          ]
+        },
+        {
+          "partnerText": "Fent vagy Instán? Átküldöm a közös fotót!",
+          "partnerJa": "インスタやってる？一緒に撮った写真送るよ！",
+          "userJa": "もちろん！楽しい一日をありがとう！",
+          "userText": "Persze! Köszi ezt a szuper napot!",
+          "tip": "ペルシェ！コスィ エスト ア スペール ナポト！",
+          "accept": [
+            "persze koszi ezt a szuper napot",
+            "persze"
+          ]
+        }
+      ],
+      "closingText": "Én is köszönöm! Vigyázz magadra, szia!",
+      "closingJa": "こちらこそありがとう！気をつけてね、バイバイ！"
+    }
+  ]
+}

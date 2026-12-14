@@ -1,0 +1,1264 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#6366f1",
+      "desc": "アムステルダムの日常で飛び交う自然な相づちとリアクション"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#38bdf8",
+      "desc": "Hoiから別れ際まで！オランダ流の気さくな挨拶"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "運河沿いのカフェ・ベーカリー・カード払い（Pinnen）の定番"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "自転車・トラム・市場・美術館で役立つオランダ旅表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "オランダらしい率直さと丁寧さを両立するお願い・誘い"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "Gezelligな気持ちや感謝・謝罪を温かく伝える表現"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "乾杯や趣味トーク、SNS交換でぐっと距離を縮める表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "聞き取れなかったときに落ち着いてつなぐオランダ語表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "nl-r01",
+      "scene": "reactions",
+      "text": "Gezellig!",
+      "ja": "居心地いい！楽しいね！",
+      "textbook": "Het is hier aangenaam.",
+      "pronunciationTip": "ヘゼリッヒ！（gは喉の奥で軽く息を擦る音）",
+      "nuance": "オランダ文化を象徴する最重要ワード。友達とカフェで話す時間や温かい空間すべてに使う。",
+      "casual": 2,
+      "alt": [
+        "Super gezellig! (めっちゃ楽しい！)",
+        "Wat gezellig! (なんて居心地いいんだろう！)"
+      ]
+    },
+    {
+      "id": "nl-r02",
+      "scene": "reactions",
+      "text": "Lekker!",
+      "ja": "美味しい！／いいね！／気持ちいい！",
+      "textbook": "Het smaakt goed.",
+      "pronunciationTip": "レッカー！",
+      "nuance": "料理が美味しいときだけでなく、天気や休み、気分が良いときにも使う万能リアクション。",
+      "casual": 2,
+      "alt": [
+        "Heerlijk! (絶品！最高に気持ちいい！)",
+        "Lekker bezig! (いい調子だね！)"
+      ]
+    },
+    {
+      "id": "nl-r03",
+      "scene": "reactions",
+      "text": "Echt waar?!",
+      "ja": "マジで！？本当！？",
+      "textbook": "Is dat echt waar?",
+      "pronunciationTip": "エフト ヴァール？！（chは喉で擦るハ行）",
+      "nuance": "相手の話に驚いたときの超定番。語尾を上げて言うと自然な驚きになる。",
+      "casual": 2,
+      "alt": [
+        "Serieus?! (本気で？！)",
+        "Meen je niet! (うそでしょ！)"
+      ]
+    },
+    {
+      "id": "nl-r04",
+      "scene": "reactions",
+      "text": "Helemaal goed!",
+      "ja": "バッチリ！それでOK！",
+      "textbook": "Dat is helemaal in orde.",
+      "pronunciationTip": "ヘーレマール フート！",
+      "nuance": "カフェの店員さんにも友達にも使える「完全にOK！了解！」の明るい相づち。",
+      "casual": 2,
+      "alt": [
+        "Prima! (いいね！大丈夫！)",
+        "Top! (最高！了解！)"
+      ]
+    },
+    {
+      "id": "nl-r05",
+      "scene": "reactions",
+      "text": "Wat leuk!",
+      "ja": "それいいね！楽しそう！",
+      "textbook": "Dat vind ik erg leuk.",
+      "pronunciationTip": "ヴァット ルーク！（euは口を丸めてエとウの中間）",
+      "nuance": "人の予定や写真、お店などを見て「素敵！楽しいね！」と反応する毎日使う表現。",
+      "casual": 2,
+      "alt": [
+        "Super leuk! (めっちゃいいね！)",
+        "Gaaf! (かっこいい！すごい！)"
+      ]
+    },
+    {
+      "id": "nl-r06",
+      "scene": "reactions",
+      "text": "Precies!",
+      "ja": "まさにそれ！その通り！",
+      "textbook": "Dat klopt precies.",
+      "pronunciationTip": "プレシース！",
+      "nuance": "相手の意見に強く同意するときにポンと返すスマートな相づち。",
+      "casual": 2,
+      "alt": [
+        "Klopt! (その通り！)",
+        "Inderdaad! (たしかに！)"
+      ]
+    },
+    {
+      "id": "nl-r07",
+      "scene": "reactions",
+      "text": "Aha, ik snap het!",
+      "ja": "なるほど、わかった！",
+      "textbook": "Ik begrijp het.",
+      "pronunciationTip": "アハ、イク スナップ ヘット！",
+      "nuance": "説明を聞いて腑に落ちたときの自然な口語。begrijpenよりsnappenが圧倒的に日常的。",
+      "casual": 2,
+      "alt": [
+        "Duidelijk! (よくわかった！明確！)",
+        "Oh, zo! (ああ、そういうことか！)"
+      ]
+    },
+    {
+      "id": "nl-r08",
+      "scene": "reactions",
+      "text": "Tuurlijk!",
+      "ja": "もちろん！",
+      "textbook": "Natuurlijk.",
+      "pronunciationTip": "トゥールリック！（uuは口をすぼめてウ）",
+      "nuance": "Natuurlijkの頭を省いたネイティブの定番短縮形。快く引き受けるときに使う。",
+      "casual": 3,
+      "alt": [
+        "Natuurlijk! (もちろん！・丁寧)",
+        "Zeker weten! (間違いないよ！)"
+      ]
+    },
+    {
+      "id": "nl-r09",
+      "scene": "reactions",
+      "text": "Geen probleem!",
+      "ja": "問題ないよ！大丈夫！",
+      "textbook": "Het is geen probleem.",
+      "pronunciationTip": "ヘーン プロブレーム！",
+      "nuance": "お礼や謝罪に対して「気にしないで、全然OK」と返す万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Maakt niet uit! (気にしないで！)",
+        "Komt goed! (うまくいくよ！大丈夫！)"
+      ]
+    },
+    {
+      "id": "nl-r10",
+      "scene": "reactions",
+      "text": "Wat jammer!",
+      "ja": "それは残念！",
+      "textbook": "Dat is erg jammer.",
+      "pronunciationTip": "ヴァット ヤマー！",
+      "nuance": "雨で予定が崩れたときや、お店が閉まっていたときに自然に出る共感のひと言。",
+      "casual": 2,
+      "alt": [
+        "Helaas! (残念ながら！)",
+        "Balen! (うわ、最悪・残念！・カジュアル)"
+      ]
+    },
+    {
+      "id": "nl-g01",
+      "scene": "greetings",
+      "text": "Hoi, alles goed?",
+      "ja": "やあ、元気？調子どう？",
+      "textbook": "Hallo, hoe gaat het met u?",
+      "pronunciationTip": "ホイ、アレス フート？",
+      "nuance": "アムステルダムで友達や同僚、お店の常連同士が交わす一番自然で気さくな挨拶。",
+      "casual": 3,
+      "alt": [
+        "Hé, hoe is het? (やあ、調子どう？)",
+        "Goedemorgen! (おはようございます！)"
+      ]
+    },
+    {
+      "id": "nl-g02",
+      "scene": "greetings",
+      "text": "Goed hoor, en met jou?",
+      "ja": "元気だよ、そっちは？",
+      "textbook": "Het gaat goed met mij, dank u.",
+      "pronunciationTip": "フート ホール、エン メット ヤウ？",
+      "nuance": "語尾の hoor は「〜だよ」と柔らかくするオランダ語特有の魔法の添え言葉。",
+      "casual": 2,
+      "alt": [
+        "Prima, met jou? (バッチリ、あなたは？)",
+        "Gaat wel goed! (まあまあ元気だよ！)"
+      ]
+    },
+    {
+      "id": "nl-g03",
+      "scene": "greetings",
+      "text": "Goedemiddag!",
+      "ja": "こんにちは！（昼〜夕方）",
+      "textbook": "Goedendag.",
+      "pronunciationTip": "フーデミダッハ！（12時〜18時ごろに使用）",
+      "nuance": "お店に入るときやホテルで使う丁寧な挨拶。朝は Goedemorgen、夜は Goedenavond。",
+      "casual": 1,
+      "alt": [
+        "Goedemorgen! (おはようございます！)",
+        "Goedenavond! (こんばんは！)"
+      ]
+    },
+    {
+      "id": "nl-g04",
+      "scene": "greetings",
+      "text": "Leuk je te ontmoeten!",
+      "ja": "はじめまして！会えて嬉しいよ！",
+      "textbook": "Aangenaam kennis te maken.",
+      "pronunciationTip": "ルーク イェ トゥ オントムーテン！",
+      "nuance": "初対面で笑顔とともに使える自然で温かい挨拶。フォーマルすぎず好印象。",
+      "casual": 2,
+      "alt": [
+        "Aangenaam! (はじめまして・少し丁寧)",
+        "Fijn je te zien! (会えて嬉しい！)"
+      ]
+    },
+    {
+      "id": "nl-g05",
+      "scene": "greetings",
+      "text": "Lang niet gezien!",
+      "ja": "久しぶり！",
+      "textbook": "Ik heb je lang niet gezien.",
+      "pronunciationTip": "ラング ニート ヘジーン！",
+      "nuance": "久しぶりに会った友達にパッと言える定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Wat leuk om je weer te zien! (また会えて嬉しい！)"
+      ]
+    },
+    {
+      "id": "nl-g06",
+      "scene": "greetings",
+      "text": "Wat een lekker weertje!",
+      "ja": "いい天気だね！",
+      "textbook": "Het is mooi weer vandaag.",
+      "pronunciationTip": "ヴァット エン レッカー ヴェールチェ！",
+      "nuance": "天気の話題が大好きなオランダ人との雑談スタートに最強。-tje をつけると親しみが増す。",
+      "casual": 2,
+      "alt": [
+        "Eindelijk zon! (やっと晴れたね！)",
+        "Het waait hard, hè? (風が強いね！)"
+      ]
+    },
+    {
+      "id": "nl-g07",
+      "scene": "greetings",
+      "text": "Fijne dag nog!",
+      "ja": "よい一日を！",
+      "textbook": "Ik wens u nog een fijne dag.",
+      "pronunciationTip": "ファイネ ダッハ ノッハ！（ijはアイ）",
+      "nuance": "カフェやスーパーを出るとき、店員さんにも友達にも必ず交わす超定番の別れ言葉。",
+      "casual": 1,
+      "alt": [
+        "Fijn weekend! (よい週末を！)",
+        "Fijne avond! (よい夜を！)"
+      ]
+    },
+    {
+      "id": "nl-g08",
+      "scene": "greetings",
+      "text": "Tot snel!",
+      "ja": "またすぐね！",
+      "textbook": "Tot binnenkort.",
+      "pronunciationTip": "トット スネル！",
+      "nuance": "また近いうちに会いたい友達との別れ際に軽く使えるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Tot ziens! (またね！・丁寧)",
+        "Tot later! (またあとで！)"
+      ]
+    },
+    {
+      "id": "nl-g09",
+      "scene": "greetings",
+      "text": "Doei! Doe rustig aan!",
+      "ja": "バイバイ！無理しないでね！",
+      "textbook": "Dag, pas goed op jezelf.",
+      "pronunciationTip": "ドゥーイ！ドゥ ルスティッハ アーン！",
+      "nuance": "Doei は一番身近なバイバイ。Doe rustig aan は「ゆっくりね・気をつけてね」の優しい一言。",
+      "casual": 3,
+      "alt": [
+        "Doeg! (バイバイ！)",
+        "Houdoe! (バイバイ！・南部ブラバント方言)"
+      ]
+    },
+    {
+      "id": "nl-g10",
+      "scene": "greetings",
+      "text": "Slaap lekker!",
+      "ja": "おやすみ！よく寝てね！",
+      "textbook": "Welterusten.",
+      "pronunciationTip": "スラープ レッカー！",
+      "nuance": "ここでも万能語 lekker が登場。「ぐっすり気持ちよく寝てね」という温かいおやすみ。",
+      "casual": 2,
+      "alt": [
+        "Welterusten! (おやすみなさい・丁寧)"
+      ]
+    },
+    {
+      "id": "nl-c01",
+      "scene": "cafe",
+      "text": "Mag ik een koffie verkeerd?",
+      "ja": "カフェラテを1ついただけますか？",
+      "textbook": "Ik wil graag een koffie verkeerd bestellen.",
+      "pronunciationTip": "マッハ イク エン コフィ フェルケールト？",
+      "nuance": "koffie verkeerd（直訳：逆のコーヒー）はミルクたっぷりのオランダ名物カフェラテ。Mag ik 〜? は注文の最強定型。",
+      "casual": 1,
+      "alt": [
+        "Mag ik een cappuccino, alsjeblieft? (カプチーノを1つください)",
+        "Een kopje koffie graag. (コーヒーを1杯お願いします)"
+      ]
+    },
+    {
+      "id": "nl-c02",
+      "scene": "cafe",
+      "text": "Om mee te nemen, graag.",
+      "ja": "テイクアウトでお願いします。",
+      "textbook": "Ik neem het graag mee.",
+      "pronunciationTip": "オム メー トゥ ネーメン、フラーハ",
+      "nuance": "店内か持ち帰りか聞かれたときの定番。店内なら Hier opdrinken / Hier opeten。",
+      "casual": 1,
+      "alt": [
+        "Hier opdrinken, graag. (店内で飲みます)",
+        "Voor hier, alsjeblieft. (店内でお願いします)"
+      ]
+    },
+    {
+      "id": "nl-c03",
+      "scene": "cafe",
+      "text": "Heeft u havermelk?",
+      "ja": "オーツミルクはありますか？",
+      "textbook": "Kunt u het met havermelk maken?",
+      "pronunciationTip": "ヘーフト ウ ハーフェルメルク？",
+      "nuance": "アムステルダムのカフェはオーツミルクが大人気。Mag ik hem met havermelk?（オーツミルクにできますか？）も便利。",
+      "casual": 1,
+      "alt": [
+        "Met havermelk, graag. (オーツミルクでお願いします)"
+      ]
+    },
+    {
+      "id": "nl-c04",
+      "scene": "cafe",
+      "text": "Een stukje appeltaart, graag!",
+      "ja": "アップルタルトを1切れお願いします！",
+      "textbook": "Ik zou graag een stuk appeltaart willen.",
+      "pronunciationTip": "エン ステュックイェ アッペルタールト、フラーハ！",
+      "nuance": "オランダのカフェ名物アップルタルト。生クリーム（slagroom）を添えるか聞かれるのが定番！",
+      "casual": 1,
+      "alt": [
+        "Met slagroom, graag! (生クリームありで！)",
+        "Zonder slagroom, graag. (生クリームなしで)"
+      ]
+    },
+    {
+      "id": "nl-c05",
+      "scene": "cafe",
+      "text": "Wat raadt u aan?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "Wat is uw aanbeveling?",
+      "pronunciationTip": "ヴァット ラート ウ アーン？",
+      "nuance": "メニューに迷ったときに店員さんに気軽に聞ける一言。カジュアルなら Wat raad je aan?",
+      "casual": 1,
+      "alt": [
+        "Wat is hier lekker? (ここはどれが美味しいですか？)"
+      ]
+    },
+    {
+      "id": "nl-c06",
+      "scene": "cafe",
+      "text": "Eet smakelijk!",
+      "ja": "召し上がれ！／いただきます！",
+      "textbook": "Ik wens u een smakelijke maaltijd.",
+      "pronunciationTip": "エート スマーケリック！",
+      "nuance": "料理が運ばれてきたときに店員さんも食べる人も言い合うオランダの食卓の挨拶。",
+      "casual": 1,
+      "alt": [
+        "Smakelijk! (召し上がれ！・カジュアル)"
+      ]
+    },
+    {
+      "id": "nl-c07",
+      "scene": "cafe",
+      "text": "Mag ik de rekening?",
+      "ja": "お会計をお願いできますか？",
+      "textbook": "Zou ik de rekening mogen krijgen?",
+      "pronunciationTip": "マッハ イク ドゥ レーケニング？",
+      "nuance": "レストランやカフェでお会計を頼むときのシンプルで丁寧な定番表現。",
+      "casual": 1,
+      "alt": [
+        "Mogen we afrekenen? (お会計いいですか？)"
+      ]
+    },
+    {
+      "id": "nl-c08",
+      "scene": "cafe",
+      "text": "Kan ik hier pinnen?",
+      "ja": "ここでカード払いできますか？",
+      "textbook": "Kan ik met mijn pinpas betalen?",
+      "pronunciationTip": "カン イク ヒール ピネン？",
+      "nuance": "オランダはキャッシュレス大国！pinnen（カードでピッと払う）は毎日使う必須動詞。",
+      "casual": 1,
+      "alt": [
+        "Ik wil graag pinnen. (カードで払いたいです)",
+        "Alleen pinnen? (カードのみですか？)"
+      ]
+    },
+    {
+      "id": "nl-c09",
+      "scene": "cafe",
+      "text": "Het heeft heerlijk gesmaakt!",
+      "ja": "とても美味しかったです！",
+      "textbook": "Het eten was erg lekker.",
+      "pronunciationTip": "ヘット ヘーフト ヘールリック ヘスマート！",
+      "nuance": "食後に店員さんから「いかがでしたか？」と聞かれたときの100点満点の返し。",
+      "casual": 1,
+      "alt": [
+        "Het was super lekker! (めっちゃ美味しかったです！)"
+      ]
+    },
+    {
+      "id": "nl-c10",
+      "scene": "cafe",
+      "text": "Een portie bitterballen, graag!",
+      "ja": "ビッターバレンを1皿お願いします！",
+      "textbook": "We willen graag bitterballen bestellen.",
+      "pronunciationTip": "エン ポルシー ビッターバレン、フラーハ！",
+      "nuance": "オランダのパブ（Bruin café）名物の揚げクリームコロッケ。ビールのお供に外せない定番注文！",
+      "casual": 2,
+      "alt": [
+        "Twee biertjes, graag! (ビールを2杯お願いします！)"
+      ]
+    },
+    {
+      "id": "nl-t01",
+      "scene": "travel",
+      "text": "Waar is het fietspad?",
+      "ja": "自転車道はどこですか？",
+      "textbook": "Kunt u mij vertellen waar het fietspad is?",
+      "pronunciationTip": "ヴァール イス ヘット フィーツパット？",
+      "nuance": "自転車天国オランダの必須ワード。歩行者は自転車道（赤い舗装）を歩かないよう注意！",
+      "casual": 1,
+      "alt": [
+        "Kan ik hier een fiets huren? (ここで自転車を借りられますか？)"
+      ]
+    },
+    {
+      "id": "nl-t02",
+      "scene": "travel",
+      "text": "Gaat deze tram naar het centrum?",
+      "ja": "このトラムは中心街に行きますか？",
+      "textbook": "Rijdt deze tram richting het stadscentrum?",
+      "pronunciationTip": "ハート デーゼ トラム ナール ヘット セントルム？",
+      "nuance": "アムステルダム移動の要であるトラムに乗るときに確認できる実用表現。",
+      "casual": 1,
+      "alt": [
+        "Welke halte moet ik uitstappen? (どの停留所で降りればいいですか？)"
+      ]
+    },
+    {
+      "id": "nl-t03",
+      "scene": "travel",
+      "text": "Een verse stroopwafel, graag!",
+      "ja": "焼きたてのストロープワッフルを1つください！",
+      "textbook": "Ik wil graag één stroopwafel kopen.",
+      "pronunciationTip": "エン フェルセ ストロープヴァッフェル、フラーハ！",
+      "nuance": "アルバート・カイプ市場など屋台で焼きたてを買うときの幸せな一言。",
+      "casual": 1,
+      "alt": [
+        "Mag ik er twee? (2ついただけますか？)"
+      ]
+    },
+    {
+      "id": "nl-t04",
+      "scene": "travel",
+      "text": "Ik kijk even rond, dank je.",
+      "ja": "ちょっと見ているだけです、ありがとう。",
+      "textbook": "Ik wil alleen even rondkijken.",
+      "pronunciationTip": "イク カイク エーフェン ロント、ダンク イェ",
+      "nuance": "雑貨屋や古着屋で店員さんに声をかけられたときのスマートな返し。even が「ちょっと」のニュアンス。",
+      "casual": 2,
+      "alt": [
+        "Ik kijk alleen even. (見ているだけです)"
+      ]
+    },
+    {
+      "id": "nl-t05",
+      "scene": "travel",
+      "text": "Zou je een foto van ons kunnen maken?",
+      "ja": "私たちの写真を撮ってもらえますか？",
+      "textbook": "Kunt u alstublieft een foto maken?",
+      "pronunciationTip": "ザウ イェ エン フォト ファン オンス クネン マーケン？",
+      "nuance": "運河の橋の上や風車の前でお願いするときの丁寧で自然な言い回し。",
+      "casual": 1,
+      "alt": [
+        "Mag ik hier foto's maken? (ここで写真を撮ってもいいですか？)"
+      ]
+    },
+    {
+      "id": "nl-t06",
+      "scene": "travel",
+      "text": "Waar is het toilet?",
+      "ja": "トイレはどこですか？",
+      "textbook": "Kunt u mij zeggen waar het toilet is?",
+      "pronunciationTip": "ヴァール イス ヘット トワレット？",
+      "nuance": "お店や駅でそのまま通じる定番。オランダでは wc（ヴェーセー）もよく使う。",
+      "casual": 1,
+      "alt": [
+        "Waar is de wc? (トイレはどこ？)"
+      ]
+    },
+    {
+      "id": "nl-t07",
+      "scene": "travel",
+      "text": "Is het ver lopen?",
+      "ja": "歩いて遠いですか？",
+      "textbook": "Hoe lang is het lopen vanaf hier?",
+      "pronunciationTip": "イス ヘット フェル ローペン？",
+      "nuance": "道を尋ねたあと、歩ける距離かトラムを使うべきか聞くときに便利。",
+      "casual": 1,
+      "alt": [
+        "Hoeveel minuten lopen is het? (歩いて何分くらいですか？)"
+      ]
+    },
+    {
+      "id": "nl-t08",
+      "scene": "travel",
+      "text": "Een kaartje voor het museum, graag.",
+      "ja": "美術館のチケットを1枚お願いします。",
+      "textbook": "Ik wil graag een toegangskaartje kopen.",
+      "pronunciationTip": "エン カールチェ フォール ヘット ミュゼウム、フラーハ",
+      "nuance": "アムステルダム国立美術館やゴッホ美術館、観光船のチケット窓口で使える表現。",
+      "casual": 1,
+      "alt": [
+        "Ik heb een reservering. (予約しています)"
+      ]
+    },
+    {
+      "id": "nl-t09",
+      "scene": "travel",
+      "text": "Heb je deze ook in maat M?",
+      "ja": "これのMサイズはありますか？",
+      "textbook": "Heeft u dit artikel ook in maat M?",
+      "pronunciationTip": "ヘップ イェ デーゼ オーク イン マート エム？",
+      "nuance": "ブティックやセレクトショップでサイズ違いを尋ねるときの自然な表現。",
+      "casual": 2,
+      "alt": [
+        "Mag ik dit even passen? (これちょっと試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "nl-t10",
+      "scene": "travel",
+      "text": "Bonnetje hoeft niet, dank je!",
+      "ja": "レシートは大丈夫です、ありがとう！",
+      "textbook": "Ik heb geen kassabon nodig, dank u.",
+      "pronunciationTip": "ボネチェ フーフト ニート、ダンク イェ！",
+      "nuance": "レジで「Bonnetje mee?（レシート要りますか？）」と必ず聞かれるので覚えておくと超スムーズ。",
+      "casual": 2,
+      "alt": [
+        "Ja, graag een bonnetje. (はい、レシートをお願いします)"
+      ]
+    },
+    {
+      "id": "nl-q01",
+      "scene": "requests",
+      "text": "Zou je me even kunnen helpen?",
+      "ja": "ちょっと手伝ってもらえる？",
+      "textbook": "Kunt u mij helpen?",
+      "pronunciationTip": "ザウ イェ ム エーフェン クネン ヘルペン？",
+      "nuance": "zou je ... kunnen は英語の Could you ... にあたり、丁寧で感じが良いお願い表現。",
+      "casual": 2,
+      "alt": [
+        "Kun je me even helpen? (ちょっと手伝ってくれる？)"
+      ]
+    },
+    {
+      "id": "nl-q02",
+      "scene": "requests",
+      "text": "Zullen we een koffietje doen?",
+      "ja": "コーヒーでも飲みに行かない？",
+      "textbook": "Zullen we samen koffie gaan drinken?",
+      "pronunciationTip": "ズレン ヴェ エン コフィチェ ドゥーン？",
+      "nuance": "オランダ人が大好きな軽いお誘い。koffietje（小さいコーヒー）と縮小辞を使うと親しみやすい。",
+      "casual": 2,
+      "alt": [
+        "Zullen we een drankje doen? (一杯飲みに行かない？)"
+      ]
+    },
+    {
+      "id": "nl-q03",
+      "scene": "requests",
+      "text": "Heb je zin om mee te gaan?",
+      "ja": "一緒に行きたい気分？（一緒に行く？）",
+      "textbook": "Wil je met ons meegaan?",
+      "pronunciationTip": "ヘップ イェ ジン オム メー トゥ ハーン？",
+      "nuance": "zin hebben in/om（〜したい気分がある）はオランダ語会話で超頻出の自然な誘い方。",
+      "casual": 2,
+      "alt": [
+        "Ga je mee? (一緒に行く？)"
+      ]
+    },
+    {
+      "id": "nl-q04",
+      "scene": "requests",
+      "text": "Lijkt me super leuk!",
+      "ja": "めっちゃ楽しそう！ぜひ！",
+      "textbook": "Dat lijkt mij een goed idee.",
+      "pronunciationTip": "ライクト ム スーペル ルーク！",
+      "nuance": "誘われたときに「いいね、ぜひ行こう！」と嬉しく返事する定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Ja, gezellig! (うん、楽しそう！ぜひ！)"
+      ]
+    },
+    {
+      "id": "nl-q05",
+      "scene": "requests",
+      "text": "Sorry, ik kan vandaag helaas niet.",
+      "ja": "ごめん、今日はあいにく行けないんだ。",
+      "textbook": "Het spijt mij, maar ik ben vandaag verhinderd.",
+      "pronunciationTip": "ソリー、イク カン ファンダーハ ヘラース ニート",
+      "nuance": "オランダ人は率直なコミュニケーションを好むので、曖昧にせず優しくハッキリ断るのがベスト。",
+      "casual": 2,
+      "alt": [
+        "Een andere keer graag! (また別の機会にぜひ！)"
+      ]
+    },
+    {
+      "id": "nl-q06",
+      "scene": "requests",
+      "text": "Mag ik er even langs?",
+      "ja": "ちょっと通してもらえますか？",
+      "textbook": "Pardon, mag ik passeren?",
+      "pronunciationTip": "マッハ イク エル エーフェン ラングス？",
+      "nuance": "混雑したトラムや市場で人の前を通るときの自然なひと言。",
+      "casual": 2,
+      "alt": [
+        "Pardon, even langs! (すみません、通ります！)"
+      ]
+    },
+    {
+      "id": "nl-q07",
+      "scene": "requests",
+      "text": "Is deze plek nog vrij?",
+      "ja": "この席はまだ空いていますか？",
+      "textbook": "Is deze stoel nog beschikbaar?",
+      "pronunciationTip": "イス デーゼ プレック ノッハ フライ？",
+      "nuance": "カフェのテラス席や電車で空席を確認するときにサッと使える表現。",
+      "casual": 1,
+      "alt": [
+        "Zit hier iemand? (ここ誰か座っていますか？)"
+      ]
+    },
+    {
+      "id": "nl-q08",
+      "scene": "requests",
+      "text": "Laat maar weten!",
+      "ja": "また教えてね！（連絡してね）",
+      "textbook": "Laat het mij maar weten.",
+      "pronunciationTip": "ラート マール ヴェーテン！",
+      "nuance": "予定が決まったら教えてね、とプレッシャーをかけずに伝える便利な締め言葉。",
+      "casual": 2,
+      "alt": [
+        "Stuur me maar een appje! (WhatsApp送ってね！)"
+      ]
+    },
+    {
+      "id": "nl-q09",
+      "scene": "requests",
+      "text": "Doe maar rustig aan.",
+      "ja": "急がなくていいよ、ゆっくりで大丈夫。",
+      "textbook": "Neem rustig de tijd.",
+      "pronunciationTip": "ドゥ マール ルスティッハ アーン",
+      "nuance": "相手が焦っているときに「焦らなくていいよ」と優しくフォローできる一言。",
+      "casual": 2,
+      "alt": [
+        "Geen haast! (急がないで！)"
+      ]
+    },
+    {
+      "id": "nl-q10",
+      "scene": "requests",
+      "text": "Zullen we een Tikkie sturen?",
+      "ja": "Tikkie（割り勘リンク）送ろうか？",
+      "textbook": "Zullen we de kosten delen?",
+      "pronunciationTip": "ズレン ヴェ エン ティッキー ステューレン？",
+      "nuance": "オランダ名物の割り勘アプリ Tikkie！オランダで友達と食事やカフェを割り勘するなら超リアルな一言。",
+      "casual": 3,
+      "alt": [
+        "Zullen we splitten? (割り勘にしようか？)"
+      ]
+    },
+    {
+      "id": "nl-f01",
+      "scene": "feelings",
+      "text": "Ik ben er super blij mee!",
+      "ja": "めっちゃ嬉しいよ！",
+      "textbook": "Ik ben hier erg blij mee.",
+      "pronunciationTip": "イク ベン エル スーペル ブライ メー！",
+      "nuance": "プレゼントをもらったときや良いニュースに、素直な喜びを伝える表現。",
+      "casual": 2,
+      "alt": [
+        "Wat fijn! (よかった！嬉しい！)"
+      ]
+    },
+    {
+      "id": "nl-f02",
+      "scene": "feelings",
+      "text": "Super lief van je!",
+      "ja": "めっちゃ優しいね！ありがとう！",
+      "textbook": "Dat is heel aardig van u.",
+      "pronunciationTip": "スーペル リーフ ファン イェ！",
+      "nuance": "親切にしてもらったときの心からの感謝。オランダ人が言われて一番嬉しい褒め言葉のひとつ。",
+      "casual": 2,
+      "alt": [
+        "Wat aardig van je! (親切だね！)",
+        "Ontzettend bedankt! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "nl-f03",
+      "scene": "feelings",
+      "text": "Sorry, mijn fout!",
+      "ja": "ごめん、私のミスだ！",
+      "textbook": "Het spijt mij, dat was mijn vergissing.",
+      "pronunciationTip": "ソリー、マイン ファウト！",
+      "nuance": "ちょっとした間違いを素直に認めるときの軽い謝罪。",
+      "casual": 2,
+      "alt": [
+        "Sorry hoor! (ごめんね！)",
+        "Het spijt me echt. (本当にごめんなさい)"
+      ]
+    },
+    {
+      "id": "nl-f04",
+      "scene": "feelings",
+      "text": "Geeft niks!",
+      "ja": "気にしないで！何ともないよ！",
+      "textbook": "Het geeft niets.",
+      "pronunciationTip": "ヘーフト ニクス！",
+      "nuance": "謝られたときに「全然いいよ！」と笑顔で返すオランダ語の定番フォロー。",
+      "casual": 2,
+      "alt": [
+        "Kan gebeuren! (そういうこともあるよ！)"
+      ]
+    },
+    {
+      "id": "nl-f05",
+      "scene": "feelings",
+      "text": "Ik heb er zin in!",
+      "ja": "すっごく楽しみ！",
+      "textbook": "Ik kijk er erg naar uit.",
+      "pronunciationTip": "イク ヘップ エル ジン イン！",
+      "nuance": "旅行やイベント、友達との予定を前にワクワクしているときの必須表現。",
+      "casual": 2,
+      "alt": [
+        "Ik kijk ernaar uit! (楽しみにしています！・少し丁寧)"
+      ]
+    },
+    {
+      "id": "nl-f06",
+      "scene": "feelings",
+      "text": "Ik ben helemaal kapot.",
+      "ja": "もうヘトヘトだよ。",
+      "textbook": "Ik ben erg moe.",
+      "pronunciationTip": "イク ベン ヘーレマール カポット",
+      "nuance": "kapot（壊れた）を使って「疲れ切った！」を表すリアルな口語表現。",
+      "casual": 3,
+      "alt": [
+        "Ik ben zo moe. (すごく疲れたよ)"
+      ]
+    },
+    {
+      "id": "nl-f07",
+      "scene": "feelings",
+      "text": "Succes!",
+      "ja": "頑張ってね！成功を祈るよ！",
+      "textbook": "Ik wens je veel succes.",
+      "pronunciationTip": "スュクセス！",
+      "nuance": "試験・仕事・新しい挑戦をする相手にかけるオランダ語の「頑張って！」。",
+      "casual": 2,
+      "alt": [
+        "Veel succes! (頑張ってね！)",
+        "Zet 'm op! (ファイト！いけいけ！)"
+      ]
+    },
+    {
+      "id": "nl-f08",
+      "scene": "feelings",
+      "text": "Beterschap!",
+      "ja": "お大事にね！",
+      "textbook": "Ik wens je een spoedig herstel.",
+      "pronunciationTip": "ベーテルスハップ！",
+      "nuance": "風邪をひいた人や体調が悪い人にかける温かい定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Veel beterschap! (どうかお大事に！)"
+      ]
+    },
+    {
+      "id": "nl-f09",
+      "scene": "feelings",
+      "text": "Gefeliciteerd!",
+      "ja": "おめでとう！",
+      "textbook": "Van harte gefeliciteerd.",
+      "pronunciationTip": "ヘフェリシテールト！",
+      "nuance": "誕生日・結婚・合格などお祝い事すべてに使える定番。オランダでは家族や友達みんなに言い合う！",
+      "casual": 1,
+      "alt": [
+        "Van harte! (心からおめでとう！)"
+      ]
+    },
+    {
+      "id": "nl-f10",
+      "scene": "feelings",
+      "text": "Ik snap je helemaal.",
+      "ja": "あなたの気持ち、すごくよくわかるよ。",
+      "textbook": "Ik begrijp uw situatie volledig.",
+      "pronunciationTip": "イク スナップ イェ ヘーレマール",
+      "nuance": "相手の悩みや愚痴に寄り添う、温かい共感表現。",
+      "casual": 2,
+      "alt": [
+        "Dat snap ik! (それわかるよ！)"
+      ]
+    },
+    {
+      "id": "nl-s01",
+      "scene": "social",
+      "text": "Proost!",
+      "ja": "乾杯！",
+      "textbook": "Op uw gezondheid!",
+      "pronunciationTip": "プロースト！",
+      "nuance": "ビールやワインでグラスを合わせるときの合言葉。相手の目を見て言うのがマナー！",
+      "casual": 2,
+      "alt": [
+        "Op ons! (私たちに乾杯！)"
+      ]
+    },
+    {
+      "id": "nl-s02",
+      "scene": "social",
+      "text": "Ik leer nog Nederlands.",
+      "ja": "オランダ語はまだ勉強中なんです。",
+      "textbook": "Ik ben nog bezig Nederlands te leren.",
+      "pronunciationTip": "イク レール ノッハ ネーデルランツ",
+      "nuance": "オランダ人は英語がとても上手なので、あえてオランダ語で話したいときの切り出しに最高。",
+      "casual": 2,
+      "alt": [
+        "Ik spreek een beetje Nederlands. (少しオランダ語を話します)"
+      ]
+    },
+    {
+      "id": "nl-s03",
+      "scene": "social",
+      "text": "Heb je Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "Mag ik jouw Instagram-account weten?",
+      "pronunciationTip": "ヘップ イェ インスタグラム？",
+      "nuance": "仲良くなった相手とSNSを交換するときのストレートで自然な聞き方。",
+      "casual": 3,
+      "alt": [
+        "Zullen we nummers uitwisselen? (連絡先交換しようか？)"
+      ]
+    },
+    {
+      "id": "nl-s04",
+      "scene": "social",
+      "text": "Het was echt super gezellig vandaag!",
+      "ja": "今日は本当にめっちゃ楽しかった！",
+      "textbook": "Ik heb vandaag een hele fijne tijd gehad.",
+      "pronunciationTip": "ヘット ヴァス エフト スーペル ヘゼリッヒ ファンダーハ！",
+      "nuance": "帰り際や帰宅後のメッセージで送ると喜ばれる、オランダらしさ満点の感想。",
+      "casual": 2,
+      "alt": [
+        "Ik heb het echt leuk gehad! (すごく楽しかったよ！)"
+      ]
+    },
+    {
+      "id": "nl-s05",
+      "scene": "social",
+      "text": "Wat doe je graag in je vrije tijd?",
+      "ja": "休みの日は何をするのが好き？",
+      "textbook": "Wat zijn jouw hobby's?",
+      "pronunciationTip": "ヴァット ドゥ イェ フラーハ イン イェ フライエ タイト？",
+      "nuance": "初対面やカフェでの雑談を広げる自然な質問。",
+      "casual": 2,
+      "alt": [
+        "Wat zijn je plannen voor het weekend? (週末の予定は？)"
+      ]
+    },
+    {
+      "id": "nl-s06",
+      "scene": "social",
+      "text": "Ik ben dol op Amsterdam!",
+      "ja": "アムステルダムが大好きなんです！",
+      "textbook": "Ik houd erg veel van Amsterdam.",
+      "pronunciationTip": "イク ベン ドル オップ アムステルダム！",
+      "nuance": "dol op 〜 は「〜に夢中・大好き」。食べ物（kaas チーズ）や場所を褒めるときに大活躍。",
+      "casual": 2,
+      "alt": [
+        "Ik vind het hier geweldig! (ここ最高だと思う！)"
+      ]
+    },
+    {
+      "id": "nl-s07",
+      "scene": "social",
+      "text": "Wat een mooie jas!",
+      "ja": "素敵なコート（ジャケット）だね！",
+      "textbook": "Je draagt een erg mooie jas.",
+      "pronunciationTip": "ヴァット エン モーイエ ヤス！",
+      "nuance": "相手のファッションや持ち物をサラッと褒める会話のきっかけ表現。",
+      "casual": 2,
+      "alt": [
+        "Leuke schoenen! (可愛い靴だね！)"
+      ]
+    },
+    {
+      "id": "nl-s08",
+      "scene": "social",
+      "text": "We houden contact!",
+      "ja": "また連絡取り合おうね！",
+      "textbook": "Laten we contact houden.",
+      "pronunciationTip": "ヴェ ハウデン コンタクト！",
+      "nuance": "旅先やイベントで仲良くなった相手との別れ際の定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Spreek je snel! (またすぐ話そうね！)"
+      ]
+    },
+    {
+      "id": "nl-s09",
+      "scene": "social",
+      "text": "Ga je vaak op de fiets?",
+      "ja": "普段よく自転車に乗るの？",
+      "textbook": "Fietst u vaak?",
+      "pronunciationTip": "ハー イェ ヴァーク オップ ドゥ フィーツ？",
+      "nuance": "オランダの日常あるあるトークを盛り上げるのにぴったりの質問。",
+      "casual": 2,
+      "alt": [
+        "Ik kom op de fiets. (自転車で来たよ)"
+      ]
+    },
+    {
+      "id": "nl-s10",
+      "scene": "social",
+      "text": "Laten we snel weer afspreken!",
+      "ja": "またすぐ会おうね！",
+      "textbook": "We moeten binnenkort weer eens afspreken.",
+      "pronunciationTip": "ラーテン ヴェ スネル ヴェール アフスプレーケン！",
+      "nuance": "afspreken（会う約束をする）はオランダ人の予定管理文化で毎日使う動詞。",
+      "casual": 2,
+      "alt": [
+        "We prikken snel een datum! (すぐ日程を決めよう！)"
+      ]
+    },
+    {
+      "id": "nl-b01",
+      "scene": "trouble",
+      "text": "Kun je dat nog een keer zeggen?",
+      "ja": "もう一回言ってもらえる？",
+      "textbook": "Kunt u dat alstublieft herhalen?",
+      "pronunciationTip": "クン イェ ダット ノッハ エン ケール ゼッヘン？",
+      "nuance": "聞き取れなかったときに気まずくならずに聞き返せる一番自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Sorry, wat zei je? (ごめん、なんて言った？)",
+        "Pardon? (すみません、もう一度？)"
+      ]
+    },
+    {
+      "id": "nl-b02",
+      "scene": "trouble",
+      "text": "Iets langzamer, alsjeblieft.",
+      "ja": "もう少しゆっくりお願いします。",
+      "textbook": "Kunt u wat langzamer spreken?",
+      "pronunciationTip": "イーツ ラングザーメル、アルシェブリーフト",
+      "nuance": "相手のオランダ語が速すぎるときに笑顔で使えるお守り表現。",
+      "casual": 1,
+      "alt": [
+        "Kun je iets langzamer praten? (もう少しゆっくり話してくれる？)"
+      ]
+    },
+    {
+      "id": "nl-b03",
+      "scene": "trouble",
+      "text": "Even denken...",
+      "ja": "ちょっと考えさせて…／えーっと…",
+      "textbook": "Laat mij er even over nadenken.",
+      "pronunciationTip": "エーフェン デンケン…",
+      "nuance": "言葉が出てこないときに間をつなぐネイティブ定番のフィラー。",
+      "casual": 2,
+      "alt": [
+        "Even kijken... (ちょっと待ってね・見てみるね…)"
+      ]
+    },
+    {
+      "id": "nl-b04",
+      "scene": "trouble",
+      "text": "Hoe zeg je dat in het Nederlands?",
+      "ja": "それはオランダ語で何て言うの？",
+      "textbook": "Wat is het Nederlandse woord hiervoor?",
+      "pronunciationTip": "フー ゼッハ イェ ダット イン ヘット ネーデルランツ？",
+      "nuance": "現地で語彙をどんどん増やせる魔法の質問。会話も自然と弾む！",
+      "casual": 2,
+      "alt": [
+        "Wat betekent dat? (それどういう意味？)"
+      ]
+    },
+    {
+      "id": "nl-b05",
+      "scene": "trouble",
+      "text": "Nou, zeg maar...",
+      "ja": "まあ、言ってみれば…",
+      "textbook": "Eigenlijk bedoel ik...",
+      "pronunciationTip": "ナウ、ゼッハ マール…",
+      "nuance": "Nou（えーと、まあ）と zeg maar（言ってみれば）はオランダ人が会話の合間に必ず挟むリアルなつなぎ言葉。",
+      "casual": 3,
+      "alt": [
+        "Eigenlijk... (実はね…)"
+      ]
+    },
+    {
+      "id": "nl-b06",
+      "scene": "trouble",
+      "text": "Ik versta het niet helemaal.",
+      "ja": "ちょっとよく聞き取れませんでした。",
+      "textbook": "Ik begrijp niet wat u bedoelt.",
+      "pronunciationTip": "イク フェルスター ヘット ニート ヘーレマール",
+      "nuance": "verstaan は「音が聞き取れる」。niet helemaal（完全には〜ない）をつけると柔らかい。",
+      "casual": 1,
+      "alt": [
+        "Ik begrijp het niet. (意味がわかりません)"
+      ]
+    },
+    {
+      "id": "nl-b07",
+      "scene": "trouble",
+      "text": "Wacht even!",
+      "ja": "ちょっと待って！",
+      "textbook": "Een ogenblik geduld, alstublieft.",
+      "pronunciationTip": "ヴァフト エーフェン！",
+      "nuance": "スマホの画面を見せたいときや財布を出すときにサッと言える一言。",
+      "casual": 2,
+      "alt": [
+        "Momentje! (ちょっと待ってくださいね！)"
+      ]
+    },
+    {
+      "id": "nl-b08",
+      "scene": "trouble",
+      "text": "Geen idee!",
+      "ja": "全然わかんない！",
+      "textbook": "Ik heb geen enkel idee.",
+      "pronunciationTip": "ヘーン イデー！",
+      "nuance": "知らないことを聞かれたときに明るく返せる定番表現。",
+      "casual": 2,
+      "alt": [
+        "Ik weet het niet. (わかりません)"
+      ]
+    },
+    {
+      "id": "nl-b09",
+      "scene": "trouble",
+      "text": "Weet je wat...",
+      "ja": "あのさ、ちょっと聞いて…",
+      "textbook": "Ik heb een voorstel.",
+      "pronunciationTip": "ヴェート イェ ヴァット…",
+      "nuance": "話題を切り替えたり、新しい提案をするときのネイティブらしい切り出し。",
+      "casual": 3,
+      "alt": [
+        "Trouwens... (ところで…)"
+      ]
+    },
+    {
+      "id": "nl-b10",
+      "scene": "trouble",
+      "text": "Oefenen we in het Nederlands?",
+      "ja": "オランダ語で練習してもいい？",
+      "textbook": "Mogen wij Nederlands spreken?",
+      "pronunciationTip": "ウーフェネン ヴェ イン ヘット ネーデルランツ？",
+      "nuance": "相手が親切で英語に切り替えてきたとき、笑顔でオランダ語に戻せる最強の一言！",
+      "casual": 2,
+      "alt": [
+        "Mag ik Nederlands oefenen? (オランダ語を練習してもいいですか？)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "nl-basic-01",
+      "scene": "basics",
+      "text": "Hallo!",
+      "ja": "こんにちは！",
+      "textbook": "Goedendag.",
+      "pronunciationTip": "ハロー！",
+      "nuance": "時間帯を問わず使える一番シンプルな挨拶。親しい間柄なら Hoi!（ホイ！）。",
+      "casual": 1,
+      "alt": [
+        "Hoi! (やあ！・カジュアル)",
+        "Goedemorgen! (おはよう！)"
+      ]
+    },
+    {
+      "id": "nl-basic-02",
+      "scene": "basics",
+      "text": "Dank je wel!",
+      "ja": "ありがとう！",
+      "textbook": "Dank u wel.",
+      "pronunciationTip": "ダンク イェ ヴェル！",
+      "nuance": "毎日一番よく使う感謝の基本フレーズ。より丁寧には Dank u wel、短くは Bedankt!",
+      "casual": 1,
+      "alt": [
+        "Bedankt! (ありがとう！)",
+        "Dank u wel! (ありがとうございます・丁寧)"
+      ]
+    },
+    {
+      "id": "nl-basic-03",
+      "scene": "basics",
+      "text": "Graag gedaan!",
+      "ja": "どういたしまして！",
+      "textbook": "Het is graag gedaan.",
+      "pronunciationTip": "フラーハ ヘダーン！（gは喉の奥で軽く擦る）",
+      "nuance": "ありがとうに対する定番の温かい返し。「喜んでやったよ」という意味合い。",
+      "casual": 1,
+      "alt": [
+        "Geen dank! (どういたしまして・カジュアル)"
+      ]
+    },
+    {
+      "id": "nl-basic-04",
+      "scene": "basics",
+      "text": "Sorry! / Pardon!",
+      "ja": "すみません！／ごめんなさい！",
+      "textbook": "Excuseer mij.",
+      "pronunciationTip": "ソリー！／パルドン！",
+      "nuance": "人混みを通るときや呼びかけには Pardon!、ちょっとした謝罪には Sorry! が自然。",
+      "casual": 1,
+      "alt": [
+        "Excuseer! (失礼します・丁寧)"
+      ]
+    },
+    {
+      "id": "nl-basic-05",
+      "scene": "basics",
+      "text": "Alsjeblieft.",
+      "ja": "お願いします。／はい、どうぞ。",
+      "textbook": "Alstublieft.",
+      "pronunciationTip": "アルシェブリーフト",
+      "nuance": "お願いするときも、物を渡すときも両方使える便利ワード。より丁寧には Alstublieft。",
+      "casual": 1,
+      "alt": [
+        "Alstublieft. (お願いします／どうぞ・丁寧)",
+        "Graag! (ぜひお願いします！)"
+      ]
+    },
+    {
+      "id": "nl-basic-06",
+      "scene": "basics",
+      "text": "Ja, graag.",
+      "ja": "はい、お願いします。",
+      "textbook": "Ja. / Nee.",
+      "pronunciationTip": "ヤー、フラーハ",
+      "nuance": "肯定は Ja（ヤー）、否定は Nee（ネー）。断るときは Nee, dank je（いいえ、結構です）が丁寧。",
+      "casual": 1,
+      "alt": [
+        "Nee, dank je. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "nl-basic-07",
+      "scene": "basics",
+      "text": "Het is lekker!",
+      "ja": "おいしいです！",
+      "textbook": "Het smaakt heel goed.",
+      "pronunciationTip": "ヘット イス レッカー！",
+      "nuance": "オランダで料理やスイーツを褒めるときの王道。短く Lekker! だけでも大歓迎される。",
+      "casual": 1,
+      "alt": [
+        "Heerlijk! (絶品です！)"
+      ]
+    },
+    {
+      "id": "nl-basic-08",
+      "scene": "basics",
+      "text": "Hoeveel kost dit?",
+      "ja": "これいくらですか？",
+      "textbook": "Wat is de prijs hiervan?",
+      "pronunciationTip": "フーフェール コスト ディット？",
+      "nuance": "市場やお店で値段を聞くときの基本フレーズ。指さしながら言えばすぐ通じる。",
+      "casual": 1,
+      "alt": [
+        "Wat kost dit? (これいくら？)"
+      ]
+    },
+    {
+      "id": "nl-basic-09",
+      "scene": "basics",
+      "text": "Alles goed!",
+      "ja": "元気だよ！／大丈夫！",
+      "textbook": "Het gaat goed met mij.",
+      "pronunciationTip": "アレス フート！",
+      "nuance": "挨拶の返事としても「全部問題ないよ」の確認としても使える便利な一言。",
+      "casual": 2,
+      "alt": [
+        "Helemaal goed! (バッチリ大丈夫！)"
+      ]
+    },
+    {
+      "id": "nl-basic-10",
+      "scene": "basics",
+      "text": "Tot ziens!",
+      "ja": "さようなら！／またね！",
+      "textbook": "Tot ziens.",
+      "pronunciationTip": "トット ジーンス！",
+      "nuance": "お店を出るときなどの丁寧な別れの挨拶。友達同士なら Doei!（ドゥーイ！）が定番。",
+      "casual": 1,
+      "alt": [
+        "Doei! (バイバイ！)",
+        "Fijne dag nog! (よい一日を！)"
+      ]
+    }
+  ]
+}

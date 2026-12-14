@@ -1,0 +1,142 @@
+{
+  "dialogues": [
+    {
+      "id": "au-cafe",
+      "title": "メルボルンのカフェでフラットホワイト注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "メルボルンの路地裏カフェで朝のフラットホワイトを注文する場面。",
+      "partnerName": "バリスタ",
+      "turns": [
+        {
+          "partnerText": "G'day! How ya going? What can I get for ya?",
+          "partnerJa": "こんにちは！元気？何にしようか？",
+          "userJa": "フラットホワイトを1つもらえますか？",
+          "userText": "Can I grab a flat white, please?",
+          "tip": "キャン アイ グラブ ア フラット ホワイト、プリーズ？",
+          "accept": [
+            "can i grab a flat white please",
+            "a flat white please"
+          ]
+        },
+        {
+          "partnerText": "Too easy! Having here or takeaway?",
+          "partnerJa": "了解！店内？お持ち帰り？",
+          "userJa": "持ち帰りでお願いします。",
+          "userText": "Just takeaway, thanks.",
+          "tip": "ジャスト テイクアウェイ、サンクス",
+          "accept": [
+            "just takeaway thanks",
+            "takeaway please"
+          ]
+        },
+        {
+          "partnerText": "Here's your flat white, mate!",
+          "partnerJa": "はい、フラットホワイトお待たせ！",
+          "userJa": "ありがとう！よい一日を！",
+          "userText": "Cheers, mate! Have a good one!",
+          "tip": "チアーズ、メイト！ハヴ ア グッド ワン！",
+          "accept": [
+            "cheers mate have a good one",
+            "have a good one"
+          ]
+        }
+      ],
+      "closingText": "No worries! You too!",
+      "closingJa": "どういたしまして！そっちもよい一日を！"
+    },
+    {
+      "id": "au-friend",
+      "title": "シドニーのビーチでオージー友達と交流",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "ボンダイビーチ沿いのカフェで仲良くなった現地の人と予定を話す場面。",
+      "partnerName": "リアム",
+      "turns": [
+        {
+          "partnerText": "Hey! Lovely weather today, isn't it?",
+          "partnerJa": "やあ！今日はいい天気だね！",
+          "userJa": "最高じゃん！来て本当によかった！",
+          "userText": "Sweet as! I'm so glad I came!",
+          "tip": "スウィート アズ！アイム ソウ グラッド アイ ケイム！",
+          "accept": [
+            "sweet as im so glad i came",
+            "im so glad i came"
+          ]
+        },
+        {
+          "partnerText": "We're having a barbie this arvo! Keen to join?",
+          "partnerJa": "今日の午後バーベキューやるんだ！一緒にどう？",
+          "userJa": "うん、めっちゃ行きたい！インスタやってる？",
+          "userText": "Yeah, I'm super keen! Are you on Insta?",
+          "tip": "イェア、アイム スーパー キーン！アー ユー オン インスタ？",
+          "accept": [
+            "yeah im super keen are you on insta",
+            "im super keen"
+          ]
+        },
+        {
+          "partnerText": "For sure! I'll flick you the address.",
+          "partnerJa": "もちろん！住所メッセージ送るね。",
+          "userJa": "ありがとう！また今日の午後にね！",
+          "userText": "Cheers! See ya this arvo!",
+          "tip": "チアーズ！シー ヤ ディス アーヴォ！",
+          "accept": [
+            "cheers see ya this arvo",
+            "see ya this arvo"
+          ]
+        }
+      ],
+      "closingText": "Too easy, catch ya later!",
+      "closingJa": "了解、またあとでね！"
+    },
+    {
+      "id": "au-market",
+      "title": "週末マーケットでお買い物",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "シドニーのロックス・マーケットで雑貨を見てタッチ決済で買う場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "G'day! Let me know if you need a hand.",
+          "partnerJa": "こんにちは！何かあれば声かけてね。",
+          "userJa": "これいくらですか？",
+          "userText": "How much is this?",
+          "tip": "ハウ マッチ イズ ディス？",
+          "accept": [
+            "how much is this",
+            "how much for this one"
+          ]
+        },
+        {
+          "partnerText": "That one's twenty bucks!",
+          "partnerJa": "それは20ドルだよ！",
+          "userJa": "これをください。タッチ決済で払えますか？",
+          "userText": "This one, please. Can I just tap?",
+          "tip": "ディス ワン、プリーズ。キャン アイ ジャスト タップ？",
+          "accept": [
+            "this one please can i just tap",
+            "can i just tap"
+          ]
+        },
+        {
+          "partnerText": "No worries! Need a bag for that?",
+          "partnerJa": "大丈夫だよ！袋はいる？",
+          "userJa": "袋はいらないです、ありがとう！よい一日を！",
+          "userText": "No bag needed, thanks! Have a good one!",
+          "tip": "ノウ バッグ ニーディッド、サンクス！ハヴ ア グッド ワン！",
+          "accept": [
+            "no bag needed thanks have a good one",
+            "no bag needed thanks"
+          ]
+        }
+      ],
+      "closingText": "Cheers! Enjoy the market!",
+      "closingJa": "ありがとう！マーケット楽しんでね！"
+    }
+  ]
+}

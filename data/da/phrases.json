@@ -1,0 +1,1249 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#6366f1",
+      "desc": "コペンハーゲンの日常でよく聞くヒュッゲな相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#38bdf8",
+      "desc": "Hejの先へ！デンマーク流の挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "コペンハーゲンのベーカリー・カフェの注文＆お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "自転車街歩き・メトロ・デザイン雑貨巡りの旅表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "角を立てずに頼む・誘う・断るデンマーク語表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫、をナチュラルに伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "ヒュッゲな雑談やSNS交換で距離を縮める表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "聞き取れなかったときにスマートにつなぐ表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "da-r01",
+      "scene": "reactions",
+      "text": "Det er i orden!",
+      "ja": "了解！それでいいよ！",
+      "textbook": "Det er helt i orden.",
+      "pronunciationTip": "デ エア イ オルデン！",
+      "nuance": "約束や頼みごとに「OK、問題ないよ！」と返すときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Helt fint! (全然いいよ！)",
+        "Super! (最高！)"
+      ]
+    },
+    {
+      "id": "da-r02",
+      "scene": "reactions",
+      "text": "Seriøst?!",
+      "ja": "マジで！？本当！？",
+      "textbook": "Virkelig?",
+      "pronunciationTip": "セリウスト？！",
+      "nuance": "友達同士の会話でびっくりしたときに飛び出すリアルなリアクション。",
+      "casual": 3,
+      "alt": [
+        "Virkelig? (本当に？)",
+        "Ej, for real?! (えっ、マジで？！)"
+      ]
+    },
+    {
+      "id": "da-r03",
+      "scene": "reactions",
+      "text": "Helt enig!",
+      "ja": "ほんとそれ！完全に同意！",
+      "textbook": "Jeg er helt enig med dig.",
+      "pronunciationTip": "ヘルト エーニ！",
+      "nuance": "相手の言葉に力強く共感するときの自然な相づち。",
+      "casual": 2,
+      "alt": [
+        "Præcis! (まさにその通り！)",
+        "Ikke også! (だよね！)"
+      ]
+    },
+    {
+      "id": "da-r04",
+      "scene": "reactions",
+      "text": "Hvor hyggeligt!",
+      "ja": "すごくヒュッゲだね！居心地いい！",
+      "textbook": "Det er meget hyggeligt.",
+      "pronunciationTip": "ヴォー ヒュッゲリト！",
+      "nuance": "デンマーク文化の真髄「hygge（温かく心地よい時間や空間）」を褒める最強ワード。",
+      "casual": 2,
+      "alt": [
+        "Så hyggeligt! (めちゃくちゃ素敵！)",
+        "Det er rigtig hyggeligt! (本当に居心地いいね！)"
+      ]
+    },
+    {
+      "id": "da-r05",
+      "scene": "reactions",
+      "text": "Nå, okay!",
+      "ja": "ああ、なるほどね！",
+      "textbook": "Jeg forstår.",
+      "pronunciationTip": "ノー、オーケイ！",
+      "nuance": "デンマーク人が1日に何十回も使う相づち「Nå（ノー）」。納得・驚き・共感に万能です。",
+      "casual": 2,
+      "alt": [
+        "Aha, det giver mening! (なるほど、納得！)"
+      ]
+    },
+    {
+      "id": "da-r06",
+      "scene": "reactions",
+      "text": "Fedt!",
+      "ja": "いいね！最高じゃん！",
+      "textbook": "Det er rigtig godt.",
+      "pronunciationTip": "フェット！",
+      "nuance": "コペンハーゲンの若者から大人まで愛用する「クール！最高！」の定番リアクション。",
+      "casual": 3,
+      "alt": [
+        "Mega fedt! (めっちゃ最高！)",
+        "Fantastisk! (素晴らしい！)"
+      ]
+    },
+    {
+      "id": "da-r07",
+      "scene": "reactions",
+      "text": "Lækkert!",
+      "ja": "めっちゃいいね！美味しそう！",
+      "textbook": "Det ser godt ud.",
+      "pronunciationTip": "レッケルト！",
+      "nuance": "美味しいパンや料理だけでなく、おしゃれなデザインや良い天気にも使える万能褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Så lækkert! (すごく素敵／美味しい！)"
+      ]
+    },
+    {
+      "id": "da-r08",
+      "scene": "reactions",
+      "text": "Det lyder godt!",
+      "ja": "いいね！良さそう！",
+      "textbook": "Det er en god idé.",
+      "pronunciationTip": "デ リュデル ゴット！",
+      "nuance": "相手の提案やプランに「それいいね！」と賛成するときの王道フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Det lyder hyggeligt! (それ楽しそうだね！)"
+      ]
+    },
+    {
+      "id": "da-r09",
+      "scene": "reactions",
+      "text": "Selvfølgelig!",
+      "ja": "もちろんだよ！",
+      "textbook": "Ja, naturligvis.",
+      "pronunciationTip": "セルフェルゲリ！",
+      "nuance": "お願いを快く引き受けるときや、強く賛同するときの丁寧で明るい一言。",
+      "casual": 1,
+      "alt": [
+        "Klart! (もちろん！・カジュアル)"
+      ]
+    },
+    {
+      "id": "da-r10",
+      "scene": "reactions",
+      "text": "Ingen problemer!",
+      "ja": "全然大丈夫！問題ないよ！",
+      "textbook": "Det er ikke noget problem.",
+      "pronunciationTip": "インゲン プロブレーメル！",
+      "nuance": "お礼や謝罪に対して軽やかに「いいよいいよ！」と返すときの定番。",
+      "casual": 2,
+      "alt": [
+        "Det var så lidt! (どういたしまして！)",
+        "Intet problem! (問題ないよ！)"
+      ]
+    },
+    {
+      "id": "da-g01",
+      "scene": "greetings",
+      "text": "Hej! Hvordan går det?",
+      "ja": "やあ！元気にしてる？",
+      "textbook": "Goddag, hvordan har du det?",
+      "pronunciationTip": "ハイ！ヴォダン ゴー デ？",
+      "nuance": "友達からショップの店員まで一番よく使う、デンマークの自然な挨拶。",
+      "casual": 2,
+      "alt": [
+        "Hej med dig! (やあ、こんにちは！)",
+        "Går det godt? (調子いい？)"
+      ]
+    },
+    {
+      "id": "da-g02",
+      "scene": "greetings",
+      "text": "Det går godt, tak! Hvad med dig?",
+      "ja": "元気だよ、ありがとう！そっちは？",
+      "textbook": "Jeg har det godt, tak. Hvordan går det med dig?",
+      "pronunciationTip": "デ ゴー ゴット、タック！ヴァ メ ダイ？",
+      "nuance": "「元気？」と聞かれたときの最も自然な返し方。",
+      "casual": 2,
+      "alt": [
+        "Rigtig godt, tak! (とても元気だよ、ありがとう！)"
+      ]
+    },
+    {
+      "id": "da-g03",
+      "scene": "greetings",
+      "text": "Godmorgen!",
+      "ja": "おはよう！",
+      "textbook": "Godmorgen.",
+      "pronunciationTip": "ゴモーン！",
+      "nuance": "朝の定番挨拶。ベーカリーで焼きたてパンを買うときの第一声にぴったりです。",
+      "casual": 1,
+      "alt": [
+        "Morgen! (おはよ！・カジュアル)"
+      ]
+    },
+    {
+      "id": "da-g04",
+      "scene": "greetings",
+      "text": "Hyggeligt at møde dig!",
+      "ja": "お会いできて嬉しいです！",
+      "textbook": "Det er rart at møde dig.",
+      "pronunciationTip": "ヒュッゲリト ア ムード ダイ！",
+      "nuance": "初対面の挨拶。デンマークでは丁寧さと温かさを込めて握手しながら言います。",
+      "casual": 1,
+      "alt": [
+        "Dejligt at møde dig! (お会いできて嬉しいです！)"
+      ]
+    },
+    {
+      "id": "da-g05",
+      "scene": "greetings",
+      "text": "Længe siden!",
+      "ja": "久しぶり！",
+      "textbook": "Det er længe siden sidst.",
+      "pronunciationTip": "レンゲ シーデン！",
+      "nuance": "しばらくぶりに会った友達にかける軽やかな一言。",
+      "casual": 2,
+      "alt": [
+        "Dejligt at se dig igen! (また会えて嬉しいよ！)"
+      ]
+    },
+    {
+      "id": "da-g06",
+      "scene": "greetings",
+      "text": "Hvad skal du i weekenden?",
+      "ja": "週末は何する予定？",
+      "textbook": "Hvilke planer har du for weekenden?",
+      "pronunciationTip": "ヴァ スケル ドゥ イ ウィークエンデン？",
+      "nuance": "金曜のカフェや職場で雑談を始めるときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Har du planer i weekenden? (週末予定ある？)"
+      ]
+    },
+    {
+      "id": "da-g07",
+      "scene": "greetings",
+      "text": "Dejligt vejr i dag!",
+      "ja": "今日は気持ちいい天気だね！",
+      "textbook": "Vejret er rigtig godt i dag.",
+      "pronunciationTip": "ダイリト ヴェア イ ダー！",
+      "nuance": "晴れた日のコペンハーゲンではみんな運河沿いで日光浴。最高の雑談ネタです。",
+      "casual": 2,
+      "alt": [
+        "Hvor er det skønt vejr! (なんて素敵な天気！)"
+      ]
+    },
+    {
+      "id": "da-g08",
+      "scene": "greetings",
+      "text": "Tak for i dag!",
+      "ja": "今日はありがとう！",
+      "textbook": "Tak for en hyggelig dag.",
+      "pronunciationTip": "タック フォー イ ダー！",
+      "nuance": "一緒に過ごした友達や同僚に別れ際にかける、デンマークならではの温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Tak for sidst! (この前はありがとう！・再会時)"
+      ]
+    },
+    {
+      "id": "da-g09",
+      "scene": "greetings",
+      "text": "God dag videre!",
+      "ja": "このあとも良い一日を！",
+      "textbook": "Hav en god dag.",
+      "pronunciationTip": "ゴー ダー ヴィーデレ！",
+      "nuance": "カフェやショップを出るときに店員さんに返すととても喜ばれるスマートな挨拶。",
+      "casual": 1,
+      "alt": [
+        "Hav en god dag! (よい一日を！)",
+        "God weekend! (よい週末を！)"
+      ]
+    },
+    {
+      "id": "da-g10",
+      "scene": "greetings",
+      "text": "Vi ses!",
+      "ja": "またね！",
+      "textbook": "På gensyn.",
+      "pronunciationTip": "ヴィ セース！",
+      "nuance": "友達との別れ際の定番。Hej hej!（ハイ ハイ！）を後ろに添えるのもデンマーク流です。",
+      "casual": 2,
+      "alt": [
+        "Hej hej! (バイバイ！)",
+        "Vi snakkes ved! (また話そうね！)"
+      ]
+    },
+    {
+      "id": "da-c01",
+      "scene": "cafe",
+      "text": "Må jeg få en kop kaffe?",
+      "ja": "コーヒーを1杯いただけますか？",
+      "textbook": "Jeg vil gerne bestille en kop kaffe.",
+      "pronunciationTip": "モー ヤイ フォー エン コップ カッフェ？",
+      "nuance": "コペンハーゲンのカフェで一番自然な注文フレーズ。語尾に tak を添えても丁寧です。",
+      "casual": 1,
+      "alt": [
+        "En filterkaffe, tak. (ドリップコーヒーを1つください)"
+      ]
+    },
+    {
+      "id": "da-c02",
+      "scene": "cafe",
+      "text": "Og en kardemommesnurrer, tak.",
+      "ja": "それとカルダモンロールを1つください。",
+      "textbook": "Jeg vil også gerne have en kardemommesnurrer.",
+      "pronunciationTip": "オ エン カルデモムスヌラ、タック",
+      "nuance": "コペンハーゲンのベーカリー名物「カルダモンロール」を頼むときのリアルな一言。",
+      "casual": 2,
+      "alt": [
+        "En kanelsnegl, tak. (シナモンロールを1つください)"
+      ]
+    },
+    {
+      "id": "da-c03",
+      "scene": "cafe",
+      "text": "Jeg tager den med.",
+      "ja": "持ち帰りでお願いします。",
+      "textbook": "Det skal være til at tage med.",
+      "pronunciationTip": "ヤイ ター デン メ",
+      "nuance": "「店内ですか、お持ち帰りですか？」と聞かれたときのシンプルで自然な返事。",
+      "casual": 2,
+      "alt": [
+        "Her, tak. (店内でお願いします)",
+        "Til at tage med. (テイクアウトで)"
+      ]
+    },
+    {
+      "id": "da-c04",
+      "scene": "cafe",
+      "text": "Har I havremælk?",
+      "ja": "オーツミルクはありますか？",
+      "textbook": "Kan jeg få det med havremælk?",
+      "pronunciationTip": "ハー イ ハヴレメルク？",
+      "nuance": "北欧のカフェでは定番の質問。I（イ）はお店の人たちを指す複数形の「あなた方」です。",
+      "casual": 2,
+      "alt": [
+        "Gerne med havremælk! (オーツミルクでお願いします！)"
+      ]
+    },
+    {
+      "id": "da-c05",
+      "scene": "cafe",
+      "text": "Hvad kan du anbefale?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "Hvad vil du anbefale?",
+      "pronunciationTip": "ヴァ ケン ドゥ アンベファーレ？",
+      "nuance": "スモーブロー（オープンサンド）やペストリーで迷ったときに気さくに聞ける一言。",
+      "casual": 2,
+      "alt": [
+        "Hvad er jeres bedste? (一番のおすすめはどれですか？)"
+      ]
+    },
+    {
+      "id": "da-c06",
+      "scene": "cafe",
+      "text": "Et bord til to, tak.",
+      "ja": "2人用の席をお願いします。",
+      "textbook": "Vi vil gerne have et bord til to.",
+      "pronunciationTip": "エット ボーア ティル トー、タック",
+      "nuance": "レストランやカフェの入店時にそのまま使える定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Har I et ledigt bord? (空いている席はありますか？)"
+      ]
+    },
+    {
+      "id": "da-c07",
+      "scene": "cafe",
+      "text": "Må vi få lidt vand?",
+      "ja": "お水を少しいただけますか？",
+      "textbook": "Kan vi få et glas vand, tak?",
+      "pronunciationTip": "モー ヴィ フォー リット ヴァン？",
+      "nuance": "レストランでお水を頼むときの丁寧で自然な言い方。",
+      "casual": 1,
+      "alt": [
+        "Et glas vand, tak. (お水を1杯ください)"
+      ]
+    },
+    {
+      "id": "da-c08",
+      "scene": "cafe",
+      "text": "Det smager virkelig godt!",
+      "ja": "これ、本当においしいです！",
+      "textbook": "Maden smager meget godt.",
+      "pronunciationTip": "デ スマーア ヴィアケリ ゴット！",
+      "nuance": "焼きたてのデニッシュや料理を褒めるときの王道表現。",
+      "casual": 2,
+      "alt": [
+        "Det er super lækkert! (めっちゃ美味しい！)",
+        "Tak for mad! (ごちそうさまでした！)"
+      ]
+    },
+    {
+      "id": "da-c09",
+      "scene": "cafe",
+      "text": "Må vi bede om regningen?",
+      "ja": "お会計をお願いできますか？",
+      "textbook": "Vi vil gerne betale nu.",
+      "pronunciationTip": "モー ヴィ ベー オム ライニンゲン？",
+      "nuance": "テーブルでスマートにお会計を頼むときの丁寧な定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Kan vi betale? (お会計できますか？)"
+      ]
+    },
+    {
+      "id": "da-c10",
+      "scene": "cafe",
+      "text": "Kan vi betale hver for sig?",
+      "ja": "別々に払えますか？",
+      "textbook": "Er det muligt at dele regningen?",
+      "pronunciationTip": "ケン ヴィ ベターレ ヴェア フォー サイ？",
+      "nuance": "キャッシュレスが進むコペンハーゲンでは個別決済もスムーズに対応してくれます。",
+      "casual": 2,
+      "alt": [
+        "Kan vi dele regningen? (割り勘できますか？)"
+      ]
+    },
+    {
+      "id": "da-t01",
+      "scene": "travel",
+      "text": "Hvor kan man leje en cykel?",
+      "ja": "どこで自転車を借りられますか？",
+      "textbook": "Hvor ligger cykeludlejningen?",
+      "pronunciationTip": "ヴォー ケン マン ライエ エン スュケル？",
+      "nuance": "自転車天国コペンハーゲンならではの必須フレーズ。街歩きが一気に楽しくなります。",
+      "casual": 1,
+      "alt": [
+        "Hvor er cykelstien? (自転車専用レーンはどこですか？)"
+      ]
+    },
+    {
+      "id": "da-t02",
+      "scene": "travel",
+      "text": "Hvor ligger nærmeste metro?",
+      "ja": "一番近いメトロの駅はどこですか？",
+      "textbook": "Hvor ligger den nærmeste metrostation?",
+      "pronunciationTip": "ヴォー リッガー ネアメステ メトロ？",
+      "nuance": "24時間運行の便利なコペンハーゲン・メトロを探すときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Kører dette tog til centrum? (この電車は中心部へ行きますか？)"
+      ]
+    },
+    {
+      "id": "da-t03",
+      "scene": "travel",
+      "text": "En billet til lufthavnen, tak.",
+      "ja": "空港までの切符を1枚ください。",
+      "textbook": "Jeg vil gerne købe en billet til lufthavnen.",
+      "pronunciationTip": "エン ビレット ティル ルフトハヴネン、タック",
+      "nuance": "コペンハーゲン中央駅などから空港へ向かうときに使えるシンプルな注文表現。",
+      "casual": 1,
+      "alt": [
+        "En billet til Nyhavn, tak. (ニューハウンまで1枚ください)"
+      ]
+    },
+    {
+      "id": "da-t04",
+      "scene": "travel",
+      "text": "Jeg kigger bare lidt.",
+      "ja": "ちょっと見ているだけです。",
+      "textbook": "Jeg ser bare lidt rundt, tak.",
+      "pronunciationTip": "ヤイ キッガー バー リット",
+      "nuance": "北欧インテリアや雑貨のお店で店員さんに声をかけられたときの自然な返事。",
+      "casual": 2,
+      "alt": [
+        "Bare kigger, tak! (見てるだけです、ありがとう！)"
+      ]
+    },
+    {
+      "id": "da-t05",
+      "scene": "travel",
+      "text": "Hvad koster den her?",
+      "ja": "これはいくらですか？",
+      "textbook": "Hvor meget koster denne?",
+      "pronunciationTip": "ヴァ コステル デン ヘア？",
+      "nuance": "目の前の商品を指しながら値段を聞くときのコペンハーゲン流の自然な言い方。",
+      "casual": 1,
+      "alt": [
+        "Hvor meget koster den? (それはいくらですか？)"
+      ]
+    },
+    {
+      "id": "da-t06",
+      "scene": "travel",
+      "text": "Må jeg prøve den her?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "Kan jeg prøve denne?",
+      "pronunciationTip": "モー ヤイ プルヴェ デン ヘア？",
+      "nuance": "アパレルショップで試着をお願いするときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Har I den i en anden størrelse? (これの違うサイズはありますか？)"
+      ]
+    },
+    {
+      "id": "da-t07",
+      "scene": "travel",
+      "text": "Kan jeg betale med kort?",
+      "ja": "カードで払えますか？",
+      "textbook": "Tager I imod kort?",
+      "pronunciationTip": "ケン ヤイ ベターレ メ コルト？",
+      "nuance": "デンマークは超キャッシュレス社会ですが、蚤の市などで念のため聞くときに便利です。",
+      "casual": 1,
+      "alt": [
+        "Tager I kort? (カード使えますか？)"
+      ]
+    },
+    {
+      "id": "da-t08",
+      "scene": "travel",
+      "text": "Vil du tage et billede af os?",
+      "ja": "私たちの写真を撮ってもらえますか？",
+      "textbook": "Kunne du tage et billede af os?",
+      "pronunciationTip": "ヴィル ドゥ ター エット ビレデ ア オス？",
+      "nuance": "ニューハウンのカラフルな運河沿いや人魚姫像の前で活躍する一言。",
+      "casual": 2,
+      "alt": [
+        "Må jeg bede dig om at tage et billede? (写真をお願いしてもいいですか？)"
+      ]
+    },
+    {
+      "id": "da-t09",
+      "scene": "travel",
+      "text": "Hvor er toilettet?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Undskyld, hvor finder jeg toilettet?",
+      "pronunciationTip": "ヴォー エア トアレッテ？",
+      "nuance": "カフェ・美術館・駅で使える必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Undskyld, hvor ligger toilettet? (すみません、お手洗いはどこですか？)"
+      ]
+    },
+    {
+      "id": "da-t10",
+      "scene": "travel",
+      "text": "Kan man gå derhen?",
+      "ja": "そこへは歩いて行けますか？",
+      "textbook": "Er det inden for gåafstand?",
+      "pronunciationTip": "ケン マン ゴー デアヘン？",
+      "nuance": "コンパクトで歩きやすいコペンハーゲンの街歩きで重宝する一言。",
+      "casual": 2,
+      "alt": [
+        "Hvor langt er der? (どのくらい遠いですか？)"
+      ]
+    },
+    {
+      "id": "da-q01",
+      "scene": "requests",
+      "text": "Kan du hjælpe mig lidt?",
+      "ja": "ちょっと手伝ってもらえますか？",
+      "textbook": "Kunne du hjælpe mig?",
+      "pronunciationTip": "ケン ドゥ イェルペ マイ リット？",
+      "nuance": "lidt（ちょっと）を添えることで、デンマークらしく控えめで親しみやすいお願いになります。",
+      "casual": 2,
+      "alt": [
+        "Undskyld, kan du hjælpe mig? (すみません、助けてもらえますか？)"
+      ]
+    },
+    {
+      "id": "da-q02",
+      "scene": "requests",
+      "text": "Skal vi tage en kop kaffe?",
+      "ja": "コーヒーでも行かない？",
+      "textbook": "Har du lyst til at drikke kaffe sammen?",
+      "pronunciationTip": "スケル ヴィ ター エン コップ カッフェ？",
+      "nuance": "友達や知り合いを気軽に誘うときの王道フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Har du lyst til en kaffe? (コーヒーどう？)"
+      ]
+    },
+    {
+      "id": "da-q03",
+      "scene": "requests",
+      "text": "Skal vi gå en tur?",
+      "ja": "一緒に散歩しない？",
+      "textbook": "Vil du gå en tur med mig?",
+      "pronunciationTip": "スケル ヴィ ゴー エン トゥア？",
+      "nuance": "運河沿いや公園をゆっくり歩く「ヒュッゲな散歩」に誘う定番の一言。",
+      "casual": 2,
+      "alt": [
+        "Skal vi cykle en tur? (一緒にサイクリングしない？)"
+      ]
+    },
+    {
+      "id": "da-q04",
+      "scene": "requests",
+      "text": "Ja, meget gerne!",
+      "ja": "はい、ぜひ！",
+      "textbook": "Ja, det vil jeg meget gerne.",
+      "pronunciationTip": "ヤー、マイエト ゲアネ！",
+      "nuance": "誘いやサービスに対して「喜んで！」とスマートに応える魔法のフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Ja, helt sikkert! (うん、もちろん！)"
+      ]
+    },
+    {
+      "id": "da-q05",
+      "scene": "requests",
+      "text": "Ellers tak!",
+      "ja": "いいえ、結構です（お気遣いありがとう）。",
+      "textbook": "Nej tak.",
+      "pronunciationTip": "エッレルシュ タック！",
+      "nuance": "袋やレシート、追加注文などを感じよく断るときにネイティブが必ず使う表現。",
+      "casual": 1,
+      "alt": [
+        "Nej tak, det er fint. (いいえ、大丈夫です)"
+      ]
+    },
+    {
+      "id": "da-q06",
+      "scene": "requests",
+      "text": "Desværre kan jeg ikke i dag.",
+      "ja": "あいにく今日は行けないんだ。",
+      "textbook": "Jeg har desværre ikke mulighed i dag.",
+      "pronunciationTip": "デスヴェア ケン ヤイ イッケ イ ダー",
+      "nuance": "desværre（残念ながら）を添えることで、角を立てずに予定を断れます。",
+      "casual": 2,
+      "alt": [
+        "Måske en anden gang! (また今度ね！)"
+      ]
+    },
+    {
+      "id": "da-q07",
+      "scene": "requests",
+      "text": "Er der ledigt her?",
+      "ja": "ここ空いていますか？",
+      "textbook": "Er denne plads ledig?",
+      "pronunciationTip": "エア デア レーディト ヘア？",
+      "nuance": "カフェやメトロで空席を確認するときの短くて自然なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Må jeg sidde her? (ここに座ってもいいですか？)"
+      ]
+    },
+    {
+      "id": "da-q08",
+      "scene": "requests",
+      "text": "Kan du skrive til mig?",
+      "ja": "メッセージ送ってくれる？",
+      "textbook": "Kan du sende mig en besked?",
+      "pronunciationTip": "ケン ドゥ スクリーヴェ ティル マイ？",
+      "nuance": "待ち合わせ時間やおすすめのお店のリンクを送ってほしいときの日常表現。",
+      "casual": 2,
+      "alt": [
+        "Skriv lige til mig! (ちょっと連絡してね！)"
+      ]
+    },
+    {
+      "id": "da-q09",
+      "scene": "requests",
+      "text": "Hvad med i morgen?",
+      "ja": "明日はどう？",
+      "textbook": "Passer det dig i morgen?",
+      "pronunciationTip": "ヴァ メ イ モーン？",
+      "nuance": "予定を合わせるときの万能表現。i morgen を på lørdag（土曜）などに変えて使えます。",
+      "casual": 2,
+      "alt": [
+        "Passer det i morgen? (明日都合いい？)"
+      ]
+    },
+    {
+      "id": "da-q10",
+      "scene": "requests",
+      "text": "Vil du lige vente et øjeblik?",
+      "ja": "ちょっとだけ待ってくれる？",
+      "textbook": "Vent et øjeblik, tak.",
+      "pronunciationTip": "ヴィル ドゥ リー ヴェンテ エット オイェブリック？",
+      "nuance": "デンマーク語特有の柔らかなクッション語「lige（ちょっと）」を入れた自然なお願い。",
+      "casual": 2,
+      "alt": [
+        "Lige et øjeblik! (ちょっと待ってね！)"
+      ]
+    },
+    {
+      "id": "da-f01",
+      "scene": "feelings",
+      "text": "Jeg glæder mig!",
+      "ja": "すごく楽しみ！",
+      "textbook": "Jeg ser frem til det.",
+      "pronunciationTip": "ヤイ グレーデル マイ！",
+      "nuance": "旅行やイベント、友達との再会を楽しみにしている気持ちを伝える超定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Jeg glæder mig så meget! (めちゃくちゃ楽しみ！)"
+      ]
+    },
+    {
+      "id": "da-f02",
+      "scene": "feelings",
+      "text": "Hvor ærgerligt!",
+      "ja": "それは残念だね…",
+      "textbook": "Det er meget synd.",
+      "pronunciationTip": "ヴォー エアルゲリト！",
+      "nuance": "雨が降ったときやお店が閉まっていたときなど、残念な気持ちに共感する一言。",
+      "casual": 2,
+      "alt": [
+        "Øv! (あーあ、残念！・超カジュアル)"
+      ]
+    },
+    {
+      "id": "da-f03",
+      "scene": "feelings",
+      "text": "Det gør ikke noget!",
+      "ja": "全然大丈夫だよ！気にしないで！",
+      "textbook": "Det gør ingenting.",
+      "pronunciationTip": "デ ゲア イッケ ノーエト！",
+      "nuance": "相手が謝ったときに温かくフォローする最強フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Tænk ikke på det! (気にしないで！)",
+        "Det er helt fint! (全然大丈夫だよ！)"
+      ]
+    },
+    {
+      "id": "da-f04",
+      "scene": "feelings",
+      "text": "Undskyld, jeg er lidt forsinket.",
+      "ja": "ごめん、少し遅れちゃった。",
+      "textbook": "Jeg beklager forsinkelsen.",
+      "pronunciationTip": "ウンスキュル、ヤイ エア リット フォシンケト",
+      "nuance": "待ち合わせに遅れたときの丁寧で誠実な謝罪。デンマークも時間厳守の文化です。",
+      "casual": 1,
+      "alt": [
+        "Sorry, jeg kommer lidt sent! (ごめん、ちょっと遅れた！・カジュアル)"
+      ]
+    },
+    {
+      "id": "da-f05",
+      "scene": "feelings",
+      "text": "Jeg er så træt i dag.",
+      "ja": "今日はすごく疲れたよ。",
+      "textbook": "Jeg føler mig meget træt i dag.",
+      "pronunciationTip": "ヤイ エア ソー トレット イ ダー",
+      "nuance": "たくさん歩いたりサイクリングしたりした日の終わりにポロッとこぼす本音。",
+      "casual": 2,
+      "alt": [
+        "Jeg er helt færdig! (もうヘトヘトだよ！)"
+      ]
+    },
+    {
+      "id": "da-f06",
+      "scene": "feelings",
+      "text": "Hvor er her smukt!",
+      "ja": "ここ、なんて美しいの！",
+      "textbook": "Her er meget smukt.",
+      "pronunciationTip": "ヴォー エア ヘア スムクト！",
+      "nuance": "ニューハウンの街並みや公園、北欧建築に感動したときにそのまま使える一言。",
+      "casual": 2,
+      "alt": [
+        "Hvor er det flot! (すごく素敵だね！)"
+      ]
+    },
+    {
+      "id": "da-f07",
+      "scene": "feelings",
+      "text": "Tillykke!",
+      "ja": "おめでとう！",
+      "textbook": "Hjerteligt tillykke!",
+      "pronunciationTip": "ティリュッケ！",
+      "nuance": "誕生日やお祝いごと全般に使う明るい一言。誕生日は Tillykke med fødselsdagen!。",
+      "casual": 1,
+      "alt": [
+        "Tillykke med dagen! (お誕生日おめでとう！)"
+      ]
+    },
+    {
+      "id": "da-f08",
+      "scene": "feelings",
+      "text": "Held og lykke!",
+      "ja": "頑張ってね！幸運を祈るよ！",
+      "textbook": "Jeg ønsker dig held og lykke.",
+      "pronunciationTip": "ヘル オ リュッケ！",
+      "nuance": "試験・仕事・新しい挑戦を応援するときの温かい定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "God tur! (良い旅を！)"
+      ]
+    },
+    {
+      "id": "da-f09",
+      "scene": "feelings",
+      "text": "Hvor er du sød!",
+      "ja": "すごく優しいね！ありがとう！",
+      "textbook": "Det er meget venligt af dig.",
+      "pronunciationTip": "ヴォー エア ドゥ スード！",
+      "nuance": "親切にしてもらったときに感謝を伝えるデンマークらしいチャーミングな表現。",
+      "casual": 2,
+      "alt": [
+        "Tusind tak, hvor sødt! (本当にありがとう、優しいね！)"
+      ]
+    },
+    {
+      "id": "da-f10",
+      "scene": "feelings",
+      "text": "Jeg elsker København!",
+      "ja": "コペンハーゲンが大好きです！",
+      "textbook": "Jeg holder meget af København.",
+      "pronunciationTip": "ヤイ エルスケル クブンハウン！",
+      "nuance": "現地の人に言うと笑顔になる一言。København を Danmark や byen（この街）に変えてもOK。",
+      "casual": 2,
+      "alt": [
+        "Jeg elsker Danmark! (デンマークが大好きです！)"
+      ]
+    },
+    {
+      "id": "da-s01",
+      "scene": "social",
+      "text": "Hvor kommer du fra?",
+      "ja": "出身はどこですか？",
+      "textbook": "Hvilket land kommer du fra?",
+      "pronunciationTip": "ヴォー コンメル ドゥ フラー？",
+      "nuance": "初対面の雑談で必ず出る質問。自分の出身は Jeg kommer fra Japan. と答えます。",
+      "casual": 2,
+      "alt": [
+        "Bor du her i København? (コペンハーゲンに住んでいるの？)"
+      ]
+    },
+    {
+      "id": "da-s02",
+      "scene": "social",
+      "text": "Jeg lærer dansk lige nu.",
+      "ja": "今デンマーク語を勉強中なんです。",
+      "textbook": "Jeg studerer dansk.",
+      "pronunciationTip": "ヤイ レーア ダンスク リー ヌー",
+      "nuance": "発音が難しいことで有名なデンマーク語を学んでいると伝えると、とても歓迎されます。",
+      "casual": 2,
+      "alt": [
+        "Jeg øver mig på dansk! (デンマーク語を練習中なの！)"
+      ]
+    },
+    {
+      "id": "da-s03",
+      "scene": "social",
+      "text": "Hvad laver du i din fritid?",
+      "ja": "休みの日は何をしているの？",
+      "textbook": "Hvad er dine hobbyer?",
+      "pronunciationTip": "ヴァ ラーヴェル ドゥ イ ディン フリティー？",
+      "nuance": "趣味や休日の過ごし方を聞く自然な言い方。",
+      "casual": 2,
+      "alt": [
+        "Hvad kan du lide at lave? (何をするのが好き？)"
+      ]
+    },
+    {
+      "id": "da-s04",
+      "scene": "social",
+      "text": "Er du på Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "Har du en Instagram-profil?",
+      "pronunciationTip": "エア ドゥ ポー インスタグラム？",
+      "nuance": "仲良くなった相手とSNSを交換するときの定番フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Må jeg følge dig på Instagram? (インスタフォローしてもいい？)"
+      ]
+    },
+    {
+      "id": "da-s05",
+      "scene": "social",
+      "text": "Det var super hyggeligt i dag!",
+      "ja": "今日すごく楽しかった（ヒュッゲだった）！",
+      "textbook": "Jeg havde en meget hyggelig dag.",
+      "pronunciationTip": "デ ヴァ スーペル ヒュッゲリト イ ダー！",
+      "nuance": "友達と過ごしたあとの最高の褒め言葉。別れ際やメッセージにもぴったり。",
+      "casual": 2,
+      "alt": [
+        "Jeg har haft det så hyggeligt! (本当に楽しい時間だったよ！)"
+      ]
+    },
+    {
+      "id": "da-s06",
+      "scene": "social",
+      "text": "Har du nogle gode tips?",
+      "ja": "おすすめのスポットはある？",
+      "textbook": "Kan du anbefale nogle gode steder?",
+      "pronunciationTip": "ハー ドゥ ノーレ ゴーエ ティップス？",
+      "nuance": "地元の人から隠れ家ベーカリーや素敵なカフェを教えてもらうときの定番。",
+      "casual": 2,
+      "alt": [
+        "Kender du en god café her? (この辺にいいカフェ知ってる？)"
+      ]
+    },
+    {
+      "id": "da-s07",
+      "scene": "social",
+      "text": "Jeg elsker din stil!",
+      "ja": "ファッション素敵だね！",
+      "textbook": "Du har en rigtig flot stil.",
+      "pronunciationTip": "ヤイ エルスケル ディン スティール！",
+      "nuance": "コペンハーゲンの洗練された北欧ファッションを褒めて距離を縮める一言。",
+      "casual": 2,
+      "alt": [
+        "Flot jakke! (素敵なジャケットだね！)"
+      ]
+    },
+    {
+      "id": "da-s08",
+      "scene": "social",
+      "text": "Har du været i Japan?",
+      "ja": "日本に行ったことはある？",
+      "textbook": "Har du nogensinde besøgt Japan?",
+      "pronunciationTip": "ハー ドゥ ヴェアエト イ ヤーパン？",
+      "nuance": "日本のデザインや食文化に憧れるデンマーク人は多く、話が弾む鉄板トピックです。",
+      "casual": 2,
+      "alt": [
+        "Kunne du tænke dig at besøge Japan? (日本に行ってみたい？)"
+      ]
+    },
+    {
+      "id": "da-s09",
+      "scene": "social",
+      "text": "Lad os holde kontakten!",
+      "ja": "また連絡取り合おうね！",
+      "textbook": "Vi må holde kontakten.",
+      "pronunciationTip": "ラ オス ホッレ コンタクテン！",
+      "nuance": "イベントや旅先で仲良くなった相手との別れ際にかける温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Vi ses snart igen! (またすぐ会おうね！)"
+      ]
+    },
+    {
+      "id": "da-s10",
+      "scene": "social",
+      "text": "Skål!",
+      "ja": "乾杯！",
+      "textbook": "Skål!",
+      "pronunciationTip": "スコール！",
+      "nuance": "デンマークの乾杯の合図。クラフトビールやワインを片手に目を合わせて言います。",
+      "casual": 2,
+      "alt": [
+        "Skål og velkommen! (乾杯、ようこそ！)"
+      ]
+    },
+    {
+      "id": "da-b01",
+      "scene": "trouble",
+      "text": "Undskyld, kan du gentage det?",
+      "ja": "すみません、もう一度言っていただけますか？",
+      "textbook": "Vil du sige det en gang til?",
+      "pronunciationTip": "ウンスキュル、ケン ドゥ ゲンターエ デ？",
+      "nuance": "聞き取れなかったときに丁寧に聞き返す基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Hvad sagde du? (なんて言った？・カジュアル)"
+      ]
+    },
+    {
+      "id": "da-b02",
+      "scene": "trouble",
+      "text": "Kan du tale lidt langsommere?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Vil du venligst tale langsommere?",
+      "pronunciationTip": "ケン ドゥ ターレ リット ラングソンメア？",
+      "nuance": "デンマーク語は音がつながって速く聞こえるので、覚えておくと本当に安心な一言。",
+      "casual": 1,
+      "alt": [
+        "Lidt langsommere, tak! (少しゆっくりお願いします！)"
+      ]
+    },
+    {
+      "id": "da-b03",
+      "scene": "trouble",
+      "text": "Hvad betyder det?",
+      "ja": "それはどういう意味ですか？",
+      "textbook": "Hvad betyder dette ord?",
+      "pronunciationTip": "ヴァ ベテューデル デ？",
+      "nuance": "知らない単語やメニュー名に出会ったときにすぐ使える便利な質問。",
+      "casual": 2,
+      "alt": [
+        "Hvad hedder det på dansk? (デンマーク語で何と言いますか？)"
+      ]
+    },
+    {
+      "id": "da-b04",
+      "scene": "trouble",
+      "text": "Jeg forstår det ikke helt.",
+      "ja": "ちょっとよく分かりません。",
+      "textbook": "Jeg forstår ikke.",
+      "pronunciationTip": "ヤイ フォストー デ イッケ ヘルト",
+      "nuance": "helt（完全には）を付けることで、柔らかく聞き返しやすい雰囲気になります。",
+      "casual": 2,
+      "alt": [
+        "Jeg forstår ikke. (わかりません)"
+      ]
+    },
+    {
+      "id": "da-b05",
+      "scene": "trouble",
+      "text": "Vent lige lidt!",
+      "ja": "ちょっと待って！",
+      "textbook": "Et øjeblik, tak.",
+      "pronunciationTip": "ヴェント リー リット！",
+      "nuance": "言葉を探しているときや荷物を出したいときの自然なつなぎ表現。",
+      "casual": 2,
+      "alt": [
+        "Et øjeblik! (少々お待ちください！・丁寧)"
+      ]
+    },
+    {
+      "id": "da-b06",
+      "scene": "trouble",
+      "text": "Lad mig lige tænke...",
+      "ja": "ちょっと考えさせて…",
+      "textbook": "Jeg skal lige tænke mig om.",
+      "pronunciationTip": "ラ マイ リー テンケ…",
+      "nuance": "返事に迷ったときに沈黙をスマートに埋めてくれるネイティブらしい一言。",
+      "casual": 2,
+      "alt": [
+        "Godt spørgsmål! (いい質問だね！)"
+      ]
+    },
+    {
+      "id": "da-b07",
+      "scene": "trouble",
+      "text": "Altså...",
+      "ja": "えっとね…／つまり…",
+      "textbook": "Det vil sige...",
+      "pronunciationTip": "アルソ…",
+      "nuance": "デンマーク人が文頭でよく使うつなぎ言葉。会話のリズムがグッと自然になります。",
+      "casual": 3,
+      "alt": [
+        "Ligesom... (なんか…・口語)"
+      ]
+    },
+    {
+      "id": "da-b08",
+      "scene": "trouble",
+      "text": "Forresten...",
+      "ja": "ところでさ…",
+      "textbook": "Apropos...",
+      "pronunciationTip": "フォッレステン…",
+      "nuance": "話題を変えたいときや、ふと思い出したことを伝えるときの定番ワード。",
+      "casual": 2,
+      "alt": [
+        "Nå ja, forresten! (あ、そういえば！)"
+      ]
+    },
+    {
+      "id": "da-b09",
+      "scene": "trouble",
+      "text": "Kan du skrive det ned?",
+      "ja": "それを書いてもらえますか？",
+      "textbook": "Vil du skrive det ned for mig?",
+      "pronunciationTip": "ケン ドゥ スクリーヴェ デ ネー？",
+      "nuance": "デンマーク語は綴りと発音が違うことが多いので、書いてもらうのが一番確実です。",
+      "casual": 1,
+      "alt": [
+        "Hvordan staver man til det? (どう綴りますか？)"
+      ]
+    },
+    {
+      "id": "da-b10",
+      "scene": "trouble",
+      "text": "Jeg er faret vild.",
+      "ja": "道に迷ってしまいました。",
+      "textbook": "Jeg kan ikke finde vej.",
+      "pronunciationTip": "ヤイ エア ファーレト ヴィル",
+      "nuance": "街歩きで迷ったときに助けを求める表現。コペンハーゲンの人は親切に教えてくれます。",
+      "casual": 1,
+      "alt": [
+        "Kan du vise mig vej? (道を教えてもらえますか？)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "da-basic-01",
+      "scene": "basics",
+      "text": "Hej!",
+      "ja": "こんにちは！／やあ！",
+      "textbook": "Goddag.",
+      "pronunciationTip": "ハイ！",
+      "nuance": "朝昼晩いつでも、お店でも友達同士でも使えるデンマークの基本挨拶。",
+      "casual": 1,
+      "alt": [
+        "Hallo! (ハロー！)",
+        "Godmorgen! (おはよう！)"
+      ]
+    },
+    {
+      "id": "da-basic-02",
+      "scene": "basics",
+      "text": "Tusind tak!",
+      "ja": "本当にありがとう！",
+      "textbook": "Mange tak.",
+      "pronunciationTip": "トゥーセン タック！",
+      "nuance": "直訳は「千のありがとう」。日常では Tak（タック）だけでも十分丁寧です。",
+      "casual": 1,
+      "alt": [
+        "Tak! (ありがとう！)",
+        "Mange tak! (どうもありがとう！)"
+      ]
+    },
+    {
+      "id": "da-basic-03",
+      "scene": "basics",
+      "text": "Selv tak!",
+      "ja": "どういたしまして！",
+      "textbook": "Det var så lidt.",
+      "pronunciationTip": "セル タック！",
+      "nuance": "「ありがとう」に対して一番よく返される自然な一言。直訳は「こちらこそありがとう」。",
+      "casual": 1,
+      "alt": [
+        "Det var så lidt! (どういたしまして！)"
+      ]
+    },
+    {
+      "id": "da-basic-04",
+      "scene": "basics",
+      "text": "Undskyld!",
+      "ja": "すみません！／ごめんなさい！",
+      "textbook": "Undskyld mig.",
+      "pronunciationTip": "ウンスキュル！",
+      "nuance": "呼びかけ・人混みを通るとき・謝罪まで幅広く使える超必須ワード。",
+      "casual": 1,
+      "alt": [
+        "Beklager! (申し訳ありません)"
+      ]
+    },
+    {
+      "id": "da-basic-05",
+      "scene": "basics",
+      "text": "Værsgo!",
+      "ja": "はい、どうぞ！",
+      "textbook": "Vær så god.",
+      "pronunciationTip": "ヴェアスゴー！",
+      "nuance": "カフェやショップで物を渡すときに必ず添えられる一言。Vær så god の口語・定着表記です。",
+      "casual": 1,
+      "alt": [
+        "Vær så god! (どうぞ！・丁寧)"
+      ]
+    },
+    {
+      "id": "da-basic-06",
+      "scene": "basics",
+      "text": "Ja, tak.",
+      "ja": "はい、お願いします。",
+      "textbook": "Ja. / Nej.",
+      "pronunciationTip": "ヤー、タック",
+      "nuance": "基本の返事。肯定は Ja, tak（ヤー、タック）、否定は Nej, tak（ナイ、タック）。",
+      "casual": 1,
+      "alt": [
+        "Nej, tak. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "da-basic-07",
+      "scene": "basics",
+      "text": "Det er lækkert!",
+      "ja": "おいしいです！",
+      "textbook": "Det smager godt.",
+      "pronunciationTip": "デ エア レッケルト！",
+      "nuance": "パンやコーヒー、スモーブローを褒めるときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Det smager godt! (おいしいです！)"
+      ]
+    },
+    {
+      "id": "da-basic-08",
+      "scene": "basics",
+      "text": "Hvad koster det?",
+      "ja": "いくらですか？",
+      "textbook": "Hvor meget koster det?",
+      "pronunciationTip": "ヴァ コステル デ？",
+      "nuance": "雑貨屋さんやマーケットで値段を聞くときのシンプルで自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Hvor meget koster den her? (これいくらですか？)"
+      ]
+    },
+    {
+      "id": "da-basic-09",
+      "scene": "basics",
+      "text": "Det er fint!",
+      "ja": "大丈夫だよ！／それでいいよ！",
+      "textbook": "Det er i orden.",
+      "pronunciationTip": "デ エア フィント！",
+      "nuance": "「OK」「問題ないよ」「元気だよ」まで幅広く使える便利な一言。",
+      "casual": 2,
+      "alt": [
+        "Alt er godt! (全部順調だよ！)"
+      ]
+    },
+    {
+      "id": "da-basic-10",
+      "scene": "basics",
+      "text": "Farvel!",
+      "ja": "さようなら！",
+      "textbook": "Farvel.",
+      "pronunciationTip": "ファヴェル！",
+      "nuance": "別れ際の丁寧な基本挨拶。普段のお店や友達には Hej hej! や Vi ses! もよく使います。",
+      "casual": 1,
+      "alt": [
+        "Hej hej! (バイバイ！)",
+        "Vi ses! (またね！)"
+      ]
+    }
+  ]
+}

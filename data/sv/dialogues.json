@@ -1,0 +1,148 @@
+{
+  "dialogues": [
+    {
+      "id": "sv-fika",
+      "title": "ストックホルムでフィーカ(fika)注文",
+      "scene": "cafe",
+      "icon": "☕",
+      "level": "初級",
+      "setting": "ガムラスタンの居心地のいいカフェでコーヒーとシナモンロールを注文する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Hej! Vad får det lov att vara?",
+          "partnerJa": "こんにちは！何になさいますか？",
+          "userJa": "ドリップコーヒーを1ついただけますか？",
+          "userText": "Kan jag få en bryggkaffe, tack?",
+          "tip": "カン ヤー フォー エン ブリュッグカッフェ、タック？",
+          "accept": [
+            "kan jag fa en bryggkaffe tack",
+            "kan jag fa en bryggkaffe",
+            "en bryggkaffe tack"
+          ]
+        },
+        {
+          "partnerText": "Absolut! Något mer? En kanelbulle kanske?",
+          "partnerJa": "もちろんです！他には？シナモンロールはいかがですか？",
+          "userJa": "はい、シナモンロールを1つお願いします！店内で！",
+          "userText": "Ja, en kanelbulle, tack! Här, tack!",
+          "tip": "ヤー、エン カネールブッレ、タック！ヘール、タック！",
+          "accept": [
+            "ja en kanelbulle tack har tack",
+            "en kanelbulle tack",
+            "ja tack"
+          ]
+        },
+        {
+          "partnerText": "Varsågod! Ha en fin dag!",
+          "partnerJa": "はいどうぞ！よい一日を！",
+          "userJa": "ありがとう、あなたもね！",
+          "userText": "Tack så mycket! Tack detsamma!",
+          "tip": "タック ソー ミュッケ！タック デッサマ！",
+          "accept": [
+            "tack sa mycket tack detsamma",
+            "tack detsamma",
+            "tack sa mycket"
+          ]
+        }
+      ],
+      "closingText": "Tack, hej då!",
+      "closingJa": "ありがとう、またね！"
+    },
+    {
+      "id": "sv-friend",
+      "title": "セーデルマルムで友達とフィーカ交流",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "おしゃれエリア・セーデルマルムのカフェでスウェーデン人の友達と盛り上がる場面。",
+      "partnerName": "アストリッド",
+      "turns": [
+        {
+          "partnerText": "Tjena! Vad kul att ses! Hur är läget?",
+          "partnerJa": "やあ！会えて嬉しいよ！調子どう？",
+          "userJa": "元気だよ、ありがとう！ここすごく居心地いいね！",
+          "userText": "Bara bra, tack! Vad mysigt det är här!",
+          "tip": "バーラ ブラー、タック！ヴァ ミューシット デ エア ヘール！",
+          "accept": [
+            "bara bra tack vad mysigt det ar har",
+            "bara bra tack",
+            "vad mysigt"
+          ]
+        },
+        {
+          "partnerText": "Ja, precis! Du pratar jättebra svenska!",
+          "partnerJa": "そうそう！スウェーデン語すごく上手だね！",
+          "userJa": "ありがとう！スウェーデン語はまだ勉強中なんです。",
+          "userText": "Tack! Jag håller på att lära mig svenska.",
+          "tip": "タック！ヤー ホッレル ポー アット レーラ メイ スヴェンスカ",
+          "accept": [
+            "tack jag haller pa att lara mig svenska",
+            "jag haller pa att lara mig svenska"
+          ]
+        },
+        {
+          "partnerText": "Grymt! Ska vi ta en fika snart igen?",
+          "partnerJa": "すごいね！また近々フィーカしようよ！",
+          "userJa": "もちろん！すごくいいね！またすぐ会おうね！",
+          "userText": "Absolut! Det låter jättebra! Vi ses snart!",
+          "tip": "アブソリュート！デ ローテル イェッテブラー！ヴィ セース スナート！",
+          "accept": [
+            "absolut det later jattebra vi ses snart",
+            "absolut vi ses snart",
+            "vi ses snart"
+          ]
+        }
+      ],
+      "closingText": "Vi hörs! Hej då!",
+      "closingJa": "また連絡しようね！バイバイ！"
+    },
+    {
+      "id": "sv-shop",
+      "title": "北欧デザイン雑貨店でお買い物",
+      "scene": "travel",
+      "icon": "🛍️",
+      "level": "初級",
+      "setting": "ストックホルムの北欧デザイン雑貨店でアイテムの値段を聞いて購入する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Hej hej! Säg till om du behöver hjälp.",
+          "partnerJa": "こんにちは！何かお手伝いが必要なら声をかけてね。",
+          "userJa": "すみません、これいくらですか？",
+          "userText": "Ursäkta, vad kostar den här?",
+          "tip": "ウルシェクタ、ヴァ コスタル デン ヘール？",
+          "accept": [
+            "ursakta vad kostar den har",
+            "vad kostar den har"
+          ]
+        },
+        {
+          "partnerText": "Den kostar tvåhundra kronor.",
+          "partnerJa": "200クローナです。",
+          "userJa": "これにします、ありがとう！カードで払えますか？",
+          "userText": "Jag tar den här, tack! Kan jag betala med kort?",
+          "tip": "ヤー タール デン ヘール、タック！カン ヤー ベターラ メ コルト？",
+          "accept": [
+            "jag tar den har tack kan jag betala med kort",
+            "jag tar den har tack",
+            "kan jag betala med kort"
+          ]
+        },
+        {
+          "partnerText": "Självklart! Varsågod och tack så mycket!",
+          "partnerJa": "もちろんです！どうぞ、ありがとうございます！",
+          "userJa": "ありがとう！よい一日を！",
+          "userText": "Tack! Ha en fin dag!",
+          "tip": "タック！ハー エン フィーン ダーグ！",
+          "accept": [
+            "tack ha en fin dag",
+            "ha en fin dag"
+          ]
+        }
+      ],
+      "closingText": "Tack detsamma, hej då!",
+      "closingJa": "あなたもね、またどうぞ！"
+    }
+  ]
+}

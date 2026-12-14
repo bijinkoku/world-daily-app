@@ -1,0 +1,143 @@
+{
+  "dialogues": [
+    {
+      "id": "cs-cafe",
+      "title": "プラハのホスポダでビール注文",
+      "scene": "cafe",
+      "icon": "🍺",
+      "level": "初級",
+      "setting": "旧市街の老舗ビアホール（ホスポダ）でチェコビールを注文して乾杯する場面。",
+      "partnerName": "店員",
+      "turns": [
+        {
+          "partnerText": "Dobrý večer! Co si dáte k pití?",
+          "partnerJa": "こんばんは！お飲み物は何になさいますか？",
+          "userJa": "ビールを1杯お願いします。",
+          "userText": "Jedno pivo, prosím.",
+          "tip": "イェドノ ピヴォ、プロシーム",
+          "accept": [
+            "jedno pivo prosim",
+            "jedno pivo"
+          ]
+        },
+        {
+          "partnerText": "Velké, nebo malé?",
+          "partnerJa": "大きいサイズにしますか、小さいサイズにしますか？",
+          "userJa": "大きいサイズでお願いします！",
+          "userText": "Velké, prosím!",
+          "tip": "ヴェルケー、プロシーム！",
+          "accept": [
+            "velke prosim",
+            "velke"
+          ]
+        },
+        {
+          "partnerText": "Tady to máte! Na zdraví!",
+          "partnerJa": "はい、どうぞ！乾杯！",
+          "userJa": "ありがとうございます！乾杯！",
+          "userText": "Děkuji moc! Na zdraví!",
+          "tip": "ジェクイ モツ！ナ ズドラヴィー！",
+          "accept": [
+            "dekuji moc na zdravi",
+            "dekuji na zdravi",
+            "na zdravi"
+          ]
+        }
+      ],
+      "closingText": "Dobrou chuť a hezký večer!",
+      "closingJa": "ごゆっくりどうぞ、よい夜を！"
+    },
+    {
+      "id": "cs-friend",
+      "title": "プラハのカフェで友達と交流",
+      "scene": "social",
+      "icon": "🎉",
+      "level": "初級〜中級",
+      "setting": "おしゃれなカフェで隣り合ったチェコ人と話が弾み、インスタを交換する場面。",
+      "partnerName": "テレザ",
+      "turns": [
+        {
+          "partnerText": "Ahoj! Mluvíš moc hezky česky!",
+          "partnerJa": "やあ！チェコ語すごく上手だね！",
+          "userJa": "チェコ語はまだ勉強中なんです。",
+          "userText": "Teprve se učím česky.",
+          "tip": "テプルヴェ セ ウチーム チェスキ",
+          "accept": [
+            "teprve se ucim cesky",
+            "ucim se cesky"
+          ]
+        },
+        {
+          "partnerText": "To je super! Líbí se ti Praha?",
+          "partnerJa": "すごいね！プラハは気に入った？",
+          "userJa": "プラハがすごく気に入りました！本当にきれいです！",
+          "userText": "Praha se mi moc líbí! To je krása!",
+          "tip": "プラハ セ ミ モツ リービー！ト イェ クラーサ！",
+          "accept": [
+            "praha se mi moc libi to je krasa",
+            "praha se mi moc libi"
+          ]
+        },
+        {
+          "partnerText": "Máš Instagram? Můžeme zůstat v kontaktu!",
+          "partnerJa": "インスタやってる？また連絡しようよ！",
+          "userJa": "もちろん！了解！ありがとう！",
+          "userText": "Jasně! Díky moc!",
+          "tip": "ヤスニェ！ジーキ モツ！",
+          "accept": [
+            "jasne diky moc",
+            "jasne"
+          ]
+        }
+      ],
+      "closingText": "Super, tak zatím, měj se hezky!",
+      "closingJa": "最高、それじゃまたね、元気でね！"
+    },
+    {
+      "id": "cs-travel",
+      "title": "旧市街でカレル橋への道を聞く",
+      "scene": "travel",
+      "icon": "🏰",
+      "level": "初級",
+      "setting": "石畳の旧市街で地元の人にカレル橋への行き方を尋ねる場面。",
+      "partnerName": "地元の人",
+      "turns": [
+        {
+          "partnerText": "Dobrý den, můžu vám nějak pomoct?",
+          "partnerJa": "こんにちは、何かお手伝いしましょうか？",
+          "userJa": "すみません、カレル橋はどこですか？",
+          "userText": "Promiňte, kde je Karlův most?",
+          "tip": "プロミニテ、グデ イェ カルルーフ モスト？",
+          "accept": [
+            "prominte kde je karluv most",
+            "kde je karluv most"
+          ]
+        },
+        {
+          "partnerText": "Jděte pořád rovně a pak doleva. Je to asi pět minut pěšky.",
+          "partnerJa": "ずっとまっすぐ行って、それから左ですよ。歩いて5分くらいです。",
+          "userJa": "あ、分かりました！本当にありがとうございます！",
+          "userText": "Aha, už rozumím! Děkuji moc!",
+          "tip": "アハ、ウシュ ロズミーム！ジェクイ モツ！",
+          "accept": [
+            "aha uz rozumim dekuji moc",
+            "uz rozumim dekuji"
+          ]
+        },
+        {
+          "partnerText": "Není zač! Užijte si Prahu!",
+          "partnerJa": "どういたしまして！プラハを楽しんでくださいね！",
+          "userJa": "よい一日を！さようなら！",
+          "userText": "Hezký den! Na shledanou!",
+          "tip": "ヘスキー デン！ナ スフレダノウ！",
+          "accept": [
+            "hezky den na shledanou",
+            "hezky den"
+          ]
+        }
+      ],
+      "closingText": "Vám také hezký den, na shledanou!",
+      "closingJa": "あなたもよい一日を、さようなら！"
+    }
+  ]
+}

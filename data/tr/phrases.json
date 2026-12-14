@@ -1,0 +1,1318 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#e11d48",
+      "desc": "イスタンブールの日常で毎日飛び交う心地よいトルコ語の相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#06b6d4",
+      "desc": "Merhaba! や Kolay gelsin! などトルコ流の温かい挨拶"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・チャイ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "チャイやトルココーヒー、ロカンタでの注文＆お会計フレーズ"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・バザール・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "グランドバザール・トラム・写真のお願いなどトルコ旅表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "丁寧な敬語と親しみやすいカジュアルを使い分ける依頼・誘い"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・Geçmiş olsun（お大事に）など温かい感情表現"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "チャイを飲みながらの雑談やSNS交換で打ち解ける表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "聞き取れなかったときに丁寧に聞き返す・つなぐフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "tr-r01",
+      "scene": "reactions",
+      "text": "Tamam!",
+      "ja": "オッケー！了解！わかった！",
+      "textbook": "Tamam, anlaştık.",
+      "pronunciationTip": "タマム！",
+      "nuance": "トルコで1日に何十回も使う万能の「OK！」。語尾を少し上げれば「いいよね？」の確認にも使える。",
+      "casual": 2,
+      "alt": [
+        "Tamamdır! (了解だよ！)",
+        "Olur! (いいよ！それでいこう！)"
+      ]
+    },
+    {
+      "id": "tr-r02",
+      "scene": "reactions",
+      "text": "Aynen!",
+      "ja": "ほんとそれ！まったくその通り！",
+      "textbook": "Kesinlikle katılıyorum.",
+      "pronunciationTip": "アイネン！",
+      "nuance": "イスタンブールの若者から大人まで、強く共感するときに連発する超定番ネイティブ相づち。",
+      "casual": 3,
+      "alt": [
+        "Çok doğru! (本当にその通り！)",
+        "Haklısın! (君の言う通りだね！)"
+      ]
+    },
+    {
+      "id": "tr-r03",
+      "scene": "reactions",
+      "text": "Cidden mi?",
+      "ja": "マジで！？本当に！？",
+      "textbook": "Gerçekten mi?",
+      "pronunciationTip": "ジッデン ミ？",
+      "nuance": "友達同士で驚いたときのリアルな一言。丁寧な場面では Gerçekten mi? を使う。",
+      "casual": 3,
+      "alt": [
+        "Gerçekten mi? (本当ですか？・丁寧)",
+        "Yok artık! (うそでしょ！)"
+      ]
+    },
+    {
+      "id": "tr-r04",
+      "scene": "reactions",
+      "text": "Harika!",
+      "ja": "素晴らしい！最高だね！",
+      "textbook": "Çok güzel.",
+      "pronunciationTip": "ハーリカ！",
+      "nuance": "景色・料理・アイデアなど何でも明るく褒められる万能リアクション。",
+      "casual": 1,
+      "alt": [
+        "Süper! (スーパー！最高！)",
+        "Müthiş! (めちゃくちゃすごい！)"
+      ]
+    },
+    {
+      "id": "tr-r05",
+      "scene": "reactions",
+      "text": "Anladım!",
+      "ja": "なるほど！わかりました！",
+      "textbook": "Anladım, teşekkür ederim.",
+      "pronunciationTip": "アンラドゥム！",
+      "nuance": "説明を聞いて納得したときのクリアな相づち。ı（点なしi）は「ウ」と「イ」の中間音。",
+      "casual": 2,
+      "alt": [
+        "Şimdi anladım! (今わかりました！)",
+        "Anlaşıldı! (了解です！)"
+      ]
+    },
+    {
+      "id": "tr-r06",
+      "scene": "reactions",
+      "text": "Tabii ki!",
+      "ja": "もちろんです！当然だよ！",
+      "textbook": "Elbette.",
+      "pronunciationTip": "タビー キ！",
+      "nuance": "頼まれごとや質問に快く応じるときの定番。丁寧にもカジュアルにも使える。",
+      "casual": 1,
+      "alt": [
+        "Elbette! (もちろんです！・丁寧)",
+        "Tabii! (もちろん！)"
+      ]
+    },
+    {
+      "id": "tr-r07",
+      "scene": "reactions",
+      "text": "Çok güzel!",
+      "ja": "すごくいいね！きれい！美味しい！",
+      "textbook": "Bu çok güzel.",
+      "pronunciationTip": "チョク ギュゼル！",
+      "nuance": "美しい景色にも美味しい料理にも使えるトルコ語最強の褒め言葉。",
+      "casual": 1,
+      "alt": [
+        "Çok beğendim! (すごく気に入りました！)",
+        "Bayıldım! (もう虜になっちゃった！)"
+      ]
+    },
+    {
+      "id": "tr-r08",
+      "scene": "reactions",
+      "text": "Sağ ol!",
+      "ja": "ありがとう！助かるよ！",
+      "textbook": "Teşekkür ederim.",
+      "pronunciationTip": "サオール！",
+      "nuance": "Teşekkürler より親しみやすい感謝表現。直訳は「健康でいてね」。丁寧なら Sağ olun!。",
+      "casual": 2,
+      "alt": [
+        "Sağ olun! (ありがとうございます・丁寧)",
+        "Eyvallah! (ありがとう／了解！・粋な表現)"
+      ]
+    },
+    {
+      "id": "tr-r09",
+      "scene": "reactions",
+      "text": "Sorun değil!",
+      "ja": "問題ないよ！大丈夫だよ！",
+      "textbook": "Önemli değil.",
+      "pronunciationTip": "ソルン デイル！",
+      "nuance": "謝罪やお願いに対してスマートに「大丈夫！」と返す定番表現。ğ は発音せず前の母音を伸ばす。",
+      "casual": 2,
+      "alt": [
+        "Önemli değil! (気にしないで！)",
+        "Sıkıntı yok! (全然問題ないよ！)"
+      ]
+    },
+    {
+      "id": "tr-r10",
+      "scene": "reactions",
+      "text": "İyi fikir!",
+      "ja": "いいアイデアだね！",
+      "textbook": "Bu çok iyi bir fikir.",
+      "pronunciationTip": "イー フィキル！",
+      "nuance": "友達の提案に賛成するときの軽快な相づち。",
+      "casual": 2,
+      "alt": [
+        "Bence de! (私もそう思う！)",
+        "Neden olmasın! (いいね、やろうよ！)"
+      ]
+    },
+    {
+      "id": "tr-g01",
+      "scene": "greetings",
+      "text": "Merhaba! Nasılsınız?",
+      "ja": "こんにちは！お元気ですか？",
+      "textbook": "Merhaba, nasılsınız?",
+      "pronunciationTip": "メルハバ！ナスルスヌズ？",
+      "nuance": "時間帯を問わずお店や初対面で使える丁寧な基本挨拶。友達には Nasılsın?。",
+      "casual": 1,
+      "alt": [
+        "Selam! Nasılsın? (やあ！元気？・カジュアル)",
+        "İyiyim, teşekkürler! (元気です、ありがとう！・返事)"
+      ]
+    },
+    {
+      "id": "tr-g02",
+      "scene": "greetings",
+      "text": "Kolay gelsin!",
+      "ja": "お疲れさまです！（仕事がうまくいきますように）",
+      "textbook": "İyi çalışmalar.",
+      "pronunciationTip": "コライ ゲルシン！",
+      "nuance": "トルコ文化を象徴する最高の挨拶！お店の店員さん、運転手さん、掃除の人など働いている人全員に言える。",
+      "casual": 1,
+      "alt": [
+        "İyi çalışmalar! (お仕事がんばってください！)",
+        "Sağ olun, hoş geldiniz! (ありがとう、いらっしゃいませ！・返し)"
+      ]
+    },
+    {
+      "id": "tr-g03",
+      "scene": "greetings",
+      "text": "Günaydın!",
+      "ja": "おはようございます！",
+      "textbook": "Günaydın.",
+      "pronunciationTip": "ギュナイドゥン！",
+      "nuance": "直訳は「明るい日」。ホテルの朝食や朝のカフェで笑顔で交わしたい爽やかな挨拶。",
+      "casual": 1,
+      "alt": [
+        "Tünaydın! (こんにちは！・昼頃)",
+        "İyi günler! (よい一日を！／こんにちは！)"
+      ]
+    },
+    {
+      "id": "tr-g04",
+      "scene": "greetings",
+      "text": "Naber? Ne var ne yok?",
+      "ja": "最近どう？変わりない？",
+      "textbook": "Ne haber? Neler yapıyorsun?",
+      "pronunciationTip": "ナベール？ネ ヴァル ネ ヨク？",
+      "nuance": "Ne haber（何かニュースある？）が縮まった Naber? は友達同士の超定番スターター。返事は İyilik!。",
+      "casual": 3,
+      "alt": [
+        "İyilik, senden naber? (元気だよ、そっちは？・返事)",
+        "Her şey yolunda! (全部順調だよ！)"
+      ]
+    },
+    {
+      "id": "tr-g05",
+      "scene": "greetings",
+      "text": "Hoş bulduk!",
+      "ja": "お邪魔します！（歓迎ありがとう！）",
+      "textbook": "Hoş bulduk, teşekkür ederim.",
+      "pronunciationTip": "ホシュ ブルドゥク！",
+      "nuance": "お店や家で Hoş geldiniz!（いらっしゃいませ）と言われたときの完璧な返し。これを言うと現地人が驚くほど喜ぶ！",
+      "casual": 1,
+      "alt": [
+        "Hoş geldiniz! (いらっしゃいませ！)",
+        "Teşekkür ederim! (ありがとうございます！)"
+      ]
+    },
+    {
+      "id": "tr-g06",
+      "scene": "greetings",
+      "text": "İyi akşamlar!",
+      "ja": "こんばんは！／よい夜を！",
+      "textbook": "İyi akşamlar.",
+      "pronunciationTip": "イー アクシャムラル！",
+      "nuance": "夕方から夜にかけての挨拶にも、お店を出るときの別れ際にも使える万能フレーズ。",
+      "casual": 1,
+      "alt": [
+        "İyi geceler! (おやすみなさい！)",
+        "Tatlı rüyalar! (いい夢見てね！)"
+      ]
+    },
+    {
+      "id": "tr-g07",
+      "scene": "greetings",
+      "text": "Japonya'dan geliyorum.",
+      "ja": "日本から来ました。",
+      "textbook": "Ben Japonya'dan geliyorum.",
+      "pronunciationTip": "ジャポンヤダン ゲリヨルム",
+      "nuance": "親日国トルコでは、日本から来たと伝えた瞬間に笑顔でチャイをごちそうしてくれることも！",
+      "casual": 1,
+      "alt": [
+        "Ben Japonum. (私は日本人です)",
+        "Tanıştığımıza memnun oldum! (お会いできて嬉しいです！)"
+      ]
+    },
+    {
+      "id": "tr-g08",
+      "scene": "greetings",
+      "text": "Bugün hava çok güzel!",
+      "ja": "今日はすごくいい天気ですね！",
+      "textbook": "Bugün hava gerçekten çok güzel.",
+      "pronunciationTip": "ブギュン ハヴァ チョク ギュゼル！",
+      "nuance": "ボスポラス海峡沿いのカフェなどで気軽に話を始められる定番トーク。",
+      "casual": 1,
+      "alt": [
+        "Bugün biraz soğuk. (今日はちょっと寒いね)",
+        "Hava çok sıcak! (すごく暑いね！)"
+      ]
+    },
+    {
+      "id": "tr-g09",
+      "scene": "greetings",
+      "text": "Görüşürüz!",
+      "ja": "またね！また会いましょう！",
+      "textbook": "Tekrar görüşmek üzere.",
+      "pronunciationTip": "ギョリュシュリュズ！",
+      "nuance": "友達との別れ際の定番。少し難しい発音だが、口を丸めて言うのがコツ。",
+      "casual": 2,
+      "alt": [
+        "Sonra görüşürüz! (またあとでね！)",
+        "Kendine iyi bak! (体に気をつけてね！)"
+      ]
+    },
+    {
+      "id": "tr-g10",
+      "scene": "greetings",
+      "text": "Hoşça kalın!",
+      "ja": "さようなら！（お元気で！）",
+      "textbook": "Hoşça kalın.",
+      "pronunciationTip": "ホシュチャ カルン！",
+      "nuance": "去る側が言う丁寧な別れの挨拶。見送る側は Güle güle!（笑顔で行ってらっしゃい！）と返すのがトルコ流。",
+      "casual": 1,
+      "alt": [
+        "Güle güle! (さようなら！・見送る側)",
+        "İyi günler! (よい一日を！)"
+      ]
+    },
+    {
+      "id": "tr-c01",
+      "scene": "cafe",
+      "text": "Bir çay alabilir miyim?",
+      "ja": "チャイを1杯いただけますか？",
+      "textbook": "Bir bardak çay alabilir miyim, lütfen?",
+      "pronunciationTip": "ビル チャイ アラビリル ミイム？",
+      "nuance": "トルコの日常に欠かせないチューリップ型グラスの紅茶（チャイ）。alabilir miyim? は注文の万能形！",
+      "casual": 1,
+      "alt": [
+        "İki çay lütfen! (チャイを2つお願いします！)",
+        "Bir çay daha alabilir miyim? (チャイをもう1杯いただけますか？)"
+      ]
+    },
+    {
+      "id": "tr-c02",
+      "scene": "cafe",
+      "text": "Orta şekerli Türk kahvesi lütfen.",
+      "ja": "中くらいの甘さのトルココーヒーをお願いします。",
+      "textbook": "Bir orta şekerli Türk kahvesi alabilir miyim?",
+      "pronunciationTip": "オルタ シェケルリ テュルク カフヴェシ リュトフェン",
+      "nuance": "トルココーヒーは甘さを指定するのが通！sade（無糖）・az şekerli（微糖）・orta（中）・şekerli（甘め）。",
+      "casual": 1,
+      "alt": [
+        "Sade Türk kahvesi lütfen. (無糖のトルココーヒーをください)",
+        "Yanında su da alabilir miyim? (お水もいただけますか？)"
+      ]
+    },
+    {
+      "id": "tr-c03",
+      "scene": "cafe",
+      "text": "Elinize sağlık!",
+      "ja": "ごちそうさまでした！（とても美味しかったです！）",
+      "textbook": "Yemek çok lezzetliydi, elinize sağlık.",
+      "pronunciationTip": "エリニゼ サールク！",
+      "nuance": "直訳は「あなたの手に健康を」。料理を作ってくれたシェフや店員さん、ホストに贈るトルコ最高の褒め言葉！",
+      "casual": 1,
+      "alt": [
+        "Afiyet olsun! (召し上がれ！・食事中の挨拶)",
+        "Çok lezzetliydi! (すごく美味しかったです！)"
+      ]
+    },
+    {
+      "id": "tr-c04",
+      "scene": "cafe",
+      "text": "Hesap lütfen!",
+      "ja": "お会計をお願いします！",
+      "textbook": "Hesabı alabilir miyim, lütfen?",
+      "pronunciationTip": "ヘサップ リュトフェン！",
+      "nuance": "レストランやカフェでお会計を頼むときのシンプルで確実な定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Hesabı alabilir miyim? (お会計をいただけますか？・より丁寧)",
+        "Ayrı ayrı ödeyebilir miyiz? (別々に払えますか？)"
+      ]
+    },
+    {
+      "id": "tr-c05",
+      "scene": "cafe",
+      "text": "Paket yapabilir misiniz?",
+      "ja": "お持ち帰り用に包んでいただけますか？",
+      "textbook": "Bunu paket yapabilir misiniz?",
+      "pronunciationTip": "パケット ヤパビリル ミシニズ？",
+      "nuance": "バクラヴァやシミット、ケバブをテイクアウトしたいときの便利フレーズ。店内飲食は Burada yiyeceğim。",
+      "casual": 1,
+      "alt": [
+        "Paket olsun lütfen. (持ち帰りでお願いします)",
+        "Burada yiyeceğim. (ここで食べます)"
+      ]
+    },
+    {
+      "id": "tr-c06",
+      "scene": "cafe",
+      "text": "Ne önerirsiniz?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "Bize ne önerirsiniz?",
+      "pronunciationTip": "ネ エネリルシニズ？",
+      "nuance": "ロカンタ（大衆食堂）やカフェで地元の名物を聞くときの丁寧な質問。",
+      "casual": 1,
+      "alt": [
+        "Menü alabilir miyim? (メニューをいただけますか？)",
+        "Bu ne? (これは何ですか？)"
+      ]
+    },
+    {
+      "id": "tr-c07",
+      "scene": "cafe",
+      "text": "Acısız olsun lütfen.",
+      "ja": "辛くないものにしてください。",
+      "textbook": "Lütfen acısız olsun.",
+      "pronunciationTip": "アジュスズ オルスン リュトフェン",
+      "nuance": "ケバブやチーキョフテを注文するときに辛さを調整する表現。辛いのが好きなら Acılı olsun!。",
+      "casual": 1,
+      "alt": [
+        "Az acılı olsun. (少しだけ辛くしてください)",
+        "Bu acı mı? (これは辛いですか？)"
+      ]
+    },
+    {
+      "id": "tr-c08",
+      "scene": "cafe",
+      "text": "Kart geçiyor mu?",
+      "ja": "クレジットカードは使えますか？",
+      "textbook": "Kredi kartı geçerli mi?",
+      "pronunciationTip": "カルト ゲチヨル ム？",
+      "nuance": "イスタンブールはカード決済が広く普及しているが、小さな屋台やチャイ屋で確認するときに大活躍。",
+      "casual": 1,
+      "alt": [
+        "Kartla ödeyebilir miyim? (カードで払えますか？)",
+        "Nakit ödeyeceğim. (現金で払います)"
+      ]
+    },
+    {
+      "id": "tr-c09",
+      "scene": "cafe",
+      "text": "Bir su alabilir miyim?",
+      "ja": "お水を1本いただけますか？",
+      "textbook": "Bir şişe su alabilir miyim?",
+      "pronunciationTip": "ビル ス アラビリル ミイム？",
+      "nuance": "レストランで基本のペットボトルの水を頼むときの一言。炭酸水なら Soda（ソダ）または Maden suyu。",
+      "casual": 1,
+      "alt": [
+        "Soğuk su lütfen. (冷たいお水をお願いします)",
+        "Bir ayran lütfen! (アイランを1つお願いします！)"
+      ]
+    },
+    {
+      "id": "tr-c10",
+      "scene": "cafe",
+      "text": "Afiyet olsun!",
+      "ja": "召し上がれ！／美味しくいただきました！",
+      "textbook": "Afiyet olsun.",
+      "pronunciationTip": "アーフィイェット オルスン！",
+      "nuance": "食事やチャイを楽しむ人にかけるトルコの魔法の言葉。店員さんや隣の席の人に言われたら Teşekkürler! と返そう。",
+      "casual": 1,
+      "alt": [
+        "Size de afiyet olsun! (あなたも召し上がれ！)",
+        "Elinize sağlık! (ごちそうさまでした！)"
+      ]
+    },
+    {
+      "id": "tr-t01",
+      "scene": "travel",
+      "text": "Bu ne kadar?",
+      "ja": "これはいくらですか？",
+      "textbook": "Bunun fiyatı ne kadar?",
+      "pronunciationTip": "ブ ネ カダル？",
+      "nuance": "グランドバザールやスパイスバザール、お土産屋さんで最もよく使うシンプル定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Fiyatı nedir? (お値段はいくらですか？・丁寧)",
+        "Hepsi ne kadar? (全部でいくらですか？)"
+      ]
+    },
+    {
+      "id": "tr-t02",
+      "scene": "travel",
+      "text": "Biraz indirim olur mu?",
+      "ja": "少し割引してもらえますか？",
+      "textbook": "Biraz indirim yapabilir misiniz?",
+      "pronunciationTip": "ビラズ インディリム オルル ム？",
+      "nuance": "バザールでの買い物を楽しむための礼儀正しい値切りフレーズ。笑顔で聞くのがコツ！",
+      "casual": 2,
+      "alt": [
+        "Son fiyat ne kadar? (最終価格はいくらですか？)",
+        "Biraz pahalı... (ちょっと高いですね…)"
+      ]
+    },
+    {
+      "id": "tr-t03",
+      "scene": "travel",
+      "text": "Tuvalet nerede?",
+      "ja": "トイレはどこですか？",
+      "textbook": "Affedersiniz, tuvalet nerede?",
+      "pronunciationTip": "トゥヴァレット ネレデ？",
+      "nuance": "カフェや駅、モスク周辺で使える必須フレーズ。丁寧に言うなら Affedersiniz, tuvalet nerede?。",
+      "casual": 1,
+      "alt": [
+        "Lavabo nerede? (お手洗いはどこですか？・やや上品)",
+        "Şurada! (あちらですよ！・案内)"
+      ]
+    },
+    {
+      "id": "tr-t04",
+      "scene": "travel",
+      "text": "Bu tramvay Sultanahmet'e gider mi?",
+      "ja": "このトラムはスルタンアフメットに行きますか？",
+      "textbook": "Bu tramvay Sultanahmet'e gidiyor mu?",
+      "pronunciationTip": "ブ トラムヴァイ スルタンアフメテ ギデル ミ？",
+      "nuance": "イスタンブール観光の大動脈T1トラムに乗るときに大活躍！地名を入れ替えればどこでも使える。",
+      "casual": 1,
+      "alt": [
+        "Hangi durakta inmeliyim? (どの駅で降りればいいですか？)",
+        "İstanbulkart nerede satılıyor? (イスタンブールカードはどこで買えますか？)"
+      ]
+    },
+    {
+      "id": "tr-t05",
+      "scene": "travel",
+      "text": "Sadece bakıyorum, teşekkürler.",
+      "ja": "見ているだけです、ありがとうございます。",
+      "textbook": "Sadece bakıyorum, teşekkür ederim.",
+      "pronunciationTip": "サーデジェ バクヨルム、テシェッキュルレル",
+      "nuance": "バザールで熱心に声をかけられたとき、笑顔でスマートにかわせる超重要フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Şimdilik bakıyorum. (今のところ見てるだけです)",
+        "Birazdan dönerim. (また後で戻りますね)"
+      ]
+    },
+    {
+      "id": "tr-t06",
+      "scene": "travel",
+      "text": "Fotoğrafımızı çekebilir misiniz?",
+      "ja": "私たちの写真を撮っていただけますか？",
+      "textbook": "Affedersiniz, fotoğrafımızı çekebilir misiniz?",
+      "pronunciationTip": "フォトラーフムズ チェケビリル ミシニズ？",
+      "nuance": "ブルーモスクやガラタ塔で記念写真をお願いするときの丁寧なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Bir tane daha çekebilir misiniz? (もう1枚撮っていただけますか？)",
+        "Çok teşekkür ederim! (本当にありがとうございます！)"
+      ]
+    },
+    {
+      "id": "tr-t07",
+      "scene": "travel",
+      "text": "Başka bedeni var mı?",
+      "ja": "他のサイズはありますか？",
+      "textbook": "Bunun başka bedeni var mı?",
+      "pronunciationTip": "バシュカ ベデニ ヴァル ム？",
+      "nuance": "洋服屋さんや靴屋さんでサイズ・色違いを聞くときの定番。",
+      "casual": 1,
+      "alt": [
+        "Başka rengi var mı? (他の色はありますか？)",
+        "Deneyebilir miyim? (試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "tr-t08",
+      "scene": "travel",
+      "text": "Buradan yürüyerek gidilir mi?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Buradan yürüyerek gidebilir miyim?",
+      "pronunciationTip": "ブラダン ユリュイェレク ギディリル ミ？",
+      "nuance": "坂道が多いイスタンブールで、徒歩で行ける距離かどうか確認するのにとても便利。",
+      "casual": 1,
+      "alt": [
+        "Ne kadar sürer? (どれくらいかかりますか？)",
+        "Taksi çağıralım mı? (タクシー呼びましょうか？)"
+      ]
+    },
+    {
+      "id": "tr-t09",
+      "scene": "travel",
+      "text": "Poşet istemiyorum, teşekkürler.",
+      "ja": "袋はいりません、ありがとう。",
+      "textbook": "Poşet almak istemiyorum, teşekkür ederim.",
+      "pronunciationTip": "ポシェット イステミヨルム、テシェッキュルレル",
+      "nuance": "トルコのスーパーでもレジ袋（poşet）は有料。マイバッグがあるときにさらっと言える。",
+      "casual": 1,
+      "alt": [
+        "Çantam var. (マイバッグがあります)",
+        "Fiş gerekmiyor. (レシートは大丈夫です)"
+      ]
+    },
+    {
+      "id": "tr-t10",
+      "scene": "travel",
+      "text": "Bavulumu buraya bırakabilir miyim?",
+      "ja": "スーツケースをここに預けられますか？",
+      "textbook": "Valizimi burada bırakabilir miyim?",
+      "pronunciationTip": "バヴルム ブラヤ ブラカビリル ミイム？",
+      "nuance": "ホテルのチェックイン前後に荷物を預けたいときの丁寧な表現。",
+      "casual": 1,
+      "alt": [
+        "Wi-Fi şifresi nedir? (Wi-Fiのパスワードは何ですか？)",
+        "Çıkış saat kaçta? (チェックアウトは何時ですか？)"
+      ]
+    },
+    {
+      "id": "tr-q01",
+      "scene": "requests",
+      "text": "Bir çay içelim mi?",
+      "ja": "チャイでも飲みに行かない？",
+      "textbook": "Birlikte çay içmek ister misin?",
+      "pronunciationTip": "ビル チャイ イチェリム ミ？",
+      "nuance": "トルコで一番親しみやすいお誘いフレーズ！コーヒーなら Bir kahve içelim mi?。",
+      "casual": 2,
+      "alt": [
+        "Kahve içelim mi? (コーヒー飲まない？)",
+        "Yemek yiyelim mi? (ごはん食べない？)"
+      ]
+    },
+    {
+      "id": "tr-q02",
+      "scene": "requests",
+      "text": "Yardım edebilir misiniz?",
+      "ja": "助けていただけますか？",
+      "textbook": "Bana yardım edebilir misiniz, lütfen?",
+      "pronunciationTip": "ヤルドゥム エデビリル ミシニズ？",
+      "nuance": "道に迷ったときや券売機の使い方がわからないときに頼れる丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Bir şey sorabilir miyim? (ちょっと聞いてもいいですか？)",
+        "Çok yardımcı oldunuz! (すごく助かりました！)"
+      ]
+    },
+    {
+      "id": "tr-q03",
+      "scene": "requests",
+      "text": "Buraya oturabilir miyim?",
+      "ja": "ここに座ってもいいですか？",
+      "textbook": "Affedersiniz, buraya oturabilir miyim?",
+      "pronunciationTip": "ブラヤ オトゥラビリル ミイム？",
+      "nuance": "カフェやフェリーの座席で隣が空いているか聞くときの丁寧なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Burası boş mu? (ここは空いていますか？)",
+        "Buyurun! (どうぞ！・返事)"
+      ]
+    },
+    {
+      "id": "tr-q04",
+      "scene": "requests",
+      "text": "Kusura bakma, bugün gelemem.",
+      "ja": "ごめんね、今日は行けないんだ。",
+      "textbook": "Üzgünüm, bugün katılamayacağım.",
+      "pronunciationTip": "クスラ バクマ、ブギュン ゲレメム",
+      "nuance": "Kusura bakma（悪く思わないでね）を添えると角を立てずに柔らかく断れる。丁寧形は Kusura bakmayın。",
+      "casual": 2,
+      "alt": [
+        "Başka zaman olur mu? (また今度でもいい？)",
+        "Bugün biraz yoğunum. (今日はちょっと忙しくて)"
+      ]
+    },
+    {
+      "id": "tr-q05",
+      "scene": "requests",
+      "text": "Bu sefer benden olsun!",
+      "ja": "今回は私のおごりにするよ！",
+      "textbook": "Bu sefer hesabı ben ödeyeyim.",
+      "pronunciationTip": "ブ セフェル ベンデン オルスン！",
+      "nuance": "おもてなし精神あふれるトルコでは、おごり合い（benden olsun）が日常の素敵なコミュニケーション。",
+      "casual": 2,
+      "alt": [
+        "Olmaz, ben öderim! (だめだよ、私が払うよ！・返し)",
+        "Bir dahaki sefere senden! (次は君のおごりでね！)"
+      ]
+    },
+    {
+      "id": "tr-q06",
+      "scene": "requests",
+      "text": "Bir dakika bekler misin?",
+      "ja": "1分だけ待ってくれる？",
+      "textbook": "Bir dakika bekleyebilir misiniz?",
+      "pronunciationTip": "ビル ダキカ ベクレル ミシン？",
+      "nuance": "友達に少し待ってほしいときの自然な言い方。丁寧なら Bir dakika lütfen。",
+      "casual": 2,
+      "alt": [
+        "Hemen geliyorum! (すぐ行くよ！)",
+        "Bir saniye! (ちょっと一瞬！)"
+      ]
+    },
+    {
+      "id": "tr-q07",
+      "scene": "requests",
+      "text": "Saat üçte buluşalım mı?",
+      "ja": "3時に待ち合わせしようか？",
+      "textbook": "Saat üçte buluşabilir miyiz?",
+      "pronunciationTip": "サーット ユチュテ ブルシャルム ム？",
+      "nuance": "待ち合わせの時間を決める定番表現。buluşalım は「会おう」。",
+      "casual": 2,
+      "alt": [
+        "Ne zaman müsaitsin? (いつ空いてる？)",
+        "Orada görüşürüz! (そこで会おうね！)"
+      ]
+    },
+    {
+      "id": "tr-q08",
+      "scene": "requests",
+      "text": "Bir şeye ihtiyacın olursa söyle.",
+      "ja": "何か必要なら言ってね。",
+      "textbook": "Bir şeye ihtiyacınız olursa lütfen söyleyin.",
+      "pronunciationTip": "ビル シェイェ イフティヤジュン オルルサ セイレ",
+      "nuance": "相手を気遣う温かい申し出。丁寧形は ihtiyacınız olursa söyleyin。",
+      "casual": 2,
+      "alt": [
+        "Çekinme! (遠慮しないでね！)",
+        "Her zaman buradayım! (いつでも頼ってね！)"
+      ]
+    },
+    {
+      "id": "tr-q09",
+      "scene": "requests",
+      "text": "Biraz tadına bakabilir miyim?",
+      "ja": "ちょっと味見してもいいですか？",
+      "textbook": "Bunun tadına bakabilir miyim?",
+      "pronunciationTip": "ビラズ タドゥナ バカビリル ミイム？",
+      "nuance": "スパイスバザールでロクム（ターキッシュデライト）やチーズを試食したいときにぴったり！",
+      "casual": 1,
+      "alt": [
+        "Tadı çok güzel! (すごく美味しい！)",
+        "Buyurun, tadına bakın! (どうぞ、味見してください！・店員)"
+      ]
+    },
+    {
+      "id": "tr-q10",
+      "scene": "requests",
+      "text": "Kapıyı açabilir misiniz?",
+      "ja": "ドアを開けていただけますか？",
+      "textbook": "Rica etsem kapıyı açabilir misiniz?",
+      "pronunciationTip": "カプユ アチャビリル ミシニズ？",
+      "nuance": "「〜していただけますか？」の -ebilir misiniz? はあらゆるお願いに使える超便利文型。",
+      "casual": 1,
+      "alt": [
+        "Pencereyi açabilir miyim? (窓を開けてもいいですか？)",
+        "Rica ederim! (どういたしまして！・返事)"
+      ]
+    },
+    {
+      "id": "tr-f01",
+      "scene": "feelings",
+      "text": "Çok mutluyum!",
+      "ja": "すごく嬉しい！幸せ！",
+      "textbook": "Kendimi çok mutlu hissediyorum.",
+      "pronunciationTip": "チョク ムトゥルユム！",
+      "nuance": "純粋な喜びを素直に伝えられる明るいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Çok sevindim! (すごく嬉しかったよ！)",
+        "Bugün çok keyifliydi! (今日はすごく楽しかった！)"
+      ]
+    },
+    {
+      "id": "tr-f02",
+      "scene": "feelings",
+      "text": "Geçmiş olsun!",
+      "ja": "お大事に！／それは大変だったね。",
+      "textbook": "Çok geçmiş olsun.",
+      "pronunciationTip": "ゲチミシュ オルスン！",
+      "nuance": "直訳は「過ぎ去りますように」。風邪やケガだけでなく、スマホを落としたなど小さな不運にもかけるトルコの名フレーズ！",
+      "casual": 1,
+      "alt": [
+        "Çok üzüldüm. (すごく残念だね)",
+        "İnşallah çabuk iyileşirsin. (早く良くなりますように)"
+      ]
+    },
+    {
+      "id": "tr-f03",
+      "scene": "feelings",
+      "text": "Çok yoruldum!",
+      "ja": "すごく疲れたよ〜！",
+      "textbook": "Bugün çok yoruldum.",
+      "pronunciationTip": "チョク ヨルドゥム！",
+      "nuance": "イスタンブールの坂道をたくさん歩いたあとや仕事終わりに使えるリアルな一言。",
+      "casual": 2,
+      "alt": [
+        "Biraz dinlenelim. (ちょっと休憩しよう)",
+        "Uykum geldi. (眠くなってきた)"
+      ]
+    },
+    {
+      "id": "tr-f04",
+      "scene": "feelings",
+      "text": "Özür dilerim, biraz geç kaldım!",
+      "ja": "ごめんなさい、ちょっと遅れました！",
+      "textbook": "Geç kaldığım için özür dilerim.",
+      "pronunciationTip": "エジュル ディレリム、ビラズ ゲチ カルドゥム！",
+      "nuance": "丁寧な謝罪の Özür dilerim に遅刻の理由を添えた自然な表現。友達には Pardon, geç kaldım!。",
+      "casual": 1,
+      "alt": [
+        "Trafik çok yoğundu! (すごく渋滞してて！)",
+        "Hiç sorun değil! (全然大丈夫だよ！・返し)"
+      ]
+    },
+    {
+      "id": "tr-f05",
+      "scene": "feelings",
+      "text": "Merak etme!",
+      "ja": "心配しないで！大丈夫だよ！",
+      "textbook": "Merak etmeyin, her şey yoluna girecek.",
+      "pronunciationTip": "メラク エトメ！",
+      "nuance": "不安そうな相手を優しく安心させるフォロー。丁寧なら Merak etmeyin!。",
+      "casual": 2,
+      "alt": [
+        "Merak etmeyin! (ご心配なく！・丁寧)",
+        "Hallederiz! (なんとかなるよ！)"
+      ]
+    },
+    {
+      "id": "tr-f06",
+      "scene": "feelings",
+      "text": "İstanbul'u çok sevdim!",
+      "ja": "イスタンブールが大好きになりました！",
+      "textbook": "İstanbul'u gerçekten çok beğendim.",
+      "pronunciationTip": "イスタンブル チョク セヴディム！",
+      "nuance": "自分の街を愛するイスタンブールの人たちに伝えると、最高に喜んでくれる一言！",
+      "casual": 1,
+      "alt": [
+        "Türkiye harika bir ülke! (トルコは素晴らしい国ですね！)",
+        "Türk yemekleri çok güzel! (トルコ料理すごく美味しいです！)"
+      ]
+    },
+    {
+      "id": "tr-f07",
+      "scene": "feelings",
+      "text": "Sabırsızlanıyorum!",
+      "ja": "待ちきれない！すごく楽しみ！",
+      "textbook": "Bunun için sabırsızlanıyorum.",
+      "pronunciationTip": "サブルスズラヌヨルム！",
+      "nuance": "旅行やイベント前のワクワクした気持ちを伝えるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Çok heyecanlıyım! (すごくワクワクしてる！)",
+        "Harika olacak! (絶対最高になるよ！)"
+      ]
+    },
+    {
+      "id": "tr-f08",
+      "scene": "feelings",
+      "text": "Tebrikler!",
+      "ja": "おめでとうございます！",
+      "textbook": "Sizi tebrik ederim.",
+      "pronunciationTip": "テブリクレル！",
+      "nuance": "嬉しい報告へのお祝いワード。誕生日は İyi ki doğdun!（生まれてきてくれてありがとう！）。",
+      "casual": 1,
+      "alt": [
+        "İyi ki doğdun! (お誕生日おめでとう！)",
+        "Senin adına çok sevindim! (自分のことのように嬉しいよ！)"
+      ]
+    },
+    {
+      "id": "tr-f09",
+      "scene": "feelings",
+      "text": "Çok naziksiniz!",
+      "ja": "なんてご親切なんでしょう！",
+      "textbook": "Çok naziksiniz, teşekkür ederim.",
+      "pronunciationTip": "チョク ナージクシニズ！",
+      "nuance": "チャイをごちそうになったり道を親切に教えてもらったりしたときの品のある感謝。",
+      "casual": 1,
+      "alt": [
+        "Çok düşüncelisiniz! (お気遣いありがとうございます！)",
+        "Çok sağ olun! (本当にありがとうございます！)"
+      ]
+    },
+    {
+      "id": "tr-f10",
+      "scene": "feelings",
+      "text": "İyi ki geldin!",
+      "ja": "来てくれて本当によかった！",
+      "textbook": "Geldiğin için çok mutluyum.",
+      "pronunciationTip": "イー キ ゲルディン！",
+      "nuance": "İyi ki 〜（〜して本当によかった）はトルコ語の愛情あふれる名表現。",
+      "casual": 2,
+      "alt": [
+        "İyi ki tanıştık! (出会えて本当によかった！)",
+        "Çok eğlendim! (すごく楽しかったよ！)"
+      ]
+    },
+    {
+      "id": "tr-s01",
+      "scene": "social",
+      "text": "Instagram'ın var mı?",
+      "ja": "インスタやってる？",
+      "textbook": "Instagram hesabın var mı?",
+      "pronunciationTip": "インスタグラムン ヴァル ム？",
+      "nuance": "仲良くなったトルコの友達とSNSを交換するときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Seni takip edeyim! (フォローさせて！)",
+        "WhatsApp'tan yazarım! (WhatsAppで連絡するね！)"
+      ]
+    },
+    {
+      "id": "tr-s02",
+      "scene": "social",
+      "text": "Nerelisin?",
+      "ja": "出身はどこなの？",
+      "textbook": "Nerelisiniz?",
+      "pronunciationTip": "ネレリシン？",
+      "nuance": "トルコでは初対面で出身地（İzmir, Ankara, Antalya など）を聞くのが大好きな鉄板トーク！",
+      "casual": 2,
+      "alt": [
+        "Nerelisiniz? (ご出身はどちらですか？・丁寧)",
+        "İstanbullu musun? (イスタンブール出身なの？)"
+      ]
+    },
+    {
+      "id": "tr-s03",
+      "scene": "social",
+      "text": "Boş zamanlarında ne yapıyorsun?",
+      "ja": "休みの日は普段何してるの？",
+      "textbook": "Hobilerin nelerdir?",
+      "pronunciationTip": "ボシュ ザマンラルンダ ネ ヤプヨルスン？",
+      "nuance": "趣味や休日の過ごし方を聞く自然な雑談フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Hafta sonu planın var mı? (週末の予定はある？)",
+        "Seyahat etmeyi sever misin? (旅行は好き？)"
+      ]
+    },
+    {
+      "id": "tr-s04",
+      "scene": "social",
+      "text": "Hangi takımı tutuyorsun?",
+      "ja": "サッカーはどのチームを応援してるの？",
+      "textbook": "Hangi futbol takımını destekliyorsun?",
+      "pronunciationTip": "ハンギ タクム トゥトゥヨルスン？",
+      "nuance": "ガラタサライ・フェネルバフチェ・ベシクタシュなど、トルコでサッカーの話題は絶対に盛り上がる！",
+      "casual": 2,
+      "alt": [
+        "Maçı izledin mi? (試合見た？)",
+        "Atmosfer harikaydı! (雰囲気最高だったね！)"
+      ]
+    },
+    {
+      "id": "tr-s05",
+      "scene": "social",
+      "text": "Güzel bir kafe önerin var mı?",
+      "ja": "おすすめの素敵なカフェある？",
+      "textbook": "Tavsiye edebileceğin güzel bir kafe var mı?",
+      "pronunciationTip": "ギュゼル ビル カフェ エネリン ヴァル ム？",
+      "nuance": "カドゥキョイやカラキョイなどおしゃれカフェ激戦区のイスタンブールで大活躍！",
+      "casual": 2,
+      "alt": [
+        "En iyi baklava nerede? (一番美味しいバクラヴァはどこ？)",
+        "Beni de götür! (今度私にも連れてって！)"
+      ]
+    },
+    {
+      "id": "tr-s06",
+      "scene": "social",
+      "text": "Birlikte fotoğraf çekilelim mi?",
+      "ja": "一緒に写真を撮ろうか？",
+      "textbook": "Beraber bir fotoğraf çekilebilir miyiz?",
+      "pronunciationTip": "ビルリクテ フォトラーフ チェキレリム ミ？",
+      "nuance": "フレンドリーなトルコの友達と思い出の一枚を撮るための自然な誘い方。",
+      "casual": 2,
+      "alt": [
+        "Selfie çekelim! (自撮りしよう！)",
+        "Fotoğrafı bana da at! (写真私にも送ってね！)"
+      ]
+    },
+    {
+      "id": "tr-s07",
+      "scene": "social",
+      "text": "Bu fotoğraf çok güzel çıkmış!",
+      "ja": "この写真めっちゃ良く撮れてるね！",
+      "textbook": "Bu fotoğraf gerçekten çok güzel olmuş.",
+      "pronunciationTip": "ブ フォトラーフ チョク ギュゼル チュクムシュ！",
+      "nuance": "写真写りを褒めるときのネイティブ表現。çıkmış（よく写ってる）。",
+      "casual": 2,
+      "alt": [
+        "Harika görünüyor! (すごく素敵に見えるよ！)",
+        "Çok şıksın! (すごくおしゃれだね！)"
+      ]
+    },
+    {
+      "id": "tr-s08",
+      "scene": "social",
+      "text": "Yakında tekrar görüşelim!",
+      "ja": "また近いうちに会おうね！",
+      "textbook": "Yakında yeniden görüşelim.",
+      "pronunciationTip": "ヤクンダ テクラル ギョリュシェリム！",
+      "nuance": "楽しい時間の終わりに次の再会を約束する温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Haberleşiriz! (また連絡しようね！)",
+        "Yine bekleriz! (また来てね！)"
+      ]
+    },
+    {
+      "id": "tr-s09",
+      "scene": "social",
+      "text": "Türkçem henüz çok iyi değil.",
+      "ja": "私のトルコ語はまだあまり上手じゃないんです。",
+      "textbook": "Türkçem henüz çok iyi değil, öğreniyorum.",
+      "pronunciationTip": "テュルクチェム ヘニュズ チョク イー デイル",
+      "nuance": "これを謙虚に言うと「いや、すごく上手だよ！」と褒めてくれて会話が一気に弾む。",
+      "casual": 1,
+      "alt": [
+        "Türkçe öğreniyorum! (トルコ語を勉強中です！)",
+        "Pratik yapmak istiyorum. (練習したいんです)"
+      ]
+    },
+    {
+      "id": "tr-s10",
+      "scene": "social",
+      "text": "Her şey için çok teşekkürler!",
+      "ja": "何から何まで本当にありがとう！",
+      "textbook": "Her şey için çok teşekkür ederim.",
+      "pronunciationTip": "ヘル シェイ イチン チョク テシェッキュルレル！",
+      "nuance": "案内してくれたりホームパーティーに招いてくれたりした相手への心のこもったお礼。",
+      "casual": 1,
+      "alt": [
+        "Harika bir gündü! (素晴らしい一日だったよ！)",
+        "Eve varınca yaz! (家に着いたら連絡してね！)"
+      ]
+    },
+    {
+      "id": "tr-x01",
+      "scene": "trouble",
+      "text": "Tekrar edebilir misiniz?",
+      "ja": "もう一度言っていただけますか？",
+      "textbook": "Affedersiniz, tekrar edebilir misiniz?",
+      "pronunciationTip": "テクラル エデビリル ミシニズ？",
+      "nuance": "聞き取れなかったときに丁寧に聞き返す基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Bir daha söyler misiniz? (もう一度言ってもらえますか？)",
+        "Pardon, duyamadım. (すみません、聞こえませんでした)"
+      ]
+    },
+    {
+      "id": "tr-x02",
+      "scene": "trouble",
+      "text": "Biraz daha yavaş konuşabilir misiniz?",
+      "ja": "もう少しゆっくり話していただけますか？",
+      "textbook": "Lütfen biraz daha yavaş konuşur musunuz?",
+      "pronunciationTip": "ビラズ ダハ ヤヴァシュ コヌシャビリル ミシニズ？",
+      "nuance": "早口のトルコ語が聞き取れないときの丁寧で確実なお願い。yavaş（ゆっくり）。",
+      "casual": 1,
+      "alt": [
+        "Yavaş yavaş lütfen! (ゆっくりお願いします！)",
+        "Anlayamadım. (わかりませんでした)"
+      ]
+    },
+    {
+      "id": "tr-x03",
+      "scene": "trouble",
+      "text": "Bu ne demek?",
+      "ja": "これはどういう意味ですか？",
+      "textbook": "Bu kelime ne anlama geliyor?",
+      "pronunciationTip": "ブ ネ デメク？",
+      "nuance": "知らないトルコ語の単語や看板の意味を聞くときの超シンプル＆便利なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Nasıl okunuyor? (どう発音するんですか？)",
+        "Buraya yazabilir misiniz? (ここに書いていただけますか？)"
+      ]
+    },
+    {
+      "id": "tr-x04",
+      "scene": "trouble",
+      "text": "Buna Türkçede ne deniyor?",
+      "ja": "これはトルコ語で何と言いますか？",
+      "textbook": "Bunun Türkçesi nedir?",
+      "pronunciationTip": "ブナ テュルクチェデ ネ デニヨル？",
+      "nuance": "屋台の食べ物や雑貨を指さしながら単語を覚えるのに大活躍！",
+      "casual": 1,
+      "alt": [
+        "Bunun adı ne? (これの名前は何ですか？)",
+        "Kelimeyi unuttum! (単語を忘れちゃった！)"
+      ]
+    },
+    {
+      "id": "tr-x05",
+      "scene": "trouble",
+      "text": "Bir saniye, düşüneyim...",
+      "ja": "ちょっと待って、考えさせて…",
+      "textbook": "Bir saniye, biraz düşüneyim.",
+      "pronunciationTip": "ビル サーニイェ、デュシュネイム…",
+      "nuance": "言葉を探しているときに自然に間をつなぐフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Şey... nasıl desem... (えっと…なんて言おうかな…)",
+        "Bakalım... (えっとね…)"
+      ]
+    },
+    {
+      "id": "tr-x06",
+      "scene": "trouble",
+      "text": "Yani böyle mi demek istiyorsun?",
+      "ja": "つまりこういう意味？",
+      "textbook": "Yani bunu mu demek istiyorsunuz?",
+      "pronunciationTip": "ヤーニ ベイレ ミ デメク イスティヨルスン？",
+      "nuance": "Yani（つまり）はトルコ人が会話のつなぎ言葉として毎日使う必須ワード！",
+      "casual": 2,
+      "alt": [
+        "Doğru mu anladım? (正しく理解しましたか？)",
+        "Ha, şimdi anladım! (あ、今わかりました！)"
+      ]
+    },
+    {
+      "id": "tr-x07",
+      "scene": "trouble",
+      "text": "Kusura bakmayın, anlamadım.",
+      "ja": "すみません、わかりませんでした。",
+      "textbook": "Özür dilerim, sizi anlayamadım.",
+      "pronunciationTip": "クスラ バクマユン、アンラマドゥム",
+      "nuance": "わからないことを素直かつ丁寧に伝える基本表現。",
+      "casual": 1,
+      "alt": [
+        "Tam anlamadım. (完全にはわかりませんでした)",
+        "Haritada gösterebilir misiniz? (地図で示していただけますか？)"
+      ]
+    },
+    {
+      "id": "tr-x08",
+      "scene": "trouble",
+      "text": "İngilizce biliyor musunuz?",
+      "ja": "英語は話せますか？",
+      "textbook": "İngilizce konuşabiliyor musunuz?",
+      "pronunciationTip": "インギリズジェ ビリヨル ムスヌズ？",
+      "nuance": "困ったときに英語へ切り替える丁寧な聞き方。大文字の İ（点ありI）に注意！",
+      "casual": 1,
+      "alt": [
+        "Çeviri kullanabilir miyim? (翻訳アプリを使ってもいいですか？)",
+        "Sabrınız için teşekkürler! (お付き合いありがとうございます！)"
+      ]
+    },
+    {
+      "id": "tr-x09",
+      "scene": "trouble",
+      "text": "Kayboldum, yardım eder misiniz?",
+      "ja": "道に迷ってしまって、助けていただけますか？",
+      "textbook": "Yolumu kaybettim, bana yardım edebilir misiniz?",
+      "pronunciationTip": "カイボルドゥム、ヤルドゥム エデル ミシニズ？",
+      "nuance": "イスタンブールの迷路のような路地で迷ったときの心強いSOSフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Bu tarafa mı? (こっち方向ですか？)",
+        "Buraya nasıl giderim? (ここへはどう行けばいいですか？)"
+      ]
+    },
+    {
+      "id": "tr-x10",
+      "scene": "trouble",
+      "text": "Neyse, nerede kalmıştık?",
+      "ja": "まあいいや、どこまで話してたっけ？",
+      "textbook": "Her neyse, nerede kalmıştık?",
+      "pronunciationTip": "ネイセ、ネレデ カルムシュトゥク？",
+      "nuance": "Neyse（まあいいや／ところで）は話題を切り替えたり本題に戻したりする超ネイティブなつなぎ言葉。",
+      "casual": 2,
+      "alt": [
+        "Bu arada... (ところで…)",
+        "Ha, unutmadan söyleyeyim! (あ、忘れないうちに言っておくね！)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "tr-basic-01",
+      "scene": "basics",
+      "text": "Merhaba!",
+      "ja": "こんにちは！",
+      "textbook": "Merhaba.",
+      "pronunciationTip": "メルハバ！",
+      "nuance": "朝昼晩いつでも使えるトルコ語の基本挨拶。友達同士のカジュアル版は Selam!。",
+      "casual": 1,
+      "alt": [
+        "Selam! (やあ！・カジュアル)",
+        "Günaydın! (おはよう！)"
+      ]
+    },
+    {
+      "id": "tr-basic-02",
+      "scene": "basics",
+      "text": "Teşekkür ederim!",
+      "ja": "ありがとうございます！",
+      "textbook": "Çok teşekkür ederim.",
+      "pronunciationTip": "テシェッキュル エデリム！",
+      "nuance": "丁寧な感謝の王道。もう少し軽やかに言うなら Teşekkürler! や Sağ olun!。",
+      "casual": 1,
+      "alt": [
+        "Teşekkürler! (ありがとう！)",
+        "Çok teşekkür ederim! (本当にありがとうございます！)"
+      ]
+    },
+    {
+      "id": "tr-basic-03",
+      "scene": "basics",
+      "text": "Rica ederim!",
+      "ja": "どういたしまして！",
+      "textbook": "Rica ederim.",
+      "pronunciationTip": "リジャー エデリム！",
+      "nuance": "ありがとうに対する丁寧で美しい返事。カジュアルには Bir şey değil!（何でもないよ！）。",
+      "casual": 1,
+      "alt": [
+        "Bir şey değil! (どういたしまして！・カジュアル)"
+      ]
+    },
+    {
+      "id": "tr-basic-04",
+      "scene": "basics",
+      "text": "Affedersiniz! / Pardon!",
+      "ja": "すみません！",
+      "textbook": "Affedersiniz.",
+      "pronunciationTip": "アッフェデルシニズ！／パルドン！",
+      "nuance": "店員さんを呼ぶときや道を聞くときは Affedersiniz、人混みや軽い謝罪は Pardon が便利。",
+      "casual": 1,
+      "alt": [
+        "Özür dilerim. (ごめんなさい・丁寧)"
+      ]
+    },
+    {
+      "id": "tr-basic-05",
+      "scene": "basics",
+      "text": "Lütfen.",
+      "ja": "お願いします。",
+      "textbook": "Lütfen.",
+      "pronunciationTip": "リュトフェン",
+      "nuance": "注文やお願いの最後に添えるだけで丁寧さがぐっと上がる必須ワード。",
+      "casual": 1,
+      "alt": [
+        "Bundan bir tane lütfen. (これを1つお願いします)"
+      ]
+    },
+    {
+      "id": "tr-basic-06",
+      "scene": "basics",
+      "text": "Evet. / Hayır, teşekkürler.",
+      "ja": "はい。／いいえ、結構です。",
+      "textbook": "Evet. / Hayır.",
+      "pronunciationTip": "エヴェット／ハユル、テシェッキュルレル",
+      "nuance": "基本の肯定と否定。トルコ人は「いいえ」のとき顎を少し上げて舌打ち（チッ）することもあるが怒っていないので安心！",
+      "casual": 1,
+      "alt": [
+        "Yok, teşekkürler! (いいえ、結構です・口語)"
+      ]
+    },
+    {
+      "id": "tr-basic-07",
+      "scene": "basics",
+      "text": "Çok lezzetli!",
+      "ja": "とてもおいしいです！",
+      "textbook": "Bu yemek çok lezzetli.",
+      "pronunciationTip": "チョク レッゼットリ！",
+      "nuance": "ケバブやメゼ、スイーツを褒める定番表現。食後の Elinize sağlık! とセットで完璧。",
+      "casual": 1,
+      "alt": [
+        "Çok güzel! (すごくおいしい！)",
+        "Harika! (最高！)"
+      ]
+    },
+    {
+      "id": "tr-basic-08",
+      "scene": "basics",
+      "text": "Ne kadar?",
+      "ja": "いくらですか？",
+      "textbook": "Bu ne kadar?",
+      "pronunciationTip": "ネ カダル？",
+      "nuance": "バザールや屋台で値段を聞くときのシンプル最強フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Bu ne kadar? (これいくらですか？)"
+      ]
+    },
+    {
+      "id": "tr-basic-09",
+      "scene": "basics",
+      "text": "Tamam! / Sorun değil!",
+      "ja": "オッケー！／大丈夫！",
+      "textbook": "Tamam. / Önemli değil.",
+      "pronunciationTip": "タマム！／ソルン デイル！",
+      "nuance": "承諾の Tamam とフォローの Sorun değil は毎日使う基本コンビ。",
+      "casual": 2,
+      "alt": [
+        "İyiyim, teşekkürler! (元気です、ありがとう！)"
+      ]
+    },
+    {
+      "id": "tr-basic-10",
+      "scene": "basics",
+      "text": "İyi günler! Hoşça kalın!",
+      "ja": "よい一日を！さようなら！",
+      "textbook": "İyi günler, hoşça kalın.",
+      "pronunciationTip": "イー ギュンレル！ホシュチャ カルン！",
+      "nuance": "お店を出るときや別れ際の丁寧で感じの良い挨拶。Teşekkürler, iyi günler! も超定番。",
+      "casual": 1,
+      "alt": [
+        "Görüşürüz! (またね！)",
+        "Güle güle! (さようなら！・見送る側)"
+      ]
+    }
+  ]
+}

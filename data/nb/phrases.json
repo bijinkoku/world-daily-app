@@ -1,0 +1,1254 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#6366f1",
+      "desc": "オスロの日常でよく聞く自然で心地よい相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#38bdf8",
+      "desc": "Heiの先へ！ノルウェー流の挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "オスロのカフェ・パン屋・レストランの注文＆お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "フィヨルドのフェリー・トラム・お買い物などノルウェー旅表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "角を立てずに頼む・誘う・断るノルウェー語表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫、をナチュラルに伝える"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "アウトドアやカフェトーク、SNS交換で距離を縮める表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "聞き取れなかったときにスマートにつなぐ表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "nb-r01",
+      "scene": "reactions",
+      "text": "Den er grei!",
+      "ja": "了解！それでいいよ！",
+      "textbook": "Det er i orden.",
+      "pronunciationTip": "デン エル グレイ！",
+      "nuance": "ノルウェー人が「OK、それで決まり！」と軽やかに返すときの超定番表現。",
+      "casual": 2,
+      "alt": [
+        "Helt greit! (全然いいよ！)",
+        "Supert! (最高！)"
+      ]
+    },
+    {
+      "id": "nb-r02",
+      "scene": "reactions",
+      "text": "På ekte?!",
+      "ja": "マジで！？本当に！？",
+      "textbook": "Virkelig?",
+      "pronunciationTip": "ポー エクテ？！",
+      "nuance": "オスロの若者や友達同士でよく使われるリアルな驚き表現。",
+      "casual": 3,
+      "alt": [
+        "Seriøst?! (マジで？！)",
+        "Virkelig? (本当に？・丁寧)"
+      ]
+    },
+    {
+      "id": "nb-r03",
+      "scene": "reactions",
+      "text": "Helt enig!",
+      "ja": "ほんとそれ！完全に同意！",
+      "textbook": "Jeg er helt enig med deg.",
+      "pronunciationTip": "ヘルト エーニ！",
+      "nuance": "相手の意見に強くうなずくときの自然な相づち。語末の g は発音しません。",
+      "casual": 2,
+      "alt": [
+        "Akkurat! (まさにその通り！)",
+        "Ikke sant! (だよね！)"
+      ]
+    },
+    {
+      "id": "nb-r04",
+      "scene": "reactions",
+      "text": "Så koselig!",
+      "ja": "すごく居心地いいね！素敵！",
+      "textbook": "Det er veldig hyggelig.",
+      "pronunciationTip": "ソー クーセリ！",
+      "nuance": "ノルウェー文化の象徴「koselig（温かくて心地よい）」を使った万能リアクション。",
+      "casual": 2,
+      "alt": [
+        "Så hyggelig! (すごく素敵だね！)",
+        "Kjempekoselig! (めちゃくちゃ居心地いい！)"
+      ]
+    },
+    {
+      "id": "nb-r05",
+      "scene": "reactions",
+      "text": "Å ja, skjønner!",
+      "ja": "ああ、なるほどね！",
+      "textbook": "Jeg forstår.",
+      "pronunciationTip": "オー ヤー、シェンネル！",
+      "nuance": "相手の説明に納得したときの自然な相づち。forstår より会話では skjønner が圧倒的に多いです。",
+      "casual": 2,
+      "alt": [
+        "Aha, jeg skjønner. (なるほど、わかりました)",
+        "Nettopp! (まさに！)"
+      ]
+    },
+    {
+      "id": "nb-r06",
+      "scene": "reactions",
+      "text": "Kjempebra!",
+      "ja": "最高だね！すごくいい！",
+      "textbook": "Det er veldig bra.",
+      "pronunciationTip": "ヒェンペブラー！",
+      "nuance": "kjempe- を付けると「めちゃくちゃ〜」の意味に。褒めるときに毎日使います。",
+      "casual": 2,
+      "alt": [
+        "Kjempefint! (すごく素敵！)",
+        "Fantastisk! (素晴らしい！)"
+      ]
+    },
+    {
+      "id": "nb-r07",
+      "scene": "reactions",
+      "text": "Ikke sant!",
+      "ja": "だよね！そう思うでしょ！",
+      "textbook": "Det stemmer.",
+      "pronunciationTip": "イッケ サント！",
+      "nuance": "共感するときにも、文末に付けて「〜だよね？」と同意を求めるときにも使える万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Ja, ikke sant! (ほんとそうだよね！)"
+      ]
+    },
+    {
+      "id": "nb-r08",
+      "scene": "reactions",
+      "text": "Så kult!",
+      "ja": "めっちゃかっこいい！いいね！",
+      "textbook": "Det er veldig spennende.",
+      "pronunciationTip": "ソー クールト！",
+      "nuance": "面白い話やクールなモノを見たときのカジュアルな定番リアクション。",
+      "casual": 3,
+      "alt": [
+        "Så stilig! (すごくおしゃれ！)",
+        "Så gøy! (めっちゃ楽しそう！)"
+      ]
+    },
+    {
+      "id": "nb-r09",
+      "scene": "reactions",
+      "text": "Det høres bra ut!",
+      "ja": "いいね！良さそう！",
+      "textbook": "Det er en god idé.",
+      "pronunciationTip": "デ フーレス ブラー ウート！",
+      "nuance": "プランや提案を聞いて「それ良さそう！」と返すときの王道フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Det høres kjempegøy ut! (めっちゃ楽しそう！)"
+      ]
+    },
+    {
+      "id": "nb-r10",
+      "scene": "reactions",
+      "text": "Null problem!",
+      "ja": "全然大丈夫！問題ないよ！",
+      "textbook": "Det er ikke noe problem.",
+      "pronunciationTip": "ヌル プロブレーム！",
+      "nuance": "頼みごとをされたり謝られたりしたときに爽やかに返すフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Ingen årsak! (どういたしまして！)",
+        "Det går fint! (大丈夫だよ！)"
+      ]
+    },
+    {
+      "id": "nb-g01",
+      "scene": "greetings",
+      "text": "Hei! Hvordan går det?",
+      "ja": "やあ！元気にしてる？",
+      "textbook": "God dag, hvordan har du det?",
+      "pronunciationTip": "ヘイ！ヴルダン ゴール デ？",
+      "nuance": "友達からカフェの店員まで幅広く使える、ノルウェーで一番自然な挨拶。",
+      "casual": 2,
+      "alt": [
+        "Hei sann! (やっほー！)",
+        "Går det bra? (調子いい？)"
+      ]
+    },
+    {
+      "id": "nb-g02",
+      "scene": "greetings",
+      "text": "Bare bra, takk! Og du?",
+      "ja": "元気だよ、ありがとう！あなたは？",
+      "textbook": "Jeg har det bra, takk. Hvordan går det med deg?",
+      "pronunciationTip": "バーレ ブラー、タック！オ ドゥ？",
+      "nuance": "「元気？」と聞かれたときの最も軽やかで自然な返し方。",
+      "casual": 2,
+      "alt": [
+        "Det går kjempebra! (絶好調だよ！)",
+        "Alt bra her! (こっちは順調！)"
+      ]
+    },
+    {
+      "id": "nb-g03",
+      "scene": "greetings",
+      "text": "God morgen!",
+      "ja": "おはよう！",
+      "textbook": "God morgen.",
+      "pronunciationTip": "グー モーン！",
+      "nuance": "朝の挨拶。オスロでは r と g が溶けて「グー モーン」のように滑らかに発音されます。",
+      "casual": 1,
+      "alt": [
+        "Morn! (おはよ！・カジュアル)"
+      ]
+    },
+    {
+      "id": "nb-g04",
+      "scene": "greetings",
+      "text": "Hyggelig å møte deg!",
+      "ja": "お会いできて嬉しいです！",
+      "textbook": "Det er hyggelig å hilse på deg.",
+      "pronunciationTip": "ヒュッゲリ オー ムータ デイ！",
+      "nuance": "初対面の人に笑顔で伝える定番フレーズ。握手しながら言うのがノルウェー流。",
+      "casual": 1,
+      "alt": [
+        "Hyggelig å hilse på deg! (はじめまして！)"
+      ]
+    },
+    {
+      "id": "nb-g05",
+      "scene": "greetings",
+      "text": "Lenge siden sist!",
+      "ja": "久しぶりだね！",
+      "textbook": "Det er lenge siden vi så hverandre.",
+      "pronunciationTip": "レンゲ シーデン シスト！",
+      "nuance": "しばらく会っていなかった友達と再会したときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Så hyggelig å se deg igjen! (また会えて嬉しいよ！)"
+      ]
+    },
+    {
+      "id": "nb-g06",
+      "scene": "greetings",
+      "text": "Hva skjer i helgen?",
+      "ja": "週末は何するの？",
+      "textbook": "Hvilke planer har du for helgen?",
+      "pronunciationTip": "ヴァ シェール イ ヘルゲン？",
+      "nuance": "木曜・金曜の雑談スタートにぴったり。ノルウェー人は週末の予定を話すのが大好きです。",
+      "casual": 2,
+      "alt": [
+        "Har du planer i helgen? (週末予定ある？)"
+      ]
+    },
+    {
+      "id": "nb-g07",
+      "scene": "greetings",
+      "text": "Så fint vær i dag!",
+      "ja": "今日はいい天気だね！",
+      "textbook": "Været er veldig fint i dag.",
+      "pronunciationTip": "ソー フィント ヴェール イ ダーグ！",
+      "nuance": "北欧では天気の話が最高のアイスブレイク。晴れた日はみんな笑顔になります。",
+      "casual": 2,
+      "alt": [
+        "For et nydelig vær! (なんて素晴らしい天気！)"
+      ]
+    },
+    {
+      "id": "nb-g08",
+      "scene": "greetings",
+      "text": "Takk for i dag!",
+      "ja": "今日はありがとう！",
+      "textbook": "Takk for en hyggelig dag.",
+      "pronunciationTip": "タック フォル イ ダーグ！",
+      "nuance": "友達と遊んだあとや仕事の終わりに必ず言う、ノルウェー特有の温かい挨拶。",
+      "casual": 2,
+      "alt": [
+        "Takk for sist! (この前はありがとう！・再会時)"
+      ]
+    },
+    {
+      "id": "nb-g09",
+      "scene": "greetings",
+      "text": "Ha en fin dag videre!",
+      "ja": "このあとも良い一日を！",
+      "textbook": "Ha en god dag.",
+      "pronunciationTip": "ハー エン フィン ダーグ ヴィーデレ！",
+      "nuance": "カフェを出るときや別れ際に添えると、一気にネイティブらしい印象になります。",
+      "casual": 1,
+      "alt": [
+        "Ha en fin dag! (よい一日を！)",
+        "God helg! (よい週末を！)"
+      ]
+    },
+    {
+      "id": "nb-g10",
+      "scene": "greetings",
+      "text": "Vi ses!",
+      "ja": "またね！",
+      "textbook": "På gjensyn.",
+      "pronunciationTip": "ヴィ セース！",
+      "nuance": "友達との別れ際の定番。Ha det!（ハー デ！）とセットで使うことも多いです。",
+      "casual": 2,
+      "alt": [
+        "Ha det! (バイバイ！)",
+        "Vi snakkes! (また話そうね！)"
+      ]
+    },
+    {
+      "id": "nb-c01",
+      "scene": "cafe",
+      "text": "Kan jeg få en kaffe, takk?",
+      "ja": "コーヒーを1ついただけますか？",
+      "textbook": "Jeg vil gjerne bestille en kaffe.",
+      "pronunciationTip": "カン イェイ フォー エン カッフェ、タック？",
+      "nuance": "オスロのカフェで一番スマートな注文フレーズ。最後に takk を添えるのが自然です。",
+      "casual": 1,
+      "alt": [
+        "En svart kaffe, takk. (ブラックコーヒーを1つください)"
+      ]
+    },
+    {
+      "id": "nb-c02",
+      "scene": "cafe",
+      "text": "Og en kanelbolle, takk.",
+      "ja": "それとシナモンロールを1つください。",
+      "textbook": "Jeg tar også en kanelbolle.",
+      "pronunciationTip": "オ エン カネールボッレ、タック",
+      "nuance": "ノルウェーのパン屋・カフェの定番おやつ「kanelbolle（シナモンロール）」を一緒に頼む一言。",
+      "casual": 2,
+      "alt": [
+        "En skolebrød, takk. (スコーレブロードを1つください)"
+      ]
+    },
+    {
+      "id": "nb-c03",
+      "scene": "cafe",
+      "text": "Jeg tar den med meg.",
+      "ja": "持ち帰りでお願いします。",
+      "textbook": "Jeg vil gjerne ta den med.",
+      "pronunciationTip": "イェイ タール デン メ メイ",
+      "nuance": "「店内ですか、持ち帰りですか？」と聞かれたときの自然な答え方。",
+      "casual": 2,
+      "alt": [
+        "Her, takk. (店内でお願いします)",
+        "Å ta med. (テイクアウトで)"
+      ]
+    },
+    {
+      "id": "nb-c04",
+      "scene": "cafe",
+      "text": "Har dere havremelk?",
+      "ja": "オーツミルクはありますか？",
+      "textbook": "Er det mulig å få havremelk?",
+      "pronunciationTip": "ハール デーレ ハヴレメルク？",
+      "nuance": "オスロはスペシャルティコーヒー天国。オーツミルク変更はどのカフェでも通じます。",
+      "casual": 2,
+      "alt": [
+        "Kan jeg få den med havremelk? (オーツミルクにしてもらえますか？)"
+      ]
+    },
+    {
+      "id": "nb-c05",
+      "scene": "cafe",
+      "text": "Hva anbefaler du?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "Hva vil du anbefale?",
+      "pronunciationTip": "ヴァ アンベファーレル ドゥ？",
+      "nuance": "レストランやベーカリーで迷ったときに店員さんに気さくに聞ける一言。",
+      "casual": 2,
+      "alt": [
+        "Hva er mest populært? (一番人気は何ですか？)"
+      ]
+    },
+    {
+      "id": "nb-c06",
+      "scene": "cafe",
+      "text": "Et bord for to, takk.",
+      "ja": "2人用の席をお願いします。",
+      "textbook": "Vi vil gjerne ha et bord for to.",
+      "pronunciationTip": "エット ブール フォル トゥー、タック",
+      "nuance": "レストランに入ったときの定番。1人なら for én、3人なら for tre に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Har dere ledig bord for to? (2人用の空き席はありますか？)"
+      ]
+    },
+    {
+      "id": "nb-c07",
+      "scene": "cafe",
+      "text": "Kan vi få litt vann?",
+      "ja": "お水を少しいただけますか？",
+      "textbook": "Kan vi få et glass vann, takk?",
+      "pronunciationTip": "カン ヴィ フォー リット ヴァン？",
+      "nuance": "ノルウェーの水道水はとても美味しく、レストランでも気軽に頼めます。",
+      "casual": 1,
+      "alt": [
+        "Et glass vann, takk. (お水を1杯ください)"
+      ]
+    },
+    {
+      "id": "nb-c08",
+      "scene": "cafe",
+      "text": "Dette var kjempegodt!",
+      "ja": "これ、めちゃくちゃ美味しいです！",
+      "textbook": "Maten smaker veldig godt.",
+      "pronunciationTip": "デッテ ヴァール ヒェンペゴット！",
+      "nuance": "料理を食べた感想を伝えるとき、ノルウェー語では過去形（var）を使うのがネイティブ流！",
+      "casual": 2,
+      "alt": [
+        "Så godt! (すごく美味しい！)",
+        "Takk for maten! (ごちそうさまでした！)"
+      ]
+    },
+    {
+      "id": "nb-c09",
+      "scene": "cafe",
+      "text": "Kan vi få regningen, takk?",
+      "ja": "お会計をお願いできますか？",
+      "textbook": "Vi vil gjerne betale nå.",
+      "pronunciationTip": "カン ヴィ フォー レイニンゲン、タック？",
+      "nuance": "テーブルでお会計を頼むときの丁寧な定番表現。",
+      "casual": 1,
+      "alt": [
+        "Jeg vil gjerne betale med kort. (カードで払いたいです)"
+      ]
+    },
+    {
+      "id": "nb-c10",
+      "scene": "cafe",
+      "text": "Kan vi dele regningen?",
+      "ja": "別々に払えますか（割り勘できますか）？",
+      "textbook": "Er det mulig å betale hver for seg?",
+      "pronunciationTip": "カン ヴィ デーレ レイニンゲン？",
+      "nuance": "ノルウェーはキャッシュレス先進国。個別決済にも快く対応してくれます。",
+      "casual": 2,
+      "alt": [
+        "Vi betaler hver for oss. (別々に払います)"
+      ]
+    },
+    {
+      "id": "nb-t01",
+      "scene": "travel",
+      "text": "Hvor går fergen herfra?",
+      "ja": "ここからフェリーはどこから出ていますか？",
+      "textbook": "Hvor ligger fergekaia?",
+      "pronunciationTip": "ヴール ゴール フェルゲン ヘルフラー？",
+      "nuance": "オスロフィヨルドの島巡りや西部のフィヨルド観光で大活躍する実践フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Hvilken kai går båten fra? (船はどの桟橋から出ますか？)"
+      ]
+    },
+    {
+      "id": "nb-t02",
+      "scene": "travel",
+      "text": "En billett til sentrum, takk.",
+      "ja": "市内中心部までの切符を1枚ください。",
+      "textbook": "Jeg vil gjerne kjøpe en billett til sentrum.",
+      "pronunciationTip": "エン ビレット ティル セントルム、タック",
+      "nuance": "空港列車（Flytoget）やバス・トラムで使えるシンプルなチケット購入表現。",
+      "casual": 1,
+      "alt": [
+        "Går denne trikken til sentrum? (このトラムは中心部へ行きますか？)"
+      ]
+    },
+    {
+      "id": "nb-t03",
+      "scene": "travel",
+      "text": "Hvor er nærmeste T-bane?",
+      "ja": "一番近い地下鉄の駅はどこですか？",
+      "textbook": "Hvor ligger den nærmeste T-banestasjonen?",
+      "pronunciationTip": "ヴール エル ネルメステ テーバーネ？",
+      "nuance": "オスロの地下鉄は「T-bane（テーバーネ）」と呼びます。駅を探すときの必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Hvor er bussholdeplassen? (バス停はどこですか？)"
+      ]
+    },
+    {
+      "id": "nb-t04",
+      "scene": "travel",
+      "text": "Jeg bare titter litt.",
+      "ja": "ちょっと見ているだけです。",
+      "textbook": "Jeg ser bare litt rundt, takk.",
+      "pronunciationTip": "イェイ バーレ ティッテル リット",
+      "nuance": "北欧デザイン雑貨のお店で店員さんに声をかけられたときの柔らかい返事。",
+      "casual": 2,
+      "alt": [
+        "Bare ser litt, takk! (見ているだけです、ありがとう！)"
+      ]
+    },
+    {
+      "id": "nb-t05",
+      "scene": "travel",
+      "text": "Hva koster denne?",
+      "ja": "これはいくらですか？",
+      "textbook": "Hvor mye koster denne?",
+      "pronunciationTip": "ヴァ コステル デンネ？",
+      "nuance": "商品を指さしながら値段を聞くときの短くて自然な言い方。",
+      "casual": 1,
+      "alt": [
+        "Hvor mye koster den? (あれはいくらですか？)"
+      ]
+    },
+    {
+      "id": "nb-t06",
+      "scene": "travel",
+      "text": "Kan jeg prøve denne?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "Er det greit om jeg prøver denne?",
+      "pronunciationTip": "カン イェイ プルヴェ デンネ？",
+      "nuance": "ノルウェーニットのセーターや防寒着を試着したいときの定番表現。",
+      "casual": 1,
+      "alt": [
+        "Har dere denne i en større størrelse? (これの大きいサイズはありますか？)"
+      ]
+    },
+    {
+      "id": "nb-t07",
+      "scene": "travel",
+      "text": "Kan jeg betale med kort?",
+      "ja": "カードで払えますか？",
+      "textbook": "Tar dere kort?",
+      "pronunciationTip": "カン イェイ ベターレ メ コルト？",
+      "nuance": "ほぼ100%カードOKですが、小さな市場や屋台で確認したいときに便利です。",
+      "casual": 1,
+      "alt": [
+        "Tar dere kort? (カード使えますか？)"
+      ]
+    },
+    {
+      "id": "nb-t08",
+      "scene": "travel",
+      "text": "Kan du ta et bilde av oss?",
+      "ja": "私たちの写真を撮ってもらえますか？",
+      "textbook": "Kunne du være så snill å ta et bilde av oss?",
+      "pronunciationTip": "カン ドゥ ター エット ビルデ アヴ オス？",
+      "nuance": "フィヨルドの絶景スポットやオペラハウス前で写真を撮ってもらうときの定番。",
+      "casual": 2,
+      "alt": [
+        "Kan du ta et bilde av meg? (私の写真を撮ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "nb-t09",
+      "scene": "travel",
+      "text": "Hvor er toalettet?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Unnskyld, hvor finner jeg toalettet?",
+      "pronunciationTip": "ヴール エル トアレッテ？",
+      "nuance": "カフェや駅、美術館で使える必須フレーズ。語末の t はほとんど発音しません。",
+      "casual": 1,
+      "alt": [
+        "Unnskyld, hvor er doen? (すみません、トイレどこですか？・カジュアル)"
+      ]
+    },
+    {
+      "id": "nb-t10",
+      "scene": "travel",
+      "text": "Er det langt å gå dit?",
+      "ja": "そこへは歩いて遠いですか？",
+      "textbook": "Hvor lang tid tar det å gå dit?",
+      "pronunciationTip": "エル デ ラングト オー ゴー ディート？",
+      "nuance": "街歩きやハイキングコースで距離感を聞きたいときに使える自然な表現。",
+      "casual": 2,
+      "alt": [
+        "Kan man gå dit? (歩いて行けますか？)"
+      ]
+    },
+    {
+      "id": "nb-q01",
+      "scene": "requests",
+      "text": "Kan du hjelpe meg litt?",
+      "ja": "ちょっと手伝ってもらえますか？",
+      "textbook": "Kunne du hjelpe meg, vær så snill?",
+      "pronunciationTip": "カン ドゥ イェルペ メイ リット？",
+      "nuance": "litt（ちょっと）を添えることで、ノルウェー語らしく控えめで柔らかいお願いになります。",
+      "casual": 2,
+      "alt": [
+        "Unnskyld, kan du hjelpe meg? (すみません、助けてもらえますか？)"
+      ]
+    },
+    {
+      "id": "nb-q02",
+      "scene": "requests",
+      "text": "Vil du ta en kaffe snart?",
+      "ja": "近いうちにコーヒーでも行かない？",
+      "textbook": "Har du lyst til å drikke kaffe sammen?",
+      "pronunciationTip": "ヴィル ドゥ ター エン カッフェ スナールト？",
+      "nuance": "友達や知り合いを気軽に誘うときの王道フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Skal vi ta en kaffe? (コーヒー行こうよ！)"
+      ]
+    },
+    {
+      "id": "nb-q03",
+      "scene": "requests",
+      "text": "Blir du med ut på tur?",
+      "ja": "一緒に散歩（ハイキング）に行かない？",
+      "textbook": "Vil du gå en tur med meg?",
+      "pronunciationTip": "ブリール ドゥ メ ウート ポー トゥール？",
+      "nuance": "ノルウェー人の国民的習慣「ut på tur（自然の中を歩くこと）」に誘う超リアルな表現。",
+      "casual": 2,
+      "alt": [
+        "Skal vi gå en tur? (散歩しようか？)"
+      ]
+    },
+    {
+      "id": "nb-q04",
+      "scene": "requests",
+      "text": "Ja, gjerne!",
+      "ja": "はい、ぜひ！",
+      "textbook": "Ja, det vil jeg veldig gjerne.",
+      "pronunciationTip": "ヤー、イェルネ！",
+      "nuance": "誘いやおすすめに対して「喜んで！」とスマートに受ける魔法の一言。",
+      "casual": 1,
+      "alt": [
+        "Veldig gjerne! (ぜひとも！)",
+        "Ja, så klart! (もちろん！)"
+      ]
+    },
+    {
+      "id": "nb-q05",
+      "scene": "requests",
+      "text": "Ellers takk!",
+      "ja": "いいえ、結構です（お気遣いありがとう）。",
+      "textbook": "Nei, takk.",
+      "pronunciationTip": "エッレルシュ タック！",
+      "nuance": "袋やレシート、追加注文などを感じよく断るときにネイティブが愛用する表現。",
+      "casual": 1,
+      "alt": [
+        "Nei takk, det går fint. (いいえ、大丈夫です)"
+      ]
+    },
+    {
+      "id": "nb-q06",
+      "scene": "requests",
+      "text": "Dessverre kan jeg ikke i dag.",
+      "ja": "あいにく今日は行けないんだ。",
+      "textbook": "Beklager, jeg har ikke mulighet i dag.",
+      "pronunciationTip": "デスヴェッレ カン イェイ イッケ イ ダーグ",
+      "nuance": "dessverre（残念ながら）を頭に置くと、角を立てずに予定を断れます。",
+      "casual": 2,
+      "alt": [
+        "Kanskje en annen gang! (また今度ね！)"
+      ]
+    },
+    {
+      "id": "nb-q07",
+      "scene": "requests",
+      "text": "Er det greit om jeg sitter her?",
+      "ja": "ここに座ってもいいですか？",
+      "textbook": "Er denne plassen ledig?",
+      "pronunciationTip": "エル デ グレイト オム イェイ シッテル ヘール？",
+      "nuance": "カフェやフェリー、電車で空いている席に座るときの丁寧な確認。",
+      "casual": 1,
+      "alt": [
+        "Er det ledig her? (ここ空いてますか？)"
+      ]
+    },
+    {
+      "id": "nb-q08",
+      "scene": "requests",
+      "text": "Kan du sende meg melding?",
+      "ja": "メッセージ送ってくれる？",
+      "textbook": "Kan du sende meg en tekstmelding?",
+      "pronunciationTip": "カン ドゥ センネ メイ メルディング？",
+      "nuance": "待ち合わせやお店の名前を送ってほしいときに使える日常フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Send meg en melding! (メッセージ送ってね！)"
+      ]
+    },
+    {
+      "id": "nb-q09",
+      "scene": "requests",
+      "text": "Hva med i morgen?",
+      "ja": "明日はどう？",
+      "textbook": "Passer det for deg i morgen?",
+      "pronunciationTip": "ヴァ メ イ モーレン？",
+      "nuance": "日程調整の定番。i morgen を på lørdag（土曜）などに変えて応用できます。",
+      "casual": 2,
+      "alt": [
+        "Passer det i morgen? (明日都合いい？)"
+      ]
+    },
+    {
+      "id": "nb-q10",
+      "scene": "requests",
+      "text": "Vær så snill.",
+      "ja": "どうかお願いします。",
+      "textbook": "Vær så snill.",
+      "pronunciationTip": "ヴェール ソー スニル",
+      "nuance": "英語の please にあたる表現。強くお願いしたいときに添えます。",
+      "casual": 1,
+      "alt": [
+        "Tusen takk! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "nb-f01",
+      "scene": "feelings",
+      "text": "Jeg gleder meg!",
+      "ja": "すごく楽しみ！",
+      "textbook": "Jeg ser frem til det.",
+      "pronunciationTip": "イェイ グレーデル メイ！",
+      "nuance": "旅行や再会、イベントを心待ちにしているときの定番表現。日常でとてもよく使います。",
+      "casual": 2,
+      "alt": [
+        "Jeg gleder meg masse! (めちゃくちゃ楽しみ！)"
+      ]
+    },
+    {
+      "id": "nb-f02",
+      "scene": "feelings",
+      "text": "Så synd!",
+      "ja": "それは残念だね…",
+      "textbook": "Det var veldig synd.",
+      "pronunciationTip": "ソー スュン！",
+      "nuance": "相手が予定をキャンセルしたときや、悪天候のときに寄り添う一言。",
+      "casual": 2,
+      "alt": [
+        "Så kjedelig! (それはがっかりだね)"
+      ]
+    },
+    {
+      "id": "nb-f03",
+      "scene": "feelings",
+      "text": "Det går helt fint!",
+      "ja": "全然大丈夫だよ！気にしないで！",
+      "textbook": "Det gjør ingenting.",
+      "pronunciationTip": "デ ゴール ヘルト フィント！",
+      "nuance": "相手が謝ってきたときや、ちょっとしたミスを優しくフォローするときの最強フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Ikke tenk på det! (気にしないで！)",
+        "Det gjør ikke noe! (なんでもないよ！)"
+      ]
+    },
+    {
+      "id": "nb-f04",
+      "scene": "feelings",
+      "text": "Beklager, jeg er litt sen.",
+      "ja": "ごめん、少し遅れちゃった。",
+      "textbook": "Unnskyld at jeg kommer for sent.",
+      "pronunciationTip": "ベクラーゲル、イェイ エル リット セーン",
+      "nuance": "待ち合わせに少し遅れたときの丁寧で自然な謝罪。ノルウェーは時間に正確な文化なので必須です。",
+      "casual": 1,
+      "alt": [
+        "Sorry, jeg er litt sen! (ごめん、ちょっと遅れた！・カジュアル)"
+      ]
+    },
+    {
+      "id": "nb-f05",
+      "scene": "feelings",
+      "text": "Jeg er så sliten i dag.",
+      "ja": "今日はすごく疲れたよ。",
+      "textbook": "Jeg føler meg veldig trøtt i dag.",
+      "pronunciationTip": "イェイ エル ソー シュリーテン イ ダーグ",
+      "nuance": "たくさん歩いた日や仕事終わりに本音をこぼすときの定番表現。",
+      "casual": 2,
+      "alt": [
+        "Jeg er helt utslitt! (もうヘトヘトだよ！)"
+      ]
+    },
+    {
+      "id": "nb-f06",
+      "scene": "feelings",
+      "text": "Det var utrolig vakkert!",
+      "ja": "信じられないくらい美しかった！",
+      "textbook": "Det er veldig pent.",
+      "pronunciationTip": "デ ヴァール ウトゥルーリ ヴァッケルト！",
+      "nuance": "フィヨルドの景色やオーロラ、街並みに感動したときにぴったりの表現。",
+      "casual": 2,
+      "alt": [
+        "Så nydelig! (なんて美しいの！)"
+      ]
+    },
+    {
+      "id": "nb-f07",
+      "scene": "feelings",
+      "text": "Gratulerer!",
+      "ja": "おめでとう！",
+      "textbook": "Gratulerer så mye!",
+      "pronunciationTip": "グラトゥレーレル！",
+      "nuance": "誕生日・卒業・憲法記念日（5月17日）など、お祝いごと全般に使う明るい一言。",
+      "casual": 1,
+      "alt": [
+        "Gratulerer med dagen! (お誕生日おめでとう！／記念日おめでとう！)"
+      ]
+    },
+    {
+      "id": "nb-f08",
+      "scene": "feelings",
+      "text": "Lykke til!",
+      "ja": "頑張ってね！幸運を祈るよ！",
+      "textbook": "Jeg ønsker deg lykke til.",
+      "pronunciationTip": "リュッケ ティル！",
+      "nuance": "試験・仕事・旅立ちなど、相手を応援するときの温かい定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "God tur! (良い旅を！)"
+      ]
+    },
+    {
+      "id": "nb-f09",
+      "scene": "feelings",
+      "text": "Så snilt av deg!",
+      "ja": "すごく優しいね！ありがとう！",
+      "textbook": "Det er veldig hyggelig av deg.",
+      "pronunciationTip": "ソー スニルト アヴ デイ！",
+      "nuance": "親切にしてもらったときやプレゼントをもらったときに心を込めて返す一言。",
+      "casual": 2,
+      "alt": [
+        "Tusen takk, så hyggelig! (本当にありがとう、嬉しいよ！)"
+      ]
+    },
+    {
+      "id": "nb-f10",
+      "scene": "feelings",
+      "text": "Jeg elsker Norge!",
+      "ja": "ノルウェーが大好きです！",
+      "textbook": "Jeg liker Norge veldig godt.",
+      "pronunciationTip": "イェイ エルスケル ノルゲ！",
+      "nuance": "現地の人に伝えるととても喜ばれる一言。Norge を Oslo や maten（料理）に変えても使えます。",
+      "casual": 2,
+      "alt": [
+        "Jeg stortrives her! (ここがすごく気に入ってます！)"
+      ]
+    },
+    {
+      "id": "nb-s01",
+      "scene": "social",
+      "text": "Hvor kommer du fra?",
+      "ja": "出身はどこですか？",
+      "textbook": "Hvilket land kommer du fra?",
+      "pronunciationTip": "ヴール コンメル ドゥ フラー？",
+      "nuance": "初対面の会話で必ず出る質問。自分の出身は Jeg kommer fra Japan. で答えられます。",
+      "casual": 2,
+      "alt": [
+        "Bor du her i Oslo? (オスロに住んでいるの？)"
+      ]
+    },
+    {
+      "id": "nb-s02",
+      "scene": "social",
+      "text": "Jeg lærer norsk nå.",
+      "ja": "今ノルウェー語を勉強中なんです。",
+      "textbook": "Jeg studerer norsk.",
+      "pronunciationTip": "イェイ レーレル ノシュク ノー",
+      "nuance": "これを言うとノルウェー人は大喜びでゆっくり話してくれたり応援してくれたりします。",
+      "casual": 2,
+      "alt": [
+        "Jeg øver på norsk! (ノルウェー語を練習中なの！)"
+      ]
+    },
+    {
+      "id": "nb-s03",
+      "scene": "social",
+      "text": "Hva liker du å gjøre på fritiden?",
+      "ja": "休みの日は何をするのが好き？",
+      "textbook": "Hva er hobbyene dine?",
+      "pronunciationTip": "ヴァ リーケル ドゥ オー イェーレ ポー フリティーデン？",
+      "nuance": "趣味を聞くときの自然な言い方。ハイキングやカフェ巡りの話題につながります。",
+      "casual": 2,
+      "alt": [
+        "Hva driver du med? (普段は何してるの？)"
+      ]
+    },
+    {
+      "id": "nb-s04",
+      "scene": "social",
+      "text": "Er du på Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "Har du en Instagram-konto?",
+      "pronunciationTip": "エル ドゥ ポー インスタグラム？",
+      "nuance": "仲良くなった人とSNSを交換するときの定番。på Snapchat? もノルウェーでは大人気です。",
+      "casual": 3,
+      "alt": [
+        "Kan jeg legge deg til på Instagram? (インスタ追加していい？)"
+      ]
+    },
+    {
+      "id": "nb-s05",
+      "scene": "social",
+      "text": "Det var kjempegøy i dag!",
+      "ja": "今日めちゃくちゃ楽しかった！",
+      "textbook": "Jeg hadde det veldig hyggelig i dag.",
+      "pronunciationTip": "デ ヴァール ヒェンペゴイ イ ダーグ！",
+      "nuance": "遊んだあとに伝える最高の感想。別れ際や帰宅後のメッセージにもぴったり。",
+      "casual": 2,
+      "alt": [
+        "Jeg hadde det så fint! (すごく楽しかったよ！)"
+      ]
+    },
+    {
+      "id": "nb-s06",
+      "scene": "social",
+      "text": "Har du noen tips i Oslo?",
+      "ja": "オスロのおすすめスポットある？",
+      "textbook": "Kan du anbefale noen steder i Oslo?",
+      "pronunciationTip": "ハール ドゥ ヌーエン ティップス イ オスロ？",
+      "nuance": "現地の人から穴場カフェやサウナ、展望スポットを聞き出すときの自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Har du tips til en god kafé? (おすすめのカフェある？)"
+      ]
+    },
+    {
+      "id": "nb-s07",
+      "scene": "social",
+      "text": "Jeg liker stilen din!",
+      "ja": "ファッション素敵だね！",
+      "textbook": "Du har veldig fin stil.",
+      "pronunciationTip": "イェイ リーケル スティーレン ディン！",
+      "nuance": "北欧のおしゃれな服やバッグをさりげなく褒めて会話を広げる一言。",
+      "casual": 2,
+      "alt": [
+        "Så fin jakke! (素敵なジャケットだね！)"
+      ]
+    },
+    {
+      "id": "nb-s08",
+      "scene": "social",
+      "text": "Har du vært i Japan før?",
+      "ja": "日本に行ったことはある？",
+      "textbook": "Har du besøkt Japan noen gang?",
+      "pronunciationTip": "ハール ドゥ ヴェールト イ ヤーパン フール？",
+      "nuance": "日本好きのノルウェー人も多いので、一気に話が盛り上がる鉄板トピック。",
+      "casual": 2,
+      "alt": [
+        "Har du lyst til å dra til Japan? (日本に行ってみたい？)"
+      ]
+    },
+    {
+      "id": "nb-s09",
+      "scene": "social",
+      "text": "La oss holde kontakten!",
+      "ja": "また連絡取り合おうね！",
+      "textbook": "Vi må holde kontakten.",
+      "pronunciationTip": "ラー オス ホッレ コンタクテン！",
+      "nuance": "旅先やイベントで仲良くなった相手と別れるときの温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Vi snakkes snart! (またすぐ話そうね！)"
+      ]
+    },
+    {
+      "id": "nb-s10",
+      "scene": "social",
+      "text": "Skål!",
+      "ja": "乾杯！",
+      "textbook": "Skål!",
+      "pronunciationTip": "スコール！",
+      "nuance": "北欧の乾杯の合図。相手の目を見てグラスを上げ、飲んだあとにもう一度目を合わせるのがマナーです。",
+      "casual": 2,
+      "alt": [
+        "Skål for i kveld! (今夜に乾杯！)"
+      ]
+    },
+    {
+      "id": "nb-b01",
+      "scene": "trouble",
+      "text": "Unnskyld, kan du gjenta det?",
+      "ja": "すみません、もう一度言っていただけますか？",
+      "textbook": "Kan du si det en gang til?",
+      "pronunciationTip": "ウンシュル、カン ドゥ イェンタ デ？",
+      "nuance": "聞き取れなかったときに丁寧に聞き返す基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Hva sa du? (なんて言った？・カジュアル)"
+      ]
+    },
+    {
+      "id": "nb-b02",
+      "scene": "trouble",
+      "text": "Kan du snakke litt saktere?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Vær så snill å snakke langsommere.",
+      "pronunciationTip": "カン ドゥ スナッケ リット サクテレ？",
+      "nuance": "オスロの話速が速いときにそのまま使える実践フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Litt saktere, takk! (少しゆっくりお願いします！)"
+      ]
+    },
+    {
+      "id": "nb-b03",
+      "scene": "trouble",
+      "text": "Hva betyr det?",
+      "ja": "それはどういう意味ですか？",
+      "textbook": "Hva betyr dette ordet?",
+      "pronunciationTip": "ヴァ ベティール デ？",
+      "nuance": "知らない単語やメニュー名が出てきたときにすぐ聞ける便利な一言。",
+      "casual": 2,
+      "alt": [
+        "Hva heter det på norsk? (ノルウェー語で何と言いますか？)"
+      ]
+    },
+    {
+      "id": "nb-b04",
+      "scene": "trouble",
+      "text": "Jeg skjønner ikke helt.",
+      "ja": "ちょっとよく分かりません。",
+      "textbook": "Jeg forstår ikke.",
+      "pronunciationTip": "イェイ シェンネル イッケ ヘルト",
+      "nuance": "helt（完全には）を付けることで「ちょっとピンとこなくて」と柔らかく伝えられます。",
+      "casual": 2,
+      "alt": [
+        "Jeg forstår ikke. (わかりません)"
+      ]
+    },
+    {
+      "id": "nb-b05",
+      "scene": "trouble",
+      "text": "Vent litt!",
+      "ja": "ちょっと待って！",
+      "textbook": "Ett øyeblikk, vær så snill.",
+      "pronunciationTip": "ヴェント リット！",
+      "nuance": "言葉を考えたいときやスマホを出したいときのシンプルなつなぎ言葉。",
+      "casual": 2,
+      "alt": [
+        "Ett øyeblikk! (少々お待ちください！・丁寧)"
+      ]
+    },
+    {
+      "id": "nb-b06",
+      "scene": "trouble",
+      "text": "La meg tenke litt...",
+      "ja": "ちょっと考えさせて…",
+      "textbook": "Jeg må tenke meg om.",
+      "pronunciationTip": "ラー メイ テンケ リット…",
+      "nuance": "返事に迷ったときに沈黙をスマートに埋めてくれるつなぎフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Godt spørsmål! (いい質問だね！)"
+      ]
+    },
+    {
+      "id": "nb-b07",
+      "scene": "trouble",
+      "text": "Altså...",
+      "ja": "えっとね…／つまり…",
+      "textbook": "Det vil si...",
+      "pronunciationTip": "アルソ…",
+      "nuance": "ノルウェー人が会話の頭で頻繁に使うフィラー。使うだけでグッと自然な響きになります。",
+      "casual": 3,
+      "alt": [
+        "Liksom... (なんか…・口語)"
+      ]
+    },
+    {
+      "id": "nb-b08",
+      "scene": "trouble",
+      "text": "Forresten...",
+      "ja": "ところでさ…",
+      "textbook": "Apropos det...",
+      "pronunciationTip": "フォッレステン…",
+      "nuance": "話題を自然に切り替えたり、思い出したことを付け加えたりするときの定番。",
+      "casual": 2,
+      "alt": [
+        "Jo, forresten! (あ、そういえば！)"
+      ]
+    },
+    {
+      "id": "nb-b09",
+      "scene": "trouble",
+      "text": "Kan du skrive det ned?",
+      "ja": "それを書いてもらえますか？",
+      "textbook": "Kunne du være så snill å skrive det ned?",
+      "pronunciationTip": "カン ドゥ スクリーヴェ デ ネー？",
+      "nuance": "地名やおすすめのお店の名前をメモしてもらいたいときに大活躍します。",
+      "casual": 1,
+      "alt": [
+        "Hvordan staver man det? (どう綴りますか？)"
+      ]
+    },
+    {
+      "id": "nb-b10",
+      "scene": "trouble",
+      "text": "Jeg har gått meg vill.",
+      "ja": "道に迷ってしまいました。",
+      "textbook": "Jeg finner ikke veien.",
+      "pronunciationTip": "イェイ ハール ゴット メイ ヴィル",
+      "nuance": "街歩きで迷ったときに助けを求める表現。ノルウェー人はとても親切に教えてくれます。",
+      "casual": 1,
+      "alt": [
+        "Kan du vise meg på kartet? (地図で教えてもらえますか？)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "nb-basic-01",
+      "scene": "basics",
+      "text": "Hei!",
+      "ja": "こんにちは！／やあ！",
+      "textbook": "God dag.",
+      "pronunciationTip": "ヘイ！",
+      "nuance": "時間帯や相手を問わず、お店でも友達同士でも一番よく使うノルウェーの基本挨拶。",
+      "casual": 1,
+      "alt": [
+        "Hallo! (ハロー！)",
+        "God morgen! (おはよう！)"
+      ]
+    },
+    {
+      "id": "nb-basic-02",
+      "scene": "basics",
+      "text": "Tusen takk!",
+      "ja": "本当にありがとう！",
+      "textbook": "Takk skal du ha.",
+      "pronunciationTip": "トゥーセン タック！",
+      "nuance": "直訳は「千のありがとう」。日常では Takk（タック）だけでも十分通じます。",
+      "casual": 1,
+      "alt": [
+        "Takk! (ありがとう！)",
+        "Takk skal du ha! (ありがとうございます！)"
+      ]
+    },
+    {
+      "id": "nb-basic-03",
+      "scene": "basics",
+      "text": "Bare hyggelig!",
+      "ja": "どういたしまして！",
+      "textbook": "Ingen årsak.",
+      "pronunciationTip": "バーレ ヒュッゲリ！",
+      "nuance": "「ありがとう」に対する一番温かくて自然な返事。直訳は「ただ心地よいことだよ」。",
+      "casual": 1,
+      "alt": [
+        "Ingen årsak! (どういたしまして)",
+        "Vær så god! (どうぞ／どういたしまして)"
+      ]
+    },
+    {
+      "id": "nb-basic-04",
+      "scene": "basics",
+      "text": "Unnskyld!",
+      "ja": "すみません！／ごめんなさい！",
+      "textbook": "Unnskyld meg.",
+      "pronunciationTip": "ウンシュル！",
+      "nuance": "呼びかけ・道を譲ってもらうとき・軽い謝罪まで全部使える超必須ワード。",
+      "casual": 1,
+      "alt": [
+        "Beklager! (申し訳ありません)"
+      ]
+    },
+    {
+      "id": "nb-basic-05",
+      "scene": "basics",
+      "text": "Vær så god!",
+      "ja": "はい、どうぞ！",
+      "textbook": "Vær så god.",
+      "pronunciationTip": "ヴェール ソー グー！",
+      "nuance": "物を渡すときや席を譲るときに必ず使う丁寧な一言。店員さんからもよく聞きます。",
+      "casual": 1,
+      "alt": [
+        "Her er den! (はい、これです！)"
+      ]
+    },
+    {
+      "id": "nb-basic-06",
+      "scene": "basics",
+      "text": "Ja, takk.",
+      "ja": "はい、お願いします。",
+      "textbook": "Ja. / Nei.",
+      "pronunciationTip": "ヤー、タック",
+      "nuance": "基本の返事。肯定は Ja, takk（ヤー、タック）、否定は Nei, takk（ネイ、タック）。",
+      "casual": 1,
+      "alt": [
+        "Nei, takk. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "nb-basic-07",
+      "scene": "basics",
+      "text": "Kjempegodt!",
+      "ja": "すごくおいしいです！",
+      "textbook": "Det smaker godt.",
+      "pronunciationTip": "ヒェンペゴット！",
+      "nuance": "パンやシーフード、コーヒーを褒めるときの定番表現。",
+      "casual": 2,
+      "alt": [
+        "Veldig godt! (とてもおいしい！)"
+      ]
+    },
+    {
+      "id": "nb-basic-08",
+      "scene": "basics",
+      "text": "Hvor mye koster det?",
+      "ja": "いくらですか？",
+      "textbook": "Hvor mye koster dette?",
+      "pronunciationTip": "ヴール ミューエ コステル デ？",
+      "nuance": "お土産屋さんやマーケットで値段を聞くときの基本フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Hva koster denne? (これいくらですか？)"
+      ]
+    },
+    {
+      "id": "nb-basic-09",
+      "scene": "basics",
+      "text": "Det går bra!",
+      "ja": "大丈夫だよ！／元気だよ！",
+      "textbook": "Alt er i orden.",
+      "pronunciationTip": "デ ゴール ブラー！",
+      "nuance": "挨拶の返事から「問題ないよ」「気にしないで」まで幅広く使える万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Alt bra! (全部順調だよ！)"
+      ]
+    },
+    {
+      "id": "nb-basic-10",
+      "scene": "basics",
+      "text": "Ha det bra!",
+      "ja": "さようなら！またね！",
+      "textbook": "Farvel.",
+      "pronunciationTip": "ハー デ ブラー！",
+      "nuance": "別れ際の定番挨拶。お店を出るときは Tusen takk, ha det bra! と言えば完璧です。",
+      "casual": 1,
+      "alt": [
+        "Ha det! (バイバイ！)",
+        "Vi ses! (またね！)"
+      ]
+    }
+  ]
+}

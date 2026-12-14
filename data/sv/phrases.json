@@ -1,0 +1,1316 @@
+{
+  "scenes": [
+    {
+      "id": "reactions",
+      "title": "相づち・リアクション",
+      "icon": "✨",
+      "color": "#6366f1",
+      "desc": "ストックホルムの日常でよく聞く心地よい自然な相づち"
+    },
+    {
+      "id": "greetings",
+      "title": "挨拶・雑談スタート",
+      "icon": "👋",
+      "color": "#38bdf8",
+      "desc": "Hej! の先へ！スウェーデン流の気さくな挨拶と別れ際"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェ・レストラン",
+      "icon": "☕",
+      "color": "#f59e0b",
+      "desc": "フィーカ(fika)文化のカフェ注文・シナモンロール・お会計"
+    },
+    {
+      "id": "travel",
+      "title": "旅行・お店・移動",
+      "icon": "✈️",
+      "color": "#3b82f6",
+      "desc": "ガムラスタン街歩き・北欧雑貨店・地下鉄移動の旅表現"
+    },
+    {
+      "id": "requests",
+      "title": "お願い・誘い・断り方",
+      "icon": "🤝",
+      "color": "#8b5cf6",
+      "desc": "ラグム(lagom)精神で角を立てずに頼む・誘う・断る表現"
+    },
+    {
+      "id": "feelings",
+      "title": "感情・共感・フォロー",
+      "icon": "🔥",
+      "color": "#ec4899",
+      "desc": "嬉しい・ごめん・大丈夫を優しく伝えるリアルな表現"
+    },
+    {
+      "id": "social",
+      "title": "友達・趣味・SNS交流",
+      "icon": "🎉",
+      "color": "#14b8a6",
+      "desc": "フィーカの誘いや街歩きトークで距離を縮める表現"
+    },
+    {
+      "id": "trouble",
+      "title": "聞き返し・つなぎ言葉",
+      "icon": "💬",
+      "color": "#f97316",
+      "desc": "聞き取れなかったときにスマートにつなぐ会話表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "sv-r01",
+      "scene": "reactions",
+      "text": "Absolut!",
+      "ja": "もちろん！絶対そうしよう！",
+      "textbook": "Ja, självklart.",
+      "pronunciationTip": "アブソリュート！",
+      "nuance": "スウェーデン人がカフェでも友達同士でも1日に何度も使う万能の肯定リアクション。",
+      "casual": 2,
+      "alt": [
+        "Självklart! (もちろんだよ！)",
+        "Javisst! (いいよ！もちろん！)"
+      ]
+    },
+    {
+      "id": "sv-r02",
+      "scene": "reactions",
+      "text": "Verkligen?!",
+      "ja": "マジで！？本当に！？",
+      "textbook": "Är det sant?",
+      "pronunciationTip": "ヴェルクリゲン？！",
+      "nuance": "びっくりしたときの自然なリアクション。友達同士なら På riktigt?! も大人気。",
+      "casual": 2,
+      "alt": [
+        "På riktigt?! (マジで？！・口語)",
+        "Skämtar du?! (冗談でしょ？！)"
+      ]
+    },
+    {
+      "id": "sv-r03",
+      "scene": "reactions",
+      "text": "Precis!",
+      "ja": "そうそう！まさにそれ！",
+      "textbook": "Ja, exakt så.",
+      "pronunciationTip": "プレシース！",
+      "nuance": "相手の言葉に「まさにその通り！」とテンポよくうなずく超定番の相づち。",
+      "casual": 2,
+      "alt": [
+        "Exakt! (その通り！)",
+        "Ja, precis! (うん、まさに！)"
+      ]
+    },
+    {
+      "id": "sv-r04",
+      "scene": "reactions",
+      "text": "Vad kul!",
+      "ja": "いいね！楽しそう！",
+      "textbook": "Det låter roligt.",
+      "pronunciationTip": "ヴァ クール！",
+      "nuance": "kul（楽しい・いい）はスウェーデン会話の主役級ワード。嬉しい報告にすぐ返せる。",
+      "casual": 2,
+      "alt": [
+        "Jättekul! (めっちゃ楽しい！)",
+        "Härligt! (最高だね！素敵！)"
+      ]
+    },
+    {
+      "id": "sv-r05",
+      "scene": "reactions",
+      "text": "Aha, jag fattar!",
+      "ja": "あー、なるほど！わかった！",
+      "textbook": "Aha, jag förstår.",
+      "pronunciationTip": "アハー、ヤー ファッタル！",
+      "nuance": "förstår より話し言葉らしい fattar を使うと一気にネイティブ感が出る。",
+      "casual": 3,
+      "alt": [
+        "Jag förstår! (わかりました・丁寧)",
+        "Okej, då vet jag! (オッケー、了解！)"
+      ]
+    },
+    {
+      "id": "sv-r06",
+      "scene": "reactions",
+      "text": "Det låter jättebra!",
+      "ja": "すごくいいね！良さそう！",
+      "textbook": "Det låter som en bra idé.",
+      "pronunciationTip": "デ ローテル イェッテブラー！",
+      "nuance": "「フィーカしよう」「ここ行こう」という提案に明るく賛成する定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Bra idé! (いいアイデア！)",
+        "Låter toppen! (最高に良さそう！)"
+      ]
+    },
+    {
+      "id": "sv-r07",
+      "scene": "reactions",
+      "text": "Vad mysigt!",
+      "ja": "わあ、居心地いいね！ほっこりする！",
+      "textbook": "Det är väldigt hemtrevligt.",
+      "pronunciationTip": "ヴァ ミューシット！",
+      "nuance": "キャンドルが灯るカフェや温かい部屋を褒める、北欧文化を象徴する最高の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Så mysigt! (すごく居心地いい！)",
+        "Jättemysigt! (めっちゃほっこりする！)"
+      ]
+    },
+    {
+      "id": "sv-r08",
+      "scene": "reactions",
+      "text": "Lagom bra!",
+      "ja": "ちょうどいいね！ほどよく良い感じ！",
+      "textbook": "Det är alldeles lagom.",
+      "pronunciationTip": "ラーゴム ブラー！",
+      "nuance": "多すぎず少なすぎず「ちょうどいい」を尊ぶスウェーデンのラグム(lagom)精神そのもの！",
+      "casual": 2,
+      "alt": [
+        "Alldeles lagom! (完璧にちょうどいい！)",
+        "Perfekt! (完璧！)"
+      ]
+    },
+    {
+      "id": "sv-r09",
+      "scene": "reactions",
+      "text": "Grymt!",
+      "ja": "すごい！めっちゃクール！",
+      "textbook": "Det är fantastiskt.",
+      "pronunciationTip": "グリュムト！",
+      "nuance": "ストックホルムの若者や友達同士で「最高・ヤバいほどいい」を表す人気スラング。",
+      "casual": 3,
+      "alt": [
+        "Snyggt! (おしゃれ！かっこいい！)",
+        "Toppen! (最高！)"
+      ]
+    },
+    {
+      "id": "sv-r10",
+      "scene": "reactions",
+      "text": "Visst, inga problem!",
+      "ja": "いいよ、問題ないよ！",
+      "textbook": "Det går bra, inga problem.",
+      "pronunciationTip": "ヴィスト、インガ プロブレーム！",
+      "nuance": "頼み事や予定変更に爽やかにOKを出すネイティブの定番返し。",
+      "casual": 2,
+      "alt": [
+        "Det funkar! (それで大丈夫！)",
+        "Absolut, det går bra! (もちろん大丈夫だよ！)"
+      ]
+    },
+    {
+      "id": "sv-g01",
+      "scene": "greetings",
+      "text": "Tjena! Hur är läget?",
+      "ja": "やあ！最近どう？元気？",
+      "textbook": "Hej, hur mår du?",
+      "pronunciationTip": "シェーナ！フール エア レーゲット？",
+      "nuance": "ストックホルムで友達に会ったときの超カジュアルで親しみやすい挨拶。",
+      "casual": 3,
+      "alt": [
+        "Hej! Hur mår du? (こんにちは、元気ですか？・標準)",
+        "Hallå! Allt bra? (やあ！順調？)"
+      ]
+    },
+    {
+      "id": "sv-g02",
+      "scene": "greetings",
+      "text": "Bara bra, tack! Själv då?",
+      "ja": "元気だよ、ありがとう！そっちは？",
+      "textbook": "Jag mår bra, tack. Och du?",
+      "pronunciationTip": "バーラ ブラー、タック！シェルヴ ドー？",
+      "nuance": "Hur är läget? への定番の返し。Själv då?（そっちは？）で会話が自然に続く。",
+      "casual": 2,
+      "alt": [
+        "Jo tack, det är bra! (うんありがとう、元気だよ！)",
+        "Allt är toppen! (全部絶好調だよ！)"
+      ]
+    },
+    {
+      "id": "sv-g03",
+      "scene": "greetings",
+      "text": "God morgon!",
+      "ja": "おはよう！",
+      "textbook": "God morgon.",
+      "pronunciationTip": "グ モロン！",
+      "nuance": "発音は「ゴッド モルゴン」ではなく軽く「グ モロン！」と繋げるのが自然。",
+      "casual": 1,
+      "alt": [
+        "Morrn! (おはよー！・カジュアル)",
+        "Hej, god morgon! (やあ、おはよう！)"
+      ]
+    },
+    {
+      "id": "sv-g04",
+      "scene": "greetings",
+      "text": "Kul att ses!",
+      "ja": "会えて嬉しいよ！",
+      "textbook": "Det är roligt att träffa dig.",
+      "pronunciationTip": "クール アット セース！",
+      "nuance": "友達と待ち合わせで合流した瞬間に交わす明るくて自然な挨拶。",
+      "casual": 2,
+      "alt": [
+        "Länge sedan! (久しぶり！)",
+        "Trevligt att träffas! (はじめまして！)"
+      ]
+    },
+    {
+      "id": "sv-g05",
+      "scene": "greetings",
+      "text": "Trevligt att träffas! Jag heter...",
+      "ja": "はじめまして！私は…といいます。",
+      "textbook": "Trevligt att träffas. Mitt namn är...",
+      "pronunciationTip": "トレーヴリット アット トレッファス！ヤー ヘーテル…",
+      "nuance": "初対面で自己紹介するときの感じの良い標準フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Hej, jag heter... (こんにちは、…です)",
+        "Kul att träffas! (会えて嬉しいよ！)"
+      ]
+    },
+    {
+      "id": "sv-g06",
+      "scene": "greetings",
+      "text": "Hur har din dag varit?",
+      "ja": "今日はどんな一日だった？",
+      "textbook": "Hur har dagen varit?",
+      "pronunciationTip": "フール ハール ディン ダーグ ヴァーリット？",
+      "nuance": "仕事終わりや夕方のフィーカで雑談を始める優しい問いかけ。",
+      "casual": 2,
+      "alt": [
+        "Hur var helgen? (週末はどうだった？)",
+        "Vad har du gjort idag? (今日は何してたの？)"
+      ]
+    },
+    {
+      "id": "sv-g07",
+      "scene": "greetings",
+      "text": "Vilket härligt väder idag!",
+      "ja": "今日はなんて気持ちいい天気なんだろう！",
+      "textbook": "Det är fint väder idag.",
+      "pronunciationTip": "ヴィルケット ヘーリット ヴェーデル イダーグ！",
+      "nuance": "太陽が出た日のストックホルムでは誰もが笑顔でこう話しかけてくる。",
+      "casual": 2,
+      "alt": [
+        "Vad skönt att solen skiner! (太陽が出て気持ちいいね！)",
+        "Det är lite kyligt idag. (今日はちょっと肌寒いね)"
+      ]
+    },
+    {
+      "id": "sv-g08",
+      "scene": "greetings",
+      "text": "Ha en fin dag!",
+      "ja": "よい一日を！",
+      "textbook": "Ha en trevlig dag.",
+      "pronunciationTip": "ハー エン フィーン ダーグ！",
+      "nuance": "カフェやショップを出るときに店員さんと交わす、温かくておしゃれな別れ言葉。",
+      "casual": 1,
+      "alt": [
+        "Tack detsamma! (ありがとう、あなたもね！)",
+        "Trevlig helg! (よい週末を！)"
+      ]
+    },
+    {
+      "id": "sv-g09",
+      "scene": "greetings",
+      "text": "Vi ses snart!",
+      "ja": "またすぐ会おうね！",
+      "textbook": "Vi ses snart igen.",
+      "pronunciationTip": "ヴィ セース スナート！",
+      "nuance": "友達との別れ際の超定番。短く Vi ses!（またね！）だけでも自然。",
+      "casual": 2,
+      "alt": [
+        "Vi ses! (またね！)",
+        "Vi hörs! (また連絡しようね！)"
+      ]
+    },
+    {
+      "id": "sv-g10",
+      "scene": "greetings",
+      "text": "Hej då, tack för idag!",
+      "ja": "バイバイ、今日はありがとう！",
+      "textbook": "Adjö och tack för idag.",
+      "pronunciationTip": "ヘイ ドー、タック フェル イダーグ！",
+      "nuance": "一緒にフィーカや街歩きをした友達への心のこもった別れ挨拶。",
+      "casual": 2,
+      "alt": [
+        "Tack för en mysig dag! (心地よい一日をありがとう！)",
+        "Ta hand om dig! (体に気をつけてね！)"
+      ]
+    },
+    {
+      "id": "sv-c01",
+      "scene": "cafe",
+      "text": "Kan jag få en bryggkaffe, tack?",
+      "ja": "ドリップコーヒーを1ついただけますか？",
+      "textbook": "Jag skulle vilja ha en kopp kaffe, tack.",
+      "pronunciationTip": "カン ヤー フォー エン ブリュッグカッフェ、タック？",
+      "nuance": "Kan jag få...（〜をいただけますか？）はスウェーデンのカフェ注文で最も自然な定番。",
+      "casual": 1,
+      "alt": [
+        "En cappuccino, tack! (カプチーノを1つお願いします)",
+        "En kaffe med havremjölk, tack. (オーツミルクのコーヒーを1つ)"
+      ]
+    },
+    {
+      "id": "sv-c02",
+      "scene": "cafe",
+      "text": "Och en kanelbulle, tack!",
+      "ja": "あとシナモンロールを1つお願いします！",
+      "textbook": "Jag tar också en kanelbulle.",
+      "pronunciationTip": "オ エン カネールブッレ、タック！",
+      "nuance": "スウェーデンのフィーカ(fika)に欠かせない主役 kanelbulle（シナモンロール）。カルダモンロールは kardemummabulle。",
+      "casual": 2,
+      "alt": [
+        "En kardemummabulle, tack! (カルダモンロールを1つ！)",
+        "Kan jag få den där? (あちらをいただけますか？)"
+      ]
+    },
+    {
+      "id": "sv-c03",
+      "scene": "cafe",
+      "text": "Med havremjölk, tack.",
+      "ja": "オーツミルクでお願いします。",
+      "textbook": "Jag vill ha havremjölk i kaffet.",
+      "pronunciationTip": "メ ハーヴレミョルク、タック",
+      "nuance": "Oatly発祥の地スウェーデンではオーツミルク（havremjölk）がどのカフェでも定番。",
+      "casual": 1,
+      "alt": [
+        "Svart, tack. (ブラックでお願いします)",
+        "Med lite mjölk, tack. (ミルク少しでお願いします)"
+      ]
+    },
+    {
+      "id": "sv-c04",
+      "scene": "cafe",
+      "text": "Äta här eller ta med? — Här, tack!",
+      "ja": "店内ですか、お持ち帰り？— 店内でお願いします！",
+      "textbook": "Jag vill sitta här, tack.",
+      "pronunciationTip": "エータ ヘール エッレル ター メ？— ヘール、タック！",
+      "nuance": "レジで必ず聞かれる質問。店内なら Här, tack!、持ち帰りなら Ta med, tack! で完璧。",
+      "casual": 2,
+      "alt": [
+        "Ta med, tack! (持ち帰りでお願いします！)",
+        "Vi sitter här. (ここで食べていきます)"
+      ]
+    },
+    {
+      "id": "sv-c05",
+      "scene": "cafe",
+      "text": "Vad rekommenderar du?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "Vad kan ni rekommendera?",
+      "pronunciationTip": "ヴァ レコメンデーラル デュ？",
+      "nuance": "スウェーデンでは店員さんにも丁寧な敬称より du（あなた）で親しげに話すのが一般的。",
+      "casual": 2,
+      "alt": [
+        "Vilken är populärast? (どれが一番人気ですか？)",
+        "Har ni köttbullar? (ミートボールはありますか？)"
+      ]
+    },
+    {
+      "id": "sv-c06",
+      "scene": "cafe",
+      "text": "Det här var supergott!",
+      "ja": "これめっちゃ美味しい！",
+      "textbook": "Det här smakar mycket gott.",
+      "pronunciationTip": "デ ヘール ヴァール スーペルゴット！",
+      "nuance": "料理やスイーツを褒めるときは現在形より過去形 var を使うのがスウェーデン語らしい自然な表現。",
+      "casual": 2,
+      "alt": [
+        "Jättegott! (すごく美味しい！)",
+        "Vilken god kaffe! (美味しいコーヒーだね！)"
+      ]
+    },
+    {
+      "id": "sv-c07",
+      "scene": "cafe",
+      "text": "Kan jag betala med kort?",
+      "ja": "カードで払えますか？",
+      "textbook": "Går det bra att betala med kort?",
+      "pronunciationTip": "カン ヤー ベターラ メ コルト？",
+      "nuance": "超キャッシュレス社会のスウェーデンではカード払いが基本（現金不可の店も多い）。",
+      "casual": 1,
+      "alt": [
+        "Jag betalar med kort. (カードで払います)",
+        "Behöver inget kvitto, tack. (レシートは不要です、ありがとう)"
+      ]
+    },
+    {
+      "id": "sv-c08",
+      "scene": "cafe",
+      "text": "Kan vi få notan, tack?",
+      "ja": "お会計をお願いします。",
+      "textbook": "Skulle vi kunna få notan, tack?",
+      "pronunciationTip": "カン ヴィ フォー ヌータン、タック？",
+      "nuance": "レストランでテーブル会計を頼む定番フレーズ。1人なら Kan jag få notan, tack?",
+      "casual": 1,
+      "alt": [
+        "Kan jag få notan, tack? (お会計をお願いします・1人)",
+        "Vi delar på notan. (割り勘でお願いします)"
+      ]
+    },
+    {
+      "id": "sv-c09",
+      "scene": "cafe",
+      "text": "Ingår påtår?",
+      "ja": "コーヒーのおかわりは含まれていますか？",
+      "textbook": "Ingår påtår i priset?",
+      "pronunciationTip": "インゴール ポートル？",
+      "nuance": "påtår（おかわりコーヒー）はスウェーデン独自の素敵なカフェ文化！無料や割引の店が多い。",
+      "casual": 2,
+      "alt": [
+        "Har ni något vegetariskt? (ベジタリアンメニューはありますか？)",
+        "Är det här laktosfritt? (これは乳糖フリーですか？)"
+      ]
+    },
+    {
+      "id": "sv-c10",
+      "scene": "cafe",
+      "text": "Tack för maten, det var jättegott!",
+      "ja": "ごちそうさまでした、すごく美味しかったです！",
+      "textbook": "Tack för den goda maten.",
+      "pronunciationTip": "タック フェル マーテン、デ ヴァール イェッテゴット！",
+      "nuance": "食後の挨拶 Tack för maten は家庭でもレストランでもとても好印象な定番表現。",
+      "casual": 2,
+      "alt": [
+        "Tack så mycket! (本当にありがとう！)",
+        "Allt var fantastiskt! (全部最高でした！)"
+      ]
+    },
+    {
+      "id": "sv-t01",
+      "scene": "travel",
+      "text": "Vad kostar den här?",
+      "ja": "これいくらですか？",
+      "textbook": "Hur mycket kostar den här?",
+      "pronunciationTip": "ヴァ コスタル デン ヘール？",
+      "nuance": "ガムラスタンやセーデルマルムの雑貨屋・古着屋で値段を聞くシンプルな定番。",
+      "casual": 2,
+      "alt": [
+        "Hur mycket kostar det? (おいくらですか？)",
+        "Vad kostar de här? (これらはいくらですか？)"
+      ]
+    },
+    {
+      "id": "sv-t02",
+      "scene": "travel",
+      "text": "Jag bara tittar, tack!",
+      "ja": "見ているだけです、ありがとう！",
+      "textbook": "Jag tittar bara runt, tack.",
+      "pronunciationTip": "ヤー バーラ ティッタル、タック！",
+      "nuance": "店員に「何かお探しですか？」と声をかけられたときの爽やかな定番返し。",
+      "casual": 2,
+      "alt": [
+        "Tack, jag klarar mig! (ありがとう、大丈夫です！)",
+        "Jag säger till om jag behöver hjälp. (必要なら声をかけますね)"
+      ]
+    },
+    {
+      "id": "sv-t03",
+      "scene": "travel",
+      "text": "Kan jag få en påse, tack?",
+      "ja": "袋をいただけますか？",
+      "textbook": "Skulle jag kunna få en påse?",
+      "pronunciationTip": "カン ヤー フォー エン ポーセ、タック？",
+      "nuance": "買い物のときに袋をお願いする表現。不要なら Nej tack, jag har egen väska.",
+      "casual": 1,
+      "alt": [
+        "Ingen påse, tack. (袋は結構です、ありがとう)",
+        "Jag har en egen kasse. (マイバッグがあります)"
+      ]
+    },
+    {
+      "id": "sv-t04",
+      "scene": "travel",
+      "text": "Går det här tåget till Gamla stan?",
+      "ja": "この電車はガムラスタンに行きますか？",
+      "textbook": "Går detta tåg mot Gamla stan?",
+      "pronunciationTip": "ゴール デ ヘール トーゲット ティル ガムラ スタン？",
+      "nuance": "ストックホルム名物のアート地下鉄（tunnelbana）や通勤電車で方面を確認する実戦表現。",
+      "casual": 2,
+      "alt": [
+        "Var ligger närmaste tunnelbana? (一番近い地下鉄はどこですか？)",
+        "Vilken buss går till centrum? (どのバスが中心部に行きますか？)"
+      ]
+    },
+    {
+      "id": "sv-t05",
+      "scene": "travel",
+      "text": "Ursäkta, var ligger toaletten?",
+      "ja": "すみません、トイレはどこですか？",
+      "textbook": "Ursäkta mig, var finns toaletten?",
+      "pronunciationTip": "ウルシェクタ、ヴァール リッゲル トアレッテン？",
+      "nuance": "カフェや美術館で場所を聞くときの丁寧な定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Har ni toalett här? (ここにトイレはありますか？)",
+        "Var är utgången? (出口はどこですか？)"
+      ]
+    },
+    {
+      "id": "sv-t06",
+      "scene": "travel",
+      "text": "Skulle du kunna ta en bild på oss?",
+      "ja": "私たちの写真を撮ってもらえますか？",
+      "textbook": "Kan du vara snäll och ta ett foto av oss?",
+      "pronunciationTip": "スクッレ デュ クンナ ター エン ビルド ポー オス？",
+      "nuance": "水辺の景色やガムラスタンの石畳で丁寧に写真をお願いするときの表現。",
+      "casual": 1,
+      "alt": [
+        "Kan du ta en bild? (写真撮ってくれる？)",
+        "Tack så jättemycket! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "sv-t07",
+      "scene": "travel",
+      "text": "Har ni den här i en annan storlek?",
+      "ja": "これの別のサイズはありますか？",
+      "textbook": "Finns den här i en annan storlek?",
+      "pronunciationTip": "ハール ニ デン ヘール イ エン アンナン ストールレーク？",
+      "nuance": "北欧ファッションブランドやセレクトショップでサイズ・色違いを聞く定番表現。",
+      "casual": 1,
+      "alt": [
+        "Har ni den i en annan färg? (色違いはありますか？)",
+        "Får jag prova den här? (これ試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "sv-t08",
+      "scene": "travel",
+      "text": "Hur långt är det att gå dit?",
+      "ja": "そこまで歩いてどれくらいかかりますか？",
+      "textbook": "Hur lång tid tar det att promenera dit?",
+      "pronunciationTip": "フール ロングト エア デ アット ゴー ディート？",
+      "nuance": "島々を歩いて巡るのが楽しいストックホルム街歩きで大活躍するひと言。",
+      "casual": 2,
+      "alt": [
+        "Kan man gå dit? (歩いて行けますか？)",
+        "Ligger det nära här? (この近くですか？)"
+      ]
+    },
+    {
+      "id": "sv-t09",
+      "scene": "travel",
+      "text": "En biljett till vuxen, tack.",
+      "ja": "大人1枚お願いします。",
+      "textbook": "Jag skulle vilja köpa en vuxenbiljett.",
+      "pronunciationTip": "エン ビリエット ティル ヴクセン、タック",
+      "nuance": "ヴァーサ号博物館やフェリー、美術館のチケット購入でそのまま使える定番。",
+      "casual": 1,
+      "alt": [
+        "Två biljetter, tack! (2枚お願いします！)",
+        "När stänger ni? (何時に閉まりますか？)"
+      ]
+    },
+    {
+      "id": "sv-t10",
+      "scene": "travel",
+      "text": "Jag tar den här, tack!",
+      "ja": "これにします、ありがとう！",
+      "textbook": "Jag skulle vilja köpa den här.",
+      "pronunciationTip": "ヤー タール デン ヘール、タック！",
+      "nuance": "北欧デザイン雑貨やパン屋で「これ買います！」と決めるときの軽快なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Kan jag få tax free? (免税できますか？)",
+        "Kan du slå in den som present? (ギフト包装できますか？)"
+      ]
+    },
+    {
+      "id": "sv-q01",
+      "scene": "requests",
+      "text": "Kan du hjälpa mig en sekund?",
+      "ja": "ちょっと手伝ってもらえる？",
+      "textbook": "Skulle du kunna hjälpa mig ett ögonblick?",
+      "pronunciationTip": "カン デュ イェルパ メイ エン セクンド？",
+      "nuance": "道に迷ったときや荷物を上げるときに気軽に声をかけられる自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Ursäkta, kan du hjälpa mig? (すみません、助けていただけますか？)",
+        "Tack för hjälpen! (助けてくれてありがとう！)"
+      ]
+    },
+    {
+      "id": "sv-q02",
+      "scene": "requests",
+      "text": "Ska vi ta en fika?",
+      "ja": "フィーカ（お茶）しに行かない？",
+      "textbook": "Vill du gå och fika med mig?",
+      "pronunciationTip": "スカ ヴィ ター エン フィーカ？",
+      "nuance": "スウェーデンで最も幸せな誘い文句！fika は名詞でも動詞（Ska vi fika?）でも使える。",
+      "casual": 2,
+      "alt": [
+        "Ska vi fika snart? (近々フィーカしようよ！)",
+        "Vill du ta en kaffe? (コーヒー飲みに行かない？)"
+      ]
+    },
+    {
+      "id": "sv-q03",
+      "scene": "requests",
+      "text": "Har du tid i helgen?",
+      "ja": "週末って時間ある？",
+      "textbook": "Är du ledig i helgen?",
+      "pronunciationTip": "ハール デュ ティード イ ヘルイェン？",
+      "nuance": "友達と予定を合わせるときのシンプルで自然な聞き方。",
+      "casual": 2,
+      "alt": [
+        "Passar det imorgon? (明日で大丈夫？)",
+        "Vad gör du ikväll? (今夜は何してるの？)"
+      ]
+    },
+    {
+      "id": "sv-q04",
+      "scene": "requests",
+      "text": "Tyvärr, jag kan inte idag.",
+      "ja": "残念だけど、今日は行けないんだ。",
+      "textbook": "Jag kan tyvärr inte komma idag.",
+      "pronunciationTip": "テュヴェール、ヤー カン インテ イダーグ",
+      "nuance": "Tyvärr（残念ながら）を頭に置くと、角を立てずに優しく断れる。",
+      "casual": 2,
+      "alt": [
+        "Vi tar det en annan gång! (また今度にしよう！)",
+        "Nästa vecka kanske? (来週とかどうかな？)"
+      ]
+    },
+    {
+      "id": "sv-q05",
+      "scene": "requests",
+      "text": "Är den här platsen ledig?",
+      "ja": "この席は空いていますか？",
+      "textbook": "Ursäkta, är den här platsen ledig?",
+      "pronunciationTip": "エア デン ヘール プラッツェン レーディグ？",
+      "nuance": "人気のベーカリーや地下鉄で空席を確認する丁寧なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Får jag sitta här? (ここに座ってもいいですか？)",
+        "Sitter det någon här? (誰か座っていますか？)"
+      ]
+    },
+    {
+      "id": "sv-q06",
+      "scene": "requests",
+      "text": "Kan du tipsa om ett mysigt kafé?",
+      "ja": "居心地のいいカフェを教えてくれる？",
+      "textbook": "Kan du rekommendera ett trevligt kafé?",
+      "pronunciationTip": "カン デュ ティプサ オム エット ミューシット カフェー？",
+      "nuance": "tipsa om（おすすめを教える）はローカルから穴場を引き出すネイティブ表現。",
+      "casual": 2,
+      "alt": [
+        "Vilket är ditt favoritställe? (お気に入りの場所はどこ？)",
+        "Var finns det god kanelbulle? (美味しいシナモンロールはどこ？)"
+      ]
+    },
+    {
+      "id": "sv-q07",
+      "scene": "requests",
+      "text": "Nej tack, det är lugnt!",
+      "ja": "いいえ結構です、大丈夫ですよ！",
+      "textbook": "Nej tack, det behövs inte.",
+      "pronunciationTip": "ネイ タック、デ エア ルングト！",
+      "nuance": "det är lugnt（落ち着いてる→大丈夫だよ）はスウェーデン人が愛するリラックス表現。",
+      "casual": 2,
+      "alt": [
+        "Nej tack, det är bra! (いいえ結構です！)",
+        "Det behövs inte, tack! (大丈夫です、ありがとう！)"
+      ]
+    },
+    {
+      "id": "sv-q08",
+      "scene": "requests",
+      "text": "Vänta ett litet ögonblick!",
+      "ja": "ちょっとだけ待ってね！",
+      "textbook": "Var vänlig och vänta ett ögonblick.",
+      "pronunciationTip": "ヴェンタ エット リーテット オーゴンブリック！",
+      "nuance": "丁寧な「ちょっと待って」。友達同士なら Vänta lite! でOK。",
+      "casual": 2,
+      "alt": [
+        "Vänta lite! (ちょっと待って！)",
+        "En sekund bara! (1秒だけ待って！)"
+      ]
+    },
+    {
+      "id": "sv-q09",
+      "scene": "requests",
+      "text": "Kan du skicka bilden till mig?",
+      "ja": "その写真を私に送ってくれる？",
+      "textbook": "Skulle du kunna skicka bilden till mig?",
+      "pronunciationTip": "カン デュ シッカ ビルデン ティル メイ？",
+      "nuance": "一緒に撮った写真やお店の名前を送ってもらうときの定番。",
+      "casual": 2,
+      "alt": [
+        "Skickar du länken? (リンク送ってくれる？)",
+        "Tack för att du skickade! (送ってくれてありがとう！)"
+      ]
+    },
+    {
+      "id": "sv-q10",
+      "scene": "requests",
+      "text": "Vi hörs nästa vecka!",
+      "ja": "また来週連絡しようね！",
+      "textbook": "Låt oss höras nästa vecka.",
+      "pronunciationTip": "ヴィ ヘールシュ ネスタ ヴェッカ！",
+      "nuance": "hörs（連絡を取り合う）はスウェーデンの別れ際や予定調整で超よく使う便利動詞。",
+      "casual": 2,
+      "alt": [
+        "Hör av dig! (また連絡してね！)",
+        "Vi kollar senare! (またあとで確認しよう！)"
+      ]
+    },
+    {
+      "id": "sv-f01",
+      "scene": "feelings",
+      "text": "Ingen fara!",
+      "ja": "気にしないで！全然大丈夫だよ！",
+      "textbook": "Det gör ingenting.",
+      "pronunciationTip": "インゲン ファーラ！",
+      "nuance": "直訳は「危険なし」。相手が謝ったときに最も自然で温かく返せる超定番フォロー。",
+      "casual": 2,
+      "alt": [
+        "Det är lugnt! (大丈夫だよ！)",
+        "Det gör inget! (気にしないで！)"
+      ]
+    },
+    {
+      "id": "sv-f02",
+      "scene": "feelings",
+      "text": "Förlåt att jag är sen!",
+      "ja": "遅れてごめんね！",
+      "textbook": "Ursäkta att jag är försenad.",
+      "pronunciationTip": "フェルロート アット ヤー エア セーン！",
+      "nuance": "待ち合わせに少し遅れたときの素直な謝罪フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Sorry, jag kommer om fem minuter! (ごめん、あと5分で着くよ！)",
+        "Tack för att du väntade! (待っててくれてありがとう！)"
+      ]
+    },
+    {
+      "id": "sv-f03",
+      "scene": "feelings",
+      "text": "Jag är så glad!",
+      "ja": "すごく嬉しいよ！",
+      "textbook": "Jag är mycket glad.",
+      "pronunciationTip": "ヤー エア ソー グラード！",
+      "nuance": "素直な喜びをストレートに伝える温かいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Vad glad jag blir! (それを聞いて嬉しいな！)",
+        "Vilken glädje! (なんて嬉しいこと！)"
+      ]
+    },
+    {
+      "id": "sv-f04",
+      "scene": "feelings",
+      "text": "Vad synd!",
+      "ja": "ああ、残念！それは惜しかったね。",
+      "textbook": "Det var tråkigt att höra.",
+      "pronunciationTip": "ヴァ シューンド！",
+      "nuance": "友達のちょっとした残念な出来事に寄り添う定番の共感表現。",
+      "casual": 2,
+      "alt": [
+        "Så tråkigt! (それは残念だね)",
+        "Hoppas det går bättre nästa gång! (次はうまくいくといいね！)"
+      ]
+    },
+    {
+      "id": "sv-f05",
+      "scene": "feelings",
+      "text": "Jag är helt slut idag.",
+      "ja": "今日はもうヘトヘト〜。",
+      "textbook": "Jag är mycket trött idag.",
+      "pronunciationTip": "ヤー エア ヘールト スリュート イダーグ",
+      "nuance": "helt slut（完全に使い切った）は歩き回った日や仕事終わりにぴったりの口語。",
+      "casual": 3,
+      "alt": [
+        "Jag är lite trött. (ちょっと疲れたな)",
+        "Jag behöver en fika! (フィーカが必要だ！)"
+      ]
+    },
+    {
+      "id": "sv-f06",
+      "scene": "feelings",
+      "text": "Lycka till!",
+      "ja": "頑張ってね！応援してるよ！",
+      "textbook": "Lycka till!",
+      "pronunciationTip": "リュッカ ティル！",
+      "nuance": "新しい挑戦や試験・仕事に向かう人へ贈る爽やかなエール。",
+      "casual": 1,
+      "alt": [
+        "Det kommer gå jättebra! (きっとすごくうまくいくよ！)",
+        "Heja dig! (フレーフレー！応援してるよ！)"
+      ]
+    },
+    {
+      "id": "sv-f07",
+      "scene": "feelings",
+      "text": "Jag är så tacksam!",
+      "ja": "本当に感謝してるよ！",
+      "textbook": "Jag är väldigt tacksam för din hjälp.",
+      "pronunciationTip": "ヤー エア ソー タックサム！",
+      "nuance": "親切にしてもらったときに深い感謝を伝える素敵な表現。",
+      "casual": 1,
+      "alt": [
+        "Tusen tack! (本当にありがとう！)",
+        "Vad snäll du är! (なんて優しいの！)"
+      ]
+    },
+    {
+      "id": "sv-f08",
+      "scene": "feelings",
+      "text": "Jag ser verkligen fram emot det!",
+      "ja": "すごく楽しみにしてるよ！",
+      "textbook": "Jag ser fram emot att träffa dig.",
+      "pronunciationTip": "ヤー セール ヴェルクリゲン フラム エムート デ！",
+      "nuance": "旅行やフィーカの約束の前に期待感を伝えるネイティブ定番表現。",
+      "casual": 2,
+      "alt": [
+        "Det ska bli så kul! (すごく楽しくなりそう！)",
+        "Längtar! (待ちきれない！)"
+      ]
+    },
+    {
+      "id": "sv-f09",
+      "scene": "feelings",
+      "text": "Grattis!",
+      "ja": "おめでとう！",
+      "textbook": "Gratulerar!",
+      "pronunciationTip": "グラッティス！",
+      "nuance": "誕生日・合格・結婚などあらゆるお祝いに使える万能ワード。",
+      "casual": 2,
+      "alt": [
+        "Grattis på födelsedagen! (お誕生日おめでとう！)",
+        "Stort grattis! (心からおめでとう！)"
+      ]
+    },
+    {
+      "id": "sv-f10",
+      "scene": "feelings",
+      "text": "Ta det lugnt!",
+      "ja": "焦らなくて大丈夫、ゆっくりしてね！",
+      "textbook": "Stressa inte.",
+      "pronunciationTip": "ター デ ルングト！",
+      "nuance": "「落ち着いて、マイペースでいこう」という北欧らしい穏やかなフォロー。",
+      "casual": 2,
+      "alt": [
+        "Ingen stress! (焦らなくていいよ！)",
+        "Det löser sig! (きっとうまくいくよ！)"
+      ]
+    },
+    {
+      "id": "sv-s01",
+      "scene": "social",
+      "text": "Jag älskar svensk design och fika!",
+      "ja": "スウェーデンのデザインとフィーカが大好きなんです！",
+      "textbook": "Jag tycker mycket om svensk design.",
+      "pronunciationTip": "ヤー エルスカル スヴェンスク デザイン オ フィーカ！",
+      "nuance": "ストックホルムで初対面の人とも一瞬で打ち解けられる最高の会話スタート。",
+      "casual": 2,
+      "alt": [
+        "Stockholm är så vackert! (ストックホルムはすごく美しいですね！)",
+        "Jag gillar verkligen fika! (フィーカ本当に好きです！)"
+      ]
+    },
+    {
+      "id": "sv-s02",
+      "scene": "social",
+      "text": "Har du Instagram?",
+      "ja": "インスタやってる？",
+      "textbook": "Använder du Instagram?",
+      "pronunciationTip": "ハール デュ インスタグラム？",
+      "nuance": "仲良くなった友達とSNSを交換するときのシンプルで自然なフレーズ。",
+      "casual": 3,
+      "alt": [
+        "Får jag följa dig? (フォローしてもいい？)",
+        "Kan vi byta nummer? (番号交換しようか？)"
+      ]
+    },
+    {
+      "id": "sv-s03",
+      "scene": "social",
+      "text": "Jag håller på att lära mig svenska.",
+      "ja": "スウェーデン語はまだ勉強中なんです。",
+      "textbook": "Jag studerar svenska.",
+      "pronunciationTip": "ヤー ホッレル ポー アット レーラ メイ スヴェンスカ",
+      "nuance": "スウェーデン人は英語が堪能だからこそ、現地語で話しかけるととても喜んで応援してくれる！",
+      "casual": 2,
+      "alt": [
+        "Jag pratar bara lite svenska. (スウェーデン語は少しだけ話せます)",
+        "Svenska är ett fint språk! (スウェーデン語は綺麗な言語ですね！)"
+      ]
+    },
+    {
+      "id": "sv-s04",
+      "scene": "social",
+      "text": "Vad gillar du att göra på fritiden?",
+      "ja": "休みの日は何をするのが好き？",
+      "textbook": "Vad tycker du om att göra på din fritid?",
+      "pronunciationTip": "ヴァ イッラル デュ アット イェーラ ポー フリーティーデン？",
+      "nuance": "趣味や休日の過ごし方を聞くフレンドリーな定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Gillar du att promenera i naturen? (自然の中を歩くのは好き？)",
+        "Vad lyssnar du på för musik? (どんな音楽を聴くの？)"
+      ]
+    },
+    {
+      "id": "sv-s05",
+      "scene": "social",
+      "text": "Har du varit i Japan någon gång?",
+      "ja": "日本に行ったことはある？",
+      "textbook": "Har du besökt Japan?",
+      "pronunciationTip": "ハール デュ ヴァーリット イ ヤーパン ノーゴン ゴング？",
+      "nuance": "スウェーデンは日本の建築・食・ゲーム好きが多く、会話がとても弾みやすい話題。",
+      "casual": 2,
+      "alt": [
+        "Jag kommer från Japan. (日本から来ました)",
+        "Skulle du vilja åka till Japan? (日本に行ってみたい？)"
+      ]
+    },
+    {
+      "id": "sv-s06",
+      "scene": "social",
+      "text": "Det var så kul idag!",
+      "ja": "今日めっちゃ楽しかった！",
+      "textbook": "Det var en mycket trevlig dag.",
+      "pronunciationTip": "デ ヴァール ソー クール イダーグ！",
+      "nuance": "街歩きやフィーカのあとに素直な楽しさを伝えるひと言。",
+      "casual": 2,
+      "alt": [
+        "Det var jättemysigt! (すごく居心地よくて楽しかった！)",
+        "Det här måste vi göra om! (また絶対やろうね！)"
+      ]
+    },
+    {
+      "id": "sv-s07",
+      "scene": "social",
+      "text": "Vilken snygg jacka du har!",
+      "ja": "すごくおしゃれなジャケットだね！",
+      "textbook": "Du har en mycket fin jacka.",
+      "pronunciationTip": "ヴィルケン スニュッグ ヤッカ デュ ハール！",
+      "nuance": "ファッションセンス抜群のストックホルムっ子をさりげなく褒める定番表現。",
+      "casual": 2,
+      "alt": [
+        "Snygg stil! (おしゃれなスタイルだね！)",
+        "Var har du köpt den? (それどこで買ったの？)"
+      ]
+    },
+    {
+      "id": "sv-s08",
+      "scene": "social",
+      "text": "Skål!",
+      "ja": "乾杯！",
+      "textbook": "Skål!",
+      "pronunciationTip": "スコール！",
+      "nuance": "スウェーデンの乾杯！グラスを上げて目を合わせ、飲んだあとももう一度目を見るのが伝統マナー。",
+      "casual": 2,
+      "alt": [
+        "Skål på oss! (私たちに乾杯！)",
+        "Trevlig kväll! (楽しい夜を！)"
+      ]
+    },
+    {
+      "id": "sv-s09",
+      "scene": "social",
+      "text": "Bor du här i Stockholm?",
+      "ja": "ストックホルムに住んでるの？",
+      "textbook": "Är du bosatt i Stockholm?",
+      "pronunciationTip": "ブール デュ ヘール イ ストックホルム？",
+      "nuance": "カフェやイベントで自然に出身や住んでいるエリアを聞くひと言。",
+      "casual": 2,
+      "alt": [
+        "Varifrån kommer du? (出身はどちらですか？)",
+        "Trivs du här? (ここに住み心地いい？)"
+      ]
+    },
+    {
+      "id": "sv-s10",
+      "scene": "social",
+      "text": "Skriv när du kommer hem!",
+      "ja": "家に着いたらメッセージしてね！",
+      "textbook": "Hör av dig när du är hemma.",
+      "pronunciationTip": "スクリーヴ ネール デュ コンメル ヘム！",
+      "nuance": "夜の解散時に相手を気遣う優しくて自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Kör försiktigt! (気をつけて帰ってね！)",
+        "Vi hörs imorgon! (また明日連絡しようね！)"
+      ]
+    },
+    {
+      "id": "sv-b01",
+      "scene": "trouble",
+      "text": "Förlåt, jag hörde inte riktigt.",
+      "ja": "すみません、うまく聞き取れませんでした。",
+      "textbook": "Ursäkta, jag förstod inte.",
+      "pronunciationTip": "フェルロート、ヤー ヘールデ インテ リクティット",
+      "nuance": "にぎやかなカフェや電車内で聞き返したいときの丁寧で自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Ursäkta, vad sa du? (すみません、何とおっしゃいましたか？)",
+        "Va? (えっ？・友達同士)"
+      ]
+    },
+    {
+      "id": "sv-b02",
+      "scene": "trouble",
+      "text": "Kan du säga det igen?",
+      "ja": "もう一度言ってもらえますか？",
+      "textbook": "Skulle du kunna upprepa det?",
+      "pronunciationTip": "カン デュ セイヤ デ イェン？",
+      "nuance": "日常で最もよく使われる聞き返しフレーズ。語尾に tack を付けるとさらに丁寧。",
+      "casual": 2,
+      "alt": [
+        "Kan du upprepa det, tack? (繰り返していただけますか？)",
+        "En gång till, tack! (もう一度お願いします！)"
+      ]
+    },
+    {
+      "id": "sv-b03",
+      "scene": "trouble",
+      "text": "Kan du prata lite långsammare?",
+      "ja": "もう少しゆっくり話してもらえますか？",
+      "textbook": "Skulle du kunna tala långsammare?",
+      "pronunciationTip": "カン デュ プラータ リーテ ロングサンマレ？",
+      "nuance": "スウェーデン語特有の抑揚やスピードに追いつきたいときの心強いひと言。",
+      "casual": 2,
+      "alt": [
+        "Lite långsammare, tack! (少しゆっくりお願いします！)",
+        "Jag förstår nästan allt! (だいたいわかってきました！)"
+      ]
+    },
+    {
+      "id": "sv-b04",
+      "scene": "trouble",
+      "text": "Vad betyder det här?",
+      "ja": "これはどういう意味ですか？",
+      "textbook": "Vad betyder detta ord?",
+      "pronunciationTip": "ヴァ ベテューデル デ ヘール？",
+      "nuance": "メニューや街中の看板、知らない単語をその場で聞くときの必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Vad heter det på svenska? (スウェーデン語で何と言いますか？)",
+        "Hur uttalar man det? (どう発音しますか？)"
+      ]
+    },
+    {
+      "id": "sv-b05",
+      "scene": "trouble",
+      "text": "Pratar du engelska?",
+      "ja": "英語は話せますか？",
+      "textbook": "Talar du engelska?",
+      "pronunciationTip": "プラータル デュ エンゲルスカ？",
+      "nuance": "スウェーデンは世界トップクラスで英語が通じる国。困ったときの安心フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Kan vi ta det på engelska? (英語で話してもいいですか？)",
+        "Jag kan bara lite svenska. (スウェーデン語は少しだけできます)"
+      ]
+    },
+    {
+      "id": "sv-b06",
+      "scene": "trouble",
+      "text": "Vänta, låt mig tänka...",
+      "ja": "えっと、ちょっと考えさせて…",
+      "textbook": "Ett ögonblick, jag tänker efter.",
+      "pronunciationTip": "ヴェンタ、ロート メイ テンカ…",
+      "nuance": "言葉を探しているときに沈黙を自然につなげる便利フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Alltså... (つまり…／えっと…)",
+        "Hur säger man... (なんて言うんだっけ…)"
+      ]
+    },
+    {
+      "id": "sv-b07",
+      "scene": "trouble",
+      "text": "Alltså, typ...",
+      "ja": "えっと、なんかその…",
+      "textbook": "Det vill säga...",
+      "pronunciationTip": "アルトソー、テュープ…",
+      "nuance": "Alltså（えっと・つまり）と typ（〜みたいな）はストックホルム会話の最強つなぎ言葉！",
+      "casual": 3,
+      "alt": [
+        "Liksom... (なんか…・口語)",
+        "Jo, men... (うん、まあね…)"
+      ]
+    },
+    {
+      "id": "sv-b08",
+      "scene": "trouble",
+      "text": "Jag är inte riktigt säker.",
+      "ja": "ちょっとよくわからないな／自信がないな。",
+      "textbook": "Jag är osäker på det.",
+      "pronunciationTip": "ヤー エア インテ リクティット セーケル",
+      "nuance": "はっきりわからないときに柔らかく伝える表現。",
+      "casual": 2,
+      "alt": [
+        "Ingen aning! (全然わからないよ！・口語)",
+        "Låt mig kolla! (ちょっと確認するね！)"
+      ]
+    },
+    {
+      "id": "sv-b09",
+      "scene": "trouble",
+      "text": "Aha, nu förstår jag! Tack!",
+      "ja": "あ、今わかりました！ありがとう！",
+      "textbook": "Nu förstår jag, tack så mycket.",
+      "pronunciationTip": "アハー、ニュー フェルストール ヤー！タック！",
+      "nuance": "教えてもらって理解できたときに明るく感謝を返す定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Okej, toppen! Tack! (オッケー最高！ありがとう！)",
+        "Nu fattar jag! (今わかった！・口語)"
+      ]
+    },
+    {
+      "id": "sv-b10",
+      "scene": "trouble",
+      "text": "Kan du skriva ner det här?",
+      "ja": "ここに書いてもらえますか？",
+      "textbook": "Skulle du kunna skriva ner det här?",
+      "pronunciationTip": "カン デュ スクリーヴァ ネール デ ヘール？",
+      "nuance": "Å・Ä・Ö が入る地名やおすすめ店をスマホに打ってもらうときの救世主フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Hur stavas det? (どう綴りますか？)",
+        "Tusen tack! (本当にありがとう！)"
+      ]
+    }
+  ],
+  "basics": [
+    {
+      "id": "sv-basic-01",
+      "scene": "basics",
+      "text": "Hej!",
+      "ja": "こんにちは！／やあ！",
+      "textbook": "Hej.",
+      "pronunciationTip": "ヘイ！",
+      "nuance": "朝昼晩いつでも、お店でも友達にも使えるスウェーデン語最強の挨拶。親しげに Hej hej! も定番。",
+      "casual": 1,
+      "alt": [
+        "Hej hej! (こんにちは！・フレンドリー)",
+        "Tjena! (やあ！・カジュアル)"
+      ]
+    },
+    {
+      "id": "sv-basic-02",
+      "scene": "basics",
+      "text": "Tack!",
+      "ja": "ありがとう！",
+      "textbook": "Tack så mycket.",
+      "pronunciationTip": "タック！",
+      "nuance": "感謝にも、注文やお願いの語尾の「お願いします」にも使える超重要ワード。",
+      "casual": 1,
+      "alt": [
+        "Tack så mycket! (本当にありがとう！)"
+      ]
+    },
+    {
+      "id": "sv-basic-03",
+      "scene": "basics",
+      "text": "Varsågod!",
+      "ja": "どういたしまして！／どうぞ！",
+      "textbook": "Varsågod.",
+      "pronunciationTip": "ヴァーショグード！",
+      "nuance": "ありがとうの返事にも、コーヒーや物を手渡すときの「どうぞ」にも使える万能ワード。",
+      "casual": 1,
+      "alt": [
+        "Ingen orsak! (どういたしまして)"
+      ]
+    },
+    {
+      "id": "sv-basic-04",
+      "scene": "basics",
+      "text": "Ursäkta.",
+      "ja": "すみません。",
+      "textbook": "Ursäkta mig.",
+      "pronunciationTip": "ウルシェクタ",
+      "nuance": "呼びかけ・道を聞く・人混みを通るときの基本表現。謝るときは Förlåt（ごめんなさい）。",
+      "casual": 1,
+      "alt": [
+        "Förlåt! (ごめんなさい！)"
+      ]
+    },
+    {
+      "id": "sv-basic-05",
+      "scene": "basics",
+      "text": "Den här, tack.",
+      "ja": "これをください。",
+      "textbook": "Jag tar den här, tack.",
+      "pronunciationTip": "デン ヘール、タック",
+      "nuance": "ベーカリーやカフェで指さしながら注文できるシンプルで確実な基本表現。",
+      "casual": 1,
+      "alt": [
+        "En sådan, tack. (これを1つお願いします)"
+      ]
+    },
+    {
+      "id": "sv-basic-06",
+      "scene": "basics",
+      "text": "Ja, tack.",
+      "ja": "はい、ありがとう。",
+      "textbook": "Ja, tack. / Nej, tack.",
+      "pronunciationTip": "ヤー、タック",
+      "nuance": "肯定は Ja, tack（はいお願いします）、断るときは Nej, tack（いいえ結構です）。",
+      "casual": 1,
+      "alt": [
+        "Nej, tack. (いいえ、結構です)"
+      ]
+    },
+    {
+      "id": "sv-basic-07",
+      "scene": "basics",
+      "text": "Jättegott!",
+      "ja": "すごくおいしいです！",
+      "textbook": "Det är mycket gott.",
+      "pronunciationTip": "イェッテゴット！",
+      "nuance": "jätte-（とても・めっちゃ）＋ gott（おいしい）。シナモンロールや料理を褒める定番。",
+      "casual": 2,
+      "alt": [
+        "Vad gott! (おいしい！)"
+      ]
+    },
+    {
+      "id": "sv-basic-08",
+      "scene": "basics",
+      "text": "Vad kostar det?",
+      "ja": "いくらですか？",
+      "textbook": "Hur mycket kostar det?",
+      "pronunciationTip": "ヴァ コスタル デ？",
+      "nuance": "ショップやマーケットで値段を聞くときのシンプルで自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Vad kostar den här? (これいくらですか？)"
+      ]
+    },
+    {
+      "id": "sv-basic-09",
+      "scene": "basics",
+      "text": "Det är lugnt!",
+      "ja": "大丈夫！問題ないよ！",
+      "textbook": "Allt är bra.",
+      "pronunciationTip": "デ エア ルングト！",
+      "nuance": "「大丈夫だよ」「気にしないで」「落ち着いて」まで幅広く使えるスウェーデン語最強フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Ingen fara! (問題ないよ！)"
+      ]
+    },
+    {
+      "id": "sv-basic-10",
+      "scene": "basics",
+      "text": "Hej då!",
+      "ja": "さようなら！／バイバイ！",
+      "textbook": "Hej då.",
+      "pronunciationTip": "ヘイ ドー！",
+      "nuance": "日常の別れ際の定番。お店を出るときは Tack, hej då! と言えば完璧。",
+      "casual": 1,
+      "alt": [
+        "Vi ses! (またね！)",
+        "Ha en fin dag! (よい一日を！)"
+      ]
+    }
+  ]
+}
