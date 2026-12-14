@@ -29,6 +29,14 @@ const DEFAULT_SERIES_CATALOG = {
     badge: '',
     desc: 'カフェ・ダイナー・屋台・バーでの注文や感想など食の定番フレーズ'
   },
+  casual: {
+    id: 'casual',
+    shortLabel: '会話・本音編',
+    label: 'ネイティブ会話・本音編',
+    icon: '🗣️',
+    badge: '',
+    desc: '相づち・会話のつなぎ・感情の本音・やんわり断る表現などリアルな口語会話'
+  },
   movie: {
     id: 'movie',
     shortLabel: '映画・ドラマ編',
@@ -1758,7 +1766,16 @@ function applyLanguageTheme(lang) {
 
 function getLangSeriesIds(lang) {
   if (lang && Array.isArray(lang.series) && lang.series.length > 0) {
-    return lang.series;
+    const order = Object.keys(
+      (state.seriesCatalog && Object.keys(state.seriesCatalog).length > 0)
+        ? state.seriesCatalog
+        : DEFAULT_SERIES_CATALOG
+    );
+    return [...lang.series].sort((a, b) => {
+      const ia = order.indexOf(a);
+      const ib = order.indexOf(b);
+      return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+    });
   }
   return ['daily'];
 }

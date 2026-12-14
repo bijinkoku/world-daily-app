@@ -1,4 +1,4 @@
-const ALLOWED_FILE_PATTERN = /^WorldDaily_[A-Z0-9_]+_(Daily|Travel|Food|Movie|Lv3|Sleep|Quick)Phrases\d+\.mp3$/;
+const ALLOWED_FILE_PATTERN = /^WorldDaily_[A-Z0-9_]+_(Daily|Travel|Food|Casual|Movie|Lv3|Sleep|Quick|Native)Phrases\d+\.mp3$/;
 
 const RELEASE_BASE = 'https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2';
 

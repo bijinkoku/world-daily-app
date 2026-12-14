@@ -116,6 +116,15 @@ SERIES_CONFIGS: dict[str, dict] = {
         "pill_suffix": " · FOOD",
         "include_basics": False,
     },
+    "casual": {
+        "data_file": "phrases-casual.json",
+        "audio_dir": "audio-casual",
+        "video_dir": "video-casual",
+        "file_prefix": "00_casual_phrases_all",
+        "title_suffix": "【ネイティブ会話・本音編】",
+        "pill_suffix": " · CASUAL",
+        "include_basics": False,
+    },
     "movie": {
         "data_file": "phrases-movie.json",
         "audio_dir": "audio-movie",
@@ -1065,7 +1074,7 @@ async def run_for_language(lang_id: str, audio_only: bool = False, video_only: b
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", help="Language ID (e.g. en, es-mx, zh-tw, zh-cn, th, vi, km...)")
-    ap.add_argument("--series", default="daily", choices=list(SERIES_CONFIGS.keys()), help="Series ID (daily, travel, food, movie)")
+    ap.add_argument("--series", default="daily", choices=list(SERIES_CONFIGS.keys()), help="Series ID (daily, travel, food, casual, movie)")
     ap.add_argument("--all", action="store_true", help="Run for all configured languages sequentially")
     ap.add_argument("--audio-only", action="store_true", help="Generate MP3s only (skip video)")
     ap.add_argument("--video-only", action="store_true", help="Generate video only (reuse TTS WAV cache, skip MP3s)")
