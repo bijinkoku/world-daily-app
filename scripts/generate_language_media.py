@@ -357,14 +357,15 @@ async def ensure_tts_wav(cache_dir: Path, text: str, voice: str, sem: asyncio.Se
         for v_try in voices_to_try:
             for attempt in range(6):
                 try:
-                    await asyncio.wait_for(edge_tts.Communicate(text=text, voice=v_try, rate=rate).save(str(mp3_tmp)), timeout=25.0)
-                    await asyncio.sleep(0.40)
+                    await asyncio.wait_for(edge_tts.Communicate(text=text, voice=v_try, rate=rate).save(str(mp3_tmp)), timeout=20.0)
+                    await asyncio.sleep(0.15)
                     success = True
                     break
                 except Exception as e:
                     last_err = e
+                    print(f"  [TTS retry {attempt+1}/6] {v_try} | {text[:30]} | {type(e).__name__}: {e}", flush=True)
                     mp3_tmp.unlink(missing_ok=True)
-                    await asyncio.sleep(2.0 * (attempt + 1))
+                    await asyncio.sleep(1.5 * (attempt + 1))
             if success:
                 break
         if not success:
@@ -848,7 +849,7 @@ async def run_for_language(lang_id: str, audio_only: bool = False, video_only: b
     audio_out_dir.mkdir(parents=True, exist_ok=True)
     video_out_dir.mkdir(parents=True, exist_ok=True)
 
-    sem = asyncio.Semaphore(1)
+    sem = asyncio.Semaphore(3)
     print(f"[{lang_id}] Generating TTS WAV cache for {len(phrases)} phrases ({cfg['vf']} / {cfg['vm']})...", flush=True)
     tasks = []
     for p in phrases:
