@@ -10,7 +10,7 @@ const DEFAULT_SERIES_CATALOG = {
     shortLabel: '日常編',
     label: '日常フレーズ編',
     icon: '💬',
-    badge: 'Lv.1',
+    badge: '',
     desc: '学校英語を省いた、毎日すぐ使えるリアルな日常会話'
   },
   travel: {
@@ -18,15 +18,23 @@ const DEFAULT_SERIES_CATALOG = {
     shortLabel: '旅行・トラブル編',
     label: '旅行・緊急サバイバル編',
     icon: '✈️',
-    badge: 'Lv.2',
+    badge: '',
     desc: '空港・ホテル・食事・病院・紛失など旅先の必須＆緊急対応フレーズ'
+  },
+  food: {
+    id: 'food',
+    shortLabel: 'グルメ・カフェ編',
+    label: 'グルメ・カフェ・ローカル食編',
+    icon: '☕',
+    badge: '',
+    desc: 'カフェ・ダイナー・屋台・バーでの注文や感想など食の定番フレーズ'
   },
   movie: {
     id: 'movie',
     shortLabel: '映画・ドラマ編',
     label: '映画・ドラマ定番ワンフレーズ編',
     icon: '🎬',
-    badge: '特別編',
+    badge: '',
     desc: '洋画・海外ドラマで頻出し、そのまま日常会話にも使える名シーン定番表現'
   }
 };

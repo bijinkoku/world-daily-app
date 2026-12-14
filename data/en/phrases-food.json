@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "カフェ・コーヒー注文",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "ミルク変更・サイズ・温度・甘さ調整までカフェでスマートに頼める英語"
+    },
+    {
+      "id": "restaurant",
+      "title": "レストラン入店・メニュー相談",
+      "icon": "🍽️",
+      "color": "#d97706",
+      "desc": "テラス席の希望・本日のスペシャル・シェア相談などお店で役立つ定番"
+    },
+    {
+      "id": "diner",
+      "title": "ダイナー・バーガー・ブランチ",
+      "icon": "🍔",
+      "color": "#ea580c",
+      "desc": "肉の焼き加減・卵の調理法・サイド変更など本場のダイナー注文フレーズ"
+    },
+    {
+      "id": "street",
+      "title": "屋台・フードトラック・市場",
+      "icon": "🌮",
+      "color": "#dc2626",
+      "desc": "試食・辛さ調整・できたて注文・トッピング指定などローカル市場の活きた英語"
+    },
+    {
+      "id": "bar",
+      "title": "バー・パブ・クラフトビール",
+      "icon": "🍺",
+      "color": "#7c3aed",
+      "desc": "生ビールの相談・飲み方指定・おかわり・タブ会計まで夜のバーで映える表現"
+    },
+    {
+      "id": "dietary",
+      "title": "食の好み・アレルギー・カスタム",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "グルテンフリー・乳製品確認・パクチー抜きなど安心して楽しむカスタム英語"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・リアルな味の感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "口の中でとろける・ちょうどいい甘さ・病みつきなどネイティブの美味しさ表現"
+    },
+    {
+      "id": "checkout",
+      "title": "会計・持ち帰り・ごちそうさま",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "別会計・チップ確認・食べ残しの持ち帰り・お店の人への感謝までスマートな締めくくり"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "fcafe-01",
+      "scene": "cafe",
+      "text": "Can I get this with oat milk?",
+      "ja": "これ、オーツミルクに変更できますか？",
+      "textbook": "Could you please replace the regular milk with oat milk?",
+      "pronunciationTip": "キャナイ ゲッディス ウィズ オートミルク？（Can Iをつなげてキャナイ）",
+      "nuance": "カフェのカスタム注文の超定番。oat milkをsoy milkやalmond milkに変えるだけで応用自在。",
+      "casual": 1,
+      "alt": [
+        "Could I sub oat milk?",
+        "With oat milk, please."
+      ]
+    },
+    {
+      "id": "fcafe-02",
+      "scene": "cafe",
+      "text": "Just a regular black coffee.",
+      "ja": "普通のブラックコーヒーを1つ。",
+      "textbook": "I would like one standard cup of black coffee.",
+      "pronunciationTip": "ジャスタ レギュラー ブラック コーヒー（Just aをつなげてジャスタ）",
+      "nuance": "ミルクも砂糖も入れないドリップコーヒーをさらっと頼む表現。朝のカフェでそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "A drip coffee, black.",
+        "Just a plain black coffee, please."
+      ]
+    },
+    {
+      "id": "fcafe-03",
+      "scene": "cafe",
+      "text": "Could you make it decaf?",
+      "ja": "デカフェにしてもらえますか？",
+      "textbook": "Would it be possible to prepare this without caffeine?",
+      "pronunciationTip": "クッジュ メイキッ ディーキャフ？（make itをつなげてメイキッ）",
+      "nuance": "午後や夜にカフェインを控えたいときの必須フレーズ。英語では「ディーキャフ」と発音する。",
+      "casual": 1,
+      "alt": [
+        "Can I get that decaf?",
+        "Half-caf, please. (カフェイン半分)"
+      ]
+    },
+    {
+      "id": "fcafe-04",
+      "scene": "cafe",
+      "text": "Half sweet, please.",
+      "ja": "甘さ控えめでお願いします。",
+      "textbook": "Please put only half the usual amount of syrup.",
+      "pronunciationTip": "ハーフ スウィート、プリーズ（sweetのtは軽く止める）",
+      "nuance": "海外のカフェドリンクは驚くほど甘いことが多いので、シロップ半分を頼むとちょうどいい。",
+      "casual": 1,
+      "alt": [
+        "Less sweet, please.",
+        "Not too sweet, please."
+      ]
+    },
+    {
+      "id": "fcafe-05",
+      "scene": "cafe",
+      "text": "Light ice, please.",
+      "ja": "氷少なめでお願いします。",
+      "textbook": "Could you please put less ice in my drink?",
+      "pronunciationTip": "ライタイス、プリーズ（Light iceをつなげてライタイス）",
+      "nuance": "アイスドリンクで氷を減らしたいときのネイティブ表現。氷なしなら No ice, please. でOK。",
+      "casual": 1,
+      "alt": [
+        "Easy on the ice, please.",
+        "No ice, please. (氷なし)"
+      ]
+    },
+    {
+      "id": "fcafe-06",
+      "scene": "cafe",
+      "text": "For here, please.",
+      "ja": "店内でいただきます。",
+      "textbook": "I will drink it inside the cafe.",
+      "pronunciationTip": "フォー ヒア、プリーズ",
+      "nuance": "レジで「For here or to go?（店内ですか、持ち帰りですか？）」と聞かれたときの定番の返し。",
+      "casual": 1,
+      "alt": [
+        "I'll have it here.",
+        "To stay, please. (イギリス寄り)"
+      ]
+    },
+    {
+      "id": "fcafe-07",
+      "scene": "cafe",
+      "text": "Can you warm this up?",
+      "ja": "これ、温めてもらえますか？",
+      "textbook": "Could you please heat this pastry for me?",
+      "pronunciationTip": "キャンユー ウォーミラップ？（warm this upを滑らかにつなげる）",
+      "nuance": "クロワッサンやマフィン、サンドイッチを買ったときに温めをお願いする自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Could you heat this up?",
+        "Can I get this toasted? (トーストで)"
+      ]
+    },
+    {
+      "id": "fcafe-08",
+      "scene": "cafe",
+      "text": "Do you have any seasonal drinks?",
+      "ja": "季節限定のドリンクはありますか？",
+      "textbook": "Are there any limited-time seasonal beverages available?",
+      "pronunciationTip": "ドゥユー ハヴェニー シーズナル ドリンクス？（have anyをつなげてハヴェニー）",
+      "nuance": "定番メニュー以外に、その時期だけの限定メニューがあるか聞くときの一言。",
+      "casual": 1,
+      "alt": [
+        "What's your seasonal special?",
+        "Any limited-time drinks?"
+      ]
+    },
+    {
+      "id": "fcafe-09",
+      "scene": "cafe",
+      "text": "I'll have a double espresso.",
+      "ja": "ダブルエスプレッソをください。",
+      "textbook": "I would like to order a double shot of espresso.",
+      "pronunciationTip": "アイル ハヴァ ダブル エスプレッソ（have aをつなげてハヴァ）",
+      "nuance": "I'll have a 〜 はカフェでもレストランでも万能な注文フレーズ。眠気覚ましの一杯に。",
+      "casual": 1,
+      "alt": [
+        "Can I get a double shot?",
+        "Make it a double, please."
+      ]
+    },
+    {
+      "id": "fcafe-10",
+      "scene": "cafe",
+      "text": "Could I get a sleeve for this?",
+      "ja": "カップスリーブをもらえますか？",
+      "textbook": "May I have a cardboard cup holder because it is hot?",
+      "pronunciationTip": "クダイ ゲタ スリーヴ フォー ディス？（Could I get aをリズムよく）",
+      "nuance": "熱い紙カップに巻く段ボール製のカバーは英語で sleeve。熱くて持てないときに重宝する。",
+      "casual": 1,
+      "alt": [
+        "Can I grab a cup sleeve?",
+        "Could I get a lid for this? (フタ)"
+      ]
+    },
+    {
+      "id": "frest-01",
+      "scene": "restaurant",
+      "text": "Do you have any patio seating?",
+      "ja": "テラス席は空いていますか？",
+      "textbook": "Are there any tables available on the outdoor terrace?",
+      "pronunciationTip": "ドゥユー ハヴェニー パティオ シーティン？（tが軽くdのように響く）",
+      "nuance": "天気のいい日に外の席を希望するときの定番。アメリカではテラス席を patio と呼ぶことが多い。",
+      "casual": 1,
+      "alt": [
+        "Can we sit outside?",
+        "Is the patio open?"
+      ]
+    },
+    {
+      "id": "frest-02",
+      "scene": "restaurant",
+      "text": "What are today's specials?",
+      "ja": "本日のスペシャルは何ですか？",
+      "textbook": "Could you tell me about the special dishes for today?",
+      "pronunciationTip": "ワラー トゥデイズ スペシャルズ？（What areをつなげてワラー）",
+      "nuance": "メニュー表に載っていない日替わりのおすすめ料理をスタッフに聞くときの鉄板表現。",
+      "casual": 1,
+      "alt": [
+        "Do you have any specials tonight?",
+        "What's fresh today?"
+      ]
+    },
+    {
+      "id": "frest-03",
+      "scene": "restaurant",
+      "text": "What's your most popular dish?",
+      "ja": "一番人気の料理はどれですか？",
+      "textbook": "Which dish is ordered most frequently by customers?",
+      "pronunciationTip": "ワッツ ユア モースト ポピュラー ディッシュ？",
+      "nuance": "初めて入ったお店で迷ったとき、外れのない看板メニューを聞き出せる便利な一言。",
+      "casual": 1,
+      "alt": [
+        "What are you known for?",
+        "What's the house favorite?"
+      ]
+    },
+    {
+      "id": "frest-04",
+      "scene": "restaurant",
+      "text": "We're going to share this.",
+      "ja": "これはみんなでシェアします。",
+      "textbook": "We intend to divide this dish among ourselves.",
+      "pronunciationTip": "ウィア ゴナ シェア ディス（going toをゴナにすると自然）",
+      "nuance": "海外レストランは一皿が大きいので、シェアする旨を伝えると取り皿を持ってきてくれる。",
+      "casual": 1,
+      "alt": [
+        "We'll split this one.",
+        "This is for the table."
+      ]
+    },
+    {
+      "id": "frest-05",
+      "scene": "restaurant",
+      "text": "Could we get a couple of small plates?",
+      "ja": "取り皿を何枚かもらえますか？",
+      "textbook": "Could you please bring us some extra small dishes for sharing?",
+      "pronunciationTip": "クッウィ ゲタ カプラ スモール プレイツ？（couple ofをカプラに）",
+      "nuance": "シェアするときに取り皿をお願いする丁寧な表現。share plates と言っても通じる。",
+      "casual": 1,
+      "alt": [
+        "Can we get some share plates?",
+        "Could we have two extra plates?"
+      ]
+    },
+    {
+      "id": "frest-06",
+      "scene": "restaurant",
+      "text": "How big are the portions?",
+      "ja": "一皿の量はどれくらいですか？",
+      "textbook": "How large is the serving size of these dishes?",
+      "pronunciationTip": "ハウ ビッグ アー ザ ポーションズ？",
+      "nuance": "頼みすぎを防ぐための重要フレーズ。portion は料理の「一人前の量」を指す定番語。",
+      "casual": 1,
+      "alt": [
+        "Are the portions pretty big?",
+        "Is this enough for two?"
+      ]
+    },
+    {
+      "id": "frest-07",
+      "scene": "restaurant",
+      "text": "Could we start with some appetizers?",
+      "ja": "まず前菜から頼んでもいいですか？",
+      "textbook": "May we order the starters before choosing our main courses?",
+      "pronunciationTip": "クッウィ スタート ウィズ サム アペタイザーズ？",
+      "nuance": "メインを決める前にまず前菜と飲み物だけ先に頼みたいときにスマートに使える表現。",
+      "casual": 1,
+      "alt": [
+        "Let's start with the calamari.",
+        "We'll do a couple of starters first."
+      ]
+    },
+    {
+      "id": "frest-08",
+      "scene": "restaurant",
+      "text": "I'll have what they're having.",
+      "ja": "あちらの方と同じものをください。",
+      "textbook": "I would like to order the same dish as that customer.",
+      "pronunciationTip": "アイル ハヴ ワッ ゼア ハヴィン（whatのtは軽く止める）",
+      "nuance": "隣のテーブルの料理がおいしそうだったときの、映画でもよく聞くこなれた注文表現。",
+      "casual": 2,
+      "alt": [
+        "What's that dish over there?",
+        "I'll have the same thing."
+      ]
+    },
+    {
+      "id": "frest-09",
+      "scene": "restaurant",
+      "text": "Could we have a few more minutes?",
+      "ja": "もう少しだけ考える時間をもらえますか？",
+      "textbook": "Could you please come back in a few minutes to take our order?",
+      "pronunciationTip": "クッウィ ハヴァ フュー モア ミニッツ？（have aをつなげてハヴァ）",
+      "nuance": "注文を取りに来たスタッフに、まだ決めきれていないことを丁寧に伝える定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "We need a couple more minutes.",
+        "Not quite ready yet, sorry."
+      ]
+    },
+    {
+      "id": "frest-10",
+      "scene": "restaurant",
+      "text": "Tap water is fine, thanks.",
+      "ja": "お水は無料の水道水で大丈夫です。",
+      "textbook": "We do not need bottled water; regular tap water is sufficient.",
+      "pronunciationTip": "タップ ウォーター イズ ファイン、サンクス",
+      "nuance": "「Still or sparkling?（有料のボトル水か炭酸水か）」と聞かれたとき、無料の水でいいと伝える一言。",
+      "casual": 1,
+      "alt": [
+        "Just tap water for us, please.",
+        "Regular water is great, thanks."
+      ]
+    },
+    {
+      "id": "fdin-01",
+      "scene": "diner",
+      "text": "Medium rare, please.",
+      "ja": "ミディアムレアでお願いします。",
+      "textbook": "Please cook the meat to medium rare.",
+      "pronunciationTip": "ミーディアム レア、プリーズ",
+      "nuance": "ステーキやハンバーガーの焼き加減を「How would you like that cooked?」と聞かれたときの即答フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Medium well, please. (ややよく焼き)",
+        "Well done, please. (しっかり焼き)"
+      ]
+    },
+    {
+      "id": "fdin-02",
+      "scene": "diner",
+      "text": "Sunny side up, please.",
+      "ja": "目玉焼きは片面焼きでお願いします。",
+      "textbook": "I would like my eggs fried on one side with a runny yolk.",
+      "pronunciationTip": "サニー サイダップ、プリーズ（side upをつなげてサイダップ）",
+      "nuance": "ブランチで「How do you want your eggs?」と聞かれたときの定番。スクランブルなら Scrambled, please.。",
+      "casual": 1,
+      "alt": [
+        "Over easy, please. (両面半熟)",
+        "Scrambled, please. (スクランブル)"
+      ]
+    },
+    {
+      "id": "fdin-03",
+      "scene": "diner",
+      "text": "Can I sub fries for a salad?",
+      "ja": "ポテトをサラダに変更できますか？",
+      "textbook": "May I substitute a side salad for the french fries?",
+      "pronunciationTip": "キャナイ サブ フライズ フォーラ サラド？（for aをつなげてフォーラ）",
+      "nuance": "sub は substitute（変更する）の略。バーガーの付け合わせをヘルシーに変えたいときの口語定番。",
+      "casual": 2,
+      "alt": [
+        "Can I swap the fries for a salad?",
+        "Could I do a side salad instead?"
+      ]
+    },
+    {
+      "id": "fdin-04",
+      "scene": "diner",
+      "text": "Could I get some extra napkins?",
+      "ja": "ナプキンを多めにもらえますか？",
+      "textbook": "Could you please bring us additional paper napkins?",
+      "pronunciationTip": "クダイ ゲッ サム エクストラ ナプキンズ？",
+      "nuance": "ジューシーなハンバーガーやリブを食べるときに欠かせない一言。紙おしぼり代わりにも重宝。",
+      "casual": 1,
+      "alt": [
+        "Can we get more napkins?",
+        "Do you have any wet wipes? (おしぼり)"
+      ]
+    },
+    {
+      "id": "fdin-05",
+      "scene": "diner",
+      "text": "Can I get a side of fries?",
+      "ja": "フライドポテトをサイドで追加できますか？",
+      "textbook": "I would like to add an order of french fries on the side.",
+      "pronunciationTip": "キャナイ ゲタ サイダヴ フライズ？（side ofをつなげてサイダヴ）",
+      "nuance": "a side of 〜 で「〜をサイドメニューで1つ」。コールスローやオニオンリングにもそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "We'll also add an order of fries.",
+        "Can I get a side of onion rings?"
+      ]
+    },
+    {
+      "id": "fdin-06",
+      "scene": "diner",
+      "text": "Do you serve breakfast all day?",
+      "ja": "朝食メニューは一日中頼めますか？",
+      "textbook": "Is the breakfast menu available throughout the entire day?",
+      "pronunciationTip": "ドゥユー サーヴ ブレックファスト オール デイ？",
+      "nuance": "海外のダイナーでは昼や夜でもパンケーキやオムレツが頼める店が多い。確認するときの一言。",
+      "casual": 1,
+      "alt": [
+        "Are you still serving breakfast?",
+        "Can I still order off the breakfast menu?"
+      ]
+    },
+    {
+      "id": "fdin-07",
+      "scene": "diner",
+      "text": "Make it a combo, please.",
+      "ja": "セットにしてください。",
+      "textbook": "I would like to order this as a set meal with a drink and side.",
+      "pronunciationTip": "メイキラ コンボ、プリーズ（Make it aをつなげてメイキラ）",
+      "nuance": "ハンバーガーショップやファストフードで、単品ではなくポテト＆ドリンク付きセットにする定番表現。",
+      "casual": 1,
+      "alt": [
+        "Just the sandwich, please. (単品で)",
+        "I'll do the meal deal. (イギリス寄り)"
+      ]
+    },
+    {
+      "id": "fdin-08",
+      "scene": "diner",
+      "text": "Could I get my coffee topped off?",
+      "ja": "コーヒーのおかわりを注いでもらえますか？",
+      "textbook": "Could you please pour more coffee into my mug?",
+      "pronunciationTip": "クダイ ゲッ マイ コーヒー トップト オフ？（topped offを滑らかに）",
+      "nuance": "ダイナーでおかわり自由のホットコーヒーを継ぎ足してもらうときのネイティブらしい表現。",
+      "casual": 2,
+      "alt": [
+        "Can I get a top-up on my coffee?",
+        "Could I get a fresh cup of coffee?"
+      ]
+    },
+    {
+      "id": "fdin-09",
+      "scene": "diner",
+      "text": "I'll have the pancakes with bacon.",
+      "ja": "パンケーキとベーコンにします。",
+      "textbook": "I would like to order pancakes accompanied by bacon.",
+      "pronunciationTip": "アイル ハヴ ザ パンケイクス ウィズ ベイコン",
+      "nuance": "アメリカの王道ブランチ注文。with の後ろを sausage や fresh fruit に変えて自在に使える。",
+      "casual": 1,
+      "alt": [
+        "Can I get a short stack of pancakes? (少なめ)",
+        "Pancakes and a side of bacon, please."
+      ]
+    },
+    {
+      "id": "fdin-10",
+      "scene": "diner",
+      "text": "Extra crispy, please.",
+      "ja": "カリカリに焼いてください。",
+      "textbook": "Please cook it until it is very crisp.",
+      "pronunciationTip": "エクストラ クリスピー、プリーズ",
+      "nuance": "ベーコンやハッシュブラウン、フライドポテトなどを香ばしくカリッと仕上げてほしいときの一言。",
+      "casual": 1,
+      "alt": [
+        "Nice and crispy, please.",
+        "Can you make the fries well done?"
+      ]
+    },
+    {
+      "id": "fstr-01",
+      "scene": "street",
+      "text": "Can I try a sample?",
+      "ja": "試食してもいいですか？",
+      "textbook": "May I taste a small sample before purchasing?",
+      "pronunciationTip": "キャナイ トライア サンプル？（try aをつなげてトライア）",
+      "nuance": "マーケットやジェラート屋、チーズ専門店などで味見をお願いするときの気軽なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Do you do samples?",
+        "Can I taste that one?"
+      ]
+    },
+    {
+      "id": "fstr-02",
+      "scene": "street",
+      "text": "Not too spicy, please.",
+      "ja": "あまり辛くしないでください。",
+      "textbook": "Please keep the level of spiciness mild.",
+      "pronunciationTip": "ノッ トゥー スパイシー、プリーズ（Notのtは軽く止める）",
+      "nuance": "タコスやアジア系屋台などで辛さを控えめにしてほしいときの定番。Mild, please. もよく使う。",
+      "casual": 1,
+      "alt": [
+        "Mild, please.",
+        "Just a little bit spicy."
+      ]
+    },
+    {
+      "id": "fstr-03",
+      "scene": "street",
+      "text": "Make it extra spicy!",
+      "ja": "激辛にしてください！",
+      "textbook": "Please prepare it with a lot of spice.",
+      "pronunciationTip": "メイキッ エクストラ スパイシー！（Make itをつなげてメイキッ）",
+      "nuance": "辛いもの好きが本場のスパイスを楽しみたいときの元気な一言。笑顔で言うと屋台の人も喜んでくれる。",
+      "casual": 2,
+      "alt": [
+        "As spicy as you can!",
+        "Hit me with the hot sauce."
+      ]
+    },
+    {
+      "id": "fstr-04",
+      "scene": "street",
+      "text": "What's inside this?",
+      "ja": "これ、中身は何ですか？",
+      "textbook": "What ingredients are stuffed inside this food item?",
+      "pronunciationTip": "ワッツ インサイド ディス？",
+      "nuance": "見たことのないローカルフードやパイ、タコスを指さしながら中身を聞くときの超実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "What's in this one?",
+        "What kind of meat is this?"
+      ]
+    },
+    {
+      "id": "fstr-05",
+      "scene": "street",
+      "text": "Is it made fresh?",
+      "ja": "これ、作りたてですか？",
+      "textbook": "Is this dish freshly prepared upon order?",
+      "pronunciationTip": "イジッ メイド フレッシュ？（Is itをつなげてイジッ）",
+      "nuance": "屋台や市場で出来立てかどうか確認するときの一言。揚げたて・焼きたてを狙いたいときに。",
+      "casual": 1,
+      "alt": [
+        "Did these just come out?",
+        "Is this cooked to order?"
+      ]
+    },
+    {
+      "id": "fstr-06",
+      "scene": "street",
+      "text": "Give me two of those.",
+      "ja": "あれを2つください。",
+      "textbook": "I would like to purchase two of those items.",
+      "pronunciationTip": "ギミ トゥー アヴ ゾーズ（Give meをギミにすると自然）",
+      "nuance": "活気ある屋台や市場で指さしながらテンポよく注文する表現。語尾に please を添えるとさらに丁寧。",
+      "casual": 2,
+      "alt": [
+        "Two of those, please.",
+        "I'll take two of the chicken ones."
+      ]
+    },
+    {
+      "id": "fstr-07",
+      "scene": "street",
+      "text": "Can I get everything on it?",
+      "ja": "トッピングは全部のせでお願いします。",
+      "textbook": "Please include all of the standard toppings on it.",
+      "pronunciationTip": "キャナイ ゲッ エヴリシン オニッ？（on itをつなげてオニッ）",
+      "nuance": "ホットドッグ、タコス、サンドイッチの屋台で「何をのせる？」と聞かれたときの豪快な定番回答。",
+      "casual": 1,
+      "alt": [
+        "Load it up, please.",
+        "With the works, please."
+      ]
+    },
+    {
+      "id": "fstr-08",
+      "scene": "street",
+      "text": "Do you take cash only?",
+      "ja": "現金のみですか？",
+      "textbook": "Do you only accept cash payments here?",
+      "pronunciationTip": "ドゥユー テイク キャッシュ オンリー？",
+      "nuance": "フードトラックやローカル市場では現金のみの店もまだ多い。並ぶ前にサッと確認しておくと安心。",
+      "casual": 1,
+      "alt": [
+        "Is it cash only?",
+        "Are you cash only?"
+      ]
+    },
+    {
+      "id": "fstr-09",
+      "scene": "street",
+      "text": "Where's the line start?",
+      "ja": "列の最後尾はどこですか？",
+      "textbook": "Where is the back of the queue?",
+      "pronunciationTip": "ウェアズ ザ ライン スタート？",
+      "nuance": "人気フードトラックの前がごった返しているとき、周りの人に並んでいる列を確認する便利な表現。",
+      "casual": 2,
+      "alt": [
+        "Are you in line?",
+        "Is this the back of the line?"
+      ]
+    },
+    {
+      "id": "fstr-10",
+      "scene": "street",
+      "text": "Smells amazing over here!",
+      "ja": "こっち、めちゃくちゃいい匂いがしますね！",
+      "textbook": "The aroma coming from this stall is wonderful.",
+      "pronunciationTip": "スメルズ アメイジン オーヴァー ヒア！",
+      "nuance": "屋台の店主や並んでいる人と一瞬で距離が縮まるフレンドリーな一言。ローカル旅の醍醐味。",
+      "casual": 2,
+      "alt": [
+        "That smells so good!",
+        "Something smells delicious!"
+      ]
+    },
+    {
+      "id": "fbar-01",
+      "scene": "bar",
+      "text": "What do you have on tap?",
+      "ja": "生ビールは何がありますか？",
+      "textbook": "Which draft beers are currently available?",
+      "pronunciationTip": "ワドゥユー ハヴ オン タップ？（What do youをワドゥユーに）",
+      "nuance": "バーやパブで樽生ビール（draft beer）のラインナップを聞くときの鉄板フレーズ。",
+      "casual": 1,
+      "alt": [
+        "What's on draft tonight?",
+        "Any local beers on tap?"
+      ]
+    },
+    {
+      "id": "fbar-02",
+      "scene": "bar",
+      "text": "Something light and crisp, please.",
+      "ja": "軽くてスッキリした一杯をお願いします。",
+      "textbook": "I would prefer a beverage with a light and refreshing taste.",
+      "pronunciationTip": "サムシン ライタン クリスプ、プリーズ（light andをつなげてライタン）",
+      "nuance": "クラフトビールや白ワインで好みの方向性を伝えるスマートな言い方。甘めなら Something fruity.。",
+      "casual": 1,
+      "alt": [
+        "Something refreshing, not too bitter.",
+        "I like crisp lagers."
+      ]
+    },
+    {
+      "id": "fbar-03",
+      "scene": "bar",
+      "text": "Could I try a taste of the IPA?",
+      "ja": "IPAを少し試飲できますか？",
+      "textbook": "May I sample a small amount of the IPA before ordering a pint?",
+      "pronunciationTip": "クダイ トライア テイスタヴ ジ アイピーエイ？",
+      "nuance": "クラフトビールバーでは頼む前に一口試飲させてくれる店が多い。気軽に聞いてみてOK。",
+      "casual": 1,
+      "alt": [
+        "Can I sample the pale ale?",
+        "Do you do beer flights? (飲み比べセット)"
+      ]
+    },
+    {
+      "id": "fbar-04",
+      "scene": "bar",
+      "text": "Neat, please.",
+      "ja": "ストレート（氷なし）でお願いします。",
+      "textbook": "Please serve the spirit at room temperature without ice.",
+      "pronunciationTip": "ニート、プリーズ（neatのtは軽く止める）",
+      "nuance": "ウイスキーなどを氷も水も入れずそのまま頼むときは straight ではなく neat を使うのがバーの定番。",
+      "casual": 1,
+      "alt": [
+        "Just neat, thanks.",
+        "With a splash of water. (少し加水で)"
+      ]
+    },
+    {
+      "id": "fbar-05",
+      "scene": "bar",
+      "text": "On the rocks, please.",
+      "ja": "ロックでお願いします。",
+      "textbook": "Please serve my drink poured over ice cubes.",
+      "pronunciationTip": "オン ザ ロックス、プリーズ",
+      "nuance": "氷入りで頼むときの定番表現。大きな氷なら With a big rock, please. と言うと通っぽい。",
+      "casual": 1,
+      "alt": [
+        "Over ice, please.",
+        "With a single big ice cube."
+      ]
+    },
+    {
+      "id": "fbar-06",
+      "scene": "bar",
+      "text": "Same again, please.",
+      "ja": "同じものをもう一杯お願いします。",
+      "textbook": "Could I please have another glass of the same drink?",
+      "pronunciationTip": "セイム アゲン、プリーズ",
+      "nuance": "グラスが空いたときにバーテンダーへさらっとおかわりを頼む短くて粋なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "I'll have another one of these.",
+        "One more, please."
+      ]
+    },
+    {
+      "id": "fbar-07",
+      "scene": "bar",
+      "text": "Can I open a tab?",
+      "ja": "ツケ（まとめて会計）にできますか？",
+      "textbook": "May I keep an open bill and pay for all drinks at the end?",
+      "pronunciationTip": "キャナイ オープナ タブ？（open aをつなげてオープナ）",
+      "nuance": "欧米のバーでは最初にカードを預けて帰りにまとめて精算する open a tab 方式がとても一般的。",
+      "casual": 1,
+      "alt": [
+        "Keep it open, please.",
+        "Just put it on my tab."
+      ]
+    },
+    {
+      "id": "fbar-08",
+      "scene": "bar",
+      "text": "Do you have any mocktails?",
+      "ja": "ノンアルコールカクテルはありますか？",
+      "textbook": "Do you offer any non-alcoholic cocktails on your menu?",
+      "pronunciationTip": "ドゥユー ハヴェニー モクテイルズ？",
+      "nuance": "お酒を飲まない日でもバーの雰囲気を楽しめる mocktail（モクテル）は今やどこのバーでも定番。",
+      "casual": 1,
+      "alt": [
+        "Any non-alcoholic beers?",
+        "Could you make that virgin? (ノンアル版で)"
+      ]
+    },
+    {
+      "id": "fbar-09",
+      "scene": "bar",
+      "text": "This round's on me.",
+      "ja": "この一杯は私のおごりね。",
+      "textbook": "I will pay for everyone's drinks for this round.",
+      "pronunciationTip": "ディス ラウンズ オン ミー",
+      "nuance": "パブやバーで友達と交代でおごり合う文化の象徴的な一言。on me は「私のおごり」。",
+      "casual": 2,
+      "alt": [
+        "I got this round.",
+        "Next round's on me!"
+      ]
+    },
+    {
+      "id": "fbar-10",
+      "scene": "bar",
+      "text": "Cheers to a great night!",
+      "ja": "最高の夜に乾杯！",
+      "textbook": "Let us raise our glasses to a wonderful evening.",
+      "pronunciationTip": "チアーズ トゥア グレイト ナイト！（to aをつなげてトゥア）",
+      "nuance": "ただ Cheers! と言うだけでなく、to 〜 を足すと旅先での乾杯がぐっと盛り上がる。",
+      "casual": 2,
+      "alt": [
+        "Cheers to us!",
+        "Here's to a great trip!"
+      ]
+    },
+    {
+      "id": "fdiet-01",
+      "scene": "dietary",
+      "text": "Is this gluten-free?",
+      "ja": "これはグルテンフリーですか？",
+      "textbook": "Does this dish contain any wheat or gluten?",
+      "pronunciationTip": "イジス グルテン フリー？（Is thisをつなげてイジス）",
+      "nuance": "小麦アレルギーやグルテンを控えているときの必須フレーズ。メニューに GF と書かれていることも多い。",
+      "casual": 1,
+      "alt": [
+        "Do you have gluten-free bread?",
+        "Can you make this gluten-free?"
+      ]
+    },
+    {
+      "id": "fdiet-02",
+      "scene": "dietary",
+      "text": "Does this have dairy in it?",
+      "ja": "これに乳製品は入っていますか？",
+      "textbook": "Are there any dairy products used in this recipe?",
+      "pronunciationTip": "ダズ ディス ハヴ デアリー イニッ？（in itをつなげてイニッ）",
+      "nuance": "牛乳・チーズ・バターなど乳製品全般は dairy。アレルギーや体質確認でそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Is this dairy-free?",
+        "Does it have any cheese or butter?"
+      ]
+    },
+    {
+      "id": "fdiet-03",
+      "scene": "dietary",
+      "text": "Hold the cilantro, please.",
+      "ja": "パクチー抜きでお願いします。",
+      "textbook": "Please do not put any coriander in my dish.",
+      "pronunciationTip": "ホールド ザ シラントロ、プリーズ",
+      "nuance": "Hold the 〜 は「〜抜きで」の超ネイティブ表現。アメリカではパクチーを cilantro、イギリスでは coriander と呼ぶ。",
+      "casual": 2,
+      "alt": [
+        "No cilantro, please.",
+        "Without coriander, please. (イギリス寄り)"
+      ]
+    },
+    {
+      "id": "fdiet-04",
+      "scene": "dietary",
+      "text": "Go easy on the dressing.",
+      "ja": "ドレッシングは少なめでお願いします。",
+      "textbook": "Please apply only a small amount of salad dressing.",
+      "pronunciationTip": "ゴー イージー オン ザ ドレッシン",
+      "nuance": "Go easy on 〜 は「〜を控えめにして」。塩・ソース・マヨネーズなど何でも応用できる万能表現。",
+      "casual": 2,
+      "alt": [
+        "Light dressing, please.",
+        "Just a little bit of sauce."
+      ]
+    },
+    {
+      "id": "fdiet-05",
+      "scene": "dietary",
+      "text": "I'm lactose intolerant.",
+      "ja": "乳糖不耐症なんです（牛乳が合いません）。",
+      "textbook": "My body cannot properly digest lactose found in milk.",
+      "pronunciationTip": "アイム ラクトース イントレラント",
+      "nuance": "牛乳でお腹を壊しやすい人がカフェやレストランで正確に伝えるための定番表現。",
+      "casual": 1,
+      "alt": [
+        "I can't have regular milk.",
+        "I avoid dairy."
+      ]
+    },
+    {
+      "id": "fdiet-06",
+      "scene": "dietary",
+      "text": "Can you make this vegan?",
+      "ja": "これをヴィーガン対応にできますか？",
+      "textbook": "Is it possible to prepare this dish without animal products?",
+      "pronunciationTip": "キャンユー メイク ディス ヴィーガン？",
+      "nuance": "卵やチーズを抜いて動物性食材なしにアレンジできるか聞くときの自然な言い方。",
+      "casual": 1,
+      "alt": [
+        "Do you have any vegan options?",
+        "Is this plant-based?"
+      ]
+    },
+    {
+      "id": "fdiet-07",
+      "scene": "dietary",
+      "text": "I can't eat shellfish.",
+      "ja": "甲殻類・貝類が食べられません。",
+      "textbook": "I am unable to consume crustaceans or mollusks.",
+      "pronunciationTip": "アイ キャント イート シェルフィッシュ",
+      "nuance": "エビ・カニ・貝類をまとめて shellfish と呼ぶ。アレルギーなら I'm allergic to shellfish. と明確に伝えよう。",
+      "casual": 1,
+      "alt": [
+        "I have a shellfish allergy.",
+        "Does the broth have shrimp in it?"
+      ]
+    },
+    {
+      "id": "fdiet-08",
+      "scene": "dietary",
+      "text": "No added sugar, please.",
+      "ja": "砂糖は加えないでください。",
+      "textbook": "Please do not add any extra sugar to this drink.",
+      "pronunciationTip": "ノー アディッド シュガー、プリーズ",
+      "nuance": "スムージーやフレッシュジュース、アイスティーを頼むときに無糖にしたい場合の一言。",
+      "casual": 1,
+      "alt": [
+        "Unsweetened, please.",
+        "No syrup, please."
+      ]
+    },
+    {
+      "id": "fdiet-09",
+      "scene": "dietary",
+      "text": "Is it cooked in peanut oil?",
+      "ja": "ピーナッツオイルで調理していますか？",
+      "textbook": "Do you use peanut oil for frying or cooking this food?",
+      "pronunciationTip": "イジッ クックト イン ピーナッツ オイル？",
+      "nuance": "揚げ物や中華・東南アジア料理で、ナッツアレルギーの人が必ず確認したい実践フレーズ。",
+      "casual": 1,
+      "alt": [
+        "What kind of oil do you fry with?",
+        "Does this have any peanuts?"
+      ]
+    },
+    {
+      "id": "fdiet-10",
+      "scene": "dietary",
+      "text": "Could we swap the pork for chicken?",
+      "ja": "豚肉を鶏肉に変えてもらえますか？",
+      "textbook": "Would it be possible to replace the pork with chicken?",
+      "pronunciationTip": "クッウィ スワップ ザ ポーク フォー チキン？",
+      "nuance": "swap A for B で「AをBに交換する」。宗教上や好みの理由で具材を変更したいときにスマート。",
+      "casual": 1,
+      "alt": [
+        "Can I do chicken instead of pork?",
+        "Could you sub tofu for the meat?"
+      ]
+    },
+    {
+      "id": "ftast-01",
+      "scene": "taste",
+      "text": "It melts in your mouth!",
+      "ja": "口の中でとろける！",
+      "textbook": "The texture is so tender that it dissolves immediately.",
+      "pronunciationTip": "イッ メルツ イン ユア マウス！",
+      "nuance": "柔らかいお肉やケーキ、チョコレートを食べたときの王道リアクション。主語は your を使うのが英語の定番。",
+      "casual": 2,
+      "alt": [
+        "It's literally melting in my mouth.",
+        "So tender!"
+      ]
+    },
+    {
+      "id": "ftast-02",
+      "scene": "taste",
+      "text": "Just the right amount of sweetness.",
+      "ja": "ちょうどいい甘さだね。",
+      "textbook": "The level of sweetness is perfectly balanced.",
+      "pronunciationTip": "ジャス ザ ライタマウント アヴ スウィートネス",
+      "nuance": "甘すぎない絶妙なスイーツを褒めるときにぴったり。sweetness を spice や salt に変えても使える。",
+      "casual": 1,
+      "alt": [
+        "Not too sweet, just right.",
+        "Perfectly balanced!"
+      ]
+    },
+    {
+      "id": "ftast-03",
+      "scene": "taste",
+      "text": "This is out of this world!",
+      "ja": "これ、異次元のうまさだよ！",
+      "textbook": "This food tastes extraordinarily delicious.",
+      "pronunciationTip": "ディシズ アウラ ディス ワールド！（out ofをつなげてアウラ）",
+      "nuance": "delicious だけじゃ足りない、人生レベルで感動したおいしさを表すネイティブ定番の褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "This is unreal!",
+        "Oh my gosh, this is insane!"
+      ]
+    },
+    {
+      "id": "ftast-04",
+      "scene": "taste",
+      "text": "So crispy on the outside, juicy inside.",
+      "ja": "外はサクサク、中はジューシー！",
+      "textbook": "The exterior is crunchy while the interior remains moist.",
+      "pronunciationTip": "ソー クリスピー オン ジ アウトサイド、ジューシー インサイド",
+      "nuance": "フライドチキンや餃子、クロワッサンなど食感のコントラストを伝える食レポの鉄板表現。",
+      "casual": 2,
+      "alt": [
+        "Nice crunch on the outside!",
+        "Super tender and juicy."
+      ]
+    },
+    {
+      "id": "ftast-05",
+      "scene": "taste",
+      "text": "I could eat this every day.",
+      "ja": "これ毎日でも食べられるわ。",
+      "textbook": "This dish is so tasty that I would enjoy eating it daily.",
+      "pronunciationTip": "アイ クディート ディス エヴリデイ（could eatをつなげてクディート）",
+      "nuance": "飽きのこない絶品ローカルフードに出会ったとき、心からの賞賛として自然に口から出る一言。",
+      "casual": 2,
+      "alt": [
+        "I never get tired of this.",
+        "I could eat a whole bowl of this."
+      ]
+    },
+    {
+      "id": "ftast-06",
+      "scene": "taste",
+      "text": "It's a little rich for me.",
+      "ja": "私にはちょっと濃厚すぎるかも。",
+      "textbook": "The flavor is slightly too heavy and creamy for my preference.",
+      "pronunciationTip": "イッツァ リル リッチ フォー ミー（It's aをイッツァに）",
+      "nuance": "バターやクリームがたっぷりで重たい料理を、角を立てずにおしゃれに表現するときの rich。",
+      "casual": 1,
+      "alt": [
+        "So rich and creamy!",
+        "A bit heavy, but really good."
+      ]
+    },
+    {
+      "id": "ftast-07",
+      "scene": "taste",
+      "text": "What a great kick of spice!",
+      "ja": "ピリッといい感じにスパイスが効いてるね！",
+      "textbook": "The spiciness adds a very pleasant punch to the flavor.",
+      "pronunciationTip": "ワラ グレイト キッカヴ スパイス！（What aをワラ、kick ofをキッカヴに）",
+      "nuance": "料理にピリッと効いた刺激を英語では kick と表現する。カレーやタコス、ホットソースにぴったり。",
+      "casual": 2,
+      "alt": [
+        "It's got a nice little kick!",
+        "Love the heat on this."
+      ]
+    },
+    {
+      "id": "ftast-08",
+      "scene": "taste",
+      "text": "It tastes so fresh!",
+      "ja": "すっごくフレッシュな味！",
+      "textbook": "The ingredients taste remarkably fresh.",
+      "pronunciationTip": "イッ テイスツ ソー フレッシュ！",
+      "nuance": "シーフードやサラダ、ハーブたっぷりの料理など素材の新鮮さに感動したときの素直なリアクション。",
+      "casual": 1,
+      "alt": [
+        "You can really taste how fresh it is.",
+        "So light and fresh!"
+      ]
+    },
+    {
+      "id": "ftast-09",
+      "scene": "taste",
+      "text": "I'm totally hooked on this.",
+      "ja": "これ完全にハマっちゃった。",
+      "textbook": "I have become completely addicted to this flavor.",
+      "pronunciationTip": "アイム トータリー フックト オン ディス",
+      "nuance": "hooked on 〜 で「〜に病みつき・夢中」。おいしすぎて手が止まらないスナックやスイーツに。",
+      "casual": 2,
+      "alt": [
+        "This is so addictive!",
+        "I can't stop eating these."
+      ]
+    },
+    {
+      "id": "ftast-10",
+      "scene": "taste",
+      "text": "Best meal I've had all trip.",
+      "ja": "今回の旅で一番おいしい食事だよ。",
+      "textbook": "This is the finest meal I have eaten during my entire journey.",
+      "pronunciationTip": "ベスト ミール アイヴ ハド オール トリップ",
+      "nuance": "旅先で大当たりのレストランに出会ったときの最高の褒め言葉。お店の人に言ってもすごく喜ばれる。",
+      "casual": 2,
+      "alt": [
+        "Hands down the best meal so far.",
+        "Worth the wait! (並んだ甲斐があった！)"
+      ]
+    },
+    {
+      "id": "fchk-01",
+      "scene": "checkout",
+      "text": "We're ready for the check.",
+      "ja": "お会計をお願いします（準備できました）。",
+      "textbook": "We have finished eating and are ready to pay the bill.",
+      "pronunciationTip": "ウィア レディ フォー ザ チェック",
+      "nuance": "食べ終わってデザートの有無を聞かれたときなど、「もうお会計で大丈夫です」と伝えるスマートな一言。",
+      "casual": 1,
+      "alt": [
+        "Whenever you're ready, we'll take the check.",
+        "Just the bill, please. (イギリス寄り)"
+      ]
+    },
+    {
+      "id": "fchk-02",
+      "scene": "checkout",
+      "text": "Can we do separate checks?",
+      "ja": "別々にお会計できますか？",
+      "textbook": "Could you please issue individual bills for each of us?",
+      "pronunciationTip": "キャンウィ ドゥ セパレット チェックス？",
+      "nuance": "頼んだ分だけ各自で払いたいときの定番表現。均等に割る split the bill と使い分けると完璧。",
+      "casual": 1,
+      "alt": [
+        "Could we pay separately?",
+        "We're paying individually."
+      ]
+    },
+    {
+      "id": "fchk-03",
+      "scene": "checkout",
+      "text": "Is tip included?",
+      "ja": "チップは含まれていますか？",
+      "textbook": "Has the gratuity already been added to the total?",
+      "pronunciationTip": "イズ ティップ インクルーディッド？",
+      "nuance": "大人数や観光地の店ではサービス料（gratuity）が含まれていることもある。二重払いを防ぐ大事な確認。",
+      "casual": 1,
+      "alt": [
+        "Is gratuity included?",
+        "Is service already on here?"
+      ]
+    },
+    {
+      "id": "fchk-04",
+      "scene": "checkout",
+      "text": "Could you wrap this to go?",
+      "ja": "食べ残しを持ち帰り用に包んでもらえますか？",
+      "textbook": "Could you please pack the leftovers so I can take them home?",
+      "pronunciationTip": "クッジュ ラップ ディス トゥ ゴー？",
+      "nuance": "海外では食べ残しを持ち帰るのはごく普通のこと。box と言わずに「包んで」と頼む自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Could you box this up for me?",
+        "I'd love to take the rest home."
+      ]
+    },
+    {
+      "id": "fchk-05",
+      "scene": "checkout",
+      "text": "I'll close out my tab.",
+      "ja": "タブ（まとめて会計）を精算します。",
+      "textbook": "I would like to settle my open bar bill now.",
+      "pronunciationTip": "アイル クローズ アウト マイ タブ",
+      "nuance": "バーで open a tab したあとに、帰るタイミングで精算をお願いするペア表現。これを知っているとスマート。",
+      "casual": 1,
+      "alt": [
+        "Can I close out, please?",
+        "Ready to settle up."
+      ]
+    },
+    {
+      "id": "fchk-06",
+      "scene": "checkout",
+      "text": "Everything was delicious, thank you!",
+      "ja": "どれもすごくおいしかったです、ありがとう！",
+      "textbook": "All of the dishes were wonderful, thank you very much.",
+      "pronunciationTip": "エヴリシン ワズ デリシャス、サンキュー！",
+      "nuance": "日本語の「ごちそうさまでした」に一番近い自然な表現。席を立つときや会計時に笑顔で言うと好印象。",
+      "casual": 1,
+      "alt": [
+        "The food was amazing, thanks!",
+        "We loved everything!"
+      ]
+    },
+    {
+      "id": "fchk-07",
+      "scene": "checkout",
+      "text": "My compliments to the chef!",
+      "ja": "シェフに最高だったと伝えてください！",
+      "textbook": "Please convey my praise to the chef for the excellent meal.",
+      "pronunciationTip": "マイ コンプリメンツ トゥ ザ シェフ！",
+      "nuance": "特に感動した料理を食べたときにスタッフへ伝える、ちょっと粋で温かい感謝の決めゼリフ。",
+      "casual": 1,
+      "alt": [
+        "Tell the chef it was incredible!",
+        "The kitchen did an amazing job."
+      ]
+    },
+    {
+      "id": "fchk-08",
+      "scene": "checkout",
+      "text": "We'll definitely be back.",
+      "ja": "また絶対来ますね。",
+      "textbook": "We will certainly visit this restaurant again in the future.",
+      "pronunciationTip": "ウィル デフィニトリー ビー バック",
+      "nuance": "お気に入りになったカフェやお店の人に別れ際にかける嬉しい一言。常連気分が味わえる。",
+      "casual": 1,
+      "alt": [
+        "See you next time!",
+        "We'll be back for sure."
+      ]
+    },
+    {
+      "id": "fchk-09",
+      "scene": "checkout",
+      "text": "Save room for dessert!",
+      "ja": "デザートの分のお腹は空けておいてね！",
+      "textbook": "Do not eat too much so you can still enjoy dessert.",
+      "pronunciationTip": "セイヴ ルーム フォー デザート！（dessertは後ろにアクセント）",
+      "nuance": "「デザートは別腹」に近いネイティブの定番ジョーク。食事仲間との会話が弾むフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Always room for dessert!",
+        "Should we look at the dessert menu?"
+      ]
+    },
+    {
+      "id": "fchk-10",
+      "scene": "checkout",
+      "text": "Thanks for taking care of us.",
+      "ja": "いろいろ気配りしてくれてありがとう。",
+      "textbook": "Thank you very much for your attentive service tonight.",
+      "pronunciationTip": "サンクス フォー テイキン ケア アヴァス（of usをつなげてアヴァス）",
+      "nuance": "親切にしてくれたサーバー（店員さん）への最高の感謝表現。帰る前に言えると一気にネイティブ上級者。",
+      "casual": 1,
+      "alt": [
+        "Thanks for the great service!",
+        "You've been awesome, thank you!"
+      ]
+    }
+  ]
+}

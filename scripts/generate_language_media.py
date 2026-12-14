@@ -104,7 +104,16 @@ SERIES_CONFIGS: dict[str, dict] = {
         "video_dir": "video-travel",
         "file_prefix": "00_travel_phrases_all",
         "title_suffix": "【旅行・トラブル編】",
-        "pill_suffix": " · LV.2",
+        "pill_suffix": " · TRAVEL",
+        "include_basics": False,
+    },
+    "food": {
+        "data_file": "phrases-food.json",
+        "audio_dir": "audio-food",
+        "video_dir": "video-food",
+        "file_prefix": "00_food_phrases_all",
+        "title_suffix": "【グルメ・カフェ編】",
+        "pill_suffix": " · FOOD",
         "include_basics": False,
     },
     "movie": {
@@ -1056,7 +1065,7 @@ async def run_for_language(lang_id: str, audio_only: bool = False, video_only: b
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", help="Language ID (e.g. en, es-mx, zh-tw, zh-cn, th, vi, km...)")
-    ap.add_argument("--series", default="daily", choices=list(SERIES_CONFIGS.keys()), help="Series ID (daily, travel, movie)")
+    ap.add_argument("--series", default="daily", choices=list(SERIES_CONFIGS.keys()), help="Series ID (daily, travel, food, movie)")
     ap.add_argument("--all", action="store_true", help="Run for all configured languages sequentially")
     ap.add_argument("--audio-only", action="store_true", help="Generate MP3s only (skip video)")
     ap.add_argument("--video-only", action="store_true", help="Generate video only (reuse TTS WAV cache, skip MP3s)")

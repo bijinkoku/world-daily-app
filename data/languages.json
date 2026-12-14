@@ -84,13 +84,23 @@
           },
           {
             "series": "travel",
-            "title": "Lv.2 旅行・緊急サバイバル 80選（通し版）",
+            "title": "旅行・緊急サバイバル 80選（通し版）",
             "desc": "空港・移動・ホテル・食事・買い物・観光・病院・紛失トラブルまで8シーン×10フレーズを一気に聞き流し",
             "duration": "14分18秒",
             "size": "20MB",
             "badge": "NEW",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_EN_TravelPhrases80.mp3",
             "filename": "WorldDaily_EN_TravelPhrases80.mp3"
+          },
+          {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ダイナー・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "14分57秒",
+            "size": "21MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_EN_FoodPhrases80.mp3",
+            "filename": "WorldDaily_EN_FoodPhrases80.mp3"
           },
           {
             "series": "movie",
@@ -107,6 +117,7 @@
       "series": [
         "daily",
         "travel",
+        "food",
         "movie"
       ]
     },
@@ -820,8 +831,8 @@
           {
             "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
             "desc": "ゼロからの「まずはこれだけ！超基本10選」からイスタンブール日常8シーンまで一気に聞き流し",
-            "duration": "約18分",
-            "size": "約25MB",
+            "duration": "18分43秒",
+            "size": "26MB",
             "badge": "おすすめ",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_TR_DailyPhrases90.mp3",
             "filename": "WorldDaily_TR_DailyPhrases90.mp3"
@@ -1125,8 +1136,8 @@
           {
             "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
             "desc": "ゼロからの「まずはこれだけ！超基本10選」からプラハ日常8シーンまで一気に聞き流し",
-            "duration": "約18分",
-            "size": "約25MB",
+            "duration": "17分54秒",
+            "size": "25MB",
             "badge": "おすすめ",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_CS_DailyPhrases90.mp3",
             "filename": "WorldDaily_CS_DailyPhrases90.mp3"
@@ -1163,8 +1174,8 @@
           {
             "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
             "desc": "ゼロからの「まずはこれだけ！超基本10選」からワルシャワ・クラクフ日常8シーンまで一気に聞き流し",
-            "duration": "約18分",
-            "size": "約25MB",
+            "duration": "17分56秒",
+            "size": "25MB",
             "badge": "おすすめ",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_PL_DailyPhrases90.mp3",
             "filename": "WorldDaily_PL_DailyPhrases90.mp3"
@@ -1217,7 +1228,7 @@
       "shortLabel": "日常編",
       "label": "日常フレーズ編",
       "icon": "💬",
-      "badge": "Lv.1",
+      "badge": "",
       "desc": "学校英語を省いた、毎日すぐ使えるリアルな日常会話"
     },
     "travel": {
@@ -1225,15 +1236,23 @@
       "shortLabel": "旅行・トラブル編",
       "label": "旅行・緊急サバイバル編",
       "icon": "✈️",
-      "badge": "Lv.2",
+      "badge": "",
       "desc": "空港・ホテル・食事・病院・紛失など旅先の必須＆緊急対応フレーズ"
+    },
+    "food": {
+      "id": "food",
+      "shortLabel": "グルメ・カフェ編",
+      "label": "グルメ・カフェ・ローカル食編",
+      "icon": "☕",
+      "badge": "",
+      "desc": "カフェ注文・レストラン・屋台・バー・味の感想・お会計まで海外の食を楽しむ表現"
     },
     "movie": {
       "id": "movie",
       "shortLabel": "映画・ドラマ編",
       "label": "映画・ドラマ定番ワンフレーズ編",
       "icon": "🎬",
-      "badge": "特別編",
+      "badge": "",
       "desc": "洋画・海外ドラマで頻出し、そのまま日常会話にも使える名シーン定番表現"
     }
   }
