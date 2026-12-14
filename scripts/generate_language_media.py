@@ -867,7 +867,7 @@ async def run_for_language(lang_id: str, audio_only: bool = False, video_only: b
     cfg = LANG_CONFIGS[lang_id]
     scfg = SERIES_CONFIGS[series]
     brand_title = f"{cfg['title']}{scfg['title_suffix']}"
-    pill_prefix = f"{cfg['pill']}{scfg['pill_suffix']}"
+    pill_prefix = cfg["pill"]
     file_prefix = scfg["file_prefix"]
     t0 = time.time()
 
