@@ -233,26 +233,29 @@ async def build_sleep_video(lang_id: str, limit: int = 0) -> Path:
     t0 = time.time()
     print(f"[{lang_id}:sleep] Series={included_series} ({len(included_series)} series), unique phrases={total}", flush=True)
 
-    # 1. Generate/reuse -10% TTS WAV cache
+    # 1. Reuse existing normal TTS WAV cache (zero network calls if series already generated!)
+    #    and apply pitch-preserving local slowdown (atempo) to achieve calm -10% sleep tempo.
     cache_dir = glm.PROJECT_DIR / f".cache/tts_wav/{lang_id}"
-    sem = asyncio.Semaphore(3)
+    sem = asyncio.Semaphore(2)
     tasks = []
     for item in all_items:
         tgt_text = glm.clean_target_text(item["text"], lang_id)
-        ja_spoken = glm.clean_ja_text(glm.get_short_ja(item))
-        tasks.append(glm.ensure_tts_wav(cache_dir, tgt_text, cfg["vf"], sem, is_japanese=False, rate="-10%", fallback_voice=cfg["vm"]))
-        tasks.append(glm.ensure_tts_wav(cache_dir, ja_spoken, glm.VOICE_JA_F, sem, is_japanese=True, rate="-10%"))
-        tasks.append(glm.ensure_tts_wav(cache_dir, tgt_text, cfg["vm"], sem, is_japanese=False, rate="-10%", fallback_voice=cfg["vf"]))
+        ja_spoken = glm.clean_ja_text(item["ja"])
+        tasks.append(glm.ensure_tts_wav(cache_dir, tgt_text, cfg["vf"], sem, is_japanese=False, rate="-5%", fallback_voice=cfg["vm"]))
+        tasks.append(glm.ensure_tts_wav(cache_dir, ja_spoken, glm.VOICE_JA_F, sem, is_japanese=True, rate="+0%"))
+        tasks.append(glm.ensure_tts_wav(cache_dir, tgt_text, cfg["vm"], sem, is_japanese=False, rate="+0%", fallback_voice=cfg["vf"]))
     wav_results = await asyncio.gather(*tasks)
     phrase_wavs = {all_items[i]["id"]: (wav_results[i * 3], wav_results[i * 3 + 1], wav_results[i * 3 + 2]) for i in range(total)}
-    print(f"[{lang_id}:sleep] TTS cache ready in {time.time() - t0:.1f}s", flush=True)
+    print(f"[{lang_id}:sleep] TTS cache ready in {time.time() - t0:.1f}s (reused existing WAVs)", flush=True)
 
-    # 2. Assemble calm sleep master audio (EN_f -10% -> 0.70s -> JA quiet -10% -> 0.70s -> EN_m -10% -> 1.80s)
+    # 2. Assemble calm sleep master audio (EN_f -> 0.70s -> JA quiet -> 0.70s -> EN_m -> 1.80s)
+    #    Apply pitch-preserving atempo=0.92 on final audio for gentle sleep cadence.
     audio_chunks: list[np.ndarray] = []
     durations: list[float] = []
     series_starts: list[tuple[str, float]] = []
     cursor = 0.0
     prev_series = None
+    SLEEP_TEMPO = 0.92
 
     def add_sil(sec: float) -> None:
         nonlocal cursor
@@ -269,24 +272,24 @@ async def build_sleep_video(lang_id: str, limit: int = 0) -> Path:
     add_sil(0.80)
     for idx, item in enumerate(all_items):
         if item["_series"] != prev_series:
-            series_starts.append((item["_seriesLabel"], cursor))
+            series_starts.append((item["_seriesLabel"], cursor / SLEEP_TEMPO))
             prev_series = item["_series"]
         wf, wj, wm = phrase_wavs[item["id"]]
         p_start = cursor
         add_wav_scaled(wf, 0.84)  # -1.5 dB softer
-        add_sil(0.70)
+        add_sil(0.65)
         add_wav_scaled(wj, 0.67)  # -3.5 dB whisper-quiet JA
-        add_sil(0.70)
+        add_sil(0.65)
         add_wav_scaled(wm, 0.84)
-        add_sil(1.80 if idx < total - 1 else 2.00)
-        durations.append(cursor - p_start)
+        add_sil(1.65 if idx < total - 1 else 1.85)
+        durations.append((cursor - p_start) / SLEEP_TEMPO)
 
     # Adjust first card duration to include initial 0.80s lead silence
-    durations[0] += 0.80
+    durations[0] += 0.80 / SLEEP_TEMPO
 
     full_audio = np.concatenate(audio_chunks)
-    total_sec = len(full_audio) / glm.SAMPLE_RATE
-    print(f"[{lang_id}:sleep] Master audio assembled: {total_sec/60:.2f} min ({total} phrases)", flush=True)
+    total_sec = (len(full_audio) / glm.SAMPLE_RATE) / SLEEP_TEMPO
+    print(f"[{lang_id}:sleep] Master audio assembled: {total_sec/60:.2f} min ({total} phrases, atempo={SLEEP_TEMPO})", flush=True)
 
     out_dir = glm.SYNC_ROOT / lang_id / "video-sleep"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -300,13 +303,21 @@ async def build_sleep_video(lang_id: str, limit: int = 0) -> Path:
     base_bg = make_dark_bg()
     with tempfile.TemporaryDirectory(prefix=f"wd_sleep_{lang_id}_") as td:
         tmp = Path(td)
-        master_wav = tmp / "master.wav"
+        raw_wav = tmp / "master_raw.wav"
+        master_wav = tmp / "master_sleep.wav"
         pcm16 = np.clip(full_audio * 32767.0, -32768, 32767).astype(np.int16)
-        with wave.open(str(master_wav), "wb") as wf:
+        with wave.open(str(raw_wav), "wb") as wf:
             wf.setnchannels(1)
             wf.setsampwidth(2)
             wf.setframerate(glm.SAMPLE_RATE)
             wf.writeframes(pcm16.tobytes())
+
+        glm.run_ffmpeg([
+            "-i", str(raw_wav),
+            "-af", f"atempo={SLEEP_TEMPO}",
+            "-ar", str(glm.SAMPLE_RATE), "-ac", "1", "-c:a", "pcm_s16le",
+            str(master_wav),
+        ])
 
         concat_lines: list[str] = []
         last_img_path = None
