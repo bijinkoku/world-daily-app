@@ -79,10 +79,36 @@
             "size": "20MB",
             "badge": "おすすめ",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_EN_DailyPhrases80.mp3",
-            "filename": "WorldDaily_EN_DailyPhrases80.mp3"
+            "filename": "WorldDaily_EN_DailyPhrases80.mp3",
+            "series": "daily"
+          },
+          {
+            "series": "travel",
+            "title": "Lv.2 旅行・緊急サバイバル 80選（通し版）",
+            "desc": "空港・移動・ホテル・食事・買い物・観光・病院・紛失トラブルまで8シーン×10フレーズを一気に聞き流し",
+            "duration": "14分18秒",
+            "size": "20MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_EN_TravelPhrases80.mp3",
+            "filename": "WorldDaily_EN_TravelPhrases80.mp3"
+          },
+          {
+            "series": "movie",
+            "title": "映画・ドラマ定番ワンフレーズ 80選（通し版）",
+            "desc": "洋画・海外ドラマで頻出し日常会話でもそのまま使える厳選8シーン×10フレーズを一気に聞き流し",
+            "duration": "14分24秒",
+            "size": "20MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_EN_MoviePhrases80.mp3",
+            "filename": "WorldDaily_EN_MoviePhrases80.mp3"
           }
         ]
-      }
+      },
+      "series": [
+        "daily",
+        "travel",
+        "movie"
+      ]
     },
     {
       "id": "ko",
@@ -1023,8 +1049,8 @@
           {
             "title": "超基本10選＋日常フレーズ80選（全90選・通し版）",
             "desc": "ゼロからの「まずはこれだけ！超基本10選」からオスロ日常8シーンまで一気に聞き流し",
-            "duration": "約18分",
-            "size": "約25MB",
+            "duration": "17分04秒",
+            "size": "23MB",
             "badge": "おすすめ",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_NB_DailyPhrases90.mp3",
             "filename": "WorldDaily_NB_DailyPhrases90.mp3"
@@ -1184,5 +1210,31 @@
         ]
       }
     }
-  ]
+  ],
+  "seriesCatalog": {
+    "daily": {
+      "id": "daily",
+      "shortLabel": "日常編",
+      "label": "日常フレーズ編",
+      "icon": "💬",
+      "badge": "Lv.1",
+      "desc": "学校英語を省いた、毎日すぐ使えるリアルな日常会話"
+    },
+    "travel": {
+      "id": "travel",
+      "shortLabel": "旅行・トラブル編",
+      "label": "旅行・緊急サバイバル編",
+      "icon": "✈️",
+      "badge": "Lv.2",
+      "desc": "空港・ホテル・食事・病院・紛失など旅先の必須＆緊急対応フレーズ"
+    },
+    "movie": {
+      "id": "movie",
+      "shortLabel": "映画・ドラマ編",
+      "label": "映画・ドラマ定番ワンフレーズ編",
+      "icon": "🎬",
+      "badge": "特別編",
+      "desc": "洋画・海外ドラマで頻出し、そのまま日常会話にも使える名シーン定番表現"
+    }
+  }
 }

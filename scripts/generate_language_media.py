@@ -88,6 +88,36 @@ LANG_CONFIGS: dict[str, dict] = {
     "hu":    {"title": "ちょうどいいハンガリー語フレーズ", "pill": "HU", "vf": "hu-HU-NoemiNeural", "vm": "hu-HU-TamasNeural", "font": "latin"},
 }
 
+SERIES_CONFIGS: dict[str, dict] = {
+    "daily": {
+        "data_file": "phrases.json",
+        "audio_dir": "audio-daily",
+        "video_dir": "video-daily",
+        "file_prefix": "00_daily_phrases_all",
+        "title_suffix": "",
+        "pill_suffix": "",
+        "include_basics": True,
+    },
+    "travel": {
+        "data_file": "phrases-travel.json",
+        "audio_dir": "audio-travel",
+        "video_dir": "video-travel",
+        "file_prefix": "00_travel_phrases_all",
+        "title_suffix": "【旅行・トラブル編】",
+        "pill_suffix": " · LV.2",
+        "include_basics": False,
+    },
+    "movie": {
+        "data_file": "phrases-movie.json",
+        "audio_dir": "audio-movie",
+        "video_dir": "video-movie",
+        "file_prefix": "00_movie_phrases_all",
+        "title_suffix": "【映画・ドラマ編】",
+        "pill_suffix": " · MOVIE",
+        "include_basics": False,
+    },
+}
+
 
 def load_font(spec: tuple[str, int], size: int) -> ImageFont.FreeTypeFont:
     return ImageFont.truetype(spec[0], size, index=spec[1])
@@ -820,17 +850,23 @@ def render_scene_chunk(task: dict) -> dict:
     return {"scene_idx": scene_idx, "title": scene_info["title"], "frames": f_end - f_start, "elapsed": time.time() - t0_wall}
 
 
-async def run_for_language(lang_id: str, audio_only: bool = False, video_only: bool = False) -> None:
+async def run_for_language(lang_id: str, audio_only: bool = False, video_only: bool = False, series: str = "daily") -> None:
     if lang_id not in LANG_CONFIGS:
         raise ValueError(f"Unsupported lang_id: {lang_id}")
+    if series not in SERIES_CONFIGS:
+        raise ValueError(f"Unsupported series: {series}")
     cfg = LANG_CONFIGS[lang_id]
+    scfg = SERIES_CONFIGS[series]
+    brand_title = f"{cfg['title']}{scfg['title_suffix']}"
+    pill_prefix = f"{cfg['pill']}{scfg['pill_suffix']}"
+    file_prefix = scfg["file_prefix"]
     t0 = time.time()
 
-    data = json.loads((PROJECT_DIR / f"data/{lang_id}/phrases.json").read_text(encoding="utf-8"))
+    data = json.loads((PROJECT_DIR / f"data/{lang_id}/{scfg['data_file']}").read_text(encoding="utf-8"))
     scenes = list(data["scenes"])
     phrases = list(data["phrases"])
-    # 英語(US/UK)以外はゼロからの超基本10選をチャプター1として先頭に収録（計90選）
-    if lang_id not in ("en", "en-gb") and data.get("basics"):
+    # 日常編のみ：英語(US/UK)以外はゼロからの超基本10選をチャプター1として先頭に収録（計90選）
+    if scfg["include_basics"] and lang_id not in ("en", "en-gb") and data.get("basics"):
         basics_scene = {
             "id": "basics",
             "title": "まずはこれだけ！超基本",
@@ -844,8 +880,8 @@ async def run_for_language(lang_id: str, audio_only: bool = False, video_only: b
     total_scenes = len(scenes)
 
     cache_dir = PROJECT_DIR / f".cache/tts_wav/{lang_id}"
-    audio_out_dir = SYNC_ROOT / lang_id / "audio-daily"
-    video_out_dir = SYNC_ROOT / lang_id / "video-daily"
+    audio_out_dir = SYNC_ROOT / lang_id / scfg["audio_dir"]
+    video_out_dir = SYNC_ROOT / lang_id / scfg["video_dir"]
     audio_out_dir.mkdir(parents=True, exist_ok=True)
     video_out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -897,17 +933,17 @@ async def run_for_language(lang_id: str, audio_only: bool = False, video_only: b
 
                 sc_wavs.append(sil_end)
                 sc_out = audio_out_dir / f"{s_idx:02d}_{sc['id']}.mp3"
-                concat_mp3(sc_wavs, sc_out, f"{s_idx:02d} {sc['title']}", cfg["title"], f"{s_idx}/{len(scenes)}")
+                concat_mp3(sc_wavs, sc_out, f"{s_idx:02d} {sc['title']}", brand_title, f"{s_idx}/{len(scenes)}")
 
             all_wavs.append(sil_end)
             cursor += 0.50
-            all_mp3 = audio_out_dir / f"00_daily_phrases_all_{total_count}.mp3"
-            concat_mp3(all_wavs, all_mp3, f"{cfg['title']} 全{total_count}選", cfg["title"], f"0/{total_scenes}")
-            (audio_out_dir / f"00_daily_phrases_all_{total_count}_timeline.json").write_text(
-                json.dumps({"lang": lang_id, "audioFile": all_mp3.name, "totalDurationSec": round(cursor, 3), "items": timeline_items}, ensure_ascii=False, indent=2),
+            all_mp3 = audio_out_dir / f"{file_prefix}_{total_count}.mp3"
+            concat_mp3(all_wavs, all_mp3, f"{brand_title} 全{total_count}選", brand_title, f"0/{total_scenes}")
+            (audio_out_dir / f"{file_prefix}_{total_count}_timeline.json").write_text(
+                json.dumps({"lang": lang_id, "series": series, "audioFile": all_mp3.name, "totalDurationSec": round(cursor, 3), "items": timeline_items}, ensure_ascii=False, indent=2),
                 encoding="utf-8",
             )
-            print(f"[{lang_id}] MP3s ready in {time.time() - t0:.1f}s -> {all_mp3} ({cursor/60:.2f} min)", flush=True)
+            print(f"[{lang_id}:{series}] MP3s ready in {time.time() - t0:.1f}s -> {all_mp3} ({cursor/60:.2f} min)", flush=True)
 
     if audio_only:
         return
@@ -960,7 +996,7 @@ async def run_for_language(lang_id: str, audio_only: bool = False, video_only: b
     total_frames = int(math.ceil(total_sec * FPS))
     envelopes = compute_audio_envelopes(full_audio, total_frames)
 
-    snap_dir = PROJECT_DIR / ".cache/verify" / lang_id
+    snap_dir = PROJECT_DIR / ".cache/verify" / (lang_id if series == "daily" else f"{lang_id}_{series}")
     snap_dir.mkdir(parents=True, exist_ok=True)
 
     with tempfile.TemporaryDirectory(prefix=f"wd_vid_{lang_id}_") as td:
@@ -987,19 +1023,19 @@ async def run_for_language(lang_id: str, audio_only: bool = False, video_only: b
                 "frame_start": f_s, "frame_end": f_e, "total_sec": total_sec,
                 "envelopes": envelopes[f_s:f_e], "chunk_mp4": str(cp),
                 "snap_path": str(snap_dir / f"scene_{blk['scene_idx']:02d}.png") if blk["scene_idx"] in (1, 3, 8) else "",
-                "brand_title": cfg["title"], "pill_prefix": cfg["pill"], "font_kind": cfg["font"],
+                "brand_title": brand_title, "pill_prefix": pill_prefix, "font_kind": cfg["font"],
             })
 
-        print(f"[{lang_id}] Rendering Full HD video ({total_sec/60:.2f} min, {total_frames} frames, workers={WORKERS})...", flush=True)
+        print(f"[{lang_id}:{series}] Rendering Full HD video ({total_sec/60:.2f} min, {total_frames} frames, workers={WORKERS})...", flush=True)
         with concurrent.futures.ProcessPoolExecutor(max_workers=WORKERS) as ex:
             futs = [ex.submit(render_scene_chunk, vt) for vt in v_tasks]
             for fut in concurrent.futures.as_completed(futs):
                 r = fut.result()
-                print(f"  [{lang_id} Scene {r['scene_idx']:02d}/{total_scenes:02d}] {r['title']} ({r['frames']}f in {r['elapsed']:.1f}s)", flush=True)
+                print(f"  [{lang_id}:{series} Scene {r['scene_idx']:02d}/{total_scenes:02d}] {r['title']} ({r['frames']}f in {r['elapsed']:.1f}s)", flush=True)
 
         concat_list = tmp / "concat.txt"
         concat_list.write_text("\n".join(f"file '{cp}'" for cp in chunk_paths) + "\n", encoding="utf-8")
-        out_mp4 = video_out_dir / f"00_daily_phrases_all_{total_count}.mp4"
+        out_mp4 = video_out_dir / f"{file_prefix}_{total_count}.mp4"
         run_ffmpeg([
             "-f", "concat", "-safe", "0", "-i", str(concat_list),
             "-i", str(master_wav), "-map", "0:v:0", "-map", "1:a:0",
@@ -1007,19 +1043,20 @@ async def run_for_language(lang_id: str, audio_only: bool = False, video_only: b
             str(out_mp4),
         ])
 
-    chap_lines = [f"【{cfg['title']} 全{total_count}選｜チャプター】", ""]
+    chap_lines = [f"【{brand_title} 全{total_count}選｜チャプター】", ""]
     for blk in scene_blocks:
         ts = "00:00" if blk["scene_idx"] == 1 else format_timestamp(blk["start"])
         chap_lines.append(f"{ts} {blk['scene_idx']:02d} {blk['scene_info']['title']}")
     chap_lines.append("")
-    chap_path = video_out_dir / f"00_daily_phrases_all_{total_count}_chapters.txt"
+    chap_path = video_out_dir / f"{file_prefix}_{total_count}_chapters.txt"
     chap_path.write_text("\n".join(chap_lines), encoding="utf-8")
-    print(f"[{lang_id}] ALL DONE in {time.time() - t0:.1f}s -> {out_mp4}", flush=True)
+    print(f"[{lang_id}:{series}] ALL DONE in {time.time() - t0:.1f}s -> {out_mp4}", flush=True)
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", help="Language ID (e.g. en, es-mx, zh-tw, zh-cn, th, vi, km...)")
+    ap.add_argument("--series", default="daily", choices=list(SERIES_CONFIGS.keys()), help="Series ID (daily, travel, movie)")
     ap.add_argument("--all", action="store_true", help="Run for all configured languages sequentially")
     ap.add_argument("--audio-only", action="store_true", help="Generate MP3s only (skip video)")
     ap.add_argument("--video-only", action="store_true", help="Generate video only (reuse TTS WAV cache, skip MP3s)")
@@ -1028,7 +1065,7 @@ def main() -> None:
         ap.error("Specify --lang <id> or --all")
     langs = list(LANG_CONFIGS.keys()) if args.all else [args.lang]
     for lid in langs:
-        asyncio.run(run_for_language(lid, audio_only=args.audio_only, video_only=args.video_only))
+        asyncio.run(run_for_language(lid, audio_only=args.audio_only, video_only=args.video_only, series=args.series))
 
 
 if __name__ == "__main__":

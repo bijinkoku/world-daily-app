@@ -1,36 +1,4 @@
-const ALLOWED_FILES = new Set([
-  'WorldDaily_EN_DailyPhrases80.mp3',
-  'WorldDaily_KO_DailyPhrases90.mp3',
-  'WorldDaily_ZH_TW_DailyPhrases90.mp3',
-  'WorldDaily_ZH_CN_DailyPhrases90.mp3',
-  'WorldDaily_ES_MX_DailyPhrases90.mp3',
-  'WorldDaily_ES_ES_DailyPhrases90.mp3',
-  'WorldDaily_FR_DailyPhrases90.mp3',
-  'WorldDaily_IT_DailyPhrases90.mp3',
-  'WorldDaily_DE_DailyPhrases90.mp3',
-  'WorldDaily_EN_GB_DailyPhrases80.mp3',
-  'WorldDaily_ZH_HK_DailyPhrases90.mp3',
-  'WorldDaily_PT_BR_DailyPhrases90.mp3',
-  'WorldDaily_TH_DailyPhrases90.mp3',
-  'WorldDaily_VI_DailyPhrases90.mp3',
-  'WorldDaily_ID_DailyPhrases90.mp3',
-  'WorldDaily_FIL_DailyPhrases90.mp3',
-  'WorldDaily_KM_DailyPhrases90.mp3',
-  // Wave 2 (13 languages)
-  'WorldDaily_EN_AU_DailyPhrases90.mp3',
-  'WorldDaily_EL_DailyPhrases90.mp3',
-  'WorldDaily_FI_DailyPhrases90.mp3',
-  'WorldDaily_SV_DailyPhrases90.mp3',
-  'WorldDaily_NB_DailyPhrases90.mp3',
-  'WorldDaily_CS_DailyPhrases90.mp3',
-  'WorldDaily_PL_DailyPhrases90.mp3',
-  'WorldDaily_TR_DailyPhrases90.mp3',
-  'WorldDaily_DA_DailyPhrases90.mp3',
-  'WorldDaily_NL_DailyPhrases90.mp3',
-  'WorldDaily_MS_DailyPhrases90.mp3',
-  'WorldDaily_HU_DailyPhrases90.mp3',
-  'WorldDaily_PT_PT_DailyPhrases90.mp3'
-]);
+const ALLOWED_FILE_PATTERN = /^WorldDaily_[A-Z0-9_]+_(Daily|Travel|Movie|Lv3|Sleep|Quick)Phrases\d+\.mp3$/;
 
 const RELEASE_BASE = 'https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2';
 
@@ -53,7 +21,7 @@ export async function onRequest(context) {
   }
 
   const file = params.file;
-  if (!file || !ALLOWED_FILES.has(file)) {
+  if (!file || !ALLOWED_FILE_PATTERN.test(file)) {
     return new Response('Not Found', { status: 404 });
   }
 

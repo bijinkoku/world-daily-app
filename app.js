@@ -4,9 +4,38 @@
    ============================================================ */
 
 const STORAGE_LAST_LANG = 'world_daily_last_lang_v1';
+const DEFAULT_SERIES_CATALOG = {
+  daily: {
+    id: 'daily',
+    shortLabel: '日常編',
+    label: '日常フレーズ編',
+    icon: '💬',
+    badge: 'Lv.1',
+    desc: '学校英語を省いた、毎日すぐ使えるリアルな日常会話'
+  },
+  travel: {
+    id: 'travel',
+    shortLabel: '旅行・トラブル編',
+    label: '旅行・緊急サバイバル編',
+    icon: '✈️',
+    badge: 'Lv.2',
+    desc: '空港・ホテル・食事・病院・紛失など旅先の必須＆緊急対応フレーズ'
+  },
+  movie: {
+    id: 'movie',
+    shortLabel: '映画・ドラマ編',
+    label: '映画・ドラマ定番ワンフレーズ編',
+    icon: '🎬',
+    badge: '特別編',
+    desc: '洋画・海外ドラマで頻出し、そのまま日常会話にも使える名シーン定番表現'
+  }
+};
+
 function storageKey(kind) {
   const id = (state.currentLang && state.currentLang.id) || 'en';
-  return `world_daily_${id}_${kind}_v1`;
+  const series = state.currentSeries || 'daily';
+  if (series === 'daily') return `world_daily_${id}_${kind}_v1`;
+  return `world_daily_${id}_${series}_${kind}_v1`;
 }
 
 const SpeechRec = typeof window !== 'undefined'
@@ -20,6 +49,8 @@ const state = {
   activeAreaId: '',
   languages: [],
   currentLang: null,
+  seriesCatalog: {},
+  currentSeries: 'daily',
   langCache: {},
   mode: 'phrases', // 'phrases' | 'quick' | 'pronounce' | 'dialogue'
   scenes: [],
@@ -1707,9 +1738,57 @@ function applyLanguageTheme(lang) {
   if (installModalSub) {
     installModalSub.textContent = `${appTitle} をアプリとして快適に使えます`;
   }
-  if (subEl) subEl.textContent = lang.tagline || '';
+  if (subEl) {
+    const sMeta = getSeriesMeta(state.currentSeries || 'daily');
+    subEl.textContent = (state.currentSeries && state.currentSeries !== 'daily' && sMeta && sMeta.desc)
+      ? `${sMeta.icon} ${sMeta.label} — ${sMeta.desc}`
+      : (lang.tagline || '');
+  }
   if (searchEl) searchEl.placeholder = lang.searchPlaceholder || 'フレーズ・日本語で検索';
   if (quickLabel) quickLabel.textContent = `⚡ 瞬発力トレーニング（パッと${lang.name}を出す）`;
+}
+
+function getLangSeriesIds(lang) {
+  if (lang && Array.isArray(lang.series) && lang.series.length > 0) {
+    return lang.series;
+  }
+  return ['daily'];
+}
+
+function getSeriesMeta(seriesId) {
+  return (state.seriesCatalog && state.seriesCatalog[seriesId])
+    || DEFAULT_SERIES_CATALOG[seriesId]
+    || { id: seriesId, shortLabel: seriesId, label: seriesId, icon: '📚', badge: '', desc: '' };
+}
+
+function renderSeriesSwitcher() {
+  const nav = document.getElementById('seriesSwitcher');
+  const lang = state.currentLang;
+  if (!nav || !lang) return;
+  const seriesIds = getLangSeriesIds(lang);
+  if (seriesIds.length <= 1) {
+    nav.classList.add('hidden');
+    nav.innerHTML = '';
+    return;
+  }
+  nav.classList.remove('hidden');
+  nav.innerHTML = '';
+  seriesIds.forEach(sid => {
+    const meta = getSeriesMeta(sid);
+    const isActive = state.currentSeries === sid;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.role = 'tab';
+    btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+    btn.className = `series-pill${isActive ? ' active' : ''}`;
+    btn.innerHTML = `<span>${escapeHtml(meta.icon || '📚')}</span><span>${escapeHtml(meta.shortLabel || meta.label)}</span>${meta.badge ? `<span class="series-pill-badge">${escapeHtml(meta.badge)}</span>` : ''}`;
+    btn.addEventListener('click', () => {
+      if (state.currentSeries !== sid) {
+        switchSeries(sid, true);
+      }
+    });
+    nav.appendChild(btn);
+  });
 }
 
 function renderAreaSwitcher() {
@@ -1932,9 +2011,21 @@ function renderMp3Modal() {
     const list = document.createElement('div');
     list.className = 'mp3-track-list';
     const isHttpOrigin = typeof window !== 'undefined' && /^https?:$/.test(window.location.protocol);
-    tracks.forEach(track => {
+    const activeSeries = state.currentSeries || 'daily';
+    const sortedTracks = [...tracks].sort((a, b) => {
+      const aMatch = (a.series || 'daily') === activeSeries ? 0 : 1;
+      const bMatch = (b.series || 'daily') === activeSeries ? 0 : 1;
+      return aMatch - bMatch;
+    });
+    sortedTracks.forEach(track => {
+      const trackSeries = track.series || 'daily';
+      const isCurrentSeries = trackSeries === activeSeries && getLangSeriesIds(lang).length > 1;
+      const sMeta = getSeriesMeta(trackSeries);
+      const seriesTagHtml = getLangSeriesIds(lang).length > 1
+        ? `<span class="mp3-series-tag">${escapeHtml(sMeta.icon || '')} ${escapeHtml(sMeta.shortLabel || trackSeries)}</span>`
+        : '';
       const card = document.createElement('div');
-      card.className = 'mp3-track-card';
+      card.className = `mp3-track-card${isCurrentSeries ? ' is-current-series' : ''}`;
       const badgeHtml = track.badge ? `<span class="mp3-track-badge">${escapeHtml(track.badge)}</span>` : '';
       const metaParts = [];
       if (track.duration) metaParts.push(`<span>⏱ ${escapeHtml(track.duration)}</span>`);
@@ -1953,6 +2044,7 @@ function renderMp3Modal() {
         <div class="mp3-track-top">
           <div>
             <div class="mp3-track-title-row">
+              ${seriesTagHtml}
               <span class="mp3-track-title">${escapeHtml(track.title)}</span>
               ${badgeHtml}
             </div>
@@ -2069,7 +2161,93 @@ function closeMp3Modal() {
   document.getElementById('mp3Modal')?.classList.add('hidden');
 }
 
-async function switchLanguage(langId, updateUrl = true) {
+async function loadSeriesData(lang, seriesId) {
+  const cacheKey = `${lang.id}::${seriesId}`;
+  let cached = state.langCache[cacheKey];
+  if (!cached) {
+    const phrasesPath = seriesId === 'daily'
+      ? `/data/${lang.id}/phrases.json?v=10`
+      : `/data/${lang.id}/phrases-${seriesId}.json?v=10`;
+    const [phrasesRes, dialoguesRes] = await Promise.all([
+      fetch(phrasesPath, { cache: 'no-cache' }),
+      fetch(`/data/${lang.id}/dialogues.json?v=10`, { cache: 'no-cache' })
+    ]);
+    if (!phrasesRes.ok) {
+      throw new Error(`Failed to fetch ${phrasesPath}: ${phrasesRes.status}`);
+    }
+    const phrasesData = await phrasesRes.json();
+    const dialoguesData = dialoguesRes.ok ? await dialoguesRes.json() : { dialogues: [] };
+    cached = {
+      scenes: phrasesData.scenes || [],
+      phrases: phrasesData.phrases || [],
+      basics: phrasesData.basics || [],
+      dialogues: dialoguesData.dialogues || []
+    };
+    state.langCache[cacheKey] = cached;
+  }
+  return cached;
+}
+
+async function switchSeries(seriesId, updateUrl = true) {
+  const lang = state.currentLang;
+  if (!lang) return;
+  const available = getLangSeriesIds(lang);
+  const targetSeries = available.includes(seriesId) ? seriesId : available[0];
+
+  stopAudio();
+  stopListening();
+  stopQuickTimer();
+
+  state.currentSeries = targetSeries;
+  state.selectedScene = 'all';
+  state.basicsOpen = false;
+  state.searchQuery = '';
+  const searchEl = document.getElementById('searchInput');
+  if (searchEl) searchEl.value = '';
+
+  applyLanguageTheme(lang);
+  renderSeriesSwitcher();
+
+  if (updateUrl) {
+    try {
+      const url = new URL(window.location.href);
+      if (targetSeries === 'daily') url.searchParams.delete('series');
+      else url.searchParams.set('series', targetSeries);
+      window.history.replaceState({}, '', url.toString());
+    } catch (_) {}
+  }
+
+  try {
+    const cached = await loadSeriesData(lang, targetSeries);
+    state.scenes = cached.scenes;
+    state.sceneMap = {};
+    state.scenes.forEach(s => { state.sceneMap[s.id] = s; });
+    state.phrases = shuffleArray(cached.phrases);
+    state.basics = cached.basics || [];
+    state.dialogues = cached.dialogues;
+    state.selectedDialogueId = state.dialogues.length ? state.dialogues[0].id : '';
+  } catch (err) {
+    console.error(err);
+    showToast(`${lang.name}（${getSeriesMeta(targetSeries).shortLabel}）の読み込みに失敗しました`);
+    return;
+  }
+
+  loadStorage();
+  if (speechSynthOk) loadVoices();
+  populateSceneSelects();
+  updateGlobalProgress();
+
+  const metaEl = document.getElementById('sceneCountMeta');
+  if (metaEl) metaEl.textContent = `全${state.scenes.length}シーン・${state.phrases.length}フレーズ`;
+
+  if (state.mode === 'phrases') renderPhrasesMode();
+  else if (state.mode === 'quick') buildQuickQueue(false);
+  else if (state.mode === 'pronounce') buildPronounceQueue(false);
+  else if (state.mode === 'dialogue') startDialogue(state.selectedDialogueId, false);
+  refreshHorizontalScrollers();
+}
+
+async function switchLanguage(langId, updateUrl = true, preferredSeries = null) {
   const lang = state.languages.find(l => l.id === langId) || state.languages[0];
   if (!lang) return;
 
@@ -2077,7 +2255,13 @@ async function switchLanguage(langId, updateUrl = true) {
   stopListening();
   stopQuickTimer();
 
+  const availableSeries = getLangSeriesIds(lang);
+  const nextSeries = (preferredSeries && availableSeries.includes(preferredSeries))
+    ? preferredSeries
+    : (availableSeries.includes(state.currentSeries) ? state.currentSeries : availableSeries[0]);
+
   state.currentLang = lang;
+  state.currentSeries = nextSeries;
   state.activeAreaId = lang.area || (state.areas[0] && state.areas[0].id) || '';
   state.selectedScene = 'all';
   state.basicsOpen = false;
@@ -2089,12 +2273,22 @@ async function switchLanguage(langId, updateUrl = true) {
   updateMp3ButtonState(lang);
   renderAreaSwitcher();
   renderLangSwitcher();
+  renderSeriesSwitcher();
 
   if (updateUrl && state.isAllLangMode) {
     try {
       const url = new URL(window.location.href);
       url.searchParams.set('lang', lang.id);
       url.searchParams.set('all', '1');
+      if (nextSeries === 'daily') url.searchParams.delete('series');
+      else url.searchParams.set('series', nextSeries);
+      window.history.replaceState({}, '', url.toString());
+    } catch (_) {}
+  } else if (updateUrl) {
+    try {
+      const url = new URL(window.location.href);
+      if (nextSeries === 'daily') url.searchParams.delete('series');
+      else url.searchParams.set('series', nextSeries);
       window.history.replaceState({}, '', url.toString());
     } catch (_) {}
   }
@@ -2105,23 +2299,7 @@ async function switchLanguage(langId, updateUrl = true) {
   }
 
   try {
-    let cached = state.langCache[lang.id];
-    if (!cached) {
-      const [phrasesRes, dialoguesRes] = await Promise.all([
-        fetch(`/data/${lang.id}/phrases.json?v=8`, { cache: 'no-cache' }),
-        fetch(`/data/${lang.id}/dialogues.json?v=8`, { cache: 'no-cache' })
-      ]);
-      const phrasesData = await phrasesRes.json();
-      const dialoguesData = await dialoguesRes.json();
-      cached = {
-        scenes: phrasesData.scenes || [],
-        phrases: phrasesData.phrases || [],
-        basics: phrasesData.basics || [],
-        dialogues: dialoguesData.dialogues || []
-      };
-      state.langCache[lang.id] = cached;
-    }
-
+    const cached = await loadSeriesData(lang, nextSeries);
     state.scenes = cached.scenes;
     state.sceneMap = {};
     state.scenes.forEach(s => { state.sceneMap[s.id] = s; });
@@ -2161,10 +2339,12 @@ async function init() {
 
   document.getElementById('copyLangLinkBtn')?.addEventListener('click', async () => {
     const langId = (state.currentLang && state.currentLang.id) || 'en';
-    const url = `${window.location.origin}/${langId}/`;
+    const series = state.currentSeries || 'daily';
+    const qs = series !== 'daily' ? `?series=${encodeURIComponent(series)}` : '';
+    const url = `${window.location.origin}/${langId}/${qs}`;
     try {
       await navigator.clipboard.writeText(url);
-      showToast(`専用URLをコピーしました（/${langId}/）`);
+      showToast(`専用URLをコピーしました（/${langId}/${qs}）`);
     } catch (_) {
       showToast(url);
     }
@@ -2200,14 +2380,16 @@ async function init() {
   document.body.classList.toggle('all-lang-mode', state.isAllLangMode);
 
   try {
-    const res = await fetch('/data/languages.json?v=9', { cache: 'no-cache' });
+    const res = await fetch('/data/languages.json?v=10', { cache: 'no-cache' });
     const manifest = await res.json();
+    state.seriesCatalog = manifest.seriesCatalog || DEFAULT_SERIES_CATALOG;
     state.areas = manifest.areas || [];
     state.languages = manifest.languages || [];
     const openBtn = document.getElementById('openLangModalBtn');
-    if (openBtn) openBtn.textContent = `🌐 全${state.languages.length}言語`;
+    if (openBtn) openBtn.textContent = '🌐 言語一覧';
 
     const paramLang = params.get('lang');
+    const paramSeries = params.get('series') || '';
     const fixedLang = document.documentElement.dataset.fixedLang || '';
 
     // Legacy ?lang=xx redirect to clean dedicated path /xx/ (unless in ?all=1 admin mode)
@@ -2235,7 +2417,7 @@ async function init() {
         : (manifest.defaultLang || 'en');
     }
 
-    await switchLanguage(initialId, state.isAllLangMode);
+    await switchLanguage(initialId, state.isAllLangMode, paramSeries || null);
     if (params.get('mp3') === '1') {
       openMp3Modal();
     }

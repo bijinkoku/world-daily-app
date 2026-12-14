@@ -2631,3 +2631,89 @@ body {
   background: #1f1d1a !important;
   color: #ffffff !important;
 }
+
+/* ==================== Series Switcher ==================== */
+.series-switcher {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 0 8px;
+  margin-top: 2px;
+}
+
+.series-switcher::-webkit-scrollbar {
+  display: none;
+}
+
+.series-switcher.hidden {
+  display: none;
+}
+
+.series-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #f5f2eb;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.series-pill:hover {
+  color: var(--text);
+  border-color: rgba(40, 35, 28, 0.24);
+  background: #ffffff;
+}
+
+.series-pill.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff !important;
+  box-shadow: 0 3px 10px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.series-pill-badge {
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(31, 29, 26, 0.08);
+  color: inherit;
+  letter-spacing: 0.02em;
+}
+
+.series-pill.active .series-pill-badge {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.mp3-track-card.is-current-series {
+  border-color: var(--accent);
+  box-shadow: 0 4px 16px color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+.mp3-series-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #efece4;
+  color: var(--text-muted);
+  margin-right: 6px;
+}
+
+.mp3-track-card.is-current-series .mp3-series-tag {
+  background: color-mix(in srgb, var(--accent) 14%, #ffffff);
+  color: var(--accent);
+}

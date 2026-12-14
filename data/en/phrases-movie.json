@@ -1,0 +1,1183 @@
+{
+  "series": "movie",
+  "scenes": [
+    {
+      "id": "classic-react",
+      "title": "映画の定番リアクション",
+      "icon": "🎬",
+      "color": "#10b981",
+      "desc": "洋画や海外ドラマで毎話のように飛び出す、感情たっぷりの定番リアクション"
+    },
+    {
+      "id": "encourage",
+      "title": "励まし・覚悟・背中を押す",
+      "icon": "🔥",
+      "color": "#f59e0b",
+      "desc": "スポーツ映画やヒューマンドラマの名場面で胸が熱くなる、応援と覚悟のひとこと"
+    },
+    {
+      "id": "suspense",
+      "title": "サスペンス・緊迫・警告",
+      "icon": "🕵️",
+      "color": "#ef4444",
+      "desc": "ミステリーやサスペンスの緊迫シーンで頻出し、日常の注意喚起にも応用できる表現"
+    },
+    {
+      "id": "romance",
+      "title": "ラブコメ・友情・本音",
+      "icon": "💛",
+      "color": "#ec4899",
+      "desc": "ラブコメや人間ドラマで心が近づく瞬間に語られる、素直な想いと本音のフレーズ"
+    },
+    {
+      "id": "sarcasm",
+      "title": "皮肉・ジョーク・ツッコミ",
+      "icon": "😏",
+      "color": "#8b5cf6",
+      "desc": "シットコムやバディ映画の掛け合いに欠かせない、ウィットに富んだ皮肉とツッコミ"
+    },
+    {
+      "id": "action",
+      "title": "決断・行動・切り替え",
+      "icon": "⚡",
+      "color": "#3b82f6",
+      "desc": "アクションや群像劇で作戦開始・気持ちの切り替えを告げる、キレのある一言"
+    },
+    {
+      "id": "apology",
+      "title": "謝罪・和解・許し",
+      "icon": "🤝",
+      "color": "#14b8a6",
+      "desc": "すれ違いやケンカのあとに仲直りする、ドラマの感動シーン定番の謝罪と許し"
+    },
+    {
+      "id": "farewell",
+      "title": "別れ・再会・余韻のひとこと",
+      "icon": "🌅",
+      "color": "#06b6d4",
+      "desc": "エンディングや再会シーンで余韻を残す、あたたかくて粋な別れと再会の表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "mreact-01",
+      "scene": "classic-react",
+      "text": "Are you kidding me?",
+      "ja": "うそだろ、冗談でしょ？",
+      "textbook": "Are you joking with me?",
+      "pronunciationTip": "アー ユー キディン ミー？（kiddingのgを落として呆れ・驚きを込める）",
+      "nuance": "コメディからサスペンスまで信じられない展開に出くわしたときの鉄板セリフ。日常でも「嘘でしょ！？」と驚く場面全般で使える。",
+      "casual": 3,
+      "alt": [
+        "You've gotta be kidding me.",
+        "Are you serious?"
+      ]
+    },
+    {
+      "id": "mreact-02",
+      "scene": "classic-react",
+      "text": "No kidding!",
+      "ja": "マジで！？／本当だよ！",
+      "textbook": "Is that really true?",
+      "pronunciationTip": "ノー キディン！（語尾を上げると驚き、下げると「だよね！」の共感）",
+      "nuance": "海外ドラマの雑談シーンで頻出する万能リアクション。相手の話に驚くときも「ほんとそれ！」と同意するときも日常でそのまま使える。",
+      "casual": 3,
+      "alt": [
+        "Really?",
+        "You don't say!"
+      ]
+    },
+    {
+      "id": "mreact-03",
+      "scene": "classic-react",
+      "text": "I knew it!",
+      "ja": "やっぱりね！そうだと思った！",
+      "textbook": "I already thought so.",
+      "pronunciationTip": "アイ ニュー イッ！（knewとitをつなげて「ニュイッ」と弾むように）",
+      "nuance": "ミステリーの真相が明かされた瞬間やラブコメで恋心がバレた場面の定番。日常でも予想が当たったときにドヤ顔で使える。",
+      "casual": 2,
+      "alt": [
+        "I called it!",
+        "I had a feeling."
+      ]
+    },
+    {
+      "id": "mreact-04",
+      "scene": "classic-react",
+      "text": "Oh, come on!",
+      "ja": "おいおい、勘弁してよ！",
+      "textbook": "Please be reasonable.",
+      "pronunciationTip": "オー カモーン！（come onをつなげて、呆れやツッコミの抑揚で）",
+      "nuance": "シットコムやバディ映画で理不尽なことやボケにツッコむときの超定番。日常では軽く抗議したり、照れる相手を促したりする場面でも活躍。",
+      "casual": 3,
+      "alt": [
+        "Seriously?",
+        "Come on, really?"
+      ]
+    },
+    {
+      "id": "mreact-05",
+      "scene": "classic-react",
+      "text": "Wait a minute.",
+      "ja": "ちょっと待って。",
+      "textbook": "Please wait for a moment.",
+      "pronunciationTip": "ウェイダ ミニッ（waitとaがつながりd寄りの音に、tは軽く止める）",
+      "nuance": "サスペンスで違和感に気づいた瞬間や、会話の途中でハッとしたときに必ず出る一言。日常でも相手を呼び止めたり確認したりするときに自然。",
+      "casual": 2,
+      "alt": [
+        "Hold on.",
+        "Wait a second."
+      ]
+    },
+    {
+      "id": "mreact-06",
+      "scene": "classic-react",
+      "text": "What on earth?",
+      "ja": "いったい何なんだ？",
+      "textbook": "What is happening here?",
+      "pronunciationTip": "ワッドン アース？（what onをつなげて、困惑したトーンで）",
+      "nuance": "SFやミステリーで奇妙な光景を見たときに飛び出す定番の驚き表現。汚いスラングを避けつつ強い驚きを出せるので日常でも上品に使える。",
+      "casual": 2,
+      "alt": [
+        "What in the world?",
+        "What is going on?"
+      ]
+    },
+    {
+      "id": "mreact-07",
+      "scene": "classic-react",
+      "text": "I'm speechless.",
+      "ja": "言葉が出ないよ。",
+      "textbook": "I do not know what to say.",
+      "pronunciationTip": "アイム スピーチレス（speechを強めに、感極まった息遣いで）",
+      "nuance": "ヒューマンドラマのサプライズや衝撃の展開で胸がいっぱいになる名シーンの定番。日常でも嬉しいプレゼントや驚きの報告をもらったときにぴったり。",
+      "casual": 2,
+      "alt": [
+        "I don't know what to say.",
+        "I'm blown away."
+      ]
+    },
+    {
+      "id": "mreact-08",
+      "scene": "classic-react",
+      "text": "That's insane!",
+      "ja": "それヤバすぎる！／正気かよ！",
+      "textbook": "That is unbelievable.",
+      "pronunciationTip": "ザッツ インセイン！（insaneの後半をぐっと上げてテンション高めに）",
+      "nuance": "アクション映画の無茶な作戦や、ドラマの衝撃ニュースに対する定番リアクション。日常では「すごすぎる！」「ありえない！」のどちらでも使える。",
+      "casual": 3,
+      "alt": [
+        "That's crazy!",
+        "That's wild!"
+      ]
+    },
+    {
+      "id": "mreact-09",
+      "scene": "classic-react",
+      "text": "Speak of the devil!",
+      "ja": "噂をすれば影！",
+      "textbook": "We were just talking about you.",
+      "pronunciationTip": "スピーク オブ ザ デヴォー（ofは弱く、笑顔で軽快に）",
+      "nuance": "海外ドラマで誰かの話をしていたちょうどその瞬間に本人が登場するお決まりの一言。日常でも友人や同僚が絶妙なタイミングで現れたときに大ウケする。",
+      "casual": 2,
+      "alt": [
+        "We were just talking about you!",
+        "Talk of the devil!"
+      ]
+    },
+    {
+      "id": "mreact-10",
+      "scene": "classic-react",
+      "text": "You're not serious.",
+      "ja": "本気じゃないよね？",
+      "textbook": "Do you really mean that?",
+      "pronunciationTip": "ユア ナッ シリアス（seriousに驚きと確認のトーンを乗せて）",
+      "nuance": "ドラマで相手が大胆な決断や突拍子もない発言をしたときに思わず返す定番セリフ。日常でも友達のびっくりする計画を聞き返すときに自然。",
+      "casual": 2,
+      "alt": [
+        "You can't be serious.",
+        "Tell me you're joking."
+      ]
+    },
+    {
+      "id": "menc-01",
+      "scene": "encourage",
+      "text": "You've got this!",
+      "ja": "君ならできるよ！／いけるって！",
+      "textbook": "You can succeed at this.",
+      "pronunciationTip": "ユーヴ ガッ ディス！（gotのtを軽く止め、力強く背中を押すように）",
+      "nuance": "スポーツ映画や青春ドラマの本番直前に相棒やコーチがかける王道の応援フレーズ。日常でも試験・面接・プレゼン前の相手を励ますのに最適。",
+      "casual": 2,
+      "alt": [
+        "You can do this!",
+        "You got this!"
+      ]
+    },
+    {
+      "id": "menc-02",
+      "scene": "encourage",
+      "text": "I've got your back.",
+      "ja": "俺がついてる。／任せておけ。",
+      "textbook": "I will support and protect you.",
+      "pronunciationTip": "アイヴ ガッチャ バック（got yourがつながって「ガッチャ」に近い音）",
+      "nuance": "バディ映画やアクション作品で相棒との揺るぎない信頼を示す名セリフ。日常や仕事でも「困ったらフォローするよ」と心強く伝えるときに使える。",
+      "casual": 3,
+      "alt": [
+        "I'm right behind you.",
+        "You can count on me."
+      ]
+    },
+    {
+      "id": "menc-03",
+      "scene": "encourage",
+      "text": "Don't give up.",
+      "ja": "諦めるなよ。",
+      "textbook": "Please keep trying.",
+      "pronunciationTip": "ドン ギヴァップ（give upをつなげて、まっすぐ目を見る感じで）",
+      "nuance": "ヒューマンドラマやスポーツ作品で挫折しかけた主人公を引き上げる定番の一言。日常でも落ち込んでいる友人や家族へのシンプルで温かい励ましになる。",
+      "casual": 2,
+      "alt": [
+        "Keep going.",
+        "Don't quit now."
+      ]
+    },
+    {
+      "id": "menc-04",
+      "scene": "encourage",
+      "text": "Go for it!",
+      "ja": "思い切ってやってみなよ！",
+      "textbook": "You should try to do it.",
+      "pronunciationTip": "ゴー フォリッ！（for itをつなげて明るくテンポよく）",
+      "nuance": "ラブコメで告白を迷う友達の背中を押す場面や、挑戦を後押しするドラマの定番。日常でも「それ食べていい？」「挑戦してみようかな」への返答に万能。",
+      "casual": 2,
+      "alt": [
+        "Do it!",
+        "Give it a shot!"
+      ]
+    },
+    {
+      "id": "menc-05",
+      "scene": "encourage",
+      "text": "Hang in there!",
+      "ja": "踏ん張れ！／もう少しの辛抱だよ！",
+      "textbook": "Please stay strong during this hard time.",
+      "pronunciationTip": "ハンギン ゼア！（hang inをつなげて「ハンギン」、優しく力づけるように）",
+      "nuance": "ピンチを耐えるアクションシーンから、忙しい日常を描くドラマまで幅広く登場。現実でも繁忙期や大変な時期を乗り切ろうとしている相手への定番エール。",
+      "casual": 2,
+      "alt": [
+        "Stay strong!",
+        "Hold on a little longer!"
+      ]
+    },
+    {
+      "id": "menc-06",
+      "scene": "encourage",
+      "text": "Trust yourself.",
+      "ja": "自分を信じろ。",
+      "textbook": "Have confidence in your own judgment.",
+      "pronunciationTip": "トラス ユアセルフ（trustのtは弱く、落ち着いた声で言い切る）",
+      "nuance": "師匠やメンターが迷える主人公にそっと授けるヒューマンドラマの王道フレーズ。日常でも選択に迷っている友達に自信を持ってほしいときに響く。",
+      "casual": 2,
+      "alt": [
+        "Trust your gut.",
+        "Have faith in yourself."
+      ]
+    },
+    {
+      "id": "menc-07",
+      "scene": "encourage",
+      "text": "It's now or never.",
+      "ja": "今しかない！／やるなら今だ！",
+      "textbook": "This is our only chance.",
+      "pronunciationTip": "イッツ ナウ オア ネヴァー（nowとneverを際立たせて決意を込める）",
+      "nuance": "クライマックス直前の決断やラブコメで駆け出す瞬間に必ず響く名フレーズ。日常でもチャンスを逃したくないとき、自分を奮い立たせる一言として使える。",
+      "casual": 2,
+      "alt": [
+        "This is our moment.",
+        "If not now, when?"
+      ]
+    },
+    {
+      "id": "menc-08",
+      "scene": "encourage",
+      "text": "I believe in you.",
+      "ja": "君を信じてるよ。",
+      "textbook": "I have full confidence in you.",
+      "pronunciationTip": "アイ ビリーヴ イン ユー（believe inをつなげて「ビリーヴィン」、温かく）",
+      "nuance": "家族ドラマや青春映画で涙腺を刺激する真っ直ぐな応援の言葉。日常でも大切な人の挑戦を心から応援したいときに、そのまま真っすぐ伝えられる。",
+      "casual": 1,
+      "alt": [
+        "I know you can do it.",
+        "I have faith in you."
+      ]
+    },
+    {
+      "id": "menc-09",
+      "scene": "encourage",
+      "text": "Pull yourself together.",
+      "ja": "しっかりしろ！／落ち着いて！",
+      "textbook": "Please calm down and regain control.",
+      "pronunciationTip": "プル ユアセルフ トゥギャザー（語尾を下げてビシッと気合を入れる）",
+      "nuance": "パニックになった仲間をハッとさせるサスペンスやコメディの定番セリフ。日常では冗談っぽく自分を励ます「よし、気合入れろ自分！」のニュアンスでも使う。",
+      "casual": 2,
+      "alt": [
+        "Get a grip.",
+        "Keep it together."
+      ]
+    },
+    {
+      "id": "menc-10",
+      "scene": "encourage",
+      "text": "We're in this together.",
+      "ja": "俺たちは一蓮托生だ。／一緒に乗り越えよう。",
+      "textbook": "We will face this situation as a team.",
+      "pronunciationTip": "ウィア イン ディス トゥギャザー（we're inをつなげて「ウィアリン」）",
+      "nuance": "困難に立ち向かうチームやバディが結束を確かめ合う感動シーンの定番。日常でも仕事仲間や家族と「一緒に頑張ろうね」と連帯感を伝えるときに最高。",
+      "casual": 2,
+      "alt": [
+        "We're on the same team.",
+        "You're not alone in this."
+      ]
+    },
+    {
+      "id": "msusp-01",
+      "scene": "suspense",
+      "text": "Something's not right.",
+      "ja": "何かがおかしい。",
+      "textbook": "Something seems wrong here.",
+      "pronunciationTip": "サムシンズ ナッ ライッ（声のトーンを少し落として不穏さを出す）",
+      "nuance": "ミステリーやサスペンスで異変を察知した主人公がつぶやく鉄板フレーズ。日常でも「なんか調子変だな」「計算が合わないな」と違和感を伝えるときに使える。",
+      "casual": 2,
+      "alt": [
+        "Something feels off.",
+        "This doesn't look right."
+      ]
+    },
+    {
+      "id": "msusp-02",
+      "scene": "suspense",
+      "text": "Watch your back.",
+      "ja": "背後に気をつけろ。／油断するなよ。",
+      "textbook": "Be careful of danger behind you.",
+      "pronunciationTip": "ウォッチャ バック（watch yourがつながって「ウォッチャ」）",
+      "nuance": "スパイ映画やクライムドラマで別れ際に釘を刺すカッコいい警告表現。日常では物理的な後方注意のほか、親しい間柄で「気をつけなよ」と冗談交じりにも使う。",
+      "casual": 3,
+      "alt": [
+        "Be careful out there.",
+        "Stay sharp."
+      ]
+    },
+    {
+      "id": "msusp-03",
+      "scene": "suspense",
+      "text": "Don't move a muscle.",
+      "ja": "一歩も動くな。",
+      "textbook": "Do not move at all.",
+      "pronunciationTip": "ドン ムーヴ ア マッスル（muscleのcは発音しない、低く緊迫感を出して）",
+      "nuance": "サスペンスで敵に気づかれそうな場面や、危険な仕掛けを前にした名シーンの定番。日常では写真を撮るときや虫が肩にとまったときにユーモア交じりで使える。",
+      "casual": 2,
+      "alt": [
+        "Freeze!",
+        "Stay completely still."
+      ]
+    },
+    {
+      "id": "msusp-04",
+      "scene": "suspense",
+      "text": "We're running out of time.",
+      "ja": "もう時間がない。",
+      "textbook": "We have very little time left.",
+      "pronunciationTip": "ウィア ラニン アウダ タイム（out ofがつながって「アウダ」）",
+      "nuance": "タイムリミットが迫るアクションや医療ドラマで毎度のように飛び出す一言。日常でも締切直前や電車の出発時刻が迫っているときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Time is running out.",
+        "We don't have much time."
+      ]
+    },
+    {
+      "id": "msusp-05",
+      "scene": "suspense",
+      "text": "Trust me on this.",
+      "ja": "これだけは俺を信じろ。",
+      "textbook": "Please believe my judgment on this matter.",
+      "pronunciationTip": "トラス ミー オン ディス（trustのtを軽く飲み込み、説得力を込めて）",
+      "nuance": "サスペンスで理由を説明する余裕がないときに出る決め台詞。日常でもおすすめのお店やプランを「間違いないから任せて！」と推すときに大活躍する。",
+      "casual": 2,
+      "alt": [
+        "Take my word for it.",
+        "Just trust me."
+      ]
+    },
+    {
+      "id": "msusp-06",
+      "scene": "suspense",
+      "text": "Keep your voice down.",
+      "ja": "声を落とせ。／静かに話して。",
+      "textbook": "Please speak more quietly.",
+      "pronunciationTip": "キーピャ ヴォイス ダウン（keep yourをつなげて、ひそひそ声で）",
+      "nuance": "潜入シーンや内緒話をするドラマの場面でよく聞こえる定番表現。日常でも図書館やカフェ、誰かに聞かれたくない話をするときにとても実用的。",
+      "casual": 2,
+      "alt": [
+        "Lower your voice.",
+        "Not so loud."
+      ]
+    },
+    {
+      "id": "msusp-07",
+      "scene": "suspense",
+      "text": "Don't look back.",
+      "ja": "振り返るな。",
+      "textbook": "Keep moving forward without looking behind.",
+      "pronunciationTip": "ドン ルック バック（短く鋭く、覚悟を決めるトーンで）",
+      "nuance": "逃走劇の緊迫シーンから、過去を吹っ切って旅立つヒューマンドラマまで幅広く登場。日常でも「過去は気にせず前に進もう」と励ます比喩としてよく使う。",
+      "casual": 2,
+      "alt": [
+        "Keep moving forward.",
+        "Never look back."
+      ]
+    },
+    {
+      "id": "msusp-08",
+      "scene": "suspense",
+      "text": "I have a bad feeling about this.",
+      "ja": "嫌な予感がする。",
+      "textbook": "I feel that something bad might happen.",
+      "pronunciationTip": "アイ ハヴァ バッド フィーリン アバウ ディス（have aをつなげて「ハヴァ」）",
+      "nuance": "SF・冒険映画・ホラーのあらゆる名作で受け継がれる超定番のフラグ台詞。日常でも「なんかトラブル起きそう…」と笑いながらつぶやくときに盛り上がる。",
+      "casual": 2,
+      "alt": [
+        "This isn't going to end well.",
+        "I don't like the look of this."
+      ]
+    },
+    {
+      "id": "msusp-09",
+      "scene": "suspense",
+      "text": "It's a trap!",
+      "ja": "罠だ！",
+      "textbook": "This is a trick to catch us.",
+      "pronunciationTip": "イッツァ トラップ！（It's aをつなげて瞬発力よく言い放つ）",
+      "nuance": "アクションやSF映画で策略に気づいた瞬間に叫ばれる象徴的なフレーズ。日常では「うますぎる話だな」「それ引っ掛けだぞ」と冗談交じりにツッコむときにも人気。",
+      "casual": 3,
+      "alt": [
+        "It's a setup!",
+        "We walked right into it!"
+      ]
+    },
+    {
+      "id": "msusp-10",
+      "scene": "suspense",
+      "text": "Stay right where you are.",
+      "ja": "そこから動くなよ。／そこで待ってて。",
+      "textbook": "Please remain in your current location.",
+      "pronunciationTip": "ステイ ライッ ウェア ユー アー（rightのtを止めてはっきり指示する）",
+      "nuance": "サスペンスで保護や確保を命じる緊迫した場面の定番。日常でも待ち合わせではぐれた相手に「今そっち行くから動かずに待ってて！」と伝えるのにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Don't go anywhere.",
+        "Stay put."
+      ]
+    },
+    {
+      "id": "mrom-01",
+      "scene": "romance",
+      "text": "You mean a lot to me.",
+      "ja": "君は僕にとって大切な人なんだ。",
+      "textbook": "You are very important to me.",
+      "pronunciationTip": "ユー ミーナ ロッ トゥ ミー（mean aをつなげて「ミーナ」、温かく）",
+      "nuance": "ラブコメの告白前や、親友同士が感謝を伝え合うヒューマンドラマの定番。重すぎず誠実に好意や大切さを伝えられるので、日常の大切な人への言葉に最適。",
+      "casual": 1,
+      "alt": [
+        "You mean the world to me.",
+        "You're really important to me."
+      ]
+    },
+    {
+      "id": "mrom-02",
+      "scene": "romance",
+      "text": "I've missed you so much.",
+      "ja": "ずっと会いたかったよ。",
+      "textbook": "I felt lonely without you.",
+      "pronunciationTip": "アイヴ ミスチュー ソー マッチ（missed youがつながって「ミスチュー」）",
+      "nuance": "再会シーンでハグをしながら交わされる、洋画・海外ドラマ屈指の温かい定番表現。恋人だけでなく久しぶりに会う家族や親友にも日常で自然に使える。",
+      "casual": 2,
+      "alt": [
+        "I missed you!",
+        "It's so good to see you again."
+      ]
+    },
+    {
+      "id": "mrom-03",
+      "scene": "romance",
+      "text": "Be honest with me.",
+      "ja": "正直に言ってくれ。",
+      "textbook": "Please tell me the truth.",
+      "pronunciationTip": "ビー オネス ウィズ ミー（honestのhは発音せず、真剣なトーンで）",
+      "nuance": "恋愛ドラマや人間ドラマで本音を聞き出すシリアスな場面の定番。日常でも「この服どう思う？正直に言って！」と率直な意見を聞きたいときに気軽にも使える。",
+      "casual": 2,
+      "alt": [
+        "Tell me the truth.",
+        "Level with me."
+      ]
+    },
+    {
+      "id": "mrom-04",
+      "scene": "romance",
+      "text": "I'm here for you.",
+      "ja": "いつでも味方だよ。／そばにいるから。",
+      "textbook": "I will always support you.",
+      "pronunciationTip": "アイム ヒア フォー ユー（優しく包み込むようにゆっくりと）",
+      "nuance": "落ち込んだ主人公をそっと支えるヒューマンドラマや恋愛映画の王道セリフ。日常でも悩んでいる友人や家族に寄り添う気持ちを伝える一番あたたかい表現。",
+      "casual": 1,
+      "alt": [
+        "I'm always here if you need me.",
+        "You can lean on me."
+      ]
+    },
+    {
+      "id": "mrom-05",
+      "scene": "romance",
+      "text": "You're one of a kind.",
+      "ja": "君みたいな人は他にいないよ。",
+      "textbook": "You are a very unique and special person.",
+      "pronunciationTip": "ユア ワナヴァ カインド（one of aがつながって「ワナヴァ」）",
+      "nuance": "ラブコメで相手の個性ごと愛おしく思う瞬間や、親友を褒める場面の定番。日常でも「本当に唯一無二だね」と相手を特別に褒めるときにスマートに響く。",
+      "casual": 2,
+      "alt": [
+        "There's nobody like you.",
+        "You're truly special."
+      ]
+    },
+    {
+      "id": "mrom-06",
+      "scene": "romance",
+      "text": "I can't stop thinking about you.",
+      "ja": "君のことが頭から離れないんだ。",
+      "textbook": "I think about you all the time.",
+      "pronunciationTip": "アイ キャン ストップ シンキン アバウチュー（about youが「アバウチュー」）",
+      "nuance": "ラブコメや恋愛ドラマで自分の恋心を打ち明ける王道の胸キュンフレーズ。日常でもパートナーや好きな人への素直なメッセージとしてそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "You've been on my mind.",
+        "I keep thinking about you."
+      ]
+    },
+    {
+      "id": "mrom-07",
+      "scene": "romance",
+      "text": "Thank you for everything.",
+      "ja": "本当にいろいろありがとう。",
+      "textbook": "I appreciate all that you have done.",
+      "pronunciationTip": "サンキュー フォー エヴリシング（everythingに深い感謝を込めて）",
+      "nuance": "物語の終盤で恩人や大切なパートナーに万感の思いを込めて伝える名シーンの定番。日常でもお世話になった人への丁寧で心のこもったお礼として万能。",
+      "casual": 1,
+      "alt": [
+        "I can't thank you enough.",
+        "Thanks for all you've done."
+      ]
+    },
+    {
+      "id": "mrom-08",
+      "scene": "romance",
+      "text": "You always know what to say.",
+      "ja": "君っていつも欲しい言葉をくれるね。",
+      "textbook": "You always say the right thing.",
+      "pronunciationTip": "ユー オールウェイズ ノー ワットゥ セイ（what toが「ワットゥ」）",
+      "nuance": "絶妙なフォローや優しい一言に救われたときの、ドラマらしい粋な返し。日常でも励ましてもらったり気の利いた言葉をくれた相手に返すとすごく喜ばれる。",
+      "casual": 2,
+      "alt": [
+        "You always say the right thing.",
+        "That's just what I needed to hear."
+      ]
+    },
+    {
+      "id": "mrom-09",
+      "scene": "romance",
+      "text": "I'm glad you're here.",
+      "ja": "君がいてくれてよかった。",
+      "textbook": "I am happy that you are with me.",
+      "pronunciationTip": "アイム グラッ ユア ヒア（gladのdを軽く止め、ほっとした笑顔で）",
+      "nuance": "困難のあとや静かな夜に交わされる、映画のあたたかい名シーン定番フレーズ。日常でもイベントに来てくれた友達や支えてくれた相手にさりげなく言える。",
+      "casual": 2,
+      "alt": [
+        "I'm so happy you're here.",
+        "It's nice having you around."
+      ]
+    },
+    {
+      "id": "mrom-10",
+      "scene": "romance",
+      "text": "Don't ever change.",
+      "ja": "そのままでいてね。",
+      "textbook": "Please stay the way you are.",
+      "pronunciationTip": "ドン ネヴァー チェンジ（don't everがつながって「ドンネヴァー」）",
+      "nuance": "青春映画やコメディで相手の愛すべきキャラを肯定するときの温かい決め台詞。日常でも友達らしい発言に笑ったとき「ほんと変わらないでね」と愛を込めて使える。",
+      "casual": 2,
+      "alt": [
+        "Never change.",
+        "Stay just the way you are."
+      ]
+    },
+    {
+      "id": "msarc-01",
+      "scene": "sarcasm",
+      "text": "Yeah, right.",
+      "ja": "はいはい、どうだか。／まさかね。",
+      "textbook": "I do not believe that at all.",
+      "pronunciationTip": "イェー ライッ（語尾を平坦または少し下げて疑いのニュアンスで）",
+      "nuance": "シットコムやラブコメで相手の言い訳や強がりを一蹴する超定番の皮肉表現。肯定の単語が2つ並んでいるのに意味は真逆なのが英語らしい面白さ。",
+      "casual": 3,
+      "alt": [
+        "Sure, whatever you say.",
+        "As if!"
+      ]
+    },
+    {
+      "id": "msarc-02",
+      "scene": "sarcasm",
+      "text": "Nice try.",
+      "ja": "いい線いってたけどね。／そうはいかないよ。",
+      "textbook": "That was a clever attempt, but it failed.",
+      "pronunciationTip": "ナイス トライ（ニヤッと笑うように余裕のあるトーンで）",
+      "nuance": "バディ映画やコメディで相手の嘘・ごまかし・作戦を見破ったときの粋なツッコミ。日常でも話題をそらそうとする友達に「そうは問屋が卸さないよ」と返せる。",
+      "casual": 3,
+      "alt": [
+        "Good try, though.",
+        "Not gonna work."
+      ]
+    },
+    {
+      "id": "msarc-03",
+      "scene": "sarcasm",
+      "text": "Give me a break.",
+      "ja": "勘弁してくれよ。／いい加減にして。",
+      "textbook": "Please stop bothering me with that.",
+      "pronunciationTip": "ギミ ア ブレイク（give meが縮んで「ギミ」、ため息まじりに）",
+      "nuance": "コメディから刑事ドラマまで、くだらない言い訳や無茶ぶりに呆れるときの鉄板フレーズ。日常でも親しい間で「勘弁してよ〜」とツッコむのにぴったり。",
+      "casual": 3,
+      "alt": [
+        "Cut me some slack.",
+        "Oh, please."
+      ]
+    },
+    {
+      "id": "msarc-04",
+      "scene": "sarcasm",
+      "text": "In your dreams.",
+      "ja": "夢でも見てなよ。／ありえないって。",
+      "textbook": "That will never happen in reality.",
+      "pronunciationTip": "イン ユア ドリームズ（dreamsを少し伸ばしてからかうように）",
+      "nuance": "ラブコメや学園ドラマで調子に乗った相手の要求をバッサリ斬る定番ジョーク。日常でも「奢ってよ！」「絶対勝つし！」などへの軽快な切り返しに使える。",
+      "casual": 3,
+      "alt": [
+        "Keep dreaming.",
+        "Not a chance."
+      ]
+    },
+    {
+      "id": "msarc-05",
+      "scene": "sarcasm",
+      "text": "Look who's talking.",
+      "ja": "どの口が言うんだよ。",
+      "textbook": "You do the exact same thing yourself.",
+      "pronunciationTip": "ルック フーズ トーキン（talkingのgを落としてツッコミのテンポで）",
+      "nuance": "シットコムの掛け合いで「お前が言うな！」と返す鉄板ツッコミ。日常でも遅刻魔の友達に「時間守れよ」と言われたときなど、笑いながら返せる。",
+      "casual": 3,
+      "alt": [
+        "You're one to talk.",
+        "Speak for yourself."
+      ]
+    },
+    {
+      "id": "msarc-06",
+      "scene": "sarcasm",
+      "text": "Good luck with that.",
+      "ja": "そりゃご武運を。／うまくいくといいね。",
+      "textbook": "I doubt that will be easy for you.",
+      "pronunciationTip": "グッ ラック ウィズ ザッ（少し突き放すように、ニヤリと）",
+      "nuance": "ドラマで無謀な計画を立てる相手に対して「まあ頑張ってみなよ（無理だと思うけど）」と返す定番皮肉。トーン次第で本気の応援にもなる便利な表現。",
+      "casual": 3,
+      "alt": [
+        "You're gonna need it.",
+        "Have fun with that."
+      ]
+    },
+    {
+      "id": "msarc-07",
+      "scene": "sarcasm",
+      "text": "That's rich.",
+      "ja": "よく言うよ。／お前が言うか。",
+      "textbook": "That is very ironic coming from you.",
+      "pronunciationTip": "ザッツ リッチ（richに皮肉な笑いを込めて短く）",
+      "nuance": "イギリス・アメリカのドラマで「よくもまあそんなことが言えるね」と皮肉を飛ばす小粋な一言。短いのにネイティブ感が抜群に出る大人なツッコミ。",
+      "casual": 3,
+      "alt": [
+        "That's hilarious.",
+        "How ironic."
+      ]
+    },
+    {
+      "id": "msarc-08",
+      "scene": "sarcasm",
+      "text": "Thanks for nothing.",
+      "ja": "ありがた迷惑だな。／何の役にも立たないな。",
+      "textbook": "You were not helpful at all.",
+      "pronunciationTip": "サンクス フォー ナッシン（nothingを強調して呆れた顔で）",
+      "nuance": "バディ映画で相棒が全然助けてくれなかったときにボヤく定番の皮肉。日常では本当に怒るより、親しい友達同士の冗談の掛け合いで使うのがコツ。",
+      "casual": 3,
+      "alt": [
+        "Big help you are.",
+        "Appreciate the help. (皮肉)"
+      ]
+    },
+    {
+      "id": "msarc-09",
+      "scene": "sarcasm",
+      "text": "Suit yourself.",
+      "ja": "好きにすれば？／ご自由にどうぞ。",
+      "textbook": "Do whatever you prefer.",
+      "pronunciationTip": "スー ユアセルフ（suitのtは軽く止めて、肩をすくめるように）",
+      "nuance": "海外ドラマでせっかくの提案や忠告を断られたときに「まあいいけどね」と返す定番表現。日常でも相手の選択を軽く受け流すときにスマートに使える。",
+      "casual": 2,
+      "alt": [
+        "Whatever you want.",
+        "Have it your way."
+      ]
+    },
+    {
+      "id": "msarc-10",
+      "scene": "sarcasm",
+      "text": "Very funny.",
+      "ja": "はは、おもしろいね。（棒読み）",
+      "textbook": "That joke was not amusing.",
+      "pronunciationTip": "ヴェリー ファニー（あえて抑揚をなくして真顔・棒読みで）",
+      "nuance": "コメディやラブコメで相手が寒いダジャレや意地悪なジョークを言ったときの定番返し。日常でもからかわれたときに笑顔で返すと場が和む。",
+      "casual": 3,
+      "alt": [
+        "Ha ha, very funny.",
+        "You're hilarious. (皮肉)"
+      ]
+    },
+    {
+      "id": "mact-01",
+      "scene": "action",
+      "text": "Let's do this!",
+      "ja": "よし、やろうぜ！",
+      "textbook": "Let us begin right now.",
+      "pronunciationTip": "レッツ ドゥー ディス！（テンポよく勢いをつけて）",
+      "nuance": "アクション映画の突入直前やスポーツ映画の試合開始前に士気を高める鉄板セリフ。日常でも作業開始やイベントのスタート時にテンションを上げる一言として最高。",
+      "casual": 3,
+      "alt": [
+        "Let's go!",
+        "Let's make it happen!"
+      ]
+    },
+    {
+      "id": "mact-02",
+      "scene": "action",
+      "text": "Here we go.",
+      "ja": "さあ、行くぞ。／始まったな。",
+      "textbook": "It is starting now.",
+      "pronunciationTip": "ヒア ウィ ゴー（ワクワク感にも「やれやれ」感にもトーンで変化）",
+      "nuance": "アクションの幕開けから、コメディで面倒事が始まる瞬間まで万能に登場する定番。日常でも出発するときや新しい挑戦を始めるときに自然と口に出る。",
+      "casual": 2,
+      "alt": [
+        "Here goes nothing.",
+        "Off we go."
+      ]
+    },
+    {
+      "id": "mact-03",
+      "scene": "action",
+      "text": "Time to move on.",
+      "ja": "前に進むときだ。／切り替えよう。",
+      "textbook": "It is time to go forward.",
+      "pronunciationTip": "タイム トゥ ムーヴォン（move onをつなげて「ムーヴォン」）",
+      "nuance": "失恋や失敗を乗り越えるヒューマンドラマの名シーンで響く前向きな一言。日常でも会議で次の議題へ移るときや、気持ちを切り替えるときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Let's move on.",
+        "Time for a fresh start."
+      ]
+    },
+    {
+      "id": "mact-04",
+      "scene": "action",
+      "text": "Let's get out of here.",
+      "ja": "ここから出よう。",
+      "textbook": "Let us leave this place.",
+      "pronunciationTip": "レッツ ゲダウダ ヒア（get out ofがつながって「ゲダウダ」）",
+      "nuance": "アクションの脱出劇から、ラブコメで退屈なパーティーを抜け出す場面まで超頻出。日常でも「そろそろお店出ようか」と気軽に使えるネイティブ定番。",
+      "casual": 3,
+      "alt": [
+        "Let's bounce.",
+        "Let's head out."
+      ]
+    },
+    {
+      "id": "mact-05",
+      "scene": "action",
+      "text": "Leave it to me.",
+      "ja": "俺に任せろ。",
+      "textbook": "I will take care of it.",
+      "pronunciationTip": "リーヴィッ トゥ ミー（leave itをつなげて「リーヴィッ」、頼もしく）",
+      "nuance": "ヒーローや頼れる仲間がピンチを引き受けるカッコいい定番セリフ。日常や仕事の場面でも「その件は私に任せてください」と快く引き受けるときに使える。",
+      "casual": 2,
+      "alt": [
+        "I'll handle it.",
+        "I'm on it."
+      ]
+    },
+    {
+      "id": "mact-06",
+      "scene": "action",
+      "text": "Make up your mind.",
+      "ja": "いい加減、決めてくれ。",
+      "textbook": "Please make a decision.",
+      "pronunciationTip": "メイカッピャ マインド（make up yourをつなげてリズムよく）",
+      "nuance": "優柔不断な相棒や恋人に決断を迫るドラマ・ラブコメの定番フレーズ。日常でもメニュー選びに迷う友達に笑いながら「早く決めなよ！」と促すときに使える。",
+      "casual": 2,
+      "alt": [
+        "Decide already.",
+        "Pick one."
+      ]
+    },
+    {
+      "id": "mact-07",
+      "scene": "action",
+      "text": "Let's call it a day.",
+      "ja": "今日はこの辺にしよう。",
+      "textbook": "Let us finish our work for today.",
+      "pronunciationTip": "レッツ コーリダ デイ（call it aがつながって「コーリダ」）",
+      "nuance": "お仕事ドラマや捜査会議の終わりにメンバーをねぎらう定番の一言。日常でも勉強・作業・遊びを切り上げるときにすごく自然でこなれた英語に聞こえる。",
+      "casual": 2,
+      "alt": [
+        "Let's wrap it up.",
+        "Let's call it a night."
+      ]
+    },
+    {
+      "id": "mact-08",
+      "scene": "action",
+      "text": "Enough is enough.",
+      "ja": "もう十分だ。／いい加減にしろ。",
+      "textbook": "This has gone far enough.",
+      "pronunciationTip": "イナフィズ イナフ（enough isをつなげて「イナフィズ」、キッパリと）",
+      "nuance": "我慢の限界を迎えた主人公が状況を断ち切る法廷・ヒューマンドラマの決め台詞。日常でもダラダラ続く議論や悪ふざけを止めるときにビシッと効く。",
+      "casual": 2,
+      "alt": [
+        "That's enough.",
+        "I've had enough."
+      ]
+    },
+    {
+      "id": "mact-09",
+      "scene": "action",
+      "text": "What's the plan?",
+      "ja": "作戦はどうする？／予定は？",
+      "textbook": "What are we going to do next?",
+      "pronunciationTip": "ワッツ ザ プラン？（テンポよく語尾を少し上げて）",
+      "nuance": "ケイパー映画やアクションで作戦会議を始めるときの超定番フレーズ。日常でも週末の予定や旅行の段取りを友達に聞くときの自然な口癖として大活躍。",
+      "casual": 2,
+      "alt": [
+        "What's the move?",
+        "What are we thinking?"
+      ]
+    },
+    {
+      "id": "mact-10",
+      "scene": "action",
+      "text": "Let's get started.",
+      "ja": "さあ、始めようか。",
+      "textbook": "Let us begin the task.",
+      "pronunciationTip": "レッツ ゲッ スターティッド（getのtを止めて、前向きに切り替え）",
+      "nuance": "プロジェクトの始動や作戦開始を告げる、あらゆるジャンルの映画・ドラマ定番。日常でもオンライン会議やイベントのスタート時にそのまま使える万能表現。",
+      "casual": 1,
+      "alt": [
+        "Shall we begin?",
+        "Let's kick things off."
+      ]
+    },
+    {
+      "id": "mapol-01",
+      "scene": "apology",
+      "text": "I owe you an apology.",
+      "ja": "君に謝らなきゃいけないことがある。",
+      "textbook": "I need to apologize to you.",
+      "pronunciationTip": "アイ オウ ユー アン アポロジー（誠実にゆっくりと）",
+      "nuance": "誤解やすれ違いに気づいた主人公が頭を下げに行く、人間ドラマの感動シーン定番。日常でもただのSorryより一段深い、大人の誠実な謝罪として使える。",
+      "casual": 1,
+      "alt": [
+        "Please forgive me.",
+        "I need to apologize to you."
+      ]
+    },
+    {
+      "id": "mapol-02",
+      "scene": "apology",
+      "text": "I messed up.",
+      "ja": "やらかした。／僕のミスだ。",
+      "textbook": "I made a serious mistake.",
+      "pronunciationTip": "アイ メスタップ（messed upをつなげて「メスタップ」、素直に）",
+      "nuance": "ラブコメや青春ドラマで自分の失敗を素直に認めるときに必ず出てくるフレーズ。日常でも言い訳せず「ごめん、完全に俺のミスだ」と認める潔い一言。",
+      "casual": 3,
+      "alt": [
+        "I blew it.",
+        "I made a mistake."
+      ]
+    },
+    {
+      "id": "mapol-03",
+      "scene": "apology",
+      "text": "I didn't mean to.",
+      "ja": "そんなつもりじゃなかったんだ。",
+      "textbook": "I did not intend to do that.",
+      "pronunciationTip": "アイ ディドゥン ミーン トゥ（didn'tのtを落として弁解のトーンで）",
+      "nuance": "意図せず相手を傷つけてしまったドラマのすれ違いシーンで頻出する表現。日常でもうっかり失言したり物を落としたりしたときのフォローとして定番。",
+      "casual": 2,
+      "alt": [
+        "I didn't mean it.",
+        "That wasn't my intention."
+      ]
+    },
+    {
+      "id": "mapol-04",
+      "scene": "apology",
+      "text": "Can we start over?",
+      "ja": "やり直せるかな？",
+      "textbook": "Could we begin again from the start?",
+      "pronunciationTip": "キャン ウィ スタードヴァー？（start overがつながって「スタードヴァー」）",
+      "nuance": "ラブコメの最初の印象が最悪だった2人や、ケンカ後の和解シーンの王道セリフ。日常でも気まずい空気をリセットして仕切り直したいときにスマートに使える。",
+      "casual": 2,
+      "alt": [
+        "Let's start fresh.",
+        "Can we try this again?"
+      ]
+    },
+    {
+      "id": "mapol-05",
+      "scene": "apology",
+      "text": "Let's put it behind us.",
+      "ja": "もう水に流そう。",
+      "textbook": "Let us forget the past problem and move on.",
+      "pronunciationTip": "レッツ プディッ ビハインダス（put itが「プディッ」、behind usが「ビハインダス」）",
+      "nuance": "対立していた仲間や家族がわだかまりを解く、ヒューマンドラマの和解定番フレーズ。日常や仕事でも過去のトラブルを区切って前を向くときに大人っぽく響く。",
+      "casual": 1,
+      "alt": [
+        "Let's move past this.",
+        "Water under the bridge."
+      ]
+    },
+    {
+      "id": "mapol-06",
+      "scene": "apology",
+      "text": "No hard feelings.",
+      "ja": "恨みっこなしだよ。",
+      "textbook": "Please do not feel resentful about this.",
+      "pronunciationTip": "ノー ハード フィーリングス（さっぱりとした笑顔で軽やかに）",
+      "nuance": "勝負のあとや意見がぶつかったあとに握手を交わす映画のカッコいい定番表現。日常でも交渉やゲームのあとに「悪く思わないでね」と爽やかに締めくくれる。",
+      "casual": 2,
+      "alt": [
+        "We're even.",
+        "All is forgiven."
+      ]
+    },
+    {
+      "id": "mapol-07",
+      "scene": "apology",
+      "text": "I'm truly sorry.",
+      "ja": "本当に悪かった。",
+      "textbook": "I sincerely apologize.",
+      "pronunciationTip": "アイム トゥルーリー ソリー（trulyに誠意を込めてゆっくり）",
+      "nuance": "ドラマのシリアスな謝罪シーンで心からの反省を伝えるシンプルかつ強い表現。日常でも形式的な謝罪ではなく本心から謝りたいときにまっすぐ届く。",
+      "casual": 1,
+      "alt": [
+        "I'm so sorry.",
+        "I'm really sorry about that."
+      ]
+    },
+    {
+      "id": "mapol-08",
+      "scene": "apology",
+      "text": "It's all my fault.",
+      "ja": "全部僕のせいなんだ。",
+      "textbook": "I am completely responsible for this.",
+      "pronunciationTip": "イッツ オール マイ フォルト（allに力を込めて責任を引き受ける）",
+      "nuance": "トラブルの責任を一人で背負おうとする主人公のドラマチックな定番セリフ。日常でも自分のミスを認めて相手をかばうときにしっかり伝わる。",
+      "casual": 2,
+      "alt": [
+        "That's on me.",
+        "I take full responsibility."
+      ]
+    },
+    {
+      "id": "mapol-09",
+      "scene": "apology",
+      "text": "Forget about it.",
+      "ja": "気にするなよ。／もういいって。",
+      "textbook": "Please do not worry about it.",
+      "pronunciationTip": "フォゲダバウディッ（つなげて早口で「フォゲダバウディッ」と言うと超映画風）",
+      "nuance": "ニューヨーク舞台の映画やマフィア映画でも愛される、粋な「気にするな」表現。日常でも謝られたときや感謝されたときに「いいってことよ」と格好よく返せる。",
+      "casual": 3,
+      "alt": [
+        "Don't mention it.",
+        "It's nothing."
+      ]
+    },
+    {
+      "id": "mapol-10",
+      "scene": "apology",
+      "text": "We're good.",
+      "ja": "もう大丈夫だよ。／気にしてないよ。",
+      "textbook": "Everything is fine between us now.",
+      "pronunciationTip": "ウィア グッ（dを軽く止めて、うなずきながらフランクに）",
+      "nuance": "謝ってきた相棒に対して「もう済んだことだ、大丈夫」と許しを示す現代ドラマの超定番。日常でも「俺たち問題ないよ」とスマートに和解を伝えられる。",
+      "casual": 3,
+      "alt": [
+        "We're all good.",
+        "It's all good."
+      ]
+    },
+    {
+      "id": "mfare-01",
+      "scene": "farewell",
+      "text": "See you around.",
+      "ja": "またどこかで。",
+      "textbook": "I hope to see you again sometime.",
+      "pronunciationTip": "シー ユー アラウンド（肩の力を抜いてサラッと手を挙げながら）",
+      "nuance": "映画のエンディングで次の約束を決めずに去っていくクールで余韻のある別れ言葉。日常でも同じ職場や近所、また会う機会がありそうな相手への自然な挨拶。",
+      "casual": 2,
+      "alt": [
+        "See you soon.",
+        "I'll see you around."
+      ]
+    },
+    {
+      "id": "mfare-02",
+      "scene": "farewell",
+      "text": "Don't be a stranger.",
+      "ja": "たまには顔を出してよ。／水くさいこと言わずに。",
+      "textbook": "Please keep in touch with us.",
+      "pronunciationTip": "ドン ビー ア ストレンジャー（温かく親しみを込めて）",
+      "nuance": "引っ越しや卒業、久しぶりに会った友人との別れ際に交わされる海外ドラマの定番。日常でも「また連絡してね、疎遠にならないでね」を英語らしく伝える粋な一言。",
+      "casual": 2,
+      "alt": [
+        "Keep in touch!",
+        "Come visit anytime."
+      ]
+    },
+    {
+      "id": "mfare-03",
+      "scene": "farewell",
+      "text": "Until next time.",
+      "ja": "また会う日まで。",
+      "textbook": "Goodbye until we meet again.",
+      "pronunciationTip": "アンティル ネクス タイム（nextのtを軽く省き、静かな余韻を残して）",
+      "nuance": "シリーズの最終回や旅立ちのシーンで美しく響く、上品で映画的な別れのフレーズ。日常でもイベントの締めくくりや、しばらく会えない相手との挨拶にぴったり。",
+      "casual": 1,
+      "alt": [
+        "Until we meet again.",
+        "See you next time."
+      ]
+    },
+    {
+      "id": "mfare-04",
+      "scene": "farewell",
+      "text": "It's been a while.",
+      "ja": "久しぶりだね。",
+      "textbook": "A long time has passed since we last met.",
+      "pronunciationTip": "イッツ ビーナ ワイル（been aがつながって「ビーナ」、懐かしそうに）",
+      "nuance": "かつての相棒や元恋人と再会するドラマの名シーンで必ず出る、少し大人な「久しぶり」。日常でも数週間〜数年ぶりに会った相手全般にスマートに使える。",
+      "casual": 2,
+      "alt": [
+        "Been a while!",
+        "It's been too long."
+      ]
+    },
+    {
+      "id": "mfare-05",
+      "scene": "farewell",
+      "text": "Take care of yourself.",
+      "ja": "体には気をつけてね。",
+      "textbook": "Please stay healthy and safe.",
+      "pronunciationTip": "テイッ ケア オブ ユアセルフ（care ofをつなげて優しく労わるように）",
+      "nuance": "旅立つ主人公を見送る家族や恋人がかける、あたたかい別れの王道セリフ。日常でも遠方に住む友人や忙しい相手と別れるときに心がこもる丁寧な表現。",
+      "casual": 1,
+      "alt": [
+        "Take care!",
+        "Look after yourself."
+      ]
+    },
+    {
+      "id": "mfare-06",
+      "scene": "farewell",
+      "text": "Look how far we've come.",
+      "ja": "ずいぶん遠くまで来たね。",
+      "textbook": "We have achieved so much since the beginning.",
+      "pronunciationTip": "ルック ハウ ファー ウィヴ カム（遠くを見渡すようにしみじみと）",
+      "nuance": "ロードムービーや成長ドラマの終盤でこれまでの歩みを振り返る感動的な一言。日常でもプロジェクト完了後や記念日に仲間と達成感を分かち合うときに最高。",
+      "casual": 2,
+      "alt": [
+        "We've come a long way.",
+        "Look at us now."
+      ]
+    },
+    {
+      "id": "mfare-07",
+      "scene": "farewell",
+      "text": "It's good to be back.",
+      "ja": "帰ってこられてよかった。",
+      "textbook": "I am happy to return here.",
+      "pronunciationTip": "イッツ グッ トゥ ビー バック（goodのdを軽く止め、ほっと一息つくように）",
+      "nuance": "続編のオープニングや、長い旅から故郷へ戻った主人公がつぶやく象徴的なフレーズ。日常でも旅行帰りや懐かしい場所を再訪したときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Good to be back.",
+        "There's no place like home."
+      ]
+    },
+    {
+      "id": "mfare-08",
+      "scene": "farewell",
+      "text": "This isn't goodbye.",
+      "ja": "これでさよならじゃないよ。",
+      "textbook": "This is not our final farewell.",
+      "pronunciationTip": "ディス イズン グッバイ（isn'tのtを落とし、前向きな優しさを込めて）",
+      "nuance": "涙の別れを希望に変えるヒューマンドラマや青春映画の感動名フレーズ。日常でも転職や留学で離れる仲間へ「またすぐ会えるからね」と温かく送り出せる。",
+      "casual": 2,
+      "alt": [
+        "It's not goodbye, it's see you later.",
+        "We'll meet again."
+      ]
+    },
+    {
+      "id": "mfare-09",
+      "scene": "farewell",
+      "text": "I'll never forget this.",
+      "ja": "このことは一生忘れないよ。",
+      "textbook": "I will always remember this experience.",
+      "pronunciationTip": "アイル ネヴァー フォゲッ ディス（forgetのtを軽く止め、感慨深く）",
+      "nuance": "冒険の終わりや一生モノの思い出ができた瞬間に語られる映画らしい余韻のひとこと。日常でも最高の旅や特別なサプライズのあとに感謝とともに伝えられる。",
+      "casual": 1,
+      "alt": [
+        "I'll cherish this forever.",
+        "I'll always remember this."
+      ]
+    },
+    {
+      "id": "mfare-10",
+      "scene": "farewell",
+      "text": "Safe travels.",
+      "ja": "気をつけて帰ってね。／良い旅を。",
+      "textbook": "Have a safe journey.",
+      "pronunciationTip": "セイフ トラヴェルズ（明るくすっきりとした別れのトーンで）",
+      "nuance": "空港や駅で見送るドラマのシーンで現代のネイティブが最もよく使う自然な挨拶。日常でも出張・旅行に出かける人や遠方から帰る友人を見送るときに万能。",
+      "casual": 1,
+      "alt": [
+        "Have a safe trip.",
+        "Get home safe."
+      ]
+    }
+  ]
+}
