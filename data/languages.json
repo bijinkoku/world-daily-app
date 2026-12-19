@@ -765,6 +765,16 @@
             "filename": "WorldDaily_TH_DailyPhrases90.mp3"
           },
           {
+            "series": "travel",
+            "title": "旅行・緊急サバイバル 80選（通し版）",
+            "desc": "空港・移動・ホテル・食事・買い物・観光・病院・紛失トラブルまで8シーン×10フレーズを一気に聞き流し",
+            "duration": "15分36秒",
+            "size": "21MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_TH_TravelPhrases80.mp3",
+            "filename": "WorldDaily_TH_TravelPhrases80.mp3"
+          },
+          {
             "series": "movie",
             "title": "映画・ドラマ定番ワンフレーズ 80選（通し版）",
             "desc": "映画や海外ドラマの名シーンで頻出するリアクション・励まし・皮肉・別れまで8シーン×10フレーズを一気に聞き流し",
