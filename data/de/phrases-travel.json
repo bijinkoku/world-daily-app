@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "チェックイン・入国審査・乗継・荷物トラブルまでドイツ語圏の空港で役立つ表現"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "U-Bahn・S-Bahn・トラム・タクシー・乗り換えをスムーズにこなす移動ドイツ語"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、WLAN確認、部屋のトラブル対応まで頼れる表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "ビアホールやレストランでの席案内・アレルギー伝達・細かい注文＆お会計"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "試着・サイズ確認・免税手続き・返品交換まで安心のショッピングドイツ語"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "お城や美術館のチケット購入・待ち時間・営業時間・写真撮影の定番表現"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・Apotheke（薬局）での相談・受診と保険まで体調不良時の必須表現"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・決済エラー・110/112緊急通報など万が一のときに命を守るドイツ語"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "air-01",
+      "scene": "airport",
+      "text": "Ich möchte gern einchecken, bitte.",
+      "ja": "チェックインをお願いします",
+      "textbook": "Ich möchte das Check-in-Verfahren durchführen.",
+      "pronunciationTip": "イッヒ メヒテ ゲルン アインチェッケン、ビッテ",
+      "nuance": "フランクフルトやミュンヘン、ウィーン、チューリッヒ空港のカウンターでそのまま使える丁寧な第一声。",
+      "casual": 1,
+      "alt": [
+        "Hallo, ich möchte einchecken.",
+        "Kann ich hier einchecken?"
+      ]
+    },
+    {
+      "id": "air-02",
+      "scene": "airport",
+      "text": "Einen Fensterplatz, wenn möglich.",
+      "ja": "できれば窓側の席でお願いします",
+      "textbook": "Ich würde einen Fensterplatz bevorzugen, falls verfügbar.",
+      "pronunciationTip": "アイネン フェンスタープラッツ、ヴェン メークリッヒ",
+      "nuance": "座席の希望をスマートに伝える定番。通路側なら Einen Gangplatz（ガングプラッツ）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Hätten Sie noch einen Fensterplatz?",
+        "Einen Gangplatz, bitte. (通路側)"
+      ]
+    },
+    {
+      "id": "air-03",
+      "scene": "airport",
+      "text": "Ich mache hier Urlaub.",
+      "ja": "休暇（観光）で来ました",
+      "textbook": "Der Zweck meines Besuchs ist Tourismus.",
+      "pronunciationTip": "イッヒ マッヘ ヒア ウアラウプ",
+      "nuance": "入国審査で滞在目的を聞かれたときの最も自然な答え。スイスやオーストリアでは Ferien（フェーリエン）も使う。",
+      "casual": 1,
+      "alt": [
+        "Nur für Sightseeing.",
+        "Ich bin geschäftlich hier. (仕事で)"
+      ]
+    },
+    {
+      "id": "air-04",
+      "scene": "airport",
+      "text": "Ich bleibe fünf Tage.",
+      "ja": "5日間滞在します",
+      "textbook": "Ich werde fünf Tage in diesem Land bleiben.",
+      "pronunciationTip": "イッヒ ブライベ フュンフ ターゲ",
+      "nuance": "入国審査で滞在日数を答える定番フレーズ。1週間なら eine Woche、2週間なら zwei Wochen に変えよう。",
+      "casual": 1,
+      "alt": [
+        "Ungefähr eine Woche.",
+        "Nur für fünf Tage."
+      ]
+    },
+    {
+      "id": "air-05",
+      "scene": "airport",
+      "text": "Wo ist die Gepäckausgabe?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Wo kann ich mein aufgegebenes Gepäck abholen?",
+      "pronunciationTip": "ヴォー イスト ディー ゲペックアウスガーベ？",
+      "nuance": "到着後にスーツケースを受け取る場所を聞く定番。案内表示もそのまま Gepäckausgabe と書かれている。",
+      "casual": 1,
+      "alt": [
+        "Wo bekomme ich mein Gepäck?",
+        "Welches Gepäckband ist es? (どのターンテーブル？)"
+      ]
+    },
+    {
+      "id": "air-06",
+      "scene": "airport",
+      "text": "Von welchem Gate geht mein Flug?",
+      "ja": "私の便は何番ゲートから出発しますか？",
+      "textbook": "Von welchem Flugsteig startet mein Flug?",
+      "pronunciationTip": "フォン ヴェルヒェム ゲイト ゲート マイン フルーク？",
+      "nuance": "ドイツの空港でも英語由来の Gate がそのまま通じる。搭乗券を見せながら聞けばすぐ案内してもらえる。",
+      "casual": 1,
+      "alt": [
+        "Wo ist Gate zwölf?",
+        "Wann beginnt das Boarding?"
+      ]
+    },
+    {
+      "id": "air-07",
+      "scene": "airport",
+      "text": "Ich habe einen Anschlussflug.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "Ich muss in ein anderes Flugzeug umsteigen.",
+      "pronunciationTip": "イッヒ ハーベ アイネン アンシュルスフルーク",
+      "nuance": "乗継時間がギリギリのときに保安検査や係員へ事情を伝える必須ワード。Anschlussflug を覚えておくと強い。",
+      "casual": 1,
+      "alt": [
+        "Wo geht es zu den Anschlussflügen?",
+        "Ich muss noch umsteigen."
+      ]
+    },
+    {
+      "id": "air-08",
+      "scene": "airport",
+      "text": "Mein Flug hat Verspätung.",
+      "ja": "飛行機が遅延しています",
+      "textbook": "Mein Flug wurde verspätet.",
+      "pronunciationTip": "マイン フルーク ハット フェアシュペートゥング",
+      "nuance": "電車（DB）でも飛行機でも「遅延」は hat Verspätung。ドイツ旅では毎日のように目にする超重要単語！",
+      "casual": 1,
+      "alt": [
+        "Mein Flug wurde gestrichen. (欠航)",
+        "Wir haben eine Stunde Verspätung."
+      ]
+    },
+    {
+      "id": "air-09",
+      "scene": "airport",
+      "text": "Mein Koffer ist nicht angekommen.",
+      "ja": "スーツケースが届きませんでした",
+      "textbook": "Mein aufgegebener Koffer erschien nicht auf dem Gepäckband.",
+      "pronunciationTip": "マイン コッファー イスト ニヒト アンゲコメン",
+      "nuance": "ロストバゲージの際、手荷物カウンターでそのまま伝えられる正確で自然なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Ich kann meinen Koffer nicht finden.",
+        "Mein Gepäck fehlt."
+      ]
+    },
+    {
+      "id": "air-10",
+      "scene": "airport",
+      "text": "Gibt es hier kostenloses WLAN?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Bietet dieser Flughafen kostenloses WLAN an?",
+      "pronunciationTip": "ギプト エス ヒア コステンローゼス ヴェーラン？",
+      "nuance": "要注意！ドイツ語圏では Wi-Fi ではなく WLAN（ヴェーラン）と呼ぶのが一般的。カフェやホテルでも毎日使える。",
+      "casual": 1,
+      "alt": [
+        "Haben Sie kostenloses WLAN?",
+        "Wie komme ich ins WLAN?"
+      ]
+    },
+    {
+      "id": "trn-01",
+      "scene": "transit",
+      "text": "Zu dieser Adresse, bitte.",
+      "ja": "この住所までお願いします",
+      "textbook": "Bitte fahren Sie mich zu dieser Adresse.",
+      "pronunciationTip": "ツー ディーザー アドレッセ、ビッテ",
+      "nuance": "タクシーに乗ってスマホの地図やホテルの住所を見せながら伝える最強の短い一言。",
+      "casual": 1,
+      "alt": [
+        "Könnten Sie mich hierhin fahren?",
+        "Zum Hauptbahnhof, bitte. (中央駅まで)"
+      ]
+    },
+    {
+      "id": "trn-02",
+      "scene": "transit",
+      "text": "Können Sie mich hier absetzen?",
+      "ja": "ここで降ろしてもらえますか？",
+      "textbook": "Bitte halten Sie hier an, damit ich aussteigen kann.",
+      "pronunciationTip": "ケネン ジー ミッヒ ヒア アプゼッツェン？",
+      "nuance": "タクシーで降りたい場所を指定する自然な一言。降りる前に Hier passt es, danke!（ここで大丈夫です）も◎。",
+      "casual": 1,
+      "alt": [
+        "Hier ist es gut, danke.",
+        "Sie können mich hier rauslassen."
+      ]
+    },
+    {
+      "id": "trn-03",
+      "scene": "transit",
+      "text": "Fährt diese Bahn ins Zentrum?",
+      "ja": "この電車は中心街に行きますか？",
+      "textbook": "Fährt dieser Zug in Richtung Stadtzentrum?",
+      "pronunciationTip": "フェールト ディーゼ バーン インス ツェントルム？",
+      "nuance": "U-Bahn（地下鉄）・S-Bahn（近郊電車）・トラムすべてに使える便利表現。ins Zentrum は Innenstadt でもOK。",
+      "casual": 1,
+      "alt": [
+        "Fährt die U-Bahn zum Hauptbahnhof?",
+        "Hält dieser Bus im Zentrum?"
+      ]
+    },
+    {
+      "id": "trn-04",
+      "scene": "transit",
+      "text": "Welche Linie muss ich nehmen?",
+      "ja": "どの路線に乗ればいいですか？",
+      "textbook": "Welche U-Bahn-Linie sollte ich benutzen?",
+      "pronunciationTip": "ヴェルヒェ リーニエ ムス イッヒ ネーメン？",
+      "nuance": "複雑な路線網のベルリン・ミュンヘン・ウィーンなどで駅員や周囲の人に聞く定番。番線は Welches Gleis?。",
+      "casual": 1,
+      "alt": [
+        "Welchen Zug muss ich nehmen?",
+        "Von welchem Gleis fährt der Zug? (何番線？)"
+      ]
+    },
+    {
+      "id": "trn-05",
+      "scene": "transit",
+      "text": "Wo muss ich umsteigen?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "An welcher Station muss ich den Zug wechseln?",
+      "pronunciationTip": "ヴォー ムス イッヒ ウムシュタイゲン？",
+      "nuance": "乗り換え駅を確認する超定番の短いフレーズ。umsteigen（乗り換える）は鉄道旅で必須の動詞。",
+      "casual": 1,
+      "alt": [
+        "Muss ich hier umsteigen?",
+        "Wo steige ich am besten um?"
+      ]
+    },
+    {
+      "id": "trn-06",
+      "scene": "transit",
+      "text": "Ist das die richtige Haltestelle?",
+      "ja": "ここで合っていますか？",
+      "textbook": "Ist das die korrekte Haltestelle zum Aussteigen?",
+      "pronunciationTip": "イスト ダス ディー リヒティゲ ハルテシュテレ？",
+      "nuance": "バスやトラムを降りる直前に確認する実用フレーズ。Haltestelle は停留所のこと。",
+      "casual": 1,
+      "alt": [
+        "Muss ich hier aussteigen?",
+        "Ist die nächste Haltestelle richtig?"
+      ]
+    },
+    {
+      "id": "trn-07",
+      "scene": "transit",
+      "text": "Kann man das zu Fuß gehen?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Ist dieses Ziel von hier aus zu Fuß erreichbar?",
+      "pronunciationTip": "カン マン ダス ツー フース ゲーエン？",
+      "nuance": "旧市街の観光は歩いて回れることも多いので、歩ける距離か確認するときにとても便利。",
+      "casual": 1,
+      "alt": [
+        "Ist es weit zu Fuß?",
+        "Wie lange dauert es zu Fuß?"
+      ]
+    },
+    {
+      "id": "trn-08",
+      "scene": "transit",
+      "text": "Entschuldigung, in welche Richtung muss ich?",
+      "ja": "すみません、どちらの方向に行けばいいですか？",
+      "textbook": "Entschuldigen Sie, könnten Sie mir die Richtung zeigen?",
+      "pronunciationTip": "エントシュルディグング、イン ヴェルヒェ リヒトゥング ムス イッヒ？",
+      "nuance": "スマホの地図で方向を見失ったときに指さしで教えてもらえる頼もしい一言。",
+      "casual": 1,
+      "alt": [
+        "Wo geht es zum Bahnhof?",
+        "Bin ich hier richtig Richtung Altstadt?"
+      ]
+    },
+    {
+      "id": "trn-09",
+      "scene": "transit",
+      "text": "Wie oft fährt der Bus?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "In welchem Takt verkehrt dieser Bus?",
+      "pronunciationTip": "ヴィー オフト フェールト デア バス？",
+      "nuance": "郊外やアルプス方面のバス停で運行間隔を知りたいときにそのまま使える一言。",
+      "casual": 1,
+      "alt": [
+        "Wann kommt der nächste Bus?",
+        "Wann fährt die nächste Bahn?"
+      ]
+    },
+    {
+      "id": "trn-10",
+      "scene": "transit",
+      "text": "Muss ich vorher ein Ticket kaufen?",
+      "ja": "先に切符を買う必要がありますか？",
+      "textbook": "Muss ich vor dem Einsteigen eine Fahrkarte erwerben?",
+      "pronunciationTip": "ムス イッヒ フォーヘア アイン ティケット カウフェン？",
+      "nuance": "ドイツ語圏は改札がない信用乗車制が多く、乗車前に券売機で買って刻印（entwerten）が必要な場合もあるので超重要！",
+      "casual": 1,
+      "alt": [
+        "Wo kann ich eine Fahrkarte kaufen?",
+        "Muss ich das Ticket entwerten? (刻印は必要？)"
+      ]
+    },
+    {
+      "id": "htl-01",
+      "scene": "hotel",
+      "text": "Ich habe eine Reservierung.",
+      "ja": "予約しています",
+      "textbook": "Ich habe ein Zimmer in diesem Hotel reserviert.",
+      "pronunciationTip": "イッヒ ハーベ アイネ レゼルヴィールング",
+      "nuance": "ホテルのフロント（Rezeption）での第一声。続けて auf den Namen ...（〜の名前で）を添えれば完璧。",
+      "casual": 1,
+      "alt": [
+        "Guten Tag, ich möchte einchecken.",
+        "Ich habe ein Zimmer auf den Namen Araki gebucht."
+      ]
+    },
+    {
+      "id": "htl-02",
+      "scene": "hotel",
+      "text": "Kann ich mein Gepäck hier lassen?",
+      "ja": "ここに荷物を預けられますか？",
+      "textbook": "Könnten Sie mein Gepäck bis zum Check-in aufbewahren?",
+      "pronunciationTip": "カン イッヒ マイン ゲペック ヒア ラッセン？",
+      "nuance": "チェックイン前やチェックアウト後に身軽に街歩きしたいときの定番表現。",
+      "casual": 1,
+      "alt": [
+        "Könnten Sie meine Koffer kurz aufbewahren?",
+        "Haben Sie einen Gepäckraum?"
+      ]
+    },
+    {
+      "id": "htl-03",
+      "scene": "hotel",
+      "text": "Wann ist der Check-out?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "Bis wann muss ich das Zimmer verlassen?",
+      "pronunciationTip": "ヴァン イスト デア チェッカウト？",
+      "nuance": "英語由来の Check-out はドイツ語圏のホテルでもそのまま通じる。Bis wann ...?（何時までに？）も自然。",
+      "casual": 1,
+      "alt": [
+        "Bis wann muss man auschecken?",
+        "Wann gibt es Frühstück? (朝食は何時？)"
+      ]
+    },
+    {
+      "id": "htl-04",
+      "scene": "hotel",
+      "text": "Wie ist das WLAN-Passwort?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Könnten Sie mir das Passwort für das WLAN nennen?",
+      "pronunciationTip": "ヴィー イスト ダス ヴェーラン パスヴォルト？",
+      "nuance": "ドイツ語ではパスワードなどを聞くとき Was ではなく Wie（どのように）を使うのが自然なポイント。",
+      "casual": 1,
+      "alt": [
+        "Haben Sie das WLAN-Passwort für mich?",
+        "Könnten Sie das WLAN-Passwort aufschreiben?"
+      ]
+    },
+    {
+      "id": "htl-05",
+      "scene": "hotel",
+      "text": "Ist ein später Check-out möglich?",
+      "ja": "レイトチェックアウトは可能ですか？",
+      "textbook": "Wäre es möglich, die Check-out-Zeit zu verlängern?",
+      "pronunciationTip": "イスト アイン シュペーター チェッカウト メークリッヒ？",
+      "nuance": "帰国便が遅いときやゆっくり出発したいときにフロントで相談できる丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Könnten wir eine Stunde später auschecken?",
+        "Gibt es einen Late Check-out?"
+      ]
+    },
+    {
+      "id": "htl-06",
+      "scene": "hotel",
+      "text": "Meine Zimmerkarte funktioniert nicht.",
+      "ja": "部屋のカードキーが使えません",
+      "textbook": "Mein Zimmerschlüssel öffnet die Tür nicht.",
+      "pronunciationTip": "マイネ ツィンマーカルテ フンクツィオニールト ニヒト",
+      "nuance": "「〜が動かない・使えない」は funktioniert nicht で何でも伝えられる超万能表現！",
+      "casual": 1,
+      "alt": [
+        "Ich habe mich ausgesperrt. (鍵を閉め出された)",
+        "Könnten Sie die Karte neu aktivieren?"
+      ]
+    },
+    {
+      "id": "htl-07",
+      "scene": "hotel",
+      "text": "Es gibt kein warmes Wasser.",
+      "ja": "お湯が出ません",
+      "textbook": "Aus der Dusche kommt kein heißes Wasser.",
+      "pronunciationTip": "エス ギプト カイン ヴァルメス ヴァッサー",
+      "nuance": "暖房が効かないときは Die Heizung funktioniert nicht.、エアコンなら Die Klimaanlage funktioniert nicht.。",
+      "casual": 1,
+      "alt": [
+        "Das warme Wasser funktioniert nicht.",
+        "Die Heizung geht nicht. (暖房が効かない)"
+      ]
+    },
+    {
+      "id": "htl-08",
+      "scene": "hotel",
+      "text": "Könnte ich noch ein paar Handtücher bekommen?",
+      "ja": "タオルをもう少しもらえますか？",
+      "textbook": "Würden Sie bitte zusätzliche Handtücher auf mein Zimmer bringen?",
+      "pronunciationTip": "ケンテ イッヒ ノッホ アイン パー ハントテューヒャー ベコメン？",
+      "nuance": "noch ein paar 〜 で「追加の〜」。枕なら noch ein Kissen、毛布なら noch eine Decke に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Hätten Sie noch frische Handtücher?",
+        "Könnte ich noch ein Kissen haben? (枕)"
+      ]
+    },
+    {
+      "id": "htl-09",
+      "scene": "hotel",
+      "text": "Ist das Frühstück inklusive?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "Ist das Frühstück im Zimmerpreis inbegriffen?",
+      "pronunciationTip": "イスト ダス フリューシュテュック インクルズィーヴェ？",
+      "nuance": "ドイツ語圏のホテルの朝食（パン・チーズ・ハム）は絶品！プランに含まれているかチェックイン時に確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Ist Frühstück dabei?",
+        "Wo ist der Frühstücksraum?"
+      ]
+    },
+    {
+      "id": "htl-10",
+      "scene": "hotel",
+      "text": "Könnten Sie mir ein Taxi rufen?",
+      "ja": "タクシーを呼んでもらえますか？",
+      "textbook": "Würden Sie bitte ein Taxi für mich bestellen?",
+      "pronunciationTip": "ケンテン ジー ミア アイン タクシー ルーフェン？",
+      "nuance": "空港や中央駅へ向かう朝にフロントでお願いする定番。明朝予約したいときは für morgen früh を足そう。",
+      "casual": 1,
+      "alt": [
+        "Könnten Sie ein Taxi zum Flughafen bestellen?",
+        "Wie lange braucht das Taxi?"
+      ]
+    },
+    {
+      "id": "din-01",
+      "scene": "dining",
+      "text": "Einen Tisch für zwei, bitte.",
+      "ja": "2名でお願いします",
+      "textbook": "Ich hätte gern einen Tisch für zwei Personen.",
+      "pronunciationTip": "アイネン ティッシュ フュア ツヴァイ、ビッテ",
+      "nuance": "レストランに入ってすぐ人数を伝える定番。1人なら für eins / für eine Person、4人なら für vier。",
+      "casual": 1,
+      "alt": [
+        "Haben Sie noch einen Tisch für zwei?",
+        "Wir sind zu zweit."
+      ]
+    },
+    {
+      "id": "din-02",
+      "scene": "dining",
+      "text": "Haben Sie eine englische Speisekarte?",
+      "ja": "英語のメニューはありますか？",
+      "textbook": "Könnten Sie uns eine Speisekarte auf Englisch bringen?",
+      "pronunciationTip": "ハーベン ジー アイネ エングリッシェ シュパイゼカルテ？",
+      "nuance": "ドイツ語のメニューが難しいときに頼もしい一言。短く Karte（カルテ）だけでも通じる。",
+      "casual": 1,
+      "alt": [
+        "Die Karte, bitte. (メニューをください)",
+        "Haben Sie eine japanische Speisekarte?"
+      ]
+    },
+    {
+      "id": "din-03",
+      "scene": "dining",
+      "text": "Ich bin allergisch gegen Nüsse.",
+      "ja": "ナッツアレルギーがあります",
+      "textbook": "Ich habe eine Allergie gegen Nüsse.",
+      "pronunciationTip": "イッヒ ビン アレルギッシュ ゲーゲン ニュッセ",
+      "nuance": "命を守る重要表現。卵は Eier、乳製品は Milchprodukte、小麦は Weizen、甲殻類は Schalentiere。",
+      "casual": 1,
+      "alt": [
+        "Ich habe eine Nussallergie.",
+        "Sind da Nüsse drin?"
+      ]
+    },
+    {
+      "id": "din-04",
+      "scene": "dining",
+      "text": "Ohne Zwiebeln, bitte.",
+      "ja": "玉ねぎ抜きでお願いします",
+      "textbook": "Bitte bereiten Sie dieses Gericht ohne Zwiebeln zu.",
+      "pronunciationTip": "オーネ ツヴィーベルン、ビッテ",
+      "nuance": "ohne 〜 で「〜抜き」を簡単に伝えられる。氷抜きなら ohne Eis、パクチーなら ohne Koriander。",
+      "casual": 1,
+      "alt": [
+        "Geht das ohne Zwiebeln?",
+        "Bitte ohne Eis. (氷抜き)"
+      ]
+    },
+    {
+      "id": "din-05",
+      "scene": "dining",
+      "text": "Kann ich die Soße extra bekommen?",
+      "ja": "ソースを別添えにしてもらえますか？",
+      "textbook": "Könnten Sie die Soße bitte separat servieren?",
+      "pronunciationTip": "カン イッヒ ディー ゾーセ エクストラ ベコメン？",
+      "nuance": "ドイツ料理はたっぷりソースがかかることも多いので、別添え（extra / separat）を頼みたいときに便利。",
+      "casual": 1,
+      "alt": [
+        "Bitte das Dressing separat.",
+        "Die Soße extra, bitte."
+      ]
+    },
+    {
+      "id": "din-06",
+      "scene": "dining",
+      "text": "Ist dieses Gericht scharf?",
+      "ja": "この料理は辛いですか？",
+      "textbook": "Ist diese Speise scharf gewürzt?",
+      "pronunciationTip": "イスト ディーゼス ゲリヒト シャルフ？",
+      "nuance": "辛いものが苦手なときの確認フレーズ。辛さ控えめをお願いするなら Nicht zu scharf, bitte.。",
+      "casual": 1,
+      "alt": [
+        "Ist das sehr scharf?",
+        "Bitte nicht zu scharf."
+      ]
+    },
+    {
+      "id": "din-07",
+      "scene": "dining",
+      "text": "Haben Sie etwas Vegetarisches?",
+      "ja": "ベジタリアン向けの料理はありますか？",
+      "textbook": "Bieten Sie fleischlose Gerichte an?",
+      "pronunciationTip": "ハーベン ジー エトヴァス ヴェゲターリッシェス？",
+      "nuance": "ベルリンやミュンヘンはヴィーガン・ベジタリアン料理がとても充実。ヴィーガンなら etwas Veganes。",
+      "casual": 1,
+      "alt": [
+        "Haben Sie vegane Gerichte?",
+        "Ist das glutenfrei?"
+      ]
+    },
+    {
+      "id": "din-08",
+      "scene": "dining",
+      "text": "Noch eins, bitte.",
+      "ja": "もう一杯お願いします",
+      "textbook": "Ich hätte gern noch ein weiteres Getränk.",
+      "pronunciationTip": "ノッホ アインス、ビッテ",
+      "nuance": "ビアホールでビールをおかわりするときの超自然な一言！無料の水道水はドイツでは有料の店も多いので注意。",
+      "casual": 2,
+      "alt": [
+        "Noch ein Bier, bitte!",
+        "Ein stilles Wasser, bitte. (炭酸なしの水)"
+      ]
+    },
+    {
+      "id": "din-09",
+      "scene": "dining",
+      "text": "Könnten Sie das einpacken, bitte?",
+      "ja": "これを持ち帰り用に包んでもらえますか？",
+      "textbook": "Könnte ich die Reste bitte zum Mitnehmen bekommen?",
+      "pronunciationTip": "ケンテン ジー ダス アインパッケン、ビッテ？",
+      "nuance": "ドイツのレストランは一皿がとても大きい！食べきれないときに気軽に包んでもらおう。持ち帰りは zum Mitnehmen。",
+      "casual": 1,
+      "alt": [
+        "Zum Mitnehmen, bitte. (お持ち帰りで)",
+        "Kann ich den Rest mitnehmen?"
+      ]
+    },
+    {
+      "id": "din-10",
+      "scene": "dining",
+      "text": "Entschuldigung, ich glaube, die Rechnung stimmt nicht.",
+      "ja": "すみません、お会計が合っていないようです",
+      "textbook": "Entschuldigen Sie, auf dieser Rechnung scheint ein Fehler zu sein.",
+      "pronunciationTip": "エントシュルディグング、イッヒ グラウベ、ディー レヒヌング シュティムト ニヒト",
+      "nuance": "お会計は Die Rechnung, bitte! または Zahlen, bitte!。割り勘（別々）は Getrennt, bitte、一緒は Zusammen, bitte。",
+      "casual": 1,
+      "alt": [
+        "Die Rechnung, bitte. (お会計をお願いします)",
+        "Das habe ich nicht bestellt. (これは頼んでいません)"
+      ]
+    },
+    {
+      "id": "shp-01",
+      "scene": "shopping",
+      "text": "Kann ich das anprobieren?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "Darf ich dieses Kleidungsstück anprobieren?",
+      "pronunciationTip": "カン イッヒ ダス アンプロビーレン？",
+      "nuance": "洋服や靴を試したいときの定番フレーズ。anprobieren（試着する）を覚えておけばお店で困らない。",
+      "casual": 1,
+      "alt": [
+        "Darf ich das mal anprobieren?",
+        "Kann ich diese Schuhe anprobieren? (靴)"
+      ]
+    },
+    {
+      "id": "shp-02",
+      "scene": "shopping",
+      "text": "Wo ist die Umkleidekabine?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Wo befinden sich die Umkleidekabinen?",
+      "pronunciationTip": "ヴォー イスト ディー ウムクライデカビーネ？",
+      "nuance": "少し長い単語だが、日常会話では短く Wo ist die Umkleide? だけでもしっかり通じる。",
+      "casual": 1,
+      "alt": [
+        "Wo ist die Umkleide?",
+        "Wo kann ich das anprobieren?"
+      ]
+    },
+    {
+      "id": "shp-03",
+      "scene": "shopping",
+      "text": "Haben Sie das eine Nummer kleiner?",
+      "ja": "これのワンサイズ小さいものはありますか？",
+      "textbook": "Gibt es diesen Artikel in einer kleineren Größe?",
+      "pronunciationTip": "ハーベン ジー ダス アイネ ヌンマー クライナー？",
+      "nuance": "ドイツ語ではサイズを Nummer で表すのが超自然。ワンサイズ大きいものは eine Nummer größer（グレーサー）。",
+      "casual": 1,
+      "alt": [
+        "Haben Sie das in Größe S?",
+        "Haben Sie das eine Nummer größer? (大きめ)"
+      ]
+    },
+    {
+      "id": "shp-04",
+      "scene": "shopping",
+      "text": "Ist das im Angebot?",
+      "ja": "これはセール品ですか？",
+      "textbook": "Ist dieses Produkt derzeit reduziert?",
+      "pronunciationTip": "イスト ダス イム アンゲボート？",
+      "nuance": "スーパーや洋服屋で特売・セール品か確認する定番。値札の赤字表示は reduziert（値下げ済み）もよく見る。",
+      "casual": 1,
+      "alt": [
+        "Ist das reduziert?",
+        "Gibt es darauf Rabatt?"
+      ]
+    },
+    {
+      "id": "shp-05",
+      "scene": "shopping",
+      "text": "Bieten Sie Tax-Free an?",
+      "ja": "免税手続きは対応していますか？",
+      "textbook": "Kann ich hier steuerfrei einkaufen?",
+      "pronunciationTip": "ビーテン ジー タックスフリー アン？",
+      "nuance": "ドイツは付加価値税（MwSt.）が19%と高めなので免税の恩恵が大きい！レジでパスポートと一緒に伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Kann ich ein Tax-Free-Formular bekommen?",
+        "Geht das Tax-Free?"
+      ]
+    },
+    {
+      "id": "shp-06",
+      "scene": "shopping",
+      "text": "Könnten Sie das als Geschenk einpacken?",
+      "ja": "ギフト用に包んでもらえますか？",
+      "textbook": "Würden Sie diesen Artikel bitte als Geschenk verpacken?",
+      "pronunciationTip": "ケンテン ジー ダス アルス ゲシェンク アインパッケン？",
+      "nuance": "クリスマスマーケットや百貨店（KaDeWeなど）でお土産を買うときに使える丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Ist das als Geschenk verpackbar?",
+        "Es ist ein Geschenk, können Sie es einpacken?"
+      ]
+    },
+    {
+      "id": "shp-07",
+      "scene": "shopping",
+      "text": "Kann ich bitte eine Tüte haben?",
+      "ja": "袋をいただけますか？",
+      "textbook": "Könnten Sie mir bitte eine Einkaufstasche geben?",
+      "pronunciationTip": "カン イッヒ ビッテ アイネ テューテ ハーベン？",
+      "nuance": "ドイツでは Tüte、オーストリアでは Sackerl（ザッカール）と呼ぶ。レジ袋は有料なのでエコバッグ持参が定番。",
+      "casual": 1,
+      "alt": [
+        "Ich brauche keine Tüte, danke. (袋いりません)",
+        "Ein Sackerl, bitte. (オーストリア表現)"
+      ]
+    },
+    {
+      "id": "shp-08",
+      "scene": "shopping",
+      "text": "Kann ich das zurückgeben, wenn es nicht passt?",
+      "ja": "サイズが合わなければ返品できますか？",
+      "textbook": "Wie sind Ihre Rückgabebedingungen, falls die Größe nicht passt?",
+      "pronunciationTip": "カン イッヒ ダス ツリュックゲーベン、ヴェン エス ニヒト パスト？",
+      "nuance": "お土産を買う前の安心確認。ドイツはレシート（Kassenbon）があれば返品・交換に寛容なお店が多い。",
+      "casual": 1,
+      "alt": [
+        "Kann ich das umtauschen, wenn es nicht passt?",
+        "Wie lange kann ich das zurückgeben?"
+      ]
+    },
+    {
+      "id": "shp-09",
+      "scene": "shopping",
+      "text": "Ich möchte das gern umtauschen.",
+      "ja": "これを交換したいです",
+      "textbook": "Ich würde diesen Artikel gern gegen einen anderen austauschen.",
+      "pronunciationTip": "イッヒ メヒテ ダス ゲルン ウムタウシェン",
+      "nuance": "サイズ違いや不良品の交換を頼む定番表現。レシートと一緒にカウンターへ持って行こう。",
+      "casual": 1,
+      "alt": [
+        "Kann ich das gegen Größe M umtauschen?",
+        "Ich möchte das zurückgeben. (返品)"
+      ]
+    },
+    {
+      "id": "shp-10",
+      "scene": "shopping",
+      "text": "Kann ich bitte den Kassenbon haben?",
+      "ja": "レシートをいただけますか？",
+      "textbook": "Könnten Sie mir bitte die Quittung aushändigen?",
+      "pronunciationTip": "カン イッヒ ビッテ デン カッセンボン ハーベン？",
+      "nuance": "ドイツではレシートは Kassenbon / Bon（ボン）や Quittung（クヴィットゥング）と言う。Brauchen Sie den Bon? とよく聞かれる。",
+      "casual": 1,
+      "alt": [
+        "Den Bon, bitte.",
+        "Könnte ich eine Quittung bekommen?"
+      ]
+    },
+    {
+      "id": "sgt-01",
+      "scene": "sightseeing",
+      "text": "Zwei Erwachsene, bitte.",
+      "ja": "大人2枚お願いします",
+      "textbook": "Ich möchte bitte zwei Eintrittskarten für Erwachsene kaufen.",
+      "pronunciationTip": "ツヴァイ エアヴァクセネ、ビッテ",
+      "nuance": "ノイシュヴァンシュタイン城や美術館の窓口でパッと言える基本。学生割引は ermäßigt（エアメーシヒト）。",
+      "casual": 1,
+      "alt": [
+        "Einmal Erwachsener und einmal Kind, bitte.",
+        "Gibt es eine Ermäßigung für Studenten?"
+      ]
+    },
+    {
+      "id": "sgt-02",
+      "scene": "sightseeing",
+      "text": "Wie lange ist die Wartezeit?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "Wie viel Zeit muss ich in der Warteschlange einplanen?",
+      "pronunciationTip": "ヴィー ランゲ イスト ディー ヴァルテツァイト？",
+      "nuance": "人気の美術館や展望台の行列でスタッフに確認する定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Wie lange muss man warten?",
+        "Ist hier das Ende der Schlange? (最後尾ですか？)"
+      ]
+    },
+    {
+      "id": "sgt-03",
+      "scene": "sightseeing",
+      "text": "Kann man Tickets online buchen?",
+      "ja": "オンラインでチケットを予約できますか？",
+      "textbook": "Ist es möglich, Eintrittskarten über das Internet zu reservieren?",
+      "pronunciationTip": "カン マン ティケッツ オンライン ブーヘン？",
+      "nuance": "ベルリンの国会議事堂や人気のお城は事前予約が必要なことも多いので確認しておくと安心。",
+      "casual": 1,
+      "alt": [
+        "Braucht man eine Reservierung?",
+        "Gibt es noch Tickets für heute?"
+      ]
+    },
+    {
+      "id": "sgt-04",
+      "scene": "sightseeing",
+      "text": "Wann schließen Sie?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Bis wie viel Uhr haben Sie heute geöffnet?",
+      "pronunciationTip": "ヴァン シュリーセン ジー？",
+      "nuance": "施設やお店の閉店確認。ドイツは日曜日に一般商店やスーパーが原則休業（Sonntagsruhe）なので注意！",
+      "casual": 1,
+      "alt": [
+        "Wie lange haben Sie geöffnet?",
+        "Wann ist der letzte Einlass? (最終入場)"
+      ]
+    },
+    {
+      "id": "sgt-05",
+      "scene": "sightseeing",
+      "text": "Gibt es einen Audioguide auf Japanisch?",
+      "ja": "日本語の音声ガイドはありますか？",
+      "textbook": "Verleihen Sie hier Audioguides in japanischer Sprache?",
+      "pronunciationTip": "ギプト エス アイネン オーディオガイド アウフ ヤパーニッシュ？",
+      "nuance": "欧州の主要なお城や博物館は日本語音声ガイドが充実していることが多いのでぜひ聞いてみよう。",
+      "casual": 1,
+      "alt": [
+        "Haben Sie einen Audioguide?",
+        "Gibt es einen Plan auf Japanisch?"
+      ]
+    },
+    {
+      "id": "sgt-06",
+      "scene": "sightseeing",
+      "text": "Darf man hier fotografieren?",
+      "ja": "ここで写真を撮ってもいいですか？",
+      "textbook": "Ist das Fotografieren in diesem Bereich gestattet?",
+      "pronunciationTip": "ダルフ マン ヒア フォトグラフィーレン？",
+      "nuance": "美術館や教会で撮影OKか確認するマナー表現。フラッシュなしなら ohne Blitz（オーネ ブリッツ）を添えよう。",
+      "casual": 1,
+      "alt": [
+        "Ist Fotografieren erlaubt?",
+        "Darf ich ohne Blitz fotografieren?"
+      ]
+    },
+    {
+      "id": "sgt-07",
+      "scene": "sightseeing",
+      "text": "Wo ist der Eingang?",
+      "ja": "入口はどこですか？",
+      "textbook": "Könnten Sie mir sagen, wo sich der Haupteingang befindet?",
+      "pronunciationTip": "ヴォー イスト デア アインガング？",
+      "nuance": "ドイツ語圏の建物で必ず見る表示 Eingang（入口）と Ausgang（出口）。セットで覚えよう。",
+      "casual": 1,
+      "alt": [
+        "Wo ist der Haupteingang?",
+        "Wo ist der Ausgang? (出口)"
+      ]
+    },
+    {
+      "id": "sgt-08",
+      "scene": "sightseeing",
+      "text": "Entschuldigung, wo ist die Toilette?",
+      "ja": "すみません、お手洗いはどこですか？",
+      "textbook": "Entschuldigen Sie, wo befinden sich die Toiletten?",
+      "pronunciationTip": "エントシュルディグング、ヴォー イスト ディー トイレッテ？",
+      "nuance": "ドイツの駅や商業施設のトイレは有料（0.5〜1ユーロ程度）のことが多いので、小銭やタッチ決済を用意しておくと安心。",
+      "casual": 1,
+      "alt": [
+        "Wo sind die Toiletten, bitte?",
+        "Wo ist das WC?"
+      ]
+    },
+    {
+      "id": "sgt-09",
+      "scene": "sightseeing",
+      "text": "Kann man später wieder rein?",
+      "ja": "あとで再入場できますか？",
+      "textbook": "Ist ein Wiedereintritt mit dieser Karte möglich?",
+      "pronunciationTip": "カン マン シュペーター ヴィーダー ライン？",
+      "nuance": "会話で自然に使える再入場の確認表現。美術館からランチに出て戻りたいときに便利。",
+      "casual": 2,
+      "alt": [
+        "Ist Wiedereintritt erlaubt?",
+        "Gilt das Ticket den ganzen Tag?"
+      ]
+    },
+    {
+      "id": "sgt-10",
+      "scene": "sightseeing",
+      "text": "Könnten Sie noch ein Foto machen?",
+      "ja": "もう一枚撮っていただけますか？",
+      "textbook": "Wären Sie so freundlich, noch eine Aufnahme zu machen?",
+      "pronunciationTip": "ケンテン ジー ノッホ アイン フォト マッヘン？",
+      "nuance": "写真を撮ってもらったあとにもう一枚お願いする丁寧表現。最初は Könnten Sie ein Foto von uns machen?。",
+      "casual": 1,
+      "alt": [
+        "Könnten Sie ein Foto von uns machen?",
+        "Noch eins im Hochformat, bitte? (縦向きで)"
+      ]
+    },
+    {
+      "id": "med-01",
+      "scene": "medical",
+      "text": "Mir geht es nicht gut.",
+      "ja": "体調がよくありません",
+      "textbook": "Ich fühle mich gesundheitlich nicht wohl.",
+      "pronunciationTip": "ミア ゲート エス ニヒト グート",
+      "nuance": "体調不良を伝えるドイツ語の最も基本的で自然な第一声。ホテルでも病院でもそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Ich fühle mich nicht wohl.",
+        "Mir ist nicht gut."
+      ]
+    },
+    {
+      "id": "med-02",
+      "scene": "medical",
+      "text": "Ich habe starke Kopfschmerzen.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "Ich leide unter starken Kopfschmerzen.",
+      "pronunciationTip": "イッヒ ハーベ シュタルケ コプフシュメルツェン",
+      "nuance": "「部位＋schmerzen」で痛みを表せる。喉の痛みは Halsschmerzen、歯痛は Zahnschmerzen。",
+      "casual": 1,
+      "alt": [
+        "Mein Kopf tut sehr weh.",
+        "Ich habe Halsschmerzen. (喉が痛い)"
+      ]
+    },
+    {
+      "id": "med-03",
+      "scene": "medical",
+      "text": "Ich glaube, ich habe Fieber.",
+      "ja": "熱があるみたいです",
+      "textbook": "Ich vermute, dass ich eine erhöhte Körpertemperatur habe.",
+      "pronunciationTip": "イッヒ グラウベ、イッヒ ハーベ フィーバー",
+      "nuance": "熱っぽさを伝える実用フレーズ。寒気があるときは Mir ist kalt.（寒いです）を添えよう。",
+      "casual": 1,
+      "alt": [
+        "Ich habe hohes Fieber. (高熱)",
+        "Ich habe Schüttelfrost. (悪寒)"
+      ]
+    },
+    {
+      "id": "med-04",
+      "scene": "medical",
+      "text": "Ich habe Bauchschmerzen.",
+      "ja": "お腹が痛いです",
+      "textbook": "Ich habe Schmerzen im Bauchbereich.",
+      "pronunciationTip": "イッヒ ハーベ バウフシュメルツェン",
+      "nuance": "胃痛なら Magenschmerzen（マーゲンシュメルツェン）。下痢は Durchfall（ドゥルヒファル）。",
+      "casual": 1,
+      "alt": [
+        "Mein Bauch tut weh.",
+        "Ich habe Magenschmerzen. (胃痛)"
+      ]
+    },
+    {
+      "id": "med-05",
+      "scene": "medical",
+      "text": "Mir ist übel.",
+      "ja": "吐き気がします",
+      "textbook": "Ich verspüre Übelkeit.",
+      "pronunciationTip": "ミア イスト ユーベル",
+      "nuance": "乗り物酔いや食あたりで気持ち悪いときの正確なドイツ語表現。めまいなら Mir ist schwindelig.。",
+      "casual": 1,
+      "alt": [
+        "Mir ist schlecht.",
+        "Mir ist schwindelig. (めまい)"
+      ]
+    },
+    {
+      "id": "med-06",
+      "scene": "medical",
+      "text": "Haben Sie etwas gegen Erkältung?",
+      "ja": "風邪に効く薬はありますか？",
+      "textbook": "Könnten Sie mir ein Medikament gegen Erkältung empfehlen?",
+      "pronunciationTip": "ハーベン ジー エトヴァス ゲーゲン エアケルトゥング？",
+      "nuance": "ドイツの薬局（Apotheke）では薬剤師に症状を伝えて薬を出してもらうのが基本。gegen（〜に効く）が超便利！",
+      "casual": 1,
+      "alt": [
+        "Was empfehlen Sie gegen Erkältung?",
+        "Ich brauche Schmerztabletten. (痛み止め)"
+      ]
+    },
+    {
+      "id": "med-07",
+      "scene": "medical",
+      "text": "Wie oft soll ich das nehmen?",
+      "ja": "これはどのくらいの間隔で飲めばいいですか？",
+      "textbook": "Wie lautet die empfohlene Dosierung für dieses Medikament?",
+      "pronunciationTip": "ヴィー オフト ゾル イッヒ ダス ネーメン？",
+      "nuance": "ドイツの薬は成分量が多いこともあるため、1日何回・食前か食後かを必ず確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Wie viele Tabletten soll ich nehmen?",
+        "Soll ich das nach dem Essen nehmen?"
+      ]
+    },
+    {
+      "id": "med-08",
+      "scene": "medical",
+      "text": "Ich muss zum Arzt.",
+      "ja": "お医者さんに診てもらう必要があります",
+      "textbook": "Ich benötige eine ärztliche Untersuchung.",
+      "pronunciationTip": "イッヒ ムス ツム アルツト",
+      "nuance": "ホテルのフロントや周囲の人に助けを求め、近くの病院（Krankenhaus）やクリニックを紹介してもらう一言。",
+      "casual": 1,
+      "alt": [
+        "Gibt es einen Arzt in der Nähe?",
+        "Wo ist das nächste Krankenhaus?"
+      ]
+    },
+    {
+      "id": "med-09",
+      "scene": "medical",
+      "text": "Wo ist die nächste Apotheke?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Könnten Sie mir den Weg zur nächsten Apotheke zeigen?",
+      "pronunciationTip": "ヴォー イスト ディー ネーヒステ アポテーケ？",
+      "nuance": "ドイツ語圏の薬局は赤い「A」の看板が目印の Apotheke（アポテーケ）。夜間・休日の当番薬局は Notapotheke。",
+      "casual": 1,
+      "alt": [
+        "Ist eine Apotheke in der Nähe?",
+        "Welche Apotheke hat heute Notdienst? (休日当番薬局)"
+      ]
+    },
+    {
+      "id": "med-10",
+      "scene": "medical",
+      "text": "Ich habe eine Auslandskrankenversicherung.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "Ich bin durch eine Auslandskrankenversicherung abgedeckt.",
+      "pronunciationTip": "イッヒ ハーベ アイネ アウスランツクランケンフェアズィヒェルング",
+      "nuance": "長い単語だが保険証券を見せながら言えばOK。短く Reiseversicherung（旅行保険）でもしっかり通じる。",
+      "casual": 1,
+      "alt": [
+        "Ich habe eine Reiseversicherung.",
+        "Ich brauche eine Quittung für die Versicherung."
+      ]
+    },
+    {
+      "id": "emg-01",
+      "scene": "emergency",
+      "text": "Hilfe! Rufen Sie die Polizei!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Bitte helfen Sie mir und verständigen Sie sofort die Polizei.",
+      "pronunciationTip": "ヒルフェ！ルーフェン ジー ディー ポリツァイ！",
+      "nuance": "緊急時の最優先フレーズ。ドイツの警察は 110、救急・消防（欧州共通緊急番号）は 112！",
+      "casual": 1,
+      "alt": [
+        "Rufen Sie die 110!",
+        "Bitte helfen Sie mir!"
+      ]
+    },
+    {
+      "id": "emg-02",
+      "scene": "emergency",
+      "text": "Rufen Sie einen Krankenwagen!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Bitte rufen Sie sofort den Rettungsdienst.",
+      "pronunciationTip": "ルーフェン ジー アイネン クランケンヴァーゲン！",
+      "nuance": "急病や事故のときの必須フレーズ。オーストリアでは Rettung（レットゥング）と言うことも多い。緊急番号は 112。",
+      "casual": 1,
+      "alt": [
+        "Wir brauchen einen Notarzt! (救急医)",
+        "Bitte rufen Sie die 112!"
+      ]
+    },
+    {
+      "id": "emg-03",
+      "scene": "emergency",
+      "text": "Mein Portemonnaie wurde gestohlen.",
+      "ja": "財布を盗まれました",
+      "textbook": "Jemand hat meine Geldbörse entwendet.",
+      "pronunciationTip": "マイン ポルトモネー ヴルデ ゲシュトーレン",
+      "nuance": "ドイツでは財布をフランス語由来の Portemonnaie（または Geldbeutel）と呼ぶ。盗難届は Anzeige（アンツァイゲ）。",
+      "casual": 1,
+      "alt": [
+        "Mein Geldbeutel wurde geklaut. (口語)",
+        "Ich möchte eine Anzeige erstatten. (盗難届を出したい)"
+      ]
+    },
+    {
+      "id": "emg-04",
+      "scene": "emergency",
+      "text": "Ich habe meinen Reisepass verloren.",
+      "ja": "パスポートをなくしました",
+      "textbook": "Ich habe meinen Reisepass verlegt.",
+      "pronunciationTip": "イッヒ ハーベ マイネン ライゼパス フェアローレン",
+      "nuance": "紛失に気づいた瞬間にホテル・空港・警察へ伝える緊急表現。短く Pass だけでも通じる。",
+      "casual": 1,
+      "alt": [
+        "Mein Pass ist weg.",
+        "Ich kann meinen Reisepass nicht finden."
+      ]
+    },
+    {
+      "id": "emg-05",
+      "scene": "emergency",
+      "text": "Ich habe mein Handy im Zug vergessen.",
+      "ja": "電車にスマホを忘れました",
+      "textbook": "Ich habe mein Mobiltelefon versehentlich im Zug liegen lassen.",
+      "pronunciationTip": "イッヒ ハーベ マイン ヘンディ イム ツーク フェアゲッセン",
+      "nuance": "超重要！ドイツ語圏ではスマホ・携帯電話を Handy（ヘンディ）と言う。タクシーなら im Taxi、カフェなら im Café。",
+      "casual": 1,
+      "alt": [
+        "Ich habe meine Tasche im Taxi vergessen.",
+        "Ich habe mein Handy liegen lassen."
+      ]
+    },
+    {
+      "id": "emg-06",
+      "scene": "emergency",
+      "text": "Wo ist das Fundbüro?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Wo befindet sich das Fundbüro?",
+      "pronunciationTip": "ヴォー イスト ダス フントビューロー？",
+      "nuance": "駅・空港・市役所にある遺失物取扱所は Fundbüro。ドイツ鉄道（DB）の駅構内でもこの表示を探そう。",
+      "casual": 1,
+      "alt": [
+        "Wurde hier ein Handy abgegeben?",
+        "Wo kann ich eine Verlustmeldung machen?"
+      ]
+    },
+    {
+      "id": "emg-07",
+      "scene": "emergency",
+      "text": "Meine Karte funktioniert nicht.",
+      "ja": "カードが通りません",
+      "textbook": "Meine Kreditkarte wird nicht akzeptiert.",
+      "pronunciationTip": "マイネ カルテ フンクツィオニールト ニヒト",
+      "nuance": "ドイツでは現金のみ（Nur Barzahlung）やECカードのみの店もまだあるため、カード不可の場面でよく使う一言。",
+      "casual": 1,
+      "alt": [
+        "Kann ich mit einer anderen Karte zahlen?",
+        "Nehmen Sie Kreditkarten? (クレジットカードは使えますか？)"
+      ]
+    },
+    {
+      "id": "emg-08",
+      "scene": "emergency",
+      "text": "Mein Akku ist leer.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "Der Akku meines Mobiltelefons ist vollständig entladen.",
+      "pronunciationTip": "マイン アック イスト レア",
+      "nuance": "ドイツ語ではバッテリーを Akku（アック）と言う。続けて充電できる場所やコンセント（Steckdose）を聞こう。",
+      "casual": 2,
+      "alt": [
+        "Mein Handy ist aus.",
+        "Kann ich hier mein Handy aufladen?"
+      ]
+    },
+    {
+      "id": "emg-09",
+      "scene": "emergency",
+      "text": "Darf ich kurz Ihr Telefon benutzen?",
+      "ja": "少しだけ電話をお借りしてもいいですか？",
+      "textbook": "Wäre es möglich, Ihr Telefon für ein kurzes Gespräch zu nutzen?",
+      "pronunciationTip": "ダルフ イッヒ クルツ イア テレフォン ベヌッツェン？",
+      "nuance": "スマホを紛失・充電切れしたときにホテルやお店で電話を借りる丁寧表現。緊急時は Es ist ein Notfall. を添えよう。",
+      "casual": 1,
+      "alt": [
+        "Kann ich kurz telefonieren?",
+        "Es ist ein Notfall, darf ich telefonieren?"
+      ]
+    },
+    {
+      "id": "emg-10",
+      "scene": "emergency",
+      "text": "Ich muss die japanische Botschaft kontaktieren.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "Ich muss mich mit der japanischen Botschaft in Verbindung setzen.",
+      "pronunciationTip": "イッヒ ムス ディー ヤパーニッシェ ボートシャフト コンタクティーレン",
+      "nuance": "パスポート紛失など大きなトラブル時に伝える重要フレーズ。総領事館（ミュンヘン・フランクフルト等）は Generalkonsulat。",
+      "casual": 1,
+      "alt": [
+        "Wo ist die japanische Botschaft?",
+        "Könnten Sie mir die Nummer vom japanischen Konsulat suchen?"
+      ]
+    }
+  ]
+}

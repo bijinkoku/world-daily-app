@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "チェックイン・入国審査・乗継・荷物トラブルまで英国旅の空港で役立つ表現"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "Tube・ブラックキャブ・バス・乗り換えをスムーズにこなすUK移動フレーズ"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、部屋のトラブル対応まで頼れるイギリス流表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "パブやレストランでの席案内・アレルギー伝達・注文・お会計を上品にこなす表現"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "試着・サイズ確認・ギフト包装・返品交換まで安心の英国ショッピング表現"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "チケット購入・queue（行列）の確認・美術館や観光地で使えるUK定番表現"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・chemist（薬局）での相談・受診と保険まで体調不良時の必須英語"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・決済エラー・999緊急通報など万が一のときに命を守るUKフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "air-01",
+      "scene": "airport",
+      "text": "I'd like to check in, please.",
+      "ja": "チェックインをお願いします",
+      "textbook": "I want to do the check-in procedure.",
+      "pronunciationTip": "アイドゥ ライク トゥ チェッキン、プリーズ（tをはっきり発音）",
+      "nuance": "空港のカウンターに着いた瞬間の鉄板フレーズ。イギリスでは末尾の please を添えるとぐっと印象が良くなる。",
+      "casual": 1,
+      "alt": [
+        "Hi, checking in for London, please.",
+        "Could I check in here?"
+      ]
+    },
+    {
+      "id": "air-02",
+      "scene": "airport",
+      "text": "Could I possibly have a window seat?",
+      "ja": "もし可能であれば窓側の席をお願いできますか？",
+      "textbook": "I would prefer a window seat if it is available.",
+      "pronunciationTip": "クダイ ポシブリー ハヴァ ウィンドウ シート？",
+      "nuance": "possibly を入れるのがイギリス流の丁寧な頼み方。通路側なら an aisle seat に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "A window seat, if possible, please.",
+        "An aisle seat, please. (通路側)"
+      ]
+    },
+    {
+      "id": "air-03",
+      "scene": "airport",
+      "text": "I'm here on holiday.",
+      "ja": "休暇（観光）で来ました",
+      "textbook": "The purpose of my visit is tourism.",
+      "pronunciationTip": "アイム ヒア オン ホリデイ（rは巻かずヒアと短めに）",
+      "nuance": "アメリカ英語の vacation に対し、イギリス英語では holiday が圧倒的に定番。入国審査でそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Just here for sightseeing.",
+        "I'm visiting on holiday."
+      ]
+    },
+    {
+      "id": "air-04",
+      "scene": "airport",
+      "text": "I'm staying for five days.",
+      "ja": "5日間滞在します",
+      "textbook": "I will stay in the UK for five days.",
+      "pronunciationTip": "アイム ステイング フォー ファイヴ デイズ",
+      "nuance": "入国審査で滞在期間を聞かれたときの定番回答。2週間なら a fortnight（イギリス特有の表現）もよく聞く。",
+      "casual": 1,
+      "alt": [
+        "Just for five days.",
+        "About a week."
+      ]
+    },
+    {
+      "id": "air-05",
+      "scene": "airport",
+      "text": "Where's luggage reclaim?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Where can I pick up my checked luggage?",
+      "pronunciationTip": "ウェアズ ラギッジ リクレイム？",
+      "nuance": "アメリカ英語の baggage claim に対し、ヒースロー空港などイギリスの空港表示は Baggage Reclaim / Luggage Reclaim。",
+      "casual": 1,
+      "alt": [
+        "Which way to baggage reclaim?",
+        "Where do I collect my bags?"
+      ]
+    },
+    {
+      "id": "air-06",
+      "scene": "airport",
+      "text": "Which gate is my flight leaving from?",
+      "ja": "私の便は何番ゲートから出発しますか？",
+      "textbook": "From which gate does my flight depart?",
+      "pronunciationTip": "ウィッチ ゲイティズ マイ フライト リーヴィング フロム？",
+      "nuance": "搭乗券を見せながらスタッフに確認する自然なUK表現。ゲート番号は直前に発表されることも多いので必須。",
+      "casual": 1,
+      "alt": [
+        "Which gate is it for Tokyo?",
+        "Has the gate been announced yet?"
+      ]
+    },
+    {
+      "id": "air-07",
+      "scene": "airport",
+      "text": "I've got a connecting flight.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "I need to transfer to another aeroplane.",
+      "pronunciationTip": "アイヴ ゴッタ コネクティング フライト（got aをクリアに）",
+      "nuance": "イギリス英語では I have より I've got が会話で超頻出。乗り継ぎで急いでいるときにスタッフへ伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Where do I go for flight connections?",
+        "I'm catching a connecting flight."
+      ]
+    },
+    {
+      "id": "air-08",
+      "scene": "airport",
+      "text": "My flight's been delayed.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "My flight departure has been postponed.",
+      "pronunciationTip": "マイ フライツ ビーン ディレイド",
+      "nuance": "現在完了の 's been delayed はイギリス英語で非常に自然。欠航なら My flight's been cancelled.（UKスペルはLが2つ）。",
+      "casual": 1,
+      "alt": [
+        "My flight was delayed.",
+        "My flight's been cancelled. (欠航)"
+      ]
+    },
+    {
+      "id": "air-09",
+      "scene": "airport",
+      "text": "My suitcase hasn't come through.",
+      "ja": "スーツケースが出てきませんでした",
+      "textbook": "My checked suitcase did not arrive on the carousel.",
+      "pronunciationTip": "マイ スーツケイス ハズント カム スルー",
+      "nuance": "ターンテーブルで荷物が出てこないとき、イギリス人がよく使う自然な表現。手荷物カウンターで伝えよう。",
+      "casual": 1,
+      "alt": [
+        "My bag didn't come out.",
+        "I'm afraid my luggage is missing."
+      ]
+    },
+    {
+      "id": "air-10",
+      "scene": "airport",
+      "text": "Is there free Wi-Fi here?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Does this airport provide complimentary Wi-Fi?",
+      "pronunciationTip": "イズ ゼア フリー ワイファイ ヒア？",
+      "nuance": "到着直後に通信手段を確保したいときの一言。空港だけでなくパブやカフェでもそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Do you have free Wi-Fi?",
+        "How do I get onto the Wi-Fi?"
+      ]
+    },
+    {
+      "id": "trn-01",
+      "scene": "transit",
+      "text": "To this address, please.",
+      "ja": "この住所までお願いします",
+      "textbook": "Please take me to this address.",
+      "pronunciationTip": "トゥ ディス アドレス、プリーズ（addressは後ろのドレを強めに）",
+      "nuance": "ロンドンのブラックキャブに乗ったら、スマホの画面やポストコード（郵便番号）を見せながらこれで完璧。",
+      "casual": 1,
+      "alt": [
+        "Could you take me to this postcode, please?",
+        "Could we go here, please?"
+      ]
+    },
+    {
+      "id": "trn-02",
+      "scene": "transit",
+      "text": "Could you drop me off just here, please?",
+      "ja": "ちょうどここで降ろしてもらえますか？",
+      "textbook": "Please stop the taxi here so I can get out.",
+      "pronunciationTip": "クジュ ドロップ ミー オフ ジャスト ヒア、プリーズ？",
+      "nuance": "just here と柔らかく指定するのがイギリス流。降りるときは Cheers! や Lovely, thank you! と言えば完璧。",
+      "casual": 1,
+      "alt": [
+        "Right here is fine, cheers.",
+        "Just by the corner is lovely, thanks."
+      ]
+    },
+    {
+      "id": "trn-03",
+      "scene": "transit",
+      "text": "Does this Tube go to the city centre?",
+      "ja": "この地下鉄は中心街に行きますか？",
+      "textbook": "Is this underground train bound for central London?",
+      "pronunciationTip": "ダズ ディス チューブ ゴー トゥ ザ シティ センター？（UKスペルはcentre）",
+      "nuance": "ロンドンの地下鉄は subway ではなく the Tube（または Underground）。中心街は downtown でなく city centre。",
+      "casual": 1,
+      "alt": [
+        "Does this train go into central London?",
+        "Is this the right platform for the city centre?"
+      ]
+    },
+    {
+      "id": "trn-04",
+      "scene": "transit",
+      "text": "Which Tube line should I take?",
+      "ja": "どの地下鉄路線に乗ればいいですか？",
+      "textbook": "Which underground line do I need to use?",
+      "pronunciationTip": "ウィッチ チューブ ライン シュダイ テイク？",
+      "nuance": "ロンドンの路線は色と名前（Piccadilly Line など）で呼ばれる。駅員や現地の人に聞くときの定番。",
+      "casual": 1,
+      "alt": [
+        "Which line do I need for Victoria?",
+        "Which platform is it?"
+      ]
+    },
+    {
+      "id": "trn-05",
+      "scene": "transit",
+      "text": "Where do I change trains?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "At which station should I transfer?",
+      "pronunciationTip": "ウェア ドゥ アイ チェインジ トレインズ？",
+      "nuance": "アメリカ英語の transfer に対し、イギリス英語では change / change trains が圧倒的に一般的。",
+      "casual": 1,
+      "alt": [
+        "Where should I change?",
+        "Do I need to change lines?"
+      ]
+    },
+    {
+      "id": "trn-06",
+      "scene": "transit",
+      "text": "Is this the right stop for the museum?",
+      "ja": "美術館へはこの停留所で合っていますか？",
+      "textbook": "Is this the correct stop to get off at for the museum?",
+      "pronunciationTip": "イズ ディス ザ ライト ストップ フォー ザ ミュージアム？",
+      "nuance": "2階建てバスや電車を降りる直前に、乗客や運転手にサッと確認できる実用表現。",
+      "casual": 1,
+      "alt": [
+        "Should I get off here?",
+        "Is the next stop mine?"
+      ]
+    },
+    {
+      "id": "trn-07",
+      "scene": "transit",
+      "text": "Is it walkable from here?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Is it within walking distance from here?",
+      "pronunciationTip": "イジット ウォーカブル フロム ヒア？",
+      "nuance": "ロンドン中心部は意外と歩いて回れる距離が多い。電車に乗るか歩くか迷ったときに便利。",
+      "casual": 2,
+      "alt": [
+        "Can I walk there from here?",
+        "Is it far on foot?"
+      ]
+    },
+    {
+      "id": "trn-08",
+      "scene": "transit",
+      "text": "Excuse me, could you point me in the right direction?",
+      "ja": "すみません、どちらの方向か教えていただけますか？",
+      "textbook": "Could you show me which direction to go?",
+      "pronunciationTip": "エクスキュズ ミー、クジュ ポイント ミー イン ザ ライト ダイレクション？",
+      "nuance": "方向がわからないときに声をかける、イギリスらしい礼儀正しくて自然な定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Which way is the station?",
+        "Am I heading the right way?"
+      ]
+    },
+    {
+      "id": "trn-09",
+      "scene": "transit",
+      "text": "How often do the buses run?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "What is the frequency of the bus service?",
+      "pronunciationTip": "ハウ オフン ドゥ ザ バシズ ラン？",
+      "nuance": "郊外やコッツウォルズなど本数が少ないエリアのバス停で、運行間隔を確認するときに重宝する。",
+      "casual": 1,
+      "alt": [
+        "When's the next bus due?",
+        "How long till the next train?"
+      ]
+    },
+    {
+      "id": "trn-10",
+      "scene": "transit",
+      "text": "Can I just tap my contactless card?",
+      "ja": "タッチ決済のカードをそのまま使えますか？",
+      "textbook": "Can I pay using a contactless payment card without buying a ticket?",
+      "pronunciationTip": "キャナイ ジャスト タップ マイ コンタクトレス カード？",
+      "nuance": "ロンドンのTubeやバスはタッチ決済（contactless）が基本。切符が必要か迷ったときにそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Do I need to buy a ticket first?",
+        "Can I use Oyster or contactless here?"
+      ]
+    },
+    {
+      "id": "htl-01",
+      "scene": "hotel",
+      "text": "Hello, I've got a reservation.",
+      "ja": "こんにちは、予約しています",
+      "textbook": "I have booked a room at this hotel.",
+      "pronunciationTip": "ハロー、アイヴ ゴッタ レザヴェイション",
+      "nuance": "ホテルのレセプション（reception）での第一声。予約名を続けて伝えればスムーズ。",
+      "casual": 1,
+      "alt": [
+        "Hi, checking in under Araki, please.",
+        "I've booked a room for three nights."
+      ]
+    },
+    {
+      "id": "htl-02",
+      "scene": "hotel",
+      "text": "Could I leave my luggage here for a bit?",
+      "ja": "少しの間ここに荷物を預けられますか？",
+      "textbook": "Could you store my luggage until check-in?",
+      "pronunciationTip": "クダイ リーヴ マイ ラギッジ ヒア フォー ラ ビット？",
+      "nuance": "for a bit（少しの間）を添えるのがイギリス流のこなれた言い回し。チェックイン前後に大活躍。",
+      "casual": 1,
+      "alt": [
+        "Do you have a left luggage room?",
+        "Would you mind holding my bags?"
+      ]
+    },
+    {
+      "id": "htl-03",
+      "scene": "hotel",
+      "text": "What time is check-out?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "When do I need to vacate my room?",
+      "pronunciationTip": "ワット タイミズ チェッカウト？",
+      "nuance": "チェックイン時に必ず確認しておきたい一言。朝食なら What time is breakfast served? も便利。",
+      "casual": 1,
+      "alt": [
+        "When do we need to check out by?",
+        "What time's check-out?"
+      ]
+    },
+    {
+      "id": "htl-04",
+      "scene": "hotel",
+      "text": "What's the Wi-Fi password, please?",
+      "ja": "Wi-Fiのパスワードを教えていただけますか？",
+      "textbook": "Could you tell me the password for the internet?",
+      "pronunciationTip": "ワッツ ザ ワイファイ パスワード、プリーズ？",
+      "nuance": "最後に please を添えるだけでイギリスらしい丁寧な響きになる。カフェやパブでも使える。",
+      "casual": 1,
+      "alt": [
+        "Could I grab the Wi-Fi password?",
+        "Is there a code for the Wi-Fi?"
+      ]
+    },
+    {
+      "id": "htl-05",
+      "scene": "hotel",
+      "text": "Is there any chance of a late check-out?",
+      "ja": "レイトチェックアウトは可能でしょうか？",
+      "textbook": "Is it possible to extend my check-out time?",
+      "pronunciationTip": "イズ ゼア エニー チャンス オヴァ レイト チェッカウト？",
+      "nuance": "Is there any chance of 〜? は「もし可能なら…」と控えめに頼むイギリス人の超定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Could we possibly get a late check-out?",
+        "Would it be possible to check out an hour later?"
+      ]
+    },
+    {
+      "id": "htl-06",
+      "scene": "hotel",
+      "text": "I'm afraid my key card isn't working.",
+      "ja": "すみません、カードキーが使えないようです",
+      "textbook": "My room key does not open the door.",
+      "pronunciationTip": "アイム アフレイド マイ キー カード イズント ワーキング",
+      "nuance": "I'm afraid ...（恐れ入りますが…）を頭に付けると、トラブル報告がぐっと上品でイギリスらしくなる。",
+      "casual": 1,
+      "alt": [
+        "My key card seems to have stopped working.",
+        "I've locked myself out of my room."
+      ]
+    },
+    {
+      "id": "htl-07",
+      "scene": "hotel",
+      "text": "There doesn't seem to be any hot water.",
+      "ja": "お湯が出ないようです",
+      "textbook": "There is no hot water coming from the shower.",
+      "pronunciationTip": "ゼア ダズント シーム トゥ ビー エニー ホット ウォーター（tをはっきり）",
+      "nuance": "古い建物のホテルも多いイギリスで重宝する控えめな伝え方。暖房なら the heating isn't working。",
+      "casual": 1,
+      "alt": [
+        "The hot water isn't working.",
+        "The heating isn't working. (暖房)"
+      ]
+    },
+    {
+      "id": "htl-08",
+      "scene": "hotel",
+      "text": "Could we have a couple of extra towels, please?",
+      "ja": "タオルをもう2枚ほどいただけますか？",
+      "textbook": "Could you bring additional towels to our room?",
+      "pronunciationTip": "クッド ウィ ハヴァ カプル オヴ エクストラ タウルズ、プリーズ？",
+      "nuance": "イギリス英語では get より have を使うほうが上品に響く。a couple of（2つほど）も自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Could you send up some fresh towels?",
+        "Could I have an extra pillow, please?"
+      ]
+    },
+    {
+      "id": "htl-09",
+      "scene": "hotel",
+      "text": "Is breakfast included?",
+      "ja": "朝食は含まれていますか？",
+      "textbook": "Does my room rate include breakfast?",
+      "pronunciationTip": "イズ ブレクファスト インクルーディッド？",
+      "nuance": "B&Bやホテルでフル・イングリッシュ・ブレックファストが付いているか確認する定番の一言。",
+      "casual": 1,
+      "alt": [
+        "Does the room include breakfast?",
+        "Whereabouts is breakfast served?"
+      ]
+    },
+    {
+      "id": "htl-10",
+      "scene": "hotel",
+      "text": "Could you order us a taxi, please?",
+      "ja": "タクシーを呼んでいただけますか？",
+      "textbook": "Would you please arrange a taxi for us?",
+      "pronunciationTip": "クジュ オーダー アサ タクシー、プリーズ？",
+      "nuance": "イギリスでは call a taxi だけでなく order a taxi / book a cab も非常によく使われる。",
+      "casual": 1,
+      "alt": [
+        "Could you book a cab to the airport?",
+        "Could you call us a taxi?"
+      ]
+    },
+    {
+      "id": "din-01",
+      "scene": "dining",
+      "text": "A table for two, please.",
+      "ja": "2名でお願いします",
+      "textbook": "I would like a table for two people.",
+      "pronunciationTip": "ア テイブル フォー トゥー、プリーズ",
+      "nuance": "パブやレストランの入口で人数を伝える定番。予約があるときは We've got a table booked under ...。",
+      "casual": 1,
+      "alt": [
+        "Just two of us, please.",
+        "Have you got a table for two?"
+      ]
+    },
+    {
+      "id": "din-02",
+      "scene": "dining",
+      "text": "Could we have a look at the menu, please?",
+      "ja": "メニューを見せていただけますか？",
+      "textbook": "Could you please bring us the menu?",
+      "pronunciationTip": "クッド ウィ ハヴァ ルック アット ザ メニュー、プリーズ？",
+      "nuance": "have a look はイギリス英語で超頻出の柔らかい表現。英語以外のメニューなら Japanese menu に応用可。",
+      "casual": 1,
+      "alt": [
+        "Could we see the menu, please?",
+        "Do you have an allergen menu?"
+      ]
+    },
+    {
+      "id": "din-03",
+      "scene": "dining",
+      "text": "I'm allergic to nuts.",
+      "ja": "ナッツアレルギーがあります",
+      "textbook": "I have an allergy to nuts.",
+      "pronunciationTip": "アイム アラージック トゥ ナッツ",
+      "nuance": "英国の飲食店はアレルギー対応意識がとても高い。甲殻類は shellfish、乳製品は dairy、グルテンは gluten。",
+      "casual": 1,
+      "alt": [
+        "I have a nut allergy.",
+        "Could you check if this contains nuts?"
+      ]
+    },
+    {
+      "id": "din-04",
+      "scene": "dining",
+      "text": "Could I have it without onions, please?",
+      "ja": "玉ねぎ抜きでお願いできますか？",
+      "textbook": "Please prepare this dish without onions.",
+      "pronunciationTip": "クダイ ハヴィット ウィザウト アニオンズ、プリーズ？",
+      "nuance": "イギリスではパクチーは cilantro ではなく coriander（コリアンダー）。氷抜きなら without ice, please。",
+      "casual": 1,
+      "alt": [
+        "No onions, please.",
+        "Could you leave out the coriander? (パクチー抜き)"
+      ]
+    },
+    {
+      "id": "din-05",
+      "scene": "dining",
+      "text": "Could I have the dressing on the side?",
+      "ja": "ドレッシングは別添えにしてもらえますか？",
+      "textbook": "Please serve the dressing in a separate container.",
+      "pronunciationTip": "クダイ ハヴ ザ ドレッシング オン ザ サイド？",
+      "nuance": "ソースやグレービー、ドレッシングを別皿にしてほしいときの丁寧な頼み方。",
+      "casual": 1,
+      "alt": [
+        "Could you put the sauce on the side?",
+        "Gravy on the side, please."
+      ]
+    },
+    {
+      "id": "din-06",
+      "scene": "dining",
+      "text": "Is this dish quite spicy?",
+      "ja": "この料理はかなり辛いですか？",
+      "textbook": "Does this menu item have a hot flavour?",
+      "pronunciationTip": "イズ ディス ディッシュ クワイト スパイシー？",
+      "nuance": "イギリスの国民食ともいえるカレー店（Indian / curry house）で辛さを確認するときの必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "How hot is this curry?",
+        "Could you make it mild, please?"
+      ]
+    },
+    {
+      "id": "din-07",
+      "scene": "dining",
+      "text": "Do you have any vegetarian options?",
+      "ja": "ベジタリアン向けのメニューはありますか？",
+      "textbook": "Do you serve any meat-free dishes?",
+      "pronunciationTip": "ドゥユ ハヴ エニー ヴェジタリアン オプションズ？",
+      "nuance": "イギリスはベジタリアン・ヴィーガン先進国で、ほぼ全ての店に選択肢がある。メニューの V / VG マークも目印。",
+      "casual": 1,
+      "alt": [
+        "What vegan options do you have?",
+        "Do you do gluten-free?"
+      ]
+    },
+    {
+      "id": "din-08",
+      "scene": "dining",
+      "text": "Could we have some tap water for the table, please?",
+      "ja": "テーブルにお水（無料の水道水）をいただけますか？",
+      "textbook": "Could you bring us complimentary tap water?",
+      "pronunciationTip": "クッド ウィ ハヴ サム タップ ウォーター フォー ザ テイブル、プリーズ？",
+      "nuance": "イギリスではただ water と頼むと有料のボトル水が出ることが多い。無料の水がほしいときは tap water と言おう。",
+      "casual": 1,
+      "alt": [
+        "Just tap water, please.",
+        "Could we have a jug of tap water?"
+      ]
+    },
+    {
+      "id": "din-09",
+      "scene": "dining",
+      "text": "Could I take the rest away, please?",
+      "ja": "残りを持ち帰れますか？",
+      "textbook": "May I take the leftovers home in a takeaway box?",
+      "pronunciationTip": "クダイ テイク ザ レスト アウェイ、プリーズ？",
+      "nuance": "アメリカ英語の to-go に対し、イギリス英語では takeaway（持ち帰り）。食べきれないときに気軽に聞こう。",
+      "casual": 1,
+      "alt": [
+        "Could I get a takeaway box for this?",
+        "Could you box this up for me, please?"
+      ]
+    },
+    {
+      "id": "din-10",
+      "scene": "dining",
+      "text": "Excuse me, I think there might be a mistake on the bill.",
+      "ja": "すみません、お会計に間違いがあるかもしれません",
+      "textbook": "This bill appears to have an error.",
+      "pronunciationTip": "エクスキュズ ミー、アイ シンク ゼア マイト ビー ア ミステイク オン ザ ビル",
+      "nuance": "アメリカ英語の check に対し、イギリスではお会計は必ず the bill。might be と柔らかく伝えるのがUK流。",
+      "casual": 1,
+      "alt": [
+        "Could we have the bill, please? (お会計)",
+        "Sorry, could you double-check the bill?"
+      ]
+    },
+    {
+      "id": "shp-01",
+      "scene": "shopping",
+      "text": "Could I try this on, please?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "May I put this garment on to check the size?",
+      "pronunciationTip": "クダイ トライ ディス オン、プリーズ？",
+      "nuance": "服を試したいときの丁寧な定番。靴など複数のときは Could I try these on, please? に変えよう。",
+      "casual": 1,
+      "alt": [
+        "Do you mind if I try this on?",
+        "Could I try these on? (靴など)"
+      ]
+    },
+    {
+      "id": "shp-02",
+      "scene": "shopping",
+      "text": "Where are the changing rooms?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Where are the fitting rooms located?",
+      "pronunciationTip": "ウェア アー ザ チェインジング ルームズ？",
+      "nuance": "イギリスのお店では fitting rooms よりも changing rooms という表現がもっとも一般的。",
+      "casual": 1,
+      "alt": [
+        "Where's the fitting room?",
+        "Which way to the changing rooms?"
+      ]
+    },
+    {
+      "id": "shp-03",
+      "scene": "shopping",
+      "text": "Have you got this in a smaller size?",
+      "ja": "これのもう少し小さいサイズはありますか？",
+      "textbook": "Is this item available in a smaller size?",
+      "pronunciationTip": "ハヴ ユ ゴット ディス イナ スモーラー サイズ？",
+      "nuance": "Have you got 〜? はイギリス英語の買い物で一番よく使う質問形。大きいサイズなら a bigger size / a size up。",
+      "casual": 1,
+      "alt": [
+        "Do you have this a size down?",
+        "Have you got this in a medium?"
+      ]
+    },
+    {
+      "id": "shp-04",
+      "scene": "shopping",
+      "text": "Is this in the sale?",
+      "ja": "これはセール品ですか？",
+      "textbook": "Is this product currently discounted?",
+      "pronunciationTip": "イジッ イン ザ セイル？",
+      "nuance": "アメリカ英語の on sale に対し、イギリスではセール期間中の割引品に対して in the sale をよく使う。",
+      "casual": 1,
+      "alt": [
+        "Is this reduced?",
+        "Is this on sale?"
+      ]
+    },
+    {
+      "id": "shp-05",
+      "scene": "shopping",
+      "text": "Do you offer VAT refunds?",
+      "ja": "付加価値税（免税）の還付は対応していますか？",
+      "textbook": "Can overseas visitors claim a tax refund here?",
+      "pronunciationTip": "ドゥユ オファー ヴァット リファンズ？（VATはヴァットまたはヴィーエーティー）",
+      "nuance": "欧州・英国の消費税は VAT。海外配送免税などの対応可否をレジやサービスカウンターで確認するときに使える。",
+      "casual": 1,
+      "alt": [
+        "Do you do tax-free shopping?",
+        "Can this be shipped tax-free?"
+      ]
+    },
+    {
+      "id": "shp-06",
+      "scene": "shopping",
+      "text": "Could you gift-wrap this, please?",
+      "ja": "ギフト用に包んでいただけますか？",
+      "textbook": "Would you please wrap this item as a gift?",
+      "pronunciationTip": "クジュ ギフトラップ ディス、プリーズ？",
+      "nuance": "ハロッズやフォートナム＆メイソンなど英国百貨店でお土産を買うときの定番表現。",
+      "casual": 1,
+      "alt": [
+        "Do you do gift wrapping?",
+        "Could I get a gift receipt, please? (金額なしレシート)"
+      ]
+    },
+    {
+      "id": "shp-07",
+      "scene": "shopping",
+      "text": "Could I have a bag, please?",
+      "ja": "袋をいただけますか？",
+      "textbook": "Could you give me a carrier bag?",
+      "pronunciationTip": "クダイ ハヴァ バッグ、プリーズ？",
+      "nuance": "イギリスではレジ袋は carrier bag と呼ばれ有料。不要なときは I'm fine without a bag, thanks. が自然。",
+      "casual": 1,
+      "alt": [
+        "Could I grab a carrier bag?",
+        "No bag, thanks. (袋は不要です)"
+      ]
+    },
+    {
+      "id": "shp-08",
+      "scene": "shopping",
+      "text": "Can I bring this back if it doesn't fit?",
+      "ja": "サイズが合わなければ返品できますか？",
+      "textbook": "What is your return policy if the size is incorrect?",
+      "pronunciationTip": "キャナイ ブリング ディス バック イフィッ ダズント フィット？",
+      "nuance": "bring back は日常会話で「返品する」の自然な言い方。レシートの保管期限も確認しておくと安心。",
+      "casual": 1,
+      "alt": [
+        "What's your returns policy?",
+        "How long do I have to return this?"
+      ]
+    },
+    {
+      "id": "shp-09",
+      "scene": "shopping",
+      "text": "I'd like to exchange this, please.",
+      "ja": "これを交換したいのですが",
+      "textbook": "I want to replace this item with another one.",
+      "pronunciationTip": "アイドゥ ライク トゥ エクスチェインジ ディス、プリーズ",
+      "nuance": "レシートと商品をカウンターに出しながら伝える定番。返金希望なら I'd like a refund, please.。",
+      "casual": 1,
+      "alt": [
+        "Could I swap this for another size?",
+        "I'd like a refund, please. (返金)"
+      ]
+    },
+    {
+      "id": "shp-10",
+      "scene": "shopping",
+      "text": "Could I have a receipt, please?",
+      "ja": "レシートをいただけますか？",
+      "textbook": "Please give me the receipt for this purchase.",
+      "pronunciationTip": "クダイ ハヴァ リシート、プリーズ？（pは発音しない）",
+      "nuance": "イギリスのレジでは Would you like your receipt? とよく聞かれる。必要なときは Yes, please! と返そう。",
+      "casual": 1,
+      "alt": [
+        "Could I grab a receipt?",
+        "No receipt needed, cheers."
+      ]
+    },
+    {
+      "id": "sgt-01",
+      "scene": "sightseeing",
+      "text": "Two adult tickets, please.",
+      "ja": "大人2枚お願いします",
+      "textbook": "I would like to purchase two tickets for adults.",
+      "pronunciationTip": "トゥー アダルト ティケッツ、プリーズ（tをはっきり）",
+      "nuance": "大英博物館の特別展やロンドン塔などの窓口でそのまま使える。学生割引は student / concession。",
+      "casual": 1,
+      "alt": [
+        "One adult and one child, please.",
+        "Do you do student concessions?"
+      ]
+    },
+    {
+      "id": "sgt-02",
+      "scene": "sightseeing",
+      "text": "How long is the queue?",
+      "ja": "行列の待ち時間はどれくらいですか？",
+      "textbook": "How much time will I have to wait in line?",
+      "pronunciationTip": "ハウ ロング イズ ザ キュー？（queueはキューと読む）",
+      "nuance": "イギリス英語の象徴的ワード queue（行列）！アメリカ英語の line の代わりにイギリスでは必ず queue を使う。",
+      "casual": 1,
+      "alt": [
+        "Is this the back of the queue? (ここが最後尾ですか？)",
+        "How long is the wait?"
+      ]
+    },
+    {
+      "id": "sgt-03",
+      "scene": "sightseeing",
+      "text": "Do I need to book in advance?",
+      "ja": "事前に予約する必要がありますか？",
+      "textbook": "Is it necessary to reserve a ticket beforehand?",
+      "pronunciationTip": "ドゥ アイ ニード トゥ ブック イン アドヴァンス？（advanceはアドヴァンス）",
+      "nuance": "ロンドンの無料博物館も事前時間指定（timed entry）が推奨されることが多いので超実用的な一言。",
+      "casual": 1,
+      "alt": [
+        "Can I book a ticket online?",
+        "Are there any walk-in tickets left?"
+      ]
+    },
+    {
+      "id": "sgt-04",
+      "scene": "sightseeing",
+      "text": "What time do you close?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Until what time is this venue open?",
+      "pronunciationTip": "ワット タイム ドゥ ユ クローズ？",
+      "nuance": "観光施設やショップの閉店確認。イギリスの日曜日は営業時間が短いことが多いので要チェック。",
+      "casual": 1,
+      "alt": [
+        "When's last entry?",
+        "What time are you open till?"
+      ]
+    },
+    {
+      "id": "sgt-05",
+      "scene": "sightseeing",
+      "text": "Have you got an audio guide in Japanese?",
+      "ja": "日本語の音声ガイドはありますか？",
+      "textbook": "Do you rent out Japanese audio guide devices here?",
+      "pronunciationTip": "ハヴ ユ ゴッタン オーディオ ガイド イン ジャパニーズ？",
+      "nuance": "大英博物館やウェストミンスター寺院などで大活躍。地図なら a map in Japanese に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Is there an audio guide?",
+        "Have you got a Japanese leaflet?"
+      ]
+    },
+    {
+      "id": "sgt-06",
+      "scene": "sightseeing",
+      "text": "Is it alright to take photos here?",
+      "ja": "ここで写真を撮っても大丈夫ですか？",
+      "textbook": "Is photography permitted in this area?",
+      "pronunciationTip": "イジット オールライト トゥ テイク フォトズ ヒア？",
+      "nuance": "Is it alright to 〜? はイギリス人が好んで使う柔らかく自然な許可の求め方。",
+      "casual": 1,
+      "alt": [
+        "Can I take photos here?",
+        "Are photos okay without flash?"
+      ]
+    },
+    {
+      "id": "sgt-07",
+      "scene": "sightseeing",
+      "text": "Where's the main entrance?",
+      "ja": "正面入口はどこですか？",
+      "textbook": "Could you tell me where the main entrance is?",
+      "pronunciationTip": "ウェアズ ザ メイン エントランス？",
+      "nuance": "広い宮殿や博物館で入口を探すときの一言。出口は Way Out と書かれていることも多い。",
+      "casual": 1,
+      "alt": [
+        "Which way is the entrance?",
+        "Where's the way out? (出口)"
+      ]
+    },
+    {
+      "id": "sgt-08",
+      "scene": "sightseeing",
+      "text": "Excuse me, where are the toilets?",
+      "ja": "すみません、お手洗いはどこですか？",
+      "textbook": "Could you tell me where the lavatory is?",
+      "pronunciationTip": "エクスキュズ ミー、ウェア アー ザ トイレッツ？",
+      "nuance": "イギリスでは restroom より toilets が圧倒的に標準。カジュアルな会話では the loo（ルー）もよく使う。",
+      "casual": 1,
+      "alt": [
+        "Where's the loo? (口語・UK特有)",
+        "Could you tell me where the toilets are?"
+      ]
+    },
+    {
+      "id": "sgt-09",
+      "scene": "sightseeing",
+      "text": "Is re-entry allowed?",
+      "ja": "再入場はできますか？",
+      "textbook": "Can I leave and come back in later?",
+      "pronunciationTip": "イズ リーエントリー アラウド？",
+      "nuance": "博物館や城の見学途中にランチへ出たいときに確認する一言。",
+      "casual": 1,
+      "alt": [
+        "Can we come back in later?",
+        "Is this ticket valid all day?"
+      ]
+    },
+    {
+      "id": "sgt-10",
+      "scene": "sightseeing",
+      "text": "Sorry to bother you, could you take one more?",
+      "ja": "お手数ですが、もう一枚撮っていただけますか？",
+      "textbook": "Would you mind taking another photograph?",
+      "pronunciationTip": "ソリー トゥ ボザー ユ、クジュ テイク ワン モア？",
+      "nuance": "Sorry to bother you（お手数をおかけしてすみません）はイギリスで人に頼み事をするときの魔法の前置き。",
+      "casual": 1,
+      "alt": [
+        "Would you mind taking one more?",
+        "Could we do one more, just in case?"
+      ]
+    },
+    {
+      "id": "med-01",
+      "scene": "medical",
+      "text": "I'm not feeling very well.",
+      "ja": "あまり体調がよくありません",
+      "textbook": "I am experiencing poor physical condition.",
+      "pronunciationTip": "アイム ノット フィーリング ヴェリー ウェル",
+      "nuance": "イギリスでは体調不良を poorly や unwell とも言う。まずはこの一言で周囲やホテルに伝えよう。",
+      "casual": 1,
+      "alt": [
+        "I feel a bit unwell.",
+        "I'm feeling quite poorly. (UK特有)"
+      ]
+    },
+    {
+      "id": "med-02",
+      "scene": "medical",
+      "text": "I've got a terrible headache.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "I am suffering from a severe headache.",
+      "pronunciationTip": "アイヴ ゴッタ テリブル ヘデイク",
+      "nuance": "イギリス英語らしい I've got ＋ terrible。喉の痛みなら a sore throat、咳なら a bad cough。",
+      "casual": 1,
+      "alt": [
+        "My head is pounding.",
+        "I've got a really bad sore throat."
+      ]
+    },
+    {
+      "id": "med-03",
+      "scene": "medical",
+      "text": "I think I've got a temperature.",
+      "ja": "熱があるみたいです",
+      "textbook": "I believe my body temperature is elevated.",
+      "pronunciationTip": "アイ シンク アイヴ ゴッタ テンパラチャー",
+      "nuance": "アメリカ英語の fever に加え、イギリスでは have a temperature（熱がある）が日常的にとてもよく使われる。",
+      "casual": 1,
+      "alt": [
+        "I think I have a fever.",
+        "I feel quite feverish."
+      ]
+    },
+    {
+      "id": "med-04",
+      "scene": "medical",
+      "text": "I've got a bad stomach ache.",
+      "ja": "お腹がひどく痛いです",
+      "textbook": "I am experiencing abdominal pain.",
+      "pronunciationTip": "アイヴ ゴッタ バッド スタマケイク",
+      "nuance": "イギリス英語では stomach ache（2語）と綴ることが多い。My stomach hurts. もそのまま通じる。",
+      "casual": 1,
+      "alt": [
+        "My stomach really hurts.",
+        "I've got an upset stomach."
+      ]
+    },
+    {
+      "id": "med-05",
+      "scene": "medical",
+      "text": "I feel sick.",
+      "ja": "吐き気がします",
+      "textbook": "I feel nauseous.",
+      "pronunciationTip": "アイ フィール シック",
+      "nuance": "要注意！イギリス英語の feel sick は「風邪気味」ではなく主に「吐き気がする」の意味。めまいは feel dizzy。",
+      "casual": 2,
+      "alt": [
+        "I feel nauseous.",
+        "I feel like I'm going to be sick."
+      ]
+    },
+    {
+      "id": "med-06",
+      "scene": "medical",
+      "text": "Have you got anything for a cold?",
+      "ja": "風邪に効く薬はありますか？",
+      "textbook": "Could you recommend some cold medicine?",
+      "pronunciationTip": "ハヴ ユ ゴット エニシング フォー ラ コールド？",
+      "nuance": "Boots などの薬局（chemist）で相談するときの定番。解熱鎮痛剤はイギリスでは paracetamol（パラセタモール）が主流。",
+      "casual": 1,
+      "alt": [
+        "What would you recommend for a cold?",
+        "Could I get some paracetamol, please?"
+      ]
+    },
+    {
+      "id": "med-07",
+      "scene": "medical",
+      "text": "How often should I take these?",
+      "ja": "これはどのくらいの間隔で飲めばいいですか？",
+      "textbook": "What is the recommended dosage for these tablets?",
+      "pronunciationTip": "ハウ オフン シュダイ テイク ジーズ？",
+      "nuance": "錠剤（tablets）を指しながら聞くときの定番。食事と一緒に飲むべきかも合わせて確認すると安心。",
+      "casual": 1,
+      "alt": [
+        "How many tablets should I take?",
+        "Should I take them with food?"
+      ]
+    },
+    {
+      "id": "med-08",
+      "scene": "medical",
+      "text": "I need to see a doctor.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "I require a medical consultation.",
+      "pronunciationTip": "アイ ニード トゥ シー ア ドクター",
+      "nuance": "イギリスではかかりつけ医を GP、救急外来を A&E（Accident & Emergency）と呼ぶ。ホテルで相談しよう。",
+      "casual": 1,
+      "alt": [
+        "Where's the nearest walk-in clinic?",
+        "Where's the nearest A&E? (救急外来)"
+      ]
+    },
+    {
+      "id": "med-09",
+      "scene": "medical",
+      "text": "Where's the nearest chemist?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Could you direct me to the closest pharmacy?",
+      "pronunciationTip": "ウェアズ ザ ニアレスト ケミスト？",
+      "nuance": "イギリス英語の代表格 chemist（薬局）！pharmacy も通じるが、街中では chemist が日常的に使われる。",
+      "casual": 1,
+      "alt": [
+        "Is there a pharmacy nearby?",
+        "Where's the nearest Boots? (英国定番薬局)"
+      ]
+    },
+    {
+      "id": "med-10",
+      "scene": "medical",
+      "text": "I've got travel insurance.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "I am covered by overseas travel insurance.",
+      "pronunciationTip": "アイヴ ゴット トラヴェル インシュアランス",
+      "nuance": "私立クリニックなどを受診する際に保険証書を見せながら伝える重要フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Here are my travel insurance details.",
+        "Could I get a receipt for my insurance?"
+      ]
+    },
+    {
+      "id": "emg-01",
+      "scene": "emergency",
+      "text": "Help! Call the police!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Please assist me and contact the police immediately.",
+      "pronunciationTip": "ヘルプ！コール ザ ポリース！",
+      "nuance": "緊急時に周囲へ助けを求める最優先フレーズ。イギリスの緊急通報番号は 999（欧州共通の 112 も繋がる）。",
+      "casual": 2,
+      "alt": [
+        "Someone, call 999!",
+        "Please help me!"
+      ]
+    },
+    {
+      "id": "emg-02",
+      "scene": "emergency",
+      "text": "We need an ambulance!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Please call for an emergency medical vehicle.",
+      "pronunciationTip": "ウィー ニーダン アンビュランス！",
+      "nuance": "急病や大ケガのときの緊急表現。999 に電話すると最初に「警察・救急・消防のどれか」を聞かれるので Ambulance! と答える。",
+      "casual": 2,
+      "alt": [
+        "Call an ambulance, please!",
+        "Someone call 999 for an ambulance!"
+      ]
+    },
+    {
+      "id": "emg-03",
+      "scene": "emergency",
+      "text": "My wallet's been stolen.",
+      "ja": "財布を盗まれました",
+      "textbook": "Someone has stolen my wallet.",
+      "pronunciationTip": "マイ ウォレッツ ビーン ストールン",
+      "nuance": "スリ被害に遭ったとき警察やホテルで伝える表現。保険請求に必要な「犯罪参照番号（crime reference number）」をもらおう。",
+      "casual": 1,
+      "alt": [
+        "Someone nicked my wallet. (口語・UK特有)",
+        "I need a crime reference number for insurance."
+      ]
+    },
+    {
+      "id": "emg-04",
+      "scene": "emergency",
+      "text": "I've lost my passport.",
+      "ja": "パスポートをなくしました",
+      "textbook": "I have misplaced my passport.",
+      "pronunciationTip": "アイヴ ロスト マイ パスポート",
+      "nuance": "紛失に気づいた直後の緊急フレーズ。現在完了の I've lost がイギリス英語ではもっとも自然。",
+      "casual": 1,
+      "alt": [
+        "My passport is missing.",
+        "I can't find my passport anywhere."
+      ]
+    },
+    {
+      "id": "emg-05",
+      "scene": "emergency",
+      "text": "I left my mobile on the Tube.",
+      "ja": "地下鉄にスマホを忘れました",
+      "textbook": "I accidentally left my mobile phone on the underground train.",
+      "pronunciationTip": "アイ レフト マイ モウバイル オン ザ チューブ",
+      "nuance": "イギリス英語では携帯電話は cell phone ではなく mobile（モウバイル）。置き忘れは left を使う。",
+      "casual": 2,
+      "alt": [
+        "I left my phone on the train.",
+        "I think I left my bag in a cab."
+      ]
+    },
+    {
+      "id": "emg-06",
+      "scene": "emergency",
+      "text": "Where's lost property?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Where is the lost property office located?",
+      "pronunciationTip": "ウェアズ ロスト プロパティー？",
+      "nuance": "アメリカ英語の lost and found に対し、イギリスの駅・空港・商業施設では lost property が標準。",
+      "casual": 1,
+      "alt": [
+        "Where's the lost property office?",
+        "Has anyone handed in a mobile?"
+      ]
+    },
+    {
+      "id": "emg-07",
+      "scene": "emergency",
+      "text": "My card's not going through.",
+      "ja": "カードが通りません",
+      "textbook": "My credit card payment is being declined.",
+      "pronunciationTip": "マイ カーズ ノット ゴーイング スルー",
+      "nuance": "決済端末でエラーが出たときの自然な一言。Let me try another card.（別のカードを試します）と続けよう。",
+      "casual": 2,
+      "alt": [
+        "My card's been declined.",
+        "Let me try a different card."
+      ]
+    },
+    {
+      "id": "emg-08",
+      "scene": "emergency",
+      "text": "My phone's died.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "My mobile phone battery has completely run out.",
+      "pronunciationTip": "マイ フォンズ ダイド",
+      "nuance": "「充電が切れた」のリアルな口語。My phone's dead. もよく使う。続けて充電できる場所やコンセント（plug socket）を聞こう。",
+      "casual": 2,
+      "alt": [
+        "My battery's run out.",
+        "Is there a plug socket I could use?"
+      ]
+    },
+    {
+      "id": "emg-09",
+      "scene": "emergency",
+      "text": "Could I possibly borrow your phone?",
+      "ja": "すみません、電話をお借りしてもよろしいですか？",
+      "textbook": "May I borrow your telephone to make a call?",
+      "pronunciationTip": "クダイ ポシブリー ボロウ ユア フォン？",
+      "nuance": "緊急時にホテルやお店で電話を借りる際の丁寧なUK表現。急ぎのときは It's an emergency. を添えよう。",
+      "casual": 1,
+      "alt": [
+        "Could I make a quick call, please?",
+        "It's an emergency, could I use a phone?"
+      ]
+    },
+    {
+      "id": "emg-10",
+      "scene": "emergency",
+      "text": "I need to contact the Japanese Embassy.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "I must get in touch with the Embassy of Japan.",
+      "pronunciationTip": "アイ ニード トゥ コンタクト ザ ジャパニーズ エンバシー",
+      "nuance": "ロンドンのピカデリーにある在英日本国大使館へ連絡したいとき、ホテルや警察に伝える必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Could you help me ring the Japanese Embassy?",
+        "Where's the Japanese Consulate?"
+      ]
+    }
+  ]
+}

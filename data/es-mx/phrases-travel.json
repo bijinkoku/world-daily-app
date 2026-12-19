@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "チェックイン・入国審査・乗継・荷物トラブルまでメキシコ旅の空港で即役立つ表現"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "タクシー・Uber・メトロ・バス（camión）・乗り換えをスムーズにこなす移動フレーズ"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、部屋のトラブル対応まで頼れる表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "タコス屋やレストランでの席案内・辛さ調整・アレルギー伝達をスマートにこなす表現"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "試着・サイズ確認・免税手続き・返品交換まで安心のメキシコ・ショッピング表現"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "遺跡・美術館のチケット購入・待ち時間・営業時間・写真撮影の定番"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・薬局での相談・受診と保険まで体調不良時のサバイバル表現"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・決済エラー・緊急通報など万が一のときに命を守るフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "mx-air-01",
+      "scene": "airport",
+      "text": "Hola, vengo a hacer check-in, por favor.",
+      "ja": "こんにちは、チェックインをお願いします",
+      "textbook": "Deseo realizar el registro de mi vuelo.",
+      "pronunciationTip": "オラ、ベンゴ ア アセール チェッキン、ポル ファボール",
+      "nuance": "メキシコの空港では荷物を預けることを documentar（ドクメンタール）と言う（スペインの facturar に相当）。",
+      "casual": 1,
+      "alt": [
+        "Quiero documentar esta maleta. (このスーツケースを預けたいです)",
+        "¿Aquí es el check-in para Tokio?"
+      ]
+    },
+    {
+      "id": "mx-air-02",
+      "scene": "airport",
+      "text": "Asiento de ventana, si se puede.",
+      "ja": "できれば窓側の席でお願いします",
+      "textbook": "Preferiría un asiento junto a la ventana si está disponible.",
+      "pronunciationTip": "アシエント デ ベンタナ、シ セ プエデ",
+      "nuance": "メキシコでは ventana（窓側）、pasillo（通路側）。si se puede（もし可能なら）を添えると柔らかく丁寧。",
+      "casual": 1,
+      "alt": [
+        "¿Me podría dar ventana, por favor?",
+        "De pasillo, por favor. (通路側)"
+      ]
+    },
+    {
+      "id": "mx-air-03",
+      "scene": "airport",
+      "text": "Vengo de turismo.",
+      "ja": "観光で来ました",
+      "textbook": "El motivo de mi visita a México es turístico.",
+      "pronunciationTip": "ベンゴ デ トゥリスモ",
+      "nuance": "メキシコシティやカンクンの入国審査で「滞在目的は？」と聞かれたときの即答フレーズ。仕事なら de trabajo。",
+      "casual": 1,
+      "alt": [
+        "Vengo de vacaciones. (休暇で来ました)",
+        "Solo de turismo. (観光だけです)"
+      ]
+    },
+    {
+      "id": "mx-air-04",
+      "scene": "airport",
+      "text": "Me quedo cinco días.",
+      "ja": "5日間滞在します",
+      "textbook": "Voy a permanecer en el país durante cinco días.",
+      "pronunciationTip": "メ ケド シンコ ディアス",
+      "nuance": "入国審査で滞在日数を聞かれたときの定番回答。メキシコでは入国時に滞在許可日数が決まるのでハッキリ伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Me quedo una semana. (1週間滞在します)",
+        "Son cinco días. (5日間です)"
+      ]
+    },
+    {
+      "id": "mx-air-05",
+      "scene": "airport",
+      "text": "¿Dónde recojo mi equipaje?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "¿Podría indicarme dónde está la banda de equipaje?",
+      "pronunciationTip": "ドンデ レコホ ミ エキパヘ？",
+      "nuance": "ターンテーブルはメキシコでは banda de equipaje や reclamo de equipaje と表示されている。",
+      "casual": 1,
+      "alt": [
+        "¿Dónde está el reclamo de equipaje?",
+        "¿En qué banda salen las maletas? (何番のターンテーブルですか？)"
+      ]
+    },
+    {
+      "id": "mx-air-06",
+      "scene": "airport",
+      "text": "¿Cuál es mi puerta de abordaje?",
+      "ja": "私の搭乗ゲートはどこですか？",
+      "textbook": "¿Desde qué puerta sale mi vuelo?",
+      "pronunciationTip": "クアル エス ミ プエルタ デ アボルダヘ？",
+      "nuance": "メキシコでは搭乗を abordaje、搭乗券を pase de abordar と呼ぶのが一般的（スペインは embarque）。",
+      "casual": 1,
+      "alt": [
+        "¿Dónde está la puerta doce?",
+        "¿De qué puerta sale este vuelo?"
+      ]
+    },
+    {
+      "id": "mx-air-07",
+      "scene": "airport",
+      "text": "Tengo un vuelo de conexión.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "Necesito abordar un vuelo de conexión.",
+      "pronunciationTip": "テンゴ ウン ブエロ デ コネクシオン",
+      "nuance": "乗り継ぎ時間が短いときや保安検査でスタッフに急いでいることを伝えるときに大活躍。",
+      "casual": 1,
+      "alt": [
+        "¿Por dónde son las conexiones?",
+        "Tengo una conexión muy justa. (乗り継ぎがギリギリです)"
+      ]
+    },
+    {
+      "id": "mx-air-08",
+      "scene": "airport",
+      "text": "Se retrasó mi vuelo.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "Mi vuelo ha sufrido una demora.",
+      "pronunciationTip": "セ レトラソ ミ ブエロ",
+      "nuance": "メキシコでは直近の出来事も点過去（se retrasó）を使うのが超自然！欠航は Se canceló mi vuelo.。",
+      "casual": 1,
+      "alt": [
+        "Mi vuelo viene demorado.",
+        "Se canceló mi vuelo. (欠航になりました)"
+      ]
+    },
+    {
+      "id": "mx-air-09",
+      "scene": "airport",
+      "text": "No salió mi maleta.",
+      "ja": "スーツケースが出てきませんでした",
+      "textbook": "Mi maleta documentada no apareció en la banda.",
+      "pronunciationTip": "ノ サリオ ミ マレタ",
+      "nuance": "ターンテーブルで荷物が見つからないとき、航空会社のカウンターでそのまま伝えられる自然な一言。",
+      "casual": 1,
+      "alt": [
+        "No encuentro mi maleta.",
+        "Se perdió mi equipaje."
+      ]
+    },
+    {
+      "id": "mx-air-10",
+      "scene": "airport",
+      "text": "¿Hay wifi gratis aquí?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "¿Este aeropuerto ofrece internet inalámbrico gratuito?",
+      "pronunciationTip": "アイ ワイファイ グラティス アキ？（メキシコではワイファイ）",
+      "nuance": "メキシコでは英語と同じく「ワイファイ」と発音するのが一般的！空港でもカフェでもすぐ使える。",
+      "casual": 2,
+      "alt": [
+        "¿Tienen wifi gratis?",
+        "¿Cómo me conecto al wifi?"
+      ]
+    },
+    {
+      "id": "mx-trn-01",
+      "scene": "transit",
+      "text": "A esta dirección, por favor.",
+      "ja": "この住所までお願いします",
+      "textbook": "Por favor, lléveme a esta dirección.",
+      "pronunciationTip": "ア エスタ ディレクシオン、ポル ファボール",
+      "nuance": "空港の正規タクシー（Taxi autorizado）やUberで目的地画面を見せながら伝える鉄板フレーズ。",
+      "casual": 1,
+      "alt": [
+        "¿Me lleva a este hotel, por favor?",
+        "Voy para esta dirección."
+      ]
+    },
+    {
+      "id": "mx-trn-02",
+      "scene": "transit",
+      "text": "¿Me puede dejar aquí, por favor?",
+      "ja": "ここで降ろしてもらえますか？",
+      "textbook": "¿Podría detenerse aquí para que pueda bajar?",
+      "pronunciationTip": "メ プエデ デハール アキ、ポル ファボール？",
+      "nuance": "タクシーやUberで降りる場所を伝える丁寧表現。メキシコでは por favor を添えるととても親切に対応してもらえる。",
+      "casual": 1,
+      "alt": [
+        "Aquí merito está bien, gracias. (まさにここでOK・メキシコ風)",
+        "Aquí me bajo, gracias."
+      ]
+    },
+    {
+      "id": "mx-trn-03",
+      "scene": "transit",
+      "text": "¿Este camión va al centro?",
+      "ja": "このバスは中心街に行きますか？",
+      "textbook": "¿Este autobús se dirige hacia el centro?",
+      "pronunciationTip": "エステ カミオン バ アル セントロ？",
+      "nuance": "メキシコ現地では路線バスも長距離バスも camión（カミオン）と呼ぶのが超ネイティブ！",
+      "casual": 2,
+      "alt": [
+        "¿Este autobús pasa por el centro?",
+        "¿Este metro va hacia el Zócalo?"
+      ]
+    },
+    {
+      "id": "mx-trn-04",
+      "scene": "transit",
+      "text": "¿Qué línea tengo que tomar?",
+      "ja": "どの路線に乗ればいいですか？",
+      "textbook": "¿Qué línea del metro debo abordar?",
+      "pronunciationTip": "ケ リネア テンゴ ケ トマール？",
+      "nuance": "メキシコで乗り物に乗る動詞は tomar（または agarrar）。スペイン本土の coger はメキシコではNGワードなので注意！",
+      "casual": 1,
+      "alt": [
+        "¿Qué metro tomo para ir a Roma Norte?",
+        "¿De qué andén sale? (何番ホームですか？)"
+      ]
+    },
+    {
+      "id": "mx-trn-05",
+      "scene": "transit",
+      "text": "¿Dónde tengo que transbordar?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "¿En qué estación debo realizar el transbordo?",
+      "pronunciationTip": "ドンデ テンゴ ケ トランスボルダール？",
+      "nuance": "メキシコシティのメトロやメトロブスで乗り換え駅を確認するときの一言。",
+      "casual": 1,
+      "alt": [
+        "¿En qué estación hago transbordo?",
+        "¿Es directo o tengo que cambiar?"
+      ]
+    },
+    {
+      "id": "mx-trn-06",
+      "scene": "transit",
+      "text": "¿Aquí me bajo?",
+      "ja": "ここで降りて合っていますか？",
+      "textbook": "¿Es esta la parada donde debo descender?",
+      "pronunciationTip": "アキ メ バホ？",
+      "nuance": "短くて一発で通じるメキシコ定番の降車確認。運転手さんに降りる意思を伝えるときは ¡Bajan!（降ります！）と言うのも現地流！",
+      "casual": 2,
+      "alt": [
+        "¿Esta es la parada para el museo?",
+        "¡Bajan! (バスで「降ります！」と叫ぶメキシコ名物)"
+      ]
+    },
+    {
+      "id": "mx-trn-07",
+      "scene": "transit",
+      "text": "¿Se puede llegar caminando desde aquí?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "¿Es posible ir a pie desde este lugar?",
+      "pronunciationTip": "セ プエデ ジェガール カミナンド デスデ アキ？",
+      "nuance": "メキシコでは「歩いて」に caminando を使うのが自然（スペイン本土は andando）。",
+      "casual": 1,
+      "alt": [
+        "¿Está lejos caminando?",
+        "¿Como cuántos minutos son a pie? (歩いて何分くらい？)"
+      ]
+    },
+    {
+      "id": "mx-trn-08",
+      "scene": "transit",
+      "text": "Disculpe, ¿para dónde queda esto?",
+      "ja": "すみません、これはどちらの方向ですか？",
+      "textbook": "¿Podría indicarme en qué dirección se encuentra este lugar?",
+      "pronunciationTip": "ディスクルペ、パラ ドンデ ケダ エスト？",
+      "nuance": "メキシコでは道や場所を聞くときに quedar（〜にある）をよく使う。スマホの地図を見せながら聞けば親切に教えてくれる。",
+      "casual": 1,
+      "alt": [
+        "¿Voy bien para allá? (こっちの方向で合ってますか？)",
+        "¿Por dónde queda el Zócalo?"
+      ]
+    },
+    {
+      "id": "mx-trn-09",
+      "scene": "transit",
+      "text": "¿Cada cuánto pasa el camión?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "¿Con qué frecuencia pasa el autobús?",
+      "pronunciationTip": "カダ クアント パサ エル カミオン？",
+      "nuance": "時刻表がないことも多いメキシコのバス停で、待ち時間の目安を知るための超実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "¿Tarda mucho en pasar el camión?",
+        "¿Cuándo sale el próximo autobús?"
+      ]
+    },
+    {
+      "id": "mx-trn-10",
+      "scene": "transit",
+      "text": "¿Tengo que comprar el boleto antes?",
+      "ja": "先に切符を買う必要がありますか？",
+      "textbook": "¿Es necesario adquirir el boleto antes de abordar?",
+      "pronunciationTip": "テンゴ ケ コンプラール エル ボレト アンテス？",
+      "nuance": "メキシコでは切符・チケットは boleto（ボレト）。メキシコシティのメトロではICカード（tarjeta de movilidad）が必要。",
+      "casual": 1,
+      "alt": [
+        "¿Dónde compro el boleto?",
+        "¿Puedo pagar en efectivo al subir? (乗るとき現金で払えますか？)"
+      ]
+    },
+    {
+      "id": "mx-htl-01",
+      "scene": "hotel",
+      "text": "Buenas tardes, tengo una reservación.",
+      "ja": "こんにちは、予約しています",
+      "textbook": "He reservado una habitación en este hotel.",
+      "pronunciationTip": "ブエナス タルデス、テンゴ ウナ レセルバシオン",
+      "nuance": "メキシコでは「予約」を reservación（レセルバシオン）と言うのが一般的（スペインは reserva）。朝なら Buenos días。",
+      "casual": 1,
+      "alt": [
+        "Tengo una reservación a nombre de...",
+        "Vengo a hacer check-in."
+      ]
+    },
+    {
+      "id": "mx-htl-02",
+      "scene": "hotel",
+      "text": "¿Me podría guardar mis maletas aquí?",
+      "ja": "ここに荷物を預かってもらえますか？",
+      "textbook": "¿Es posible dejar mi equipaje encargado en recepción?",
+      "pronunciationTip": "メ ポドリア グアルダール ミス マレタス アキ？",
+      "nuance": "メキシコでは丁寧にお願いするとき ¿Me podría...? を使うととても感じがよい。",
+      "casual": 1,
+      "alt": [
+        "¿Puedo encargar mis maletas aquí?",
+        "¿Tienen cuarto de equipaje?"
+      ]
+    },
+    {
+      "id": "mx-htl-03",
+      "scene": "hotel",
+      "text": "¿A qué hora es el check-out?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "¿Cuál es la hora de salida de la habitación?",
+      "pronunciationTip": "ア ケ オラ エス エル チェッカウト？",
+      "nuance": "メキシコのホテルでも check-out は100%通じる。朝食時間なら ¿A qué hora es el desayuno?。",
+      "casual": 1,
+      "alt": [
+        "¿A qué hora hay que entregar la habitación?",
+        "¿De qué hora a qué hora es el desayuno?"
+      ]
+    },
+    {
+      "id": "mx-htl-04",
+      "scene": "hotel",
+      "text": "¿Cuál es la contraseña del wifi?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "¿Podría proporcionarme la clave del internet?",
+      "pronunciationTip": "クアル エス ラ コントラセーニャ デル ワイファイ？",
+      "nuance": "メキシコでは contraseña または clave（クラベ）。ホテルでもカフェでもそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "¿Me regala la clave del wifi? (メキシコ特有の丁寧な頼み方)",
+        "¿Me la puede anotar, por favor?"
+      ]
+    },
+    {
+      "id": "mx-htl-05",
+      "scene": "hotel",
+      "text": "¿Se puede hacer late check-out?",
+      "ja": "レイトチェックアウトはできますか？",
+      "textbook": "¿Sería posible extender la hora de salida?",
+      "pronunciationTip": "セ プエデ アセール レイト チェッカウト？",
+      "nuance": "ホテルフロントでそのまま通じる定番フレーズ。追加料金があるか聞くなら ¿Tiene costo extra?。",
+      "casual": 1,
+      "alt": [
+        "¿Podemos salir un poquito más tarde?",
+        "¿Tiene costo extra el late check-out?"
+      ]
+    },
+    {
+      "id": "mx-htl-06",
+      "scene": "hotel",
+      "text": "Mi tarjeta no sirve.",
+      "ja": "カードキーが使えません",
+      "textbook": "La llave magnética de mi cuarto no funciona.",
+      "pronunciationTip": "ミ タルヘタ ノ シルベ",
+      "nuance": "メキシコでは「動かない・使えない」を no sirve（ノ シルベ）や no funciona と言うのが超自然！",
+      "casual": 2,
+      "alt": [
+        "Mi llave no abre la puerta.",
+        "¿Me puede reactivar mi tarjeta?"
+      ]
+    },
+    {
+      "id": "mx-htl-07",
+      "scene": "hotel",
+      "text": "No sale agua caliente.",
+      "ja": "お湯が出ません",
+      "textbook": "No hay agua caliente en la regadera.",
+      "pronunciationTip": "ノ サレ アグア カリエンテ",
+      "nuance": "メキシコではシャワーを la regadera（レガデラ）と呼ぶ。エアコンなら El aire acondicionado no sirve.。",
+      "casual": 1,
+      "alt": [
+        "No sale agua caliente en la regadera.",
+        "No funciona el aire acondicionado. (エアコン)"
+      ]
+    },
+    {
+      "id": "mx-htl-08",
+      "scene": "hotel",
+      "text": "¿Me podría regalar más toallas?",
+      "ja": "タオルを追加でもらえますか？",
+      "textbook": "¿Podría enviarnos toallas adicionales al cuarto?",
+      "pronunciationTip": "メ ポドリア レガラール マス トアージャス？",
+      "nuance": "regalar（プレゼントする）を「いただけますか？」の意味で使うのはメキシコならではの超丁寧な表現！",
+      "casual": 1,
+      "alt": [
+        "¿Nos pueden traer unas toallas extra?",
+        "¿Me podría dar otra almohada? (枕を追加)"
+      ]
+    },
+    {
+      "id": "mx-htl-09",
+      "scene": "hotel",
+      "text": "¿Viene incluido el desayuno?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "¿El precio de la habitación incluye desayuno?",
+      "pronunciationTip": "ビエネ インクルイド エル デサジュノ？",
+      "nuance": "チェックイン時に確認しておくと安心な一言。メキシコのホテル朝食はチラキレスなど絶品が多い！",
+      "casual": 1,
+      "alt": [
+        "¿El desayuno está incluido?",
+        "¿Dónde sirven el desayuno?"
+      ]
+    },
+    {
+      "id": "mx-htl-10",
+      "scene": "hotel",
+      "text": "¿Me podría pedir un taxi seguro?",
+      "ja": "安全なタクシーを呼んでもらえますか？",
+      "textbook": "¿Podría solicitar un taxi de sitio para mí?",
+      "pronunciationTip": "メ ポドリア ペディール ウン タクシ セグロ？",
+      "nuance": "メキシコでは流しのタクシーではなく、ホテル手配のタクシー（taxi de sitio）やUberを使うのが安全の基本。",
+      "casual": 1,
+      "alt": [
+        "¿Me puede pedir un taxi de sitio?",
+        "¿Podemos pedir un taxi al aeropuerto para mañana?"
+      ]
+    },
+    {
+      "id": "mx-din-01",
+      "scene": "dining",
+      "text": "Una mesa para dos, por favor.",
+      "ja": "2名です",
+      "textbook": "Quisiéramos una mesa para dos personas.",
+      "pronunciationTip": "ウナ メサ パラ ドス、ポル ファボール",
+      "nuance": "レストランに入ってすぐ人数を伝える定番。予約があるなら Tengo reservación para dos.。",
+      "casual": 1,
+      "alt": [
+        "Para dos personas, por favor.",
+        "Somos dos."
+      ]
+    },
+    {
+      "id": "mx-din-02",
+      "scene": "dining",
+      "text": "¿Tienen menú en inglés?",
+      "ja": "英語のメニューはありますか？",
+      "textbook": "¿Cuentan con una carta traducida al inglés?",
+      "pronunciationTip": "ティエネン メヌ エン イングレス？",
+      "nuance": "メキシコでは料理一覧を menú または carta と呼ぶ。観光地では英語メニューを用意している店も多い。",
+      "casual": 1,
+      "alt": [
+        "¿Tienen carta en inglés?",
+        "¿Tienen menú con fotos? (写真付きメニュー)"
+      ]
+    },
+    {
+      "id": "mx-din-03",
+      "scene": "dining",
+      "text": "Soy alérgico a las nueces.",
+      "ja": "ナッツアレルギーがあります",
+      "textbook": "Tengo alergia a los frutos secos y nueces.",
+      "pronunciationTip": "ソイ アレルヒコ ア ラス ヌエセス（女性はアレルヒカ）",
+      "nuance": "メキシコ料理のモレ（Mole）などにはナッツやピーナッツ（cacahuate）が入ることが多いので要確認！甲殻類は a los mariscos。",
+      "casual": 1,
+      "alt": [
+        "Soy alérgico al cacahuate. (ピーナッツアレルギー)",
+        "¿Este platillo lleva nueces?"
+      ]
+    },
+    {
+      "id": "mx-din-04",
+      "scene": "dining",
+      "text": "Sin cebolla y sin cilantro, por favor.",
+      "ja": "玉ねぎとパクチー抜きでお願いします",
+      "textbook": "Por favor, prepárelo sin cebolla ni cilantro.",
+      "pronunciationTip": "シン セボージャ イ シン シラントロ、ポル ファボール",
+      "nuance": "メキシコのタコスは標準で玉ねぎとパクチー（cilantro）がたっぷり乗るので、苦手な人の命綱フレーズ！",
+      "casual": 1,
+      "alt": [
+        "Sin cilantro, por favor. (パクチー抜き)",
+        "Sin hielo, por favor. (氷抜き)"
+      ]
+    },
+    {
+      "id": "mx-din-05",
+      "scene": "dining",
+      "text": "¿Me puede poner la salsa aparte?",
+      "ja": "サルサを別添えにしてもらえますか？",
+      "textbook": "¿Podría servir la salsa en un plato separado?",
+      "pronunciationTip": "メ プエデ ポネール ラ サルサ アパルテ？",
+      "nuance": "メキシコのサルサは驚くほど辛いことがあるので、別添えにして少しずつ試すのが賢い楽しみ方！",
+      "casual": 1,
+      "alt": [
+        "La salsa aparte, por favor.",
+        "¿Me trae una salsa que no pique? (辛くないサルサ)"
+      ]
+    },
+    {
+      "id": "mx-din-06",
+      "scene": "dining",
+      "text": "¿Pica mucho este platillo?",
+      "ja": "この料理はかなり辛いですか？",
+      "textbook": "¿Este plato es muy picante?",
+      "pronunciationTip": "ピカ ムーチョ エステ プラティージョ？",
+      "nuance": "メキシコでは料理の一品を platillo（プラティージョ）と言う。現地人の「ちょっと辛い（pica poquito）」は日本人には結構辛いことも！",
+      "casual": 1,
+      "alt": [
+        "¿Pica mucho?",
+        "Sin picante, por favor. (辛くしないでください)"
+      ]
+    },
+    {
+      "id": "mx-din-07",
+      "scene": "dining",
+      "text": "¿Tienen opciones vegetarianas?",
+      "ja": "ベジタリアン向けのメニューはありますか？",
+      "textbook": "¿Ofrecen platillos sin carne?",
+      "pronunciationTip": "ティエネン オプシオネス ベヘタリアナス？",
+      "nuance": "メキシコはサボテン（nopales）やキノコ（hongos）、花ズッキーニ（flor de calabaza）のタコスなどベジ向けも絶品！",
+      "casual": 1,
+      "alt": [
+        "¿Tienen algo sin carne?",
+        "¿Tienen opciones veganas?"
+      ]
+    },
+    {
+      "id": "mx-din-08",
+      "scene": "dining",
+      "text": "¿Me regala un vaso de agua natural?",
+      "ja": "お水（普通の水）をいただけますか？",
+      "textbook": "¿Podría traerme un vaso de agua purificada?",
+      "pronunciationTip": "メ レガーラ ウン バソ デ アグア ナトゥラル？",
+      "nuance": "メキシコでは果物ジュース（agua fresca）が定番なので、ただの水は agua natural（または agua embotellada＝ペットボトル水）と頼もう。",
+      "casual": 1,
+      "alt": [
+        "Un agua embotellada, por favor. (ボトルの水)",
+        "¿Me trae otro café, por favor? (コーヒーもう一杯)"
+      ]
+    },
+    {
+      "id": "mx-din-09",
+      "scene": "dining",
+      "text": "¿Me lo puede poner para llevar?",
+      "ja": "持ち帰り用にしてもらえますか？",
+      "textbook": "¿Podría empacar esto para llevar, por favor?",
+      "pronunciationTip": "メ ロ プエデ ポネール パラ ジェバール？",
+      "nuance": "食べきれないときも、タコス屋でテイクアウトしたいときも使える最強フレーズ。",
+      "casual": 1,
+      "alt": [
+        "¿Me da un recipiente para llevar?",
+        "Para llevar, por favor."
+      ]
+    },
+    {
+      "id": "mx-din-10",
+      "scene": "dining",
+      "text": "Disculpe, creo que hay un error en la cuenta.",
+      "ja": "すみません、お会計に間違いがあるようです",
+      "textbook": "Perdón, me parece que la cuenta tiene un error.",
+      "pronunciationTip": "ディスクルペ、クレオ ケ アイ ウン エロール エン ラ クエンタ",
+      "nuance": "Disculpe（すみません）＋ creo que（〜だと思うのですが）で角を立てずに確認できる大人の表現。",
+      "casual": 1,
+      "alt": [
+        "¿Me puede revisar la cuenta, por favor?",
+        "Esto no lo pedimos. (これは頼んでいません)"
+      ]
+    },
+    {
+      "id": "mx-shp-01",
+      "scene": "shopping",
+      "text": "¿Me lo puedo probar?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "¿Puedo probarme esta prenda?",
+      "pronunciationTip": "メ ロ プエド プロバール？",
+      "nuance": "ショッピングモールや市場の服屋で試着をお願いする定番表現。靴など複数なら ¿Me los puedo probar?。",
+      "casual": 1,
+      "alt": [
+        "¿Puedo probarme esto?",
+        "¿Me los puedo probar? (靴など複数)"
+      ]
+    },
+    {
+      "id": "mx-shp-02",
+      "scene": "shopping",
+      "text": "¿Dónde están los probadores?",
+      "ja": "試着室はどこですか？",
+      "textbook": "¿Podría indicarme dónde se ubican los probadores?",
+      "pronunciationTip": "ドンデ エスタン ロス プロバドーレス？",
+      "nuance": "試着室は probadores。店内で店員さんにすぐ聞ける一言。",
+      "casual": 1,
+      "alt": [
+        "¿Dónde está el probador?",
+        "¿Dónde me lo puedo medir? (メキシコでは試着に medirse も使う)"
+      ]
+    },
+    {
+      "id": "mx-shp-03",
+      "scene": "shopping",
+      "text": "¿Tiene una talla más chica?",
+      "ja": "もう少し小さいサイズはありますか？",
+      "textbook": "¿Cuenta con este artículo en una talla más pequeña?",
+      "pronunciationTip": "ティエネ ウナ タージャ マス チカ？",
+      "nuance": "メキシコでは「小さい」を chico / chica（チコ・チカ）と言うのが超ネイティブ！大きいサイズは más grande。",
+      "casual": 1,
+      "alt": [
+        "¿Tiene una talla más grande? (大きめ)",
+        "¿Lo tiene en talla mediana? (Mサイズはありますか？)"
+      ]
+    },
+    {
+      "id": "mx-shp-04",
+      "scene": "shopping",
+      "text": "¿Esto está en oferta?",
+      "ja": "これはセール品ですか？",
+      "textbook": "¿Este producto tiene algún descuento?",
+      "pronunciationTip": "エスト エスタ エン オフェルタ？",
+      "nuance": "メキシコではセール・特売を en oferta や con descuento と表現する。",
+      "casual": 1,
+      "alt": [
+        "¿Tiene descuento?",
+        "¿Cuál es el precio ya con descuento? (割引後の価格は？)"
+      ]
+    },
+    {
+      "id": "mx-shp-05",
+      "scene": "shopping",
+      "text": "¿Manejan devolución de impuestos para turistas?",
+      "ja": "観光客向けの免税手続きは対応していますか？",
+      "textbook": "¿Participan en el programa de reembolso de IVA para turistas?",
+      "pronunciationTip": "マネハン デボルシオン デ インプエストス パラ トゥリスタス？",
+      "nuance": "メキシコの免税制度は Taxback が代表的。対応店（デパート等）でパスポートと搭乗券を提示して申請しよう。",
+      "casual": 1,
+      "alt": [
+        "¿Tienen servicio de Tax Free?",
+        "¿Puedo tramitar el Taxback aquí?"
+      ]
+    },
+    {
+      "id": "mx-shp-06",
+      "scene": "shopping",
+      "text": "¿Me lo puede envolver para regalo?",
+      "ja": "ギフト用に包んでもらえますか？",
+      "textbook": "¿Sería tan amable de envolver este artículo para regalo?",
+      "pronunciationTip": "メ ロ プエデ エンボルベール パラ レガーロ？",
+      "nuance": "お土産やプレゼントを買うときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "¿Tienen envoltura de regalo?",
+        "Es para regalo, por favor."
+      ]
+    },
+    {
+      "id": "mx-shp-07",
+      "scene": "shopping",
+      "text": "¿Me regala una bolsita, por favor?",
+      "ja": "袋をもらえますか？",
+      "textbook": "¿Podría proporcionarme una bolsa?",
+      "pronunciationTip": "メ レガーラ ウナ ボルシタ、ポル ファボール？",
+      "nuance": "bolsa に縮小辞を付けた bolsita（ボルシタ）＋ regala を使うと、一気にメキシコ現地の優しい響きになる！",
+      "casual": 1,
+      "alt": [
+        "¿Me da una bolsa, por favor?",
+        "Así está bien, sin bolsa, gracias. (袋いりません)"
+      ]
+    },
+    {
+      "id": "mx-shp-08",
+      "scene": "shopping",
+      "text": "¿Se puede devolver si no me queda?",
+      "ja": "サイズが合わなければ返品できますか？",
+      "textbook": "¿Es posible hacer una devolución si la talla no es correcta?",
+      "pronunciationTip": "セ プエデ デボルベール シ ノ メ ケダ？",
+      "nuance": "si no me queda（合わなければ）は服や靴を買う前の鉄板確認フレーズ。",
+      "casual": 1,
+      "alt": [
+        "¿Cuál es la política de cambios y devoluciones?",
+        "¿Tiene cambio? (交換できますか？)"
+      ]
+    },
+    {
+      "id": "mx-shp-09",
+      "scene": "shopping",
+      "text": "Quisiera cambiar esto, por favor.",
+      "ja": "これを交換したいです",
+      "textbook": "Deseo realizar el cambio de este artículo.",
+      "pronunciationTip": "キシエラ カンビアール エスト、ポル ファボール",
+      "nuance": "Quisiera（〜したいのですが）はメキシコでよく使われる上品で丁寧な表現。",
+      "casual": 1,
+      "alt": [
+        "¿Lo puedo cambiar por otra talla?",
+        "Quisiera hacer una devolución. (返品希望)"
+      ]
+    },
+    {
+      "id": "mx-shp-10",
+      "scene": "shopping",
+      "text": "¿Me da mi ticket, por favor?",
+      "ja": "レシートをもらえますか？",
+      "textbook": "¿Podría entregarme el comprobante de compra?",
+      "pronunciationTip": "メ ダ ミ ティケ、ポル ファボール？",
+      "nuance": "メキシコではレシートを ticket や recibo、小さな店では nota（ノタ）とも呼ぶ。",
+      "casual": 1,
+      "alt": [
+        "¿Me puede dar un recibo?",
+        "¿Me regala mi nota, por favor?"
+      ]
+    },
+    {
+      "id": "mx-sgt-01",
+      "scene": "sightseeing",
+      "text": "Dos boletos de adulto, por favor.",
+      "ja": "大人2枚お願いします",
+      "textbook": "Quisiera comprar dos entradas para adulto.",
+      "pronunciationTip": "ドス ボレトス デ アドゥルト、ポル ファボール",
+      "nuance": "テオティワカン遺跡や国立人類学博物館などの窓口でそのまま使える。子どもは niño、学生は estudiante。",
+      "casual": 1,
+      "alt": [
+        "Dos boletos, por favor.",
+        "Un adulto y un niño, por favor."
+      ]
+    },
+    {
+      "id": "mx-sgt-02",
+      "scene": "sightseeing",
+      "text": "¿Cuánto tiempo hay de fila?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "¿Cuál es el tiempo aproximado de espera?",
+      "pronunciationTip": "クアント ティエンポ アイ デ フィラ？",
+      "nuance": "メキシコでは行列のことを la fila（フィラ）と呼ぶ（スペインは la cola）。人気スポットやレストランで大活躍。",
+      "casual": 1,
+      "alt": [
+        "¿Está muy larga la fila? (行列長いですか？)",
+        "¿Como cuánto tardan en pasar?"
+      ]
+    },
+    {
+      "id": "mx-sgt-03",
+      "scene": "sightseeing",
+      "text": "¿Se pueden comprar boletos en línea?",
+      "ja": "オンラインでチケットを買えますか？",
+      "textbook": "¿Es posible adquirir los boletos por internet?",
+      "pronunciationTip": "セ プエデン コンプラール ボレトス エン リネア？",
+      "nuance": "フリーダ・カーロ美術館など事前オンライン予約が必須の施設も多いので要チェック！",
+      "casual": 1,
+      "alt": [
+        "¿Necesito reservación previa?",
+        "¿Todavía hay boletos para hoy? (当日券はありますか？)"
+      ]
+    },
+    {
+      "id": "mx-sgt-04",
+      "scene": "sightseeing",
+      "text": "¿A qué hora cierran?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "¿Cuál es el horario de cierre?",
+      "pronunciationTip": "ア ケ オラ シエラン？",
+      "nuance": "遺跡・美術館・市場どこでも使える定番。メキシコの多くの美術館は月曜休館なので曜日確認も大事！",
+      "casual": 1,
+      "alt": [
+        "¿Hasta qué hora está abierto?",
+        "¿A qué hora es el último acceso? (最終入場)"
+      ]
+    },
+    {
+      "id": "mx-sgt-05",
+      "scene": "sightseeing",
+      "text": "¿Tienen audioguía en japonés?",
+      "ja": "日本語の音声ガイドはありますか？",
+      "textbook": "¿Cuentan con audioguías en idioma japonés?",
+      "pronunciationTip": "ティエネン アウディオギア エン ハポネス？",
+      "nuance": "博物館や遺跡で展示をもっと楽しむための一言。英語なら en inglés に変えよう。",
+      "casual": 1,
+      "alt": [
+        "¿Hay audioguía?",
+        "¿Tienen un mapa en japonés? (日本語マップ)"
+      ]
+    },
+    {
+      "id": "mx-sgt-06",
+      "scene": "sightseeing",
+      "text": "¿Se pueden tomar fotos aquí?",
+      "ja": "ここで写真を撮ってもいいですか？",
+      "textbook": "¿Está permitido tomar fotografías en este lugar?",
+      "pronunciationTip": "セ プエデン トマール フォトス アキ？",
+      "nuance": "メキシコでは「写真を撮る」は tomar fotos（スペイン本土は hacer fotos）。教会や美術館で確認しよう。",
+      "casual": 1,
+      "alt": [
+        "¿Puedo tomar una foto?",
+        "¿Se puede sin flash? (フラッシュなしならOK？)"
+      ]
+    },
+    {
+      "id": "mx-sgt-07",
+      "scene": "sightseeing",
+      "text": "¿Dónde está la entrada?",
+      "ja": "入口はどこですか？",
+      "textbook": "¿Podría indicarme dónde se encuentra el acceso?",
+      "pronunciationTip": "ドンデ エスタ ラ エントラーダ？",
+      "nuance": "広い遺跡や公園で入口を探すときの一言。出口なら ¿Dónde está la salida?。",
+      "casual": 1,
+      "alt": [
+        "¿Por dónde se entra?",
+        "¿Dónde está la salida? (出口)"
+      ]
+    },
+    {
+      "id": "mx-sgt-08",
+      "scene": "sightseeing",
+      "text": "Disculpe, ¿dónde está el baño?",
+      "ja": "すみません、お手洗いはどこですか？",
+      "textbook": "¿Podría indicarme dónde se encuentran los sanitarios?",
+      "pronunciationTip": "ディスクルペ、ドンデ エスタ エル バーニョ？",
+      "nuance": "メキシコではトイレは el baño（バーニョ）が圧倒的定番。有料トイレ（5〜10ペソ程度）も多いので小銭があると安心。",
+      "casual": 1,
+      "alt": [
+        "¿Tienen baño?",
+        "¿Por dónde quedan los baños?"
+      ]
+    },
+    {
+      "id": "mx-sgt-09",
+      "scene": "sightseeing",
+      "text": "¿Puedo salir y volver a entrar?",
+      "ja": "一度出て再入場できますか？",
+      "textbook": "¿Mi boleto permite el reingreso después de salir?",
+      "pronunciationTip": "プエド サリール イ ボルベール ア エントラール？",
+      "nuance": "美術館やイベント会場から一度出て戻れるか確認するときの一言。",
+      "casual": 1,
+      "alt": [
+        "¿Se permite el reingreso?",
+        "¿Me sirve el mismo boleto si regreso más tarde?"
+      ]
+    },
+    {
+      "id": "mx-sgt-10",
+      "scene": "sightseeing",
+      "text": "¿Nos podría tomar otra foto, por favor?",
+      "ja": "もう一枚撮ってもらえますか？",
+      "textbook": "¿Sería tan amable de tomarnos una fotografía más?",
+      "pronunciationTip": "ノス ポドリア トマール オトラ フォト、ポル ファボール？",
+      "nuance": "写真を撮ってもらったあと、もう一枚頼みたいときに笑顔で言える丁寧フレーズ。",
+      "casual": 1,
+      "alt": [
+        "¿Una más, por favor?",
+        "¿Otra en vertical, por favor? (縦でもう一枚)"
+      ]
+    },
+    {
+      "id": "mx-med-01",
+      "scene": "medical",
+      "text": "No me siento bien.",
+      "ja": "体調がよくありません",
+      "textbook": "Me siento mal de salud.",
+      "pronunciationTip": "ノ メ シエント ビエン",
+      "nuance": "メキシコで体調不良を伝える最も自然な第一声。高地（メキシコシティは標高約2,240m）での高山病気味なときにも。",
+      "casual": 1,
+      "alt": [
+        "Me siento mal.",
+        "Ando un poco mal de salud."
+      ]
+    },
+    {
+      "id": "mx-med-02",
+      "scene": "medical",
+      "text": "Me duele mucho la cabeza.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "Tengo un dolor de cabeza muy fuerte.",
+      "pronunciationTip": "メ ドゥエレ ムーチョ ラ カベサ",
+      "nuance": "Me duele + 部位 で「〜が痛い」。喉は la garganta、歯は la muela、腰は la espalda。",
+      "casual": 1,
+      "alt": [
+        "Tengo mucho dolor de cabeza.",
+        "Me duele la garganta. (喉が痛い)"
+      ]
+    },
+    {
+      "id": "mx-med-03",
+      "scene": "medical",
+      "text": "Creo que tengo calentura.",
+      "ja": "熱があるみたいです",
+      "textbook": "Creo que tengo fiebre.",
+      "pronunciationTip": "クレオ ケ テンゴ カレントゥラ",
+      "nuance": "メキシコ現地では「熱」を fiebre だけでなく calentura（カレントゥラ）と言うのが超日常的！両方通じる。",
+      "casual": 2,
+      "alt": [
+        "Creo que tengo fiebre.",
+        "Tengo escalofríos. (寒気がします)"
+      ]
+    },
+    {
+      "id": "mx-med-04",
+      "scene": "medical",
+      "text": "Me duele el estómago.",
+      "ja": "お腹が痛いです",
+      "textbook": "Tengo dolor estomacal.",
+      "pronunciationTip": "メ ドゥエレ エル エストマゴ",
+      "nuance": "旅先で屋台や水が合わなかったときの必須表現。口語では Me duele la panza.（パンサ＝お腹）もよく聞く。",
+      "casual": 1,
+      "alt": [
+        "Me duele la panza. (お腹が痛い・口語)",
+        "Tengo diarrea. (下痢をしています)"
+      ]
+    },
+    {
+      "id": "mx-med-05",
+      "scene": "medical",
+      "text": "Tengo náuseas.",
+      "ja": "吐き気がします",
+      "textbook": "Siento ganas de vomitar.",
+      "pronunciationTip": "テンゴ ナウセアス",
+      "nuance": "食あたりや高山病、乗り物酔いで気持ち悪いときに病院や薬局で正確に伝わる表現。めまいは Estoy mareado/a。",
+      "casual": 1,
+      "alt": [
+        "Tengo ganas de vomitar.",
+        "Me siento mareado. (めまいがします・女性はmareada)"
+      ]
+    },
+    {
+      "id": "mx-med-06",
+      "scene": "medical",
+      "text": "¿Tiene algo para la gripa?",
+      "ja": "風邪に効く薬はありますか？",
+      "textbook": "¿Me puede recomendar un medicamento para el resfriado?",
+      "pronunciationTip": "ティエネ アルゴ パラ ラ グリパ？",
+      "nuance": "メキシコでは風邪を la gripa（グリパ）と言うのが圧倒的定番！薬局（Farmacia）でそのまま相談できる。",
+      "casual": 1,
+      "alt": [
+        "¿Qué me recomienda para el dolor de estómago?",
+        "Necesito algo para el dolor de cabeza. (頭痛薬)"
+      ]
+    },
+    {
+      "id": "mx-med-07",
+      "scene": "medical",
+      "text": "¿Cada cuántas horas me lo tomo?",
+      "ja": "何時間おきに飲めばいいですか？",
+      "textbook": "¿Cuál es la dosis indicada para este medicamento?",
+      "pronunciationTip": "カダ クアンタス オラス メ ロ トモ？",
+      "nuance": "メキシコの薬局では医師が併設（Consultorio）されていることも多い。飲み方と量はしっかり確認しよう。",
+      "casual": 1,
+      "alt": [
+        "¿Cuántas pastillas al día?",
+        "¿Se toma después de comer? (食後に飲みますか？)"
+      ]
+    },
+    {
+      "id": "mx-med-08",
+      "scene": "medical",
+      "text": "Necesito ver a un doctor.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "Requiero una consulta médica.",
+      "pronunciationTip": "ネセシト ベール ア ウン ドクトール",
+      "nuance": "メキシコでは doctor が最も一般的。ホテルのフロントで近くの病院（hospital）やクリニックを案内してもらおう。",
+      "casual": 1,
+      "alt": [
+        "¿Hay un hospital cerca de aquí?",
+        "¿Puede llamar a un doctor?"
+      ]
+    },
+    {
+      "id": "mx-med-09",
+      "scene": "medical",
+      "text": "¿Dónde está la farmacia más cercana?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "¿Podría indicarme dónde queda la farmacia más próxima?",
+      "pronunciationTip": "ドンデ エスタ ラ ファルマシア マス セルカナ？",
+      "nuance": "メキシコは Farmacias del Ahorro や Farmacias Benavides など24時間営業のチェーン薬局も多い。",
+      "casual": 1,
+      "alt": [
+        "¿Hay una farmacia por aquí?",
+        "¿Hay alguna farmacia abierta las 24 horas?"
+      ]
+    },
+    {
+      "id": "mx-med-10",
+      "scene": "medical",
+      "text": "Tengo seguro de viajero.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "Cuento con un seguro médico de viaje internacional.",
+      "pronunciationTip": "テンゴ セグロ デ ビアヘロ",
+      "nuance": "メキシコでは海外旅行保険を seguro de viajero / seguro de viaje と言う。保険会社提出用の領収書は factura。",
+      "casual": 1,
+      "alt": [
+        "Aquí está mi póliza de seguro.",
+        "Necesito factura para mi seguro."
+      ]
+    },
+    {
+      "id": "mx-emg-01",
+      "scene": "emergency",
+      "text": "¡Ayuda! ¡Llamen a la policía!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "¡Auxilio! Por favor, llamen inmediatamente a la policía.",
+      "pronunciationTip": "アジュダ！ジャメン ア ラ ポリシア！（大きな声ではっきり）",
+      "nuance": "メキシコの緊急通報番号は 911（警察・救急・消防すべて共通）。危険を感じたら迷わず叫ぼう。",
+      "casual": 2,
+      "alt": [
+        "¡Auxilio, por favor! (助けて！)",
+        "¡Marquen al 911! (911にかけて！)"
+      ]
+    },
+    {
+      "id": "mx-emg-02",
+      "scene": "emergency",
+      "text": "¡Necesito una ambulancia!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Por favor, soliciten una ambulancia de inmediato.",
+      "pronunciationTip": "ネセシト ウナ アンブランシア！",
+      "nuance": "急病やケガのときの最優先フレーズ。メキシコでは電話を「かける」に marcar もよく使う。",
+      "casual": 2,
+      "alt": [
+        "¡Llamen a una ambulancia!",
+        "¡Es una emergencia médica!"
+      ]
+    },
+    {
+      "id": "mx-emg-03",
+      "scene": "emergency",
+      "text": "Me robaron la cartera.",
+      "ja": "財布を盗まれました",
+      "textbook": "Fui víctima del robo de mi cartera.",
+      "pronunciationTip": "メ ロバロン ラ カルテラ",
+      "nuance": "メキシコでは点過去 Me robaron 〜 が自然。スマホなら el celular、バッグなら la bolsa / la mochila。",
+      "casual": 1,
+      "alt": [
+        "Me robaron el celular. (スマホを盗まれました)",
+        "Necesito levantar una denuncia. (被害届を出したいです)"
+      ]
+    },
+    {
+      "id": "mx-emg-04",
+      "scene": "emergency",
+      "text": "Perdí mi pasaporte.",
+      "ja": "パスポートをなくしました",
+      "textbook": "Extravié mi pasaporte.",
+      "pronunciationTip": "ペルディ ミ パサポルテ",
+      "nuance": "紛失に気づいた瞬間にホテル・空港・警察へ伝える緊急表現。すぐに大使館へ連絡して帰国手続きを確認しよう。",
+      "casual": 1,
+      "alt": [
+        "No encuentro mi pasaporte.",
+        "Se me perdió mi pasaporte."
+      ]
+    },
+    {
+      "id": "mx-emg-05",
+      "scene": "emergency",
+      "text": "Olvidé mi celular en el taxi.",
+      "ja": "タクシーにスマホを忘れました",
+      "textbook": "Dejé olvidado mi teléfono celular dentro del taxi.",
+      "pronunciationTip": "オルビデ ミ セルラール エン エル タクシ",
+      "nuance": "メキシコではスマホは el celular（セルラール）。メトロなら en el metro、レストランなら en el restaurante。",
+      "casual": 1,
+      "alt": [
+        "Se me quedó mi celular en el Uber.",
+        "Olvidé mi bolsa en el camión. (バスにバッグを忘れました)"
+      ]
+    },
+    {
+      "id": "mx-emg-06",
+      "scene": "emergency",
+      "text": "¿Dónde está la oficina de objetos perdidos?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "¿Podría indicarme dónde se reportan los objetos extraviados?",
+      "pronunciationTip": "ドンデ エスタ ラ オフィシナ デ オブヘトス ペルディドス？",
+      "nuance": "空港・バスターミナル・美術館・ショッピングモールで落とし物を探すときの定番。",
+      "casual": 1,
+      "alt": [
+        "¿Alguien entregó un celular?",
+        "¿Dónde puedo preguntar por algo que perdí?"
+      ]
+    },
+    {
+      "id": "mx-emg-07",
+      "scene": "emergency",
+      "text": "No pasa mi tarjeta.",
+      "ja": "カードが通りません",
+      "textbook": "El pago con mi tarjeta fue rechazado.",
+      "pronunciationTip": "ノ パサ ミ タルヘタ",
+      "nuance": "決済端末エラーや海外利用ロックのときの自然な一言。別のカードを試すなら Intento con otra tarjeta.。",
+      "casual": 2,
+      "alt": [
+        "Me rechazó la tarjeta.",
+        "Déjeme intentar con otra tarjeta."
+      ]
+    },
+    {
+      "id": "mx-emg-08",
+      "scene": "emergency",
+      "text": "Me quedé sin pila.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "Se agotó la batería de mi teléfono celular.",
+      "pronunciationTip": "メ ケデ シン ピラ",
+      "nuance": "メキシコ現地ではスマホのバッテリーを pila（ピラ）と呼ぶのが超ネイティブ！カフェやホテルで充電を頼む表現とセットで覚えよう。",
+      "casual": 2,
+      "alt": [
+        "Ya no tengo batería en mi celular.",
+        "¿Puedo cargar mi celular aquí?"
+      ]
+    },
+    {
+      "id": "mx-emg-09",
+      "scene": "emergency",
+      "text": "¿Me presta su teléfono para hacer una llamada?",
+      "ja": "電話を借りてもいいですか？",
+      "textbook": "¿Podría prestarme su teléfono para comunicarme?",
+      "pronunciationTip": "メ プレスタ ス テレフォノ パラ アセール ウナ ジャマーダ？",
+      "nuance": "スマホ紛失や充電切れのときにホテルやお店で連絡手段を借りる一言。緊急時は Es una emergencia. を添えて。",
+      "casual": 1,
+      "alt": [
+        "¿Puedo hacer una llamada rápida?",
+        "Es una emergencia, ¿me podría prestar un teléfono?"
+      ]
+    },
+    {
+      "id": "mx-emg-10",
+      "scene": "emergency",
+      "text": "Necesito comunicarme con la embajada de Japón.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "Debo ponerme en contacto con la Embajada de Japón en México.",
+      "pronunciationTip": "ネセシト コムニカルメ コン ラ エンバハーダ デ ハポン",
+      "nuance": "メキシコシティ（レフォルマ通り）に日本大使館、レオンに総領事館（el consulado de Japón）がある。",
+      "casual": 1,
+      "alt": [
+        "¿Dónde está la embajada de Japón?",
+        "¿Me ayuda a marcar al consulado de Japón?"
+      ]
+    }
+  ]
+}

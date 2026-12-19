@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "チェックイン・入国審査・乗継・荷物トラブルまで空港で即役立つフランス語"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "タクシー・メトロ・RER・バス・乗り換えをスムーズにこなす移動フレーズ"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、部屋のトラブル対応まで頼れる表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "席の案内・アレルギー伝達・細かい注文をスマートにこなすフランス語"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "試着・サイズ確認・免税（détaxe）手続き・返品交換まで安心のショッピング表現"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "美術館のチケット購入・待ち時間・営業時間・写真撮影など観光地で使える定番"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・薬局での相談・受診と保険まで体調不良時のサバイバルフランス語"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・決済エラー・緊急通報など万が一のときに命を守るフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "fr-air-01",
+      "scene": "airport",
+      "text": "Bonjour, je voudrais m'enregistrer, s'il vous plaît.",
+      "ja": "こんにちは、チェックインをお願いします",
+      "textbook": "Je souhaite procéder à l'enregistrement de mon vol.",
+      "pronunciationTip": "ボンジュール、ジュ ヴドレ マンルジストレ、シル ヴ プレ",
+      "nuance": "フランスではまず Bonjour を添えるのが大前提。カウンターでパスポートを出しながら言えばスムーズ。",
+      "casual": 1,
+      "alt": [
+        "C'est ici pour l'enregistrement ? (チェックインはここですか？)",
+        "Je viens m'enregistrer pour Tokyo. (東京便のチェックインです)"
+      ]
+    },
+    {
+      "id": "fr-air-02",
+      "scene": "airport",
+      "text": "Une place côté hublot, si possible.",
+      "ja": "できれば窓側の席でお願いします",
+      "textbook": "Je préférerais un siège près du hublot si disponible.",
+      "pronunciationTip": "ユヌ プラス コテ ユブロ、シ ポシブル",
+      "nuance": "飛行機の窓側は côté hublot、通路側は côté couloir（コテ クルワール）。電車の窓側は côté fenêtre を使う。",
+      "casual": 1,
+      "alt": [
+        "Est-ce que je pourrais avoir un hublot ?",
+        "Côté couloir, s'il vous plaît. (通路側)"
+      ]
+    },
+    {
+      "id": "fr-air-03",
+      "scene": "airport",
+      "text": "Je suis ici pour le tourisme.",
+      "ja": "観光で来ました",
+      "textbook": "Le motif de mon séjour est le tourisme.",
+      "pronunciationTip": "ジュ スイ ズィシ プール ル トゥリスム（suis iciがリエゾン）",
+      "nuance": "入国審査で滞在目的を聞かれたときの定番回答。仕事なら pour le travail / pour affaires に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Je suis en vacances. (休暇で来ました)",
+        "C'est pour le tourisme. (観光です)"
+      ]
+    },
+    {
+      "id": "fr-air-04",
+      "scene": "airport",
+      "text": "Je reste cinq jours.",
+      "ja": "5日間滞在します",
+      "textbook": "La durée de mon séjour est de cinq jours.",
+      "pronunciationTip": "ジュ レスト サンク ジュール",
+      "nuance": "入国審査で「どのくらい滞在しますか？」と聞かれたときの即答フレーズ。1週間なら une semaine（ユヌ スメンヌ）。",
+      "casual": 1,
+      "alt": [
+        "Je reste une semaine. (1週間滞在します)",
+        "Environ cinq jours. (5日ほどです)"
+      ]
+    },
+    {
+      "id": "fr-air-05",
+      "scene": "airport",
+      "text": "Où est la livraison des bagages ?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Pourriez-vous m'indiquer où récupérer mes bagages en soute ?",
+      "pronunciationTip": "ウ エ ラ リヴレゾン デ バガージュ？",
+      "nuance": "シャルル・ド・ゴール空港など広い空港でターンテーブルを探すときの定番。案内表示も Livraison bagages と書かれている。",
+      "casual": 1,
+      "alt": [
+        "Où est-ce qu'on récupère les bagages ?",
+        "C'est par où, les bagages ?"
+      ]
+    },
+    {
+      "id": "fr-air-06",
+      "scene": "airport",
+      "text": "Quelle est la porte d'embarquement ?",
+      "ja": "搭乗ゲートはどこですか？",
+      "textbook": "De quelle porte mon vol part-il ?",
+      "pronunciationTip": "ケレ ラ ポルト ダンバルクマン？（Quelle estがつながってケレ）",
+      "nuance": "搭乗券を見せながらスタッフに確認する定番表現。porte の後ろに番号が続く。",
+      "casual": 1,
+      "alt": [
+        "Où est la porte douze ?",
+        "C'est quelle porte pour ce vol ?"
+      ]
+    },
+    {
+      "id": "fr-air-07",
+      "scene": "airport",
+      "text": "J'ai une correspondance.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "Je dois prendre un vol en correspondance.",
+      "pronunciationTip": "ジェ ユヌ コレスポンダンス",
+      "nuance": "乗り継ぎ時間がタイトなときや、保安検査で急いでいる事情を伝えるときに大活躍する重要語 correspondance。",
+      "casual": 1,
+      "alt": [
+        "Où sont les correspondances ? (乗り継ぎはどこですか？)",
+        "J'ai une correspondance serrée. (乗り継ぎ時間が短いです)"
+      ]
+    },
+    {
+      "id": "fr-air-08",
+      "scene": "airport",
+      "text": "Mon vol a été retardé.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "Le départ de mon avion a subi un retard.",
+      "pronunciationTip": "モン ヴォル ア エテ ルタルデ",
+      "nuance": "空港カウンターやホテルへの連絡で遅れる理由を伝える必須表現。欠航は annulé（アニュレ）。",
+      "casual": 1,
+      "alt": [
+        "Mon vol a du retard. (便が遅れています)",
+        "Mon vol a été annulé. (欠航になりました)"
+      ]
+    },
+    {
+      "id": "fr-air-09",
+      "scene": "airport",
+      "text": "Ma valise n'est pas arrivée.",
+      "ja": "スーツケースが出てきませんでした",
+      "textbook": "Mon bagage enregistré ne se trouve pas sur le tapis.",
+      "pronunciationTip": "マ ヴァリーズ ネ パ アリヴェ",
+      "nuance": "ターンテーブルで荷物が見つからないとき、手荷物カウンター（Bagages perdus）でそのまま使える自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Je ne trouve pas ma valise.",
+        "Mon bagage a été perdu."
+      ]
+    },
+    {
+      "id": "fr-air-10",
+      "scene": "airport",
+      "text": "Il y a du Wi-Fi gratuit ici ?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Est-ce que cet aéroport dispose d'un réseau Wi-Fi gratuit ?",
+      "pronunciationTip": "イリヤ デュ ウィフィ グラテュイ イシ？（フランス語はウィフィ）",
+      "nuance": "フランス語では Wi-Fi を「ウィフィ」と発音するのがポイント！空港でもカフェでもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Est-ce qu'il y a le Wi-Fi gratuit ?",
+        "Comment on se connecte au Wi-Fi ?"
+      ]
+    },
+    {
+      "id": "fr-trn-01",
+      "scene": "transit",
+      "text": "À cette adresse, s'il vous plaît.",
+      "ja": "この住所までお願いします",
+      "textbook": "Veuillez me conduire à cette adresse.",
+      "pronunciationTip": "ア セット アドレス、シル ヴ プレ",
+      "nuance": "タクシーに乗ったあと、スマホ画面やホテルのカードを見せながら伝える最短フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Pouvez-vous m'emmener ici ?",
+        "Je vais à cet hôtel, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-trn-02",
+      "scene": "transit",
+      "text": "Vous pouvez me déposer ici ?",
+      "ja": "ここで降ろしてもらえますか？",
+      "textbook": "Pourriez-vous vous arrêter ici afin que je descende ?",
+      "pronunciationTip": "ヴ プヴェ ム デポゼ イシ？",
+      "nuance": "タクシーやUberで「ここで大丈夫です」と降車場所を伝えるときのフランス人定番表現。",
+      "casual": 1,
+      "alt": [
+        "Juste ici, c'est parfait, merci.",
+        "Vous pouvez vous arrêter là."
+      ]
+    },
+    {
+      "id": "fr-trn-03",
+      "scene": "transit",
+      "text": "Ce train va bien au centre-ville ?",
+      "ja": "この電車は中心街に行きますか？",
+      "textbook": "Ce train est-il à destination du centre-ville ?",
+      "pronunciationTip": "ス トラン ヴァ ビヤン オ サントル ヴィル？",
+      "nuance": "bien を入れると「〜で合ってますよね？」という確認のニュアンスが出て超自然。パリのRERなどで行き先確認に大活躍。",
+      "casual": 1,
+      "alt": [
+        "C'est bien le train pour Paris ?",
+        "Ce bus s'arrête à la gare ?"
+      ]
+    },
+    {
+      "id": "fr-trn-04",
+      "scene": "transit",
+      "text": "Quelle ligne je dois prendre ?",
+      "ja": "どの路線に乗ればいいですか？",
+      "textbook": "Quelle ligne de métro dois-je emprunter ?",
+      "pronunciationTip": "ケル リーニュ ジュ ドワ プランドル？",
+      "nuance": "パリ・メトロのように路線が多い街で駅員さんや現地の人にサッと聞ける実用口語。",
+      "casual": 2,
+      "alt": [
+        "C'est quelle ligne pour le Louvre ?",
+        "C'est sur quel quai ? (何番ホームですか？)"
+      ]
+    },
+    {
+      "id": "fr-trn-05",
+      "scene": "transit",
+      "text": "Où est-ce que je dois changer ?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "À quelle station dois-je effectuer la correspondance ?",
+      "pronunciationTip": "ウ エス ク ジュ ドワ シャンジェ？",
+      "nuance": "メトロや電車の乗り換え駅を聞く定番表現。changer 一語で「乗り換える」が通じる。",
+      "casual": 1,
+      "alt": [
+        "Je change à quelle station ?",
+        "Il faut changer ou c'est direct ? (乗り換え必要？直通？)"
+      ]
+    },
+    {
+      "id": "fr-trn-06",
+      "scene": "transit",
+      "text": "C'est bien ici que je descends ?",
+      "ja": "ここで降りて合っていますか？",
+      "textbook": "Est-ce le bon arrêt pour descendre ?",
+      "pronunciationTip": "セ ビヤン イシ ク ジュ デサン？",
+      "nuance": "バスや電車を降りる直前に運転手や隣の人に確認する自然な一言。",
+      "casual": 1,
+      "alt": [
+        "C'est le bon arrêt ?",
+        "Je descends au prochain arrêt ? (次で降りますか？)"
+      ]
+    },
+    {
+      "id": "fr-trn-07",
+      "scene": "transit",
+      "text": "On peut y aller à pied d'ici ?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Est-il possible de s'y rendre à pied depuis ici ?",
+      "pronunciationTip": "オン プ イ アレ ア ピエ ディシ？",
+      "nuance": "メトロに乗るか歩くか迷ったときの鉄板質問。パリは意外と歩いて回れる距離が多いので重宝する。",
+      "casual": 2,
+      "alt": [
+        "C'est loin à pied ?",
+        "Ça prend combien de temps à pied ? (歩いて何分くらい？)"
+      ]
+    },
+    {
+      "id": "fr-trn-08",
+      "scene": "transit",
+      "text": "C'est par où, s'il vous plaît ?",
+      "ja": "どちらの方向ですか？",
+      "textbook": "Pourriez-vous m'indiquer la direction à suivre ?",
+      "pronunciationTip": "セ パル ウ、シル ヴ プレ？",
+      "nuance": "スマホの地図を見せながら指差しで方向を教えてもらえる、短くて超実用的なパリ定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Je vais dans la bonne direction ? (この方向で合ってますか？)",
+        "Vous pouvez me montrer sur la carte ?"
+      ]
+    },
+    {
+      "id": "fr-trn-09",
+      "scene": "transit",
+      "text": "Le bus passe toutes les combien ?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "Quelle est la fréquence de passage des bus ?",
+      "pronunciationTip": "ル ビュス パス トゥット レ コンビヤン？",
+      "nuance": "フランス人が日常でよく使う「何分おきに来る？」の自然な聞き方。",
+      "casual": 2,
+      "alt": [
+        "Le prochain bus arrive quand ?",
+        "Il y a un bus toutes les combien de minutes ?"
+      ]
+    },
+    {
+      "id": "fr-trn-10",
+      "scene": "transit",
+      "text": "Il faut acheter un ticket avant ?",
+      "ja": "先に切符を買う必要がありますか？",
+      "textbook": "Dois-je me procurer un titre de transport avant de monter ?",
+      "pronunciationTip": "イル フォ アシュテ アン ティケ アヴァン？",
+      "nuance": "乗車前に券売機やNavigoカードで買うべきか、車内で買えるか確認するときの一言。",
+      "casual": 1,
+      "alt": [
+        "Où est-ce qu'on achète les tickets ?",
+        "On peut payer dans le bus ?"
+      ]
+    },
+    {
+      "id": "fr-htl-01",
+      "scene": "hotel",
+      "text": "Bonjour, j'ai une réservation.",
+      "ja": "こんにちは、予約しています",
+      "textbook": "J'ai réservé une chambre dans votre établissement.",
+      "pronunciationTip": "ボンジュール、ジェ ユヌ レゼルヴァシオン",
+      "nuance": "ホテルのフロントに着いたらまずこの一言。続けて à mon nom（私の名前で）や予約画面を見せればスムーズ。",
+      "casual": 1,
+      "alt": [
+        "J'ai réservé une chambre au nom de...",
+        "Je viens faire le check-in."
+      ]
+    },
+    {
+      "id": "fr-htl-02",
+      "scene": "hotel",
+      "text": "Je peux laisser mes bagages ici ?",
+      "ja": "ここに荷物を預けられますか？",
+      "textbook": "Serait-il possible de déposer mes bagages à la réception ?",
+      "pronunciationTip": "ジュ プ レセ メ バガージュ イシ？",
+      "nuance": "チェックイン前・チェックアウト後に観光したいときの定番。フロントで気軽に頼める。",
+      "casual": 1,
+      "alt": [
+        "Vous avez une bagagerie ? (荷物預かり所はありますか？)",
+        "Vous pouvez garder mes valises ?"
+      ]
+    },
+    {
+      "id": "fr-htl-03",
+      "scene": "hotel",
+      "text": "Le check-out est à quelle heure ?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "À quelle heure dois-je libérer la chambre ?",
+      "pronunciationTip": "ル チェックアウト エ タ ケルール？（est àがリエゾン）",
+      "nuance": "フランスのホテルでも check-out はそのまま通じる。もっとフランス語らしく言うなら libérer la chambre（部屋を空ける）。",
+      "casual": 1,
+      "alt": [
+        "À quelle heure faut-il libérer la chambre ?",
+        "Le petit-déjeuner est à quelle heure ? (朝食は何時？)"
+      ]
+    },
+    {
+      "id": "fr-htl-04",
+      "scene": "hotel",
+      "text": "Quel est le mot de passe du Wi-Fi ?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Pourriez-vous me communiquer le code d'accès au Wi-Fi ?",
+      "pronunciationTip": "ケレ ル モ ド パス デュ ウィフィ？",
+      "nuance": "mot de passe がパスワード。ホテルでもカフェでも1日1回は使う超実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "C'est quoi le code du Wi-Fi ?",
+        "Vous pouvez noter le mot de passe ?"
+      ]
+    },
+    {
+      "id": "fr-htl-05",
+      "scene": "hotel",
+      "text": "Un départ tardif, c'est possible ?",
+      "ja": "レイトチェックアウトはできますか？",
+      "textbook": "Serait-il possible de bénéficier d'un départ tardif ?",
+      "pronunciationTip": "アン デパール タルディフ、セ ポシブル？",
+      "nuance": "départ tardif がレイトチェックアウト。夜便のときなどフロントに相談してみよう。",
+      "casual": 1,
+      "alt": [
+        "Est-ce que le late check-out est possible ?",
+        "Je peux garder la chambre une heure de plus ?"
+      ]
+    },
+    {
+      "id": "fr-htl-06",
+      "scene": "hotel",
+      "text": "Ma carte ne marche pas.",
+      "ja": "カードキーが使えません",
+      "textbook": "La carte magnétique de ma chambre ne fonctionne pas.",
+      "pronunciationTip": "マ カルト ヌ マルシュ パ",
+      "nuance": "「〜が動かない・使えない」は ne marche pas が口語の鉄板。磁気不良でフロントへ行くときにすぐ使える。",
+      "casual": 2,
+      "alt": [
+        "Ma clé n'ouvre pas la porte.",
+        "Je suis enfermé dehors. (部屋から閉め出されました)"
+      ]
+    },
+    {
+      "id": "fr-htl-07",
+      "scene": "hotel",
+      "text": "Il n'y a pas d'eau chaude.",
+      "ja": "お湯が出ません",
+      "textbook": "L'eau chaude ne fonctionne pas dans ma salle de bain.",
+      "pronunciationTip": "イル ニャ パ ド ショード",
+      "nuance": "ヨーロッパのクラシックなホテルで意外とあるトラブル。エアコンなら La clim ne marche pas. に変えて使える。",
+      "casual": 1,
+      "alt": [
+        "L'eau chaude ne marche pas.",
+        "La clim ne marche pas. (エアコンが効きません)"
+      ]
+    },
+    {
+      "id": "fr-htl-08",
+      "scene": "hotel",
+      "text": "Je pourrais avoir des serviettes en plus ?",
+      "ja": "タオルを追加でもらえますか？",
+      "textbook": "Pourriez-vous m'apporter des serviettes supplémentaires ?",
+      "pronunciationTip": "ジュ プレ アヴォワール デ セルヴィエット アン プリュス？",
+      "nuance": "en plus（追加で）を後ろに付けるだけで応用自在。枕なら un oreiller en plus、毛布なら une couverture en plus。",
+      "casual": 1,
+      "alt": [
+        "Vous auriez des serviettes propres ?",
+        "On pourrait avoir une couverture en plus ?"
+      ]
+    },
+    {
+      "id": "fr-htl-09",
+      "scene": "hotel",
+      "text": "Le petit-déjeuner est compris ?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "Le petit-déjeuner est-il inclus dans le tarif de la chambre ?",
+      "pronunciationTip": "ル プティ デジュネ エ コンプリ？",
+      "nuance": "compris / inclus で「含まれている」。チェックイン時の確認に欠かせない一言。",
+      "casual": 1,
+      "alt": [
+        "Est-ce que le petit-déjeuner est inclus ?",
+        "Où est servi le petit-déjeuner ?"
+      ]
+    },
+    {
+      "id": "fr-htl-10",
+      "scene": "hotel",
+      "text": "Vous pourriez m'appeler un taxi ?",
+      "ja": "タクシーを呼んでもらえますか？",
+      "textbook": "Auriez-vous l'amabilité de réserver un taxi pour moi ?",
+      "pronunciationTip": "ヴ プリエ マプレ アン タクシー？",
+      "nuance": "条件法 pourriez を使うととても丁寧で好印象。空港行きなら pour l'aéroport を足せば完璧。",
+      "casual": 1,
+      "alt": [
+        "Est-ce que vous pouvez appeler un taxi ?",
+        "Vous pouvez réserver un taxi pour demain matin ?"
+      ]
+    },
+    {
+      "id": "fr-din-01",
+      "scene": "dining",
+      "text": "Une table pour deux, s'il vous plaît.",
+      "ja": "2名です",
+      "textbook": "Nous souhaiterions une table pour deux personnes.",
+      "pronunciationTip": "ユヌ ターブル プール ドゥ、シル ヴ プレ",
+      "nuance": "フランスのレストランでは勝手に座らず、入口で待って Bonjour と一緒に人数を伝えるのがマナー。",
+      "casual": 1,
+      "alt": [
+        "Bonjour, nous sommes deux.",
+        "On a une réservation pour deux. (2名で予約しています)"
+      ]
+    },
+    {
+      "id": "fr-din-02",
+      "scene": "dining",
+      "text": "Vous avez une carte en anglais ?",
+      "ja": "英語のメニューはありますか？",
+      "textbook": "Disposez-vous d'un menu traduit en anglais ?",
+      "pronunciationTip": "ヴ ザヴェ ユヌ カルト アン ナングレ？（Vous avezがリエゾン）",
+      "nuance": "フランス語で料理一覧のメニューは la carte。le menu は「コース料理・セットメニュー」を指すことが多いので注意！",
+      "casual": 1,
+      "alt": [
+        "Vous avez la carte en japonais ? (日本語メニュー)",
+        "Est-ce qu'il y a un menu en anglais ?"
+      ]
+    },
+    {
+      "id": "fr-din-03",
+      "scene": "dining",
+      "text": "Je suis allergique aux noix.",
+      "ja": "ナッツアレルギーがあります",
+      "textbook": "Je souffre d'une allergie aux fruits à coque.",
+      "pronunciationTip": "ジュ スイ アレルジック オ ノワ",
+      "nuance": "大切な安全表現。甲殻類は aux crustacés、卵は aux œufs、乳製品は aux produits laitiers、グルテンは au gluten。",
+      "casual": 1,
+      "alt": [
+        "J'ai une allergie aux arachides. (ピーナッツ)",
+        "Il y a des noix dans ce plat ?"
+      ]
+    },
+    {
+      "id": "fr-din-04",
+      "scene": "dining",
+      "text": "Sans oignons, s'il vous plaît.",
+      "ja": "玉ねぎ抜きでお願いします",
+      "textbook": "Pourriez-vous préparer ce plat sans oignons ?",
+      "pronunciationTip": "サン ゾニョン、シル ヴ プレ（sans oignonsがリエゾン）",
+      "nuance": "sans 〜（〜抜きで）を覚えておけば最強。氷抜きは sans glaçons、パクチー抜きは sans coriandre。",
+      "casual": 1,
+      "alt": [
+        "C'est possible sans oignons ?",
+        "Sans glaçons, s'il vous plaît. (氷抜き)"
+      ]
+    },
+    {
+      "id": "fr-din-05",
+      "scene": "dining",
+      "text": "Vous pouvez mettre la sauce à part ?",
+      "ja": "ソースを別添えにしてもらえますか？",
+      "textbook": "Pourriez-vous servir la sauce séparément ?",
+      "pronunciationTip": "ヴ プヴェ メトル ラ ソース ア パール？",
+      "nuance": "à part が「別添えで」。サラダのドレッシング（la vinaigrette）を別にしてほしいときにも便利。",
+      "casual": 1,
+      "alt": [
+        "La sauce à part, s'il vous plaît.",
+        "La vinaigrette à part, c'est possible ?"
+      ]
+    },
+    {
+      "id": "fr-din-06",
+      "scene": "dining",
+      "text": "Ce plat est épicé ?",
+      "ja": "この料理は辛いですか？",
+      "textbook": "Est-ce que ce plat est relevé ou piquant ?",
+      "pronunciationTip": "ス プラ エ テピセ？（est épicéがリエゾン）",
+      "nuance": "épicé はスパイスが効いている、piquant は唐辛子系の辛さ。両方よく通じる。",
+      "casual": 1,
+      "alt": [
+        "C'est très piquant ?",
+        "Pas trop épicé, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-din-07",
+      "scene": "dining",
+      "text": "Vous avez des plats végétariens ?",
+      "ja": "ベジタリアン向けのメニューはありますか？",
+      "textbook": "Proposez-vous des options végétariennes sur votre carte ?",
+      "pronunciationTip": "ヴ ザヴェ デ プラ ヴェジェタリアン？",
+      "nuance": "パリはベジタリアン・ヴィーガン対応が進んでいる。ヴィーガンなら végan / végétalien に変えて聞こう。",
+      "casual": 1,
+      "alt": [
+        "Vous avez quelque chose sans viande ?",
+        "Vous proposez des options sans gluten ?"
+      ]
+    },
+    {
+      "id": "fr-din-08",
+      "scene": "dining",
+      "text": "Une carafe d'eau, s'il vous plaît.",
+      "ja": "お水（無料の水差し）をいただけますか？",
+      "textbook": "Pourrions-nous avoir une carafe d'eau du robinet ?",
+      "pronunciationTip": "ユヌ カラフ ドー、シル ヴ プレ",
+      "nuance": "フランス旅の最重要知識！ただ de l'eau と言うと有料ボトルが来るので、無料の無料水は carafe d'eau と頼もう。",
+      "casual": 1,
+      "alt": [
+        "On pourrait avoir un peu plus d'eau ?",
+        "Un peu plus de pain, s'il vous plaît. (パンのおかわり)"
+      ]
+    },
+    {
+      "id": "fr-din-09",
+      "scene": "dining",
+      "text": "Je peux emporter le reste ?",
+      "ja": "残りを持ち帰れますか？",
+      "textbook": "Est-il possible d'emballer les restes à emporter ?",
+      "pronunciationTip": "ジュ プ アンポルテ ル レスト？",
+      "nuance": "現在のフランスではレストランでの食べ残し持ち帰り（doggy bag）が法的に権利として認められており気軽に頼める。",
+      "casual": 1,
+      "alt": [
+        "Vous auriez une boîte pour emporter ?",
+        "C'est possible d'avoir un doggy bag ?"
+      ]
+    },
+    {
+      "id": "fr-din-10",
+      "scene": "dining",
+      "text": "Excusez-moi, je crois qu'il y a une erreur sur l'addition.",
+      "ja": "すみません、お会計に間違いがあるようです",
+      "textbook": "Pardon, il me semble qu'une erreur s'est glissée sur la note.",
+      "pronunciationTip": "エクスキュゼ モワ、ジュ クロワ キリヤ ユヌ エルール シュール ラディシオン",
+      "nuance": "je crois que（〜だと思うのですが）を添えると角が立たない。l'addition がレストランのお会計。",
+      "casual": 1,
+      "alt": [
+        "Vous pouvez vérifier l'addition ?",
+        "Je n'ai pas commandé ça. (これは頼んでいません)"
+      ]
+    },
+    {
+      "id": "fr-shp-01",
+      "scene": "shopping",
+      "text": "Je peux l'essayer ?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "M'autorisez-vous à essayer cet article ?",
+      "pronunciationTip": "ジュ プ レセイエ？",
+      "nuance": "ブティックやセレクトショップで服や靴を試したいときの鉄板フレーズ。靴など複数なら Je peux les essayer ?。",
+      "casual": 2,
+      "alt": [
+        "Est-ce que je peux essayer ça ?",
+        "Je peux les essayer ? (靴など複数)"
+      ]
+    },
+    {
+      "id": "fr-shp-02",
+      "scene": "shopping",
+      "text": "Où sont les cabines d'essayage ?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Pourriez-vous m'indiquer où se trouvent les cabines ?",
+      "pronunciationTip": "ウ ソン レ キャビン デセイヤージュ？",
+      "nuance": "短く Où sont les cabines ? だけでも100%通じる。",
+      "casual": 1,
+      "alt": [
+        "Où sont les cabines, s'il vous plaît ?",
+        "Je peux l'essayer où ?"
+      ]
+    },
+    {
+      "id": "fr-shp-03",
+      "scene": "shopping",
+      "text": "Vous l'avez en plus petit ?",
+      "ja": "もう少し小さいサイズはありますか？",
+      "textbook": "Avez-vous cet article dans une taille inférieure ?",
+      "pronunciationTip": "ヴ ラヴェ アン プリュ プティ？",
+      "nuance": "服でも靴でも使える超便利な聞き方。大きめなら en plus grand（アン プリュ グラン）。",
+      "casual": 1,
+      "alt": [
+        "Vous avez la taille en dessous ?",
+        "Vous l'avez en plus grand ? (大きめ)"
+      ]
+    },
+    {
+      "id": "fr-shp-04",
+      "scene": "shopping",
+      "text": "C'est en solde ?",
+      "ja": "これはセール品ですか？",
+      "textbook": "Cet article fait-il partie des soldes ?",
+      "pronunciationTip": "セ タン ソルド？（est enがリエゾン）",
+      "nuance": "パリの冬・夏のソルド（Soldes）期間に大活躍する一言。通常時の割引なら C'est en promotion ?。",
+      "casual": 2,
+      "alt": [
+        "C'est en promo ?",
+        "Il y a une réduction dessus ?"
+      ]
+    },
+    {
+      "id": "fr-shp-05",
+      "scene": "shopping",
+      "text": "Vous faites la détaxe ?",
+      "ja": "免税手続きはできますか？",
+      "textbook": "Proposez-vous le service de détaxe pour les touristes ?",
+      "pronunciationTip": "ヴ フェット ラ デタックス？",
+      "nuance": "フランス旅行の買い物で超重要ワード la détaxe（デタックス＝免税）。パスポートの原本を提示して手続きしよう。",
+      "casual": 1,
+      "alt": [
+        "C'est possible de faire la détaxe ?",
+        "Je voudrais faire la détaxe, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-shp-06",
+      "scene": "shopping",
+      "text": "C'est pour offrir, vous pouvez l'emballer ?",
+      "ja": "プレゼント用なのですが、包んでもらえますか？",
+      "textbook": "Pourriez-vous faire un paquet cadeau pour cet achat ?",
+      "pronunciationTip": "セ プール オフリール、ヴ プヴェ ランバレ？",
+      "nuance": "C'est pour offrir.（プレゼント用です）と言うだけで、店員さんが値札を外して素敵に包んでくれることが多い。",
+      "casual": 1,
+      "alt": [
+        "Vous faites les paquets cadeaux ?",
+        "C'est un cadeau, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-shp-07",
+      "scene": "shopping",
+      "text": "Je pourrais avoir un sac, s'il vous plaît ?",
+      "ja": "袋をもらえますか？",
+      "textbook": "Pourriez-vous me donner un sac de magasin ?",
+      "pronunciationTip": "ジュ プレ アヴォワール アン サック、シル ヴ プレ？",
+      "nuance": "フランスもレジ袋は有料・自己申告制が基本。スーパーやパン屋でよく使う。",
+      "casual": 1,
+      "alt": [
+        "Un petit sac, s'il vous plaît.",
+        "Non merci, j'ai un sac. (袋いりません)"
+      ]
+    },
+    {
+      "id": "fr-shp-08",
+      "scene": "shopping",
+      "text": "On peut le retourner si ça ne va pas ?",
+      "ja": "合わなければ返品できますか？",
+      "textbook": "Quelle est votre politique de retour si la taille ne convient pas ?",
+      "pronunciationTip": "オン プ ル ルトゥルネ シ サ ヌ ヴァ パ？",
+      "nuance": "お土産やサイズに迷う服を買う前に確認しておくと安心。交換だけOK（échange seulement）の店もある。",
+      "casual": 1,
+      "alt": [
+        "C'est remboursable ? (返金可能ですか？)",
+        "On a combien de jours pour échanger ?"
+      ]
+    },
+    {
+      "id": "fr-shp-09",
+      "scene": "shopping",
+      "text": "Je voudrais échanger cet article.",
+      "ja": "これを交換したいです",
+      "textbook": "Je souhaite procéder à l'échange de ce produit.",
+      "pronunciationTip": "ジュ ヴドレ エシャンジェ セ タルティクル",
+      "nuance": "レシート（le ticket de caisse）と商品を出しながら伝える丁寧表現。",
+      "casual": 1,
+      "alt": [
+        "C'est possible de l'échanger contre un M ?",
+        "Je voudrais un remboursement. (返金希望)"
+      ]
+    },
+    {
+      "id": "fr-shp-10",
+      "scene": "shopping",
+      "text": "Je peux avoir le ticket, s'il vous plaît ?",
+      "ja": "レシートをもらえますか？",
+      "textbook": "Pourriez-vous me remettre le ticket de caisse ?",
+      "pronunciationTip": "ジュ プ アヴォワール ル ティケ、シル ヴ プレ？",
+      "nuance": "フランスでは法改正でレシートの自動印刷が廃止されたため、必要なときは必ず le ticket と頼もう！",
+      "casual": 1,
+      "alt": [
+        "Un reçu, s'il vous plaît. (領収書)",
+        "Vous pouvez m'imprimer le ticket ?"
+      ]
+    },
+    {
+      "id": "fr-sgt-01",
+      "scene": "sightseeing",
+      "text": "Deux billets adultes, s'il vous plaît.",
+      "ja": "大人2枚お願いします",
+      "textbook": "Je voudrais acheter deux entrées plein tarif.",
+      "pronunciationTip": "ドゥ ビエ アデュルト、シル ヴ プレ",
+      "nuance": "美術館や城の窓口での定番。子どもは enfant、学生は étudiant（エテュディアン）に変えればOK。",
+      "casual": 1,
+      "alt": [
+        "Deux entrées, s'il vous plaît.",
+        "Un adulte et un enfant, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-sgt-02",
+      "scene": "sightseeing",
+      "text": "Il y a combien de temps d'attente ?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "Quel est le temps d'attente estimé pour entrer ?",
+      "pronunciationTip": "イリヤ コンビヤン ド タン ダタント？",
+      "nuance": "ルーヴル美術館やエッフェル塔、人気ビストロの行列でサッと聞ける実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "C'est long, l'attente ?",
+        "On attend environ combien de temps ?"
+      ]
+    },
+    {
+      "id": "fr-sgt-03",
+      "scene": "sightseeing",
+      "text": "On peut réserver en ligne ?",
+      "ja": "オンラインで予約できますか？",
+      "textbook": "Est-il possible d'acheter des billets sur votre site internet ?",
+      "pronunciationTip": "オン プ レゼルヴェ アン リーニュ？",
+      "nuance": "パリの主要美術館は事前オンライン予約必須が増えているので確認に便利。",
+      "casual": 1,
+      "alt": [
+        "Il faut réserver à l'avance ? (事前予約が必要ですか？)",
+        "Il reste des billets pour aujourd'hui ?"
+      ]
+    },
+    {
+      "id": "fr-sgt-04",
+      "scene": "sightseeing",
+      "text": "Vous fermez à quelle heure ?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "À quelle heure l'établissement ferme-t-il ses portes ?",
+      "pronunciationTip": "ヴ フェルメ ア ケルール？",
+      "nuance": "美術館・ショップ・カフェどこでも使える定番。最終入場は dernière entrée。",
+      "casual": 1,
+      "alt": [
+        "C'est ouvert jusqu'à quelle heure ?",
+        "La dernière entrée est à quelle heure ?"
+      ]
+    },
+    {
+      "id": "fr-sgt-05",
+      "scene": "sightseeing",
+      "text": "Vous avez un audioguide en japonais ?",
+      "ja": "日本語の音声ガイドはありますか？",
+      "textbook": "Proposez-vous des audioguides en langue japonaise ?",
+      "pronunciationTip": "ヴ ザヴェ アン ノディオギード アン ジャポネ？",
+      "nuance": "美術館や歴史的建造物で展示を深く楽しむための一言。パンフレットなら une brochure en japonais。",
+      "casual": 1,
+      "alt": [
+        "Il y a un audioguide ?",
+        "Vous avez un plan en japonais ? (日本語マップ)"
+      ]
+    },
+    {
+      "id": "fr-sgt-06",
+      "scene": "sightseeing",
+      "text": "Je peux prendre des photos ici ?",
+      "ja": "ここで写真を撮ってもいいですか？",
+      "textbook": "Est-il autorisé de photographier dans cette salle ?",
+      "pronunciationTip": "ジュ プ プランドル デ フォト イシ？",
+      "nuance": "美術館や教会、おしゃれなブティックで撮影前に確認するスマートなマナー表現。",
+      "casual": 1,
+      "alt": [
+        "Les photos sont autorisées ?",
+        "C'est possible sans flash ? (フラッシュなしならOK？)"
+      ]
+    },
+    {
+      "id": "fr-sgt-07",
+      "scene": "sightseeing",
+      "text": "Où est l'entrée, s'il vous plaît ?",
+      "ja": "入口はどこですか？",
+      "textbook": "Pourriez-vous m'indiquer l'entrée principale ?",
+      "pronunciationTip": "ウ エ ラントレ、シル ヴ プレ？",
+      "nuance": "広い美術館や駅の構内で入口を探すときの一言。出口なら Où est la sortie ?（ソルティ）。",
+      "casual": 1,
+      "alt": [
+        "C'est par où, l'entrée ?",
+        "Où est la sortie ? (出口)"
+      ]
+    },
+    {
+      "id": "fr-sgt-08",
+      "scene": "sightseeing",
+      "text": "Où sont les toilettes, s'il vous plaît ?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Pourriez-vous m'indiquer où se trouvent les sanitaires ?",
+      "pronunciationTip": "ウ ソン レ トワレット、シル ヴ プレ？",
+      "nuance": "フランス語でトイレは常に複数形 les toilettes。カフェや美術館でそのまま丁寧に使える。",
+      "casual": 1,
+      "alt": [
+        "Vous avez des toilettes ?",
+        "C'est par où, les toilettes ?"
+      ]
+    },
+    {
+      "id": "fr-sgt-09",
+      "scene": "sightseeing",
+      "text": "On peut sortir et revenir ?",
+      "ja": "一度出て再入場できますか？",
+      "textbook": "Toute sortie est-elle définitive ou la réentrée est-elle permise ?",
+      "pronunciationTip": "オン プ ソルティール エ ルヴニール？",
+      "nuance": "美術館やイベント会場で再入場できるか確認する自然な表現。「再入場不可」の表示は Toute sortie est définitive。",
+      "casual": 1,
+      "alt": [
+        "La sortie est définitive ?",
+        "Je peux rentrer à nouveau avec ce billet ?"
+      ]
+    },
+    {
+      "id": "fr-sgt-10",
+      "scene": "sightseeing",
+      "text": "Vous pourriez en prendre une autre ?",
+      "ja": "もう一枚撮ってもらえますか？",
+      "textbook": "Auriez-vous la gentillesse de reprendre une photographie ?",
+      "pronunciationTip": "ヴ プリエ アン プランドル ユヌ オートル？",
+      "nuance": "写真を撮ってもらったあと、目をつぶってしまったときや別アングルでもう一枚頼むときの優しい一言。",
+      "casual": 1,
+      "alt": [
+        "Encore une, s'il vous plaît ?",
+        "Juste une autre en vertical ? (縦でもう一枚)"
+      ]
+    },
+    {
+      "id": "fr-med-01",
+      "scene": "medical",
+      "text": "Je ne me sens pas bien.",
+      "ja": "体調がよくありません",
+      "textbook": "Je ne suis pas dans mon assiette et je me sens souffrant.",
+      "pronunciationTip": "ジュ ヌ ム サン パ ビヤン",
+      "nuance": "病院・薬局・ホテルなどあらゆる場面で使える体調不良の第一声。",
+      "casual": 1,
+      "alt": [
+        "Je me sens mal.",
+        "Je suis malade. (病気・体調不良です)"
+      ]
+    },
+    {
+      "id": "fr-med-02",
+      "scene": "medical",
+      "text": "J'ai très mal à la tête.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "Je souffre de violents maux de tête.",
+      "pronunciationTip": "ジェ トレ マラ ラ テット（mal àがつながる）",
+      "nuance": "「〜が痛い」は J'ai mal à + 部位 が万能。喉なら à la gorge、歯なら aux dents、背中なら au dos。",
+      "casual": 1,
+      "alt": [
+        "J'ai une grosse migraine. (ひどい偏頭痛)",
+        "J'ai mal à la gorge. (喉が痛い)"
+      ]
+    },
+    {
+      "id": "fr-med-03",
+      "scene": "medical",
+      "text": "Je crois que j'ai de la fièvre.",
+      "ja": "熱があるみたいです",
+      "textbook": "J'ai l'impression que ma température a augmenté.",
+      "pronunciationTip": "ジュ クロワ ク ジェ ド ラ フィエーヴル",
+      "nuance": "体温計がなくても熱っぽさを伝えられる表現。寒気があるときは J'ai des frissons.。",
+      "casual": 1,
+      "alt": [
+        "J'ai de la fièvre.",
+        "J'ai des frissons. (寒気がします)"
+      ]
+    },
+    {
+      "id": "fr-med-04",
+      "scene": "medical",
+      "text": "J'ai mal au ventre.",
+      "ja": "お腹が痛いです",
+      "textbook": "Je ressens des douleurs abdominales.",
+      "pronunciationTip": "ジェ マロ ヴァントル（mal auがつながる）",
+      "nuance": "旅先での腹痛・胃痛にすぐ使える基本フレーズ。胃なら l'estomac（レストマ）。",
+      "casual": 1,
+      "alt": [
+        "J'ai mal à l'estomac. (胃が痛い)",
+        "J'ai la diarrhée. (下痢をしています)"
+      ]
+    },
+    {
+      "id": "fr-med-05",
+      "scene": "medical",
+      "text": "J'ai la nausée.",
+      "ja": "吐き気がします",
+      "textbook": "J'éprouve une forte sensation de nausée.",
+      "pronunciationTip": "ジェ ラ ノゼ",
+      "nuance": "食あたりや乗り物酔いで気持ち悪いときに薬局や医師へ正確に伝わる表現。めまいは J'ai des vertiges.。",
+      "casual": 1,
+      "alt": [
+        "J'ai envie de vomir. (吐きそう)",
+        "J'ai des vertiges. (めまいがします)"
+      ]
+    },
+    {
+      "id": "fr-med-06",
+      "scene": "medical",
+      "text": "Vous avez quelque chose contre le rhume ?",
+      "ja": "風邪に効く薬はありますか？",
+      "textbook": "Pourriez-vous me conseiller un médicament contre le rhume ?",
+      "pronunciationTip": "ヴ ザヴェ ケルク ショーズ コントル ル リュム？",
+      "nuance": "フランスの薬局（Pharmacie・緑の十字が目印）は薬剤師に相談して薬を買うのが一般的。contre の後を症状に変えれば万能。",
+      "casual": 1,
+      "alt": [
+        "Vous avez un médicament pour le mal de tête ?",
+        "Je cherche un antidouleur. (痛み止め)"
+      ]
+    },
+    {
+      "id": "fr-med-07",
+      "scene": "medical",
+      "text": "Je dois en prendre combien par jour ?",
+      "ja": "1日に何回（いくつ）飲めばいいですか？",
+      "textbook": "Quelle est la posologie recommandée pour ce traitement ?",
+      "pronunciationTip": "ジュ ドワ アン プランドル コンビヤン パル ジュール？",
+      "nuance": "フランスの薬（Dolipraneなど）は1錠の成分量が多いこともあるため、回数と量は必ず確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Toutes les combien d'heures ? (何時間おきですか？)",
+        "Il faut le prendre pendant les repas ? (食中・食後ですか？)"
+      ]
+    },
+    {
+      "id": "fr-med-08",
+      "scene": "medical",
+      "text": "J'ai besoin de voir un médecin.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "Il est nécessaire que je consulte un docteur.",
+      "pronunciationTip": "ジェ ブゾワン ド ヴォワール アン メドゥサン",
+      "nuance": "ホテルのフロントで近くのクリニックや往診医（SOS Médecins）を案内してもらうときの明確な一言。",
+      "casual": 1,
+      "alt": [
+        "Il y a un médecin près d'ici ?",
+        "Vous pouvez appeler un médecin ?"
+      ]
+    },
+    {
+      "id": "fr-med-09",
+      "scene": "medical",
+      "text": "Où est la pharmacie la plus proche ?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Pourriez-vous m'indiquer la pharmacie la plus voisine ?",
+      "pronunciationTip": "ウ エ ラ ファルマシ ラ プリュ プロッシュ？",
+      "nuance": "夜間や日曜に開いている当番薬局は pharmacie de garde（ファルマシ ド ギャルド）と言う。",
+      "casual": 1,
+      "alt": [
+        "Il y a une pharmacie par ici ?",
+        "Où est la pharmacie de garde ? (当番薬局)"
+      ]
+    },
+    {
+      "id": "fr-med-10",
+      "scene": "medical",
+      "text": "J'ai une assurance voyage.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "Je dispose d'une assurance médicale internationale.",
+      "pronunciationTip": "ジェ ユヌ アシュランス ヴォワイヤージュ",
+      "nuance": "病院の受付で保険の加入を伝える一言。保険請求用の領収書は une facture pour mon assurance。",
+      "casual": 1,
+      "alt": [
+        "Voici mon attestation d'assurance. (保険証券です)",
+        "J'ai besoin d'une facture pour l'assurance."
+      ]
+    },
+    {
+      "id": "fr-emg-01",
+      "scene": "emergency",
+      "text": "Au secours ! Appelez la police !",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Aidez-moi et contactez immédiatement les forces de l'ordre.",
+      "pronunciationTip": "オ スクール！アプレ ラ ポリス！（大きな声ではっきり）",
+      "nuance": "フランスの緊急番号は警察 17、救急（SAMU）15、欧州共通緊急番号は 112。万が一のときに迷わず叫べるよう覚えよう。",
+      "casual": 2,
+      "alt": [
+        "Aidez-moi, s'il vous plaît ! (助けてください！)",
+        "Appelez le 112 !"
+      ]
+    },
+    {
+      "id": "fr-emg-02",
+      "scene": "emergency",
+      "text": "Appelez une ambulance !",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Veuillez contacter les secours médicaux d'urgence.",
+      "pronunciationTip": "アプレ ユヌ アンビュランス！",
+      "nuance": "急病や大ケガのときの緊急フレーズ。フランスでは救急隊を le SAMU（サミュ・15番）とも呼ぶ。",
+      "casual": 2,
+      "alt": [
+        "Appelez le SAMU !",
+        "C'est une urgence médicale !"
+      ]
+    },
+    {
+      "id": "fr-emg-03",
+      "scene": "emergency",
+      "text": "On m'a volé mon portefeuille.",
+      "ja": "財布を盗まれました",
+      "textbook": "J'ai été victime du vol de mon portefeuille.",
+      "pronunciationTip": "オン マ ヴォレ モン ポルトフイユ",
+      "nuance": "スリ被害に遭ったときの定番表現。スマホなら mon téléphone、バッグなら mon sac に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "On m'a volé mon sac. (バッグを盗まれました)",
+        "Je veux porter plainte. (被害届を出したいです)"
+      ]
+    },
+    {
+      "id": "fr-emg-04",
+      "scene": "emergency",
+      "text": "J'ai perdu mon passeport.",
+      "ja": "パスポートをなくしました",
+      "textbook": "Je ne parviens plus à retrouver mon passeport.",
+      "pronunciationTip": "ジェ ペルデュ モン パスポール",
+      "nuance": "紛失に気づいたらすぐホテル・空港・警察へ。警察で紛失証明（déclaration de perte）をもらおう。",
+      "casual": 1,
+      "alt": [
+        "Je ne trouve plus mon passeport.",
+        "J'ai besoin d'une déclaration de perte."
+      ]
+    },
+    {
+      "id": "fr-emg-05",
+      "scene": "emergency",
+      "text": "J'ai oublié mon téléphone dans le train.",
+      "ja": "電車にスマホを忘れました",
+      "textbook": "J'ai laissé mon téléphone portable à bord du train.",
+      "pronunciationTip": "ジェ ウブリエ モン テレフォン ダン ル トラン",
+      "nuance": "フランス語では置き忘れに oublier を使う。メトロなら dans le métro、タクシーなら dans le taxi。",
+      "casual": 1,
+      "alt": [
+        "J'ai oublié mon sac dans le taxi.",
+        "J'ai laissé mon téléphone au café."
+      ]
+    },
+    {
+      "id": "fr-emg-06",
+      "scene": "emergency",
+      "text": "Où est le bureau des objets trouvés ?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Pourriez-vous m'indiquer le service des objets trouvés ?",
+      "pronunciationTip": "ウ エ ル ビュロー デ ゾブジェ トゥルヴェ？",
+      "nuance": "フランス語では「見つかった物（objets trouvés）」と言うのが特徴。空港・駅・美術館どこでも使える。",
+      "casual": 1,
+      "alt": [
+        "Quelqu'un a rapporté un téléphone ?",
+        "Où déclarer un objet perdu ?"
+      ]
+    },
+    {
+      "id": "fr-emg-07",
+      "scene": "emergency",
+      "text": "Ma carte ne passe pas.",
+      "ja": "カードが通りません",
+      "textbook": "Le paiement par ma carte bancaire a été refusé.",
+      "pronunciationTip": "マ カルト ヌ パス パ",
+      "nuance": "レジで決済エラーが出たときのネイティブ定番表現。別のカードを出すなら J'essaie une autre carte.。",
+      "casual": 2,
+      "alt": [
+        "Ma carte a été refusée.",
+        "Je vais essayer une autre carte."
+      ]
+    },
+    {
+      "id": "fr-emg-08",
+      "scene": "emergency",
+      "text": "Je n'ai plus de batterie.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "La batterie de mon téléphone est complètement déchargée.",
+      "pronunciationTip": "ジュ ネ プリュ ド バッテリー",
+      "nuance": "フランス人が日常で100%使う自然な言い方。充電できる場所を聞く表現とセットで覚えよう。",
+      "casual": 2,
+      "alt": [
+        "Mon téléphone est déchargé.",
+        "Je peux charger mon téléphone ici ?"
+      ]
+    },
+    {
+      "id": "fr-emg-09",
+      "scene": "emergency",
+      "text": "Je peux utiliser votre téléphone ?",
+      "ja": "電話を借りてもいいですか？",
+      "textbook": "Serait-il possible de passer un appel avec votre téléphone ?",
+      "pronunciationTip": "ジュ プ ユティリゼ ヴォトル テレフォン？",
+      "nuance": "スマホ紛失や充電切れのときにホテルやお店で連絡手段を借りる一言。緊急なら C'est une urgence. を添えて。",
+      "casual": 1,
+      "alt": [
+        "Je pourrais passer un appel urgent ?",
+        "C'est une urgence, je peux téléphoner ?"
+      ]
+    },
+    {
+      "id": "fr-emg-10",
+      "scene": "emergency",
+      "text": "Je dois contacter l'ambassade du Japon.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "Je dois entrer en contact avec l'Ambassade du Japon en France.",
+      "pronunciationTip": "ジュ ドワ コンタクテ ランバサード デュ ジャポン",
+      "nuance": "パスポート紛失など大きなトラブル時に警察やホテルへ伝える重要フレーズ。領事館なら le consulat du Japon。",
+      "casual": 1,
+      "alt": [
+        "Où est l'ambassade du Japon ?",
+        "Vous pouvez m'aider à appeler le consulat du Japon ?"
+      ]
+    }
+  ]
+}

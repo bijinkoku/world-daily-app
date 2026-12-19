@@ -1,0 +1,1183 @@
+{
+  "series": "movie",
+  "scenes": [
+    {
+      "id": "classic-react",
+      "title": "映画の定番リアクション",
+      "icon": "🎬",
+      "color": "#10b981",
+      "desc": "英国映画やドラマで毎話のように飛び出す、感情たっぷりの定番リアクション"
+    },
+    {
+      "id": "encourage",
+      "title": "励まし・覚悟・背中を押す",
+      "icon": "🔥",
+      "color": "#f59e0b",
+      "desc": "ヒューマンドラマやスポーツ映画の名場面で胸が熱くなる、応援と覚悟のひとこと"
+    },
+    {
+      "id": "suspense",
+      "title": "サスペンス・緊迫・警告",
+      "icon": "🕵️",
+      "color": "#ef4444",
+      "desc": "英国ミステリーやサスペンスの緊迫シーンで頻出し、日常の注意喚起にも使える表現"
+    },
+    {
+      "id": "romance",
+      "title": "ラブコメ・友情・本音",
+      "icon": "💛",
+      "color": "#ec4899",
+      "desc": "英国ラブコメや人間ドラマで心が近づく瞬間に語られる、素直な想いと本音のフレーズ"
+    },
+    {
+      "id": "sarcasm",
+      "title": "皮肉・ジョーク・ツッコミ",
+      "icon": "😏",
+      "color": "#8b5cf6",
+      "desc": "ブリティッシュ・ユーモアの真骨頂！ウィットに富んだ皮肉とツッコミ"
+    },
+    {
+      "id": "action",
+      "title": "決断・行動・切り替え",
+      "icon": "⚡",
+      "color": "#3b82f6",
+      "desc": "アクションや群像劇で作戦開始・気持ちの切り替えを告げる、キレのある一言"
+    },
+    {
+      "id": "apology",
+      "title": "謝罪・和解・許し",
+      "icon": "🤝",
+      "color": "#14b8a6",
+      "desc": "すれ違いやケンカのあとに仲直りする、ドラマの感動シーン定番の謝罪と許し"
+    },
+    {
+      "id": "farewell",
+      "title": "別れ・再会・余韻のひとこと",
+      "icon": "🌅",
+      "color": "#06b6d4",
+      "desc": "エンディングや再会シーンで余韻を残す、あたたかくて粋な別れと再会の表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "uk-mreact-01",
+      "scene": "classic-react",
+      "text": "Are you having a laugh?",
+      "ja": "冗談でしょ？ふざけてるの？",
+      "textbook": "Are you joking?",
+      "pronunciationTip": "アー ユー ハヴィン ア ラーフ？（laughは長めの「ラーフ」、UKらしい抑揚で）",
+      "nuance": "米国の Are you kidding me? にあたる超イギリス的な驚き・ツッコミ。英国ドラマのコメディからミステリーまで大定番。",
+      "casual": 3,
+      "alt": [
+        "You must be joking! (冗談でしょう！)",
+        "Are you winding me up? (からかってるの？)"
+      ]
+    },
+    {
+      "id": "uk-mreact-02",
+      "scene": "classic-react",
+      "text": "Blimey!",
+      "ja": "うわっ！おやまあ！マジか！",
+      "textbook": "Oh my goodness!",
+      "pronunciationTip": "ブライミー！（強めに言い放つと驚き、軽く言うと感嘆）",
+      "nuance": "英国映画・ドラマで信じられない光景を見たときに思わず漏れる定番の感嘆詞。汚いスラングを避けつつ強い驚きを出せる。",
+      "casual": 3,
+      "alt": [
+        "Crikey! (うわあ！)",
+        "Good grief! (やれやれ！なんてこった！)"
+      ]
+    },
+    {
+      "id": "uk-mreact-03",
+      "scene": "classic-react",
+      "text": "I knew it!",
+      "ja": "やっぱりね！そうだと思った！",
+      "textbook": "I thought so.",
+      "pronunciationTip": "アイ ニュー イット！（語尾のtをUKらしく軽くはっきり鳴らす）",
+      "nuance": "英国ミステリーで犯人や真相が当たった瞬間の定番セリフ。日常でも予想的中したときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "I had a feeling! (そんな気がしてたんだ！)",
+        "Typical! (やっぱりね！いかにもだ！)"
+      ]
+    },
+    {
+      "id": "uk-mreact-04",
+      "scene": "classic-react",
+      "text": "Oh, come off it!",
+      "ja": "おいおい、いい加減にしてよ！／嘘つけ！",
+      "textbook": "Please stop exaggerating.",
+      "pronunciationTip": "オー、カム オフ イット！（offを短くはっきり、呆れを込めて）",
+      "nuance": "相手の言い訳や大げさな話に「そんなわけないでしょ！」と返すイギリス流のツッコミ。コメディや日常会話で頻出。",
+      "casual": 3,
+      "alt": [
+        "Oh, come on! (おいおい、勘弁してよ！)",
+        "Give over! (やめてよ！嘘でしょ！)"
+      ]
+    },
+    {
+      "id": "uk-mreact-05",
+      "scene": "classic-react",
+      "text": "Hang on a second.",
+      "ja": "ちょっと待って。",
+      "textbook": "Please wait a moment.",
+      "pronunciationTip": "ハング オン ア セカンド（hang onをつなげて「ハンゴン」）",
+      "nuance": "サスペンスで違和感に気づいた瞬間や、会話の途中でハッとしたときに必ず出る英国定番の呼び止め表現。",
+      "casual": 2,
+      "alt": [
+        "Hold on a minute. (ちょっと待って。)",
+        "Wait a tick. (一瞬待って。・UK口語)"
+      ]
+    },
+    {
+      "id": "uk-mreact-06",
+      "scene": "classic-react",
+      "text": "What on earth is going on?",
+      "ja": "いったい何が起きてるんだ？",
+      "textbook": "What is happening here?",
+      "pronunciationTip": "ワット オン アース イズ ゴーイング オン？（earthはrを巻かず「アース」）",
+      "nuance": "ミステリーや時代劇でも現代ドラマでも頻出する上品かつ強い驚きの表現。騒動の現場に飛び込んだときの鉄板セリフ。",
+      "casual": 2,
+      "alt": [
+        "What on earth? (いったい何なんだ？)",
+        "What's all this about? (これは一体どういうこと？)"
+      ]
+    },
+    {
+      "id": "uk-mreact-07",
+      "scene": "classic-react",
+      "text": "I'm completely lost for words.",
+      "ja": "言葉が見つからないよ。",
+      "textbook": "I do not know what to say.",
+      "pronunciationTip": "アイム コンプリートリー ロスト フォー ワーズ（forはrを巻かず「フォー」）",
+      "nuance": "感動のサプライズにも衝撃の展開にも使えるイギリスらしい表現。日常でも嬉しい驚きや呆れた場面で活躍する。",
+      "casual": 2,
+      "alt": [
+        "I'm speechless. (言葉が出ないよ。)",
+        "I don't know what to say. (何て言えばいいか分からないよ。)"
+      ]
+    },
+    {
+      "id": "uk-mreact-08",
+      "scene": "classic-react",
+      "text": "That's absolute madness!",
+      "ja": "完全に正気じゃないよ！／ヤバすぎる！",
+      "textbook": "That is completely unreasonable.",
+      "pronunciationTip": "ザッツ アブソルート マッドネス！（absoluteに強いアクセントを置いて）",
+      "nuance": "無謀な作戦やとんでもないニュースに対する英国ドラマの定番リアクション。日常でも「ありえない！」のニュアンスで使える。",
+      "casual": 2,
+      "alt": [
+        "That's bonkers! (それクレイジーだよ！・UK特有)",
+        "That's mental! (ヤバすぎる！・UK口語)"
+      ]
+    },
+    {
+      "id": "uk-mreact-09",
+      "scene": "classic-react",
+      "text": "Speak of the devil!",
+      "ja": "噂をすれば影！",
+      "textbook": "We were just talking about you.",
+      "pronunciationTip": "スピーク オブ ザ デヴィル！（軽快に笑顔で）",
+      "nuance": "誰かの噂をしていたまさにその瞬間に本人が現れる、ドラマのお決まりシーンで飛び出す一言。職場でも友人同士でも大ウケする。",
+      "casual": 2,
+      "alt": [
+        "Talk of the devil! (噂をすれば！)",
+        "Look who's turned up! (ほら、誰が来たか見てよ！)"
+      ]
+    },
+    {
+      "id": "uk-mreact-10",
+      "scene": "classic-react",
+      "text": "Brilliant!",
+      "ja": "最高だね！見事だ！",
+      "textbook": "That is wonderful.",
+      "pronunciationTip": "ブリリアント！（語尾のtを軽く弾くように、明るく）",
+      "nuance": "名案が浮かんだ瞬間や作戦成功時にイギリス人が連発する定番リアクション。皮肉っぽくトーンを落とすと「そりゃ最高だね（最悪）」にもなる。",
+      "casual": 2,
+      "alt": [
+        "Spot on! (ドンピシャ！完璧！)",
+        "Marvellous! (素晴らしい！)"
+      ]
+    },
+    {
+      "id": "uk-menc-01",
+      "scene": "encourage",
+      "text": "Chin up, mate.",
+      "ja": "元気出せよ、相棒。",
+      "textbook": "Please stay positive.",
+      "pronunciationTip": "チン アップ、メイト（mateは「メイト」と親しみを込めて）",
+      "nuance": "落ち込む仲間を励ますイギリスならではの温かい一言。スポーツ映画やヒューマンドラマの定番で、日常でも友達を気遣うときに自然。",
+      "casual": 3,
+      "alt": [
+        "Keep your chin up. (顔を上げて元気出して。)",
+        "Cheer up! (元気出して！)"
+      ]
+    },
+    {
+      "id": "uk-menc-02",
+      "scene": "encourage",
+      "text": "I've got your back.",
+      "ja": "俺がついてる。任せておけ。",
+      "textbook": "I will support you.",
+      "pronunciationTip": "アイヴ ゴット ユア バック（gotのtを軽く止めて力強く）",
+      "nuance": "バディ映画や刑事ドラマで相棒に信頼を伝える名セリフ。仕事や日常でも「フォローするから大丈夫」と背中を押せる。",
+      "casual": 2,
+      "alt": [
+        "You can count on me. (僕を頼ってくれ。)",
+        "I'm right behind you. (すぐ後ろで支えてるよ。)"
+      ]
+    },
+    {
+      "id": "uk-menc-03",
+      "scene": "encourage",
+      "text": "Don't give up now.",
+      "ja": "今ここで諦めるなよ。",
+      "textbook": "Please do not stop trying.",
+      "pronunciationTip": "ドント ギヴ アップ ナウ（nowに力を込めて）",
+      "nuance": "あと一歩のところで挫けそうな主人公を奮い立たせる定番フレーズ。日常でも試験やプロジェクトを頑張る人を励ますのに使える。",
+      "casual": 2,
+      "alt": [
+        "Keep going! (そのまま続けて！)",
+        "Don't lose heart. (気を落とさないで。)"
+      ]
+    },
+    {
+      "id": "uk-menc-04",
+      "scene": "encourage",
+      "text": "Go for it!",
+      "ja": "思い切ってやってみなよ！",
+      "textbook": "You should try it.",
+      "pronunciationTip": "ゴー フォー イット！（forは弱く、勢いよく背中を押す感じで）",
+      "nuance": "迷っている相手の背中をポンと押すときの鉄板表現。告白・転職・挑戦など、ドラマでも日常でも幅広く活躍する。",
+      "casual": 2,
+      "alt": [
+        "Give it a go! (試しにやってみなよ！・UK定番)",
+        "Have a bash! (思い切って挑戦してみな！・UK口語)"
+      ]
+    },
+    {
+      "id": "uk-menc-05",
+      "scene": "encourage",
+      "text": "Hang in there!",
+      "ja": "踏ん張れ！もう少しの辛抱だよ！",
+      "textbook": "Please endure a little longer.",
+      "pronunciationTip": "ハング イン ゼア！（thereはrを巻かず「ゼア」）",
+      "nuance": "ピンチの場面や苦しい時期を耐え抜く仲間に送るエール。日常でも忙しい時期を乗り切ろうとしている友人へのメッセージに最適。",
+      "casual": 2,
+      "alt": [
+        "Hold on tight! (しっかり掴まって！)",
+        "Stick with it! (このまま粘り強く続けよう！)"
+      ]
+    },
+    {
+      "id": "uk-menc-06",
+      "scene": "encourage",
+      "text": "You're going to smash it!",
+      "ja": "絶対にうまくいくよ！大成功間違いなし！",
+      "textbook": "You will do very well.",
+      "pronunciationTip": "ユア ゴーイング トゥ スマッシュ イット！（smashを強く元気よく）",
+      "nuance": "面接・プレゼン・試合の前に「ぶちかましてこい！きっと大成功するよ！」と応援するイギリス人の超定番フレーズ。",
+      "casual": 3,
+      "alt": [
+        "You've got this! (君ならできるよ！)",
+        "Break a leg! (頑張って！・舞台や本番前の定番)"
+      ]
+    },
+    {
+      "id": "uk-menc-07",
+      "scene": "encourage",
+      "text": "It's now or never.",
+      "ja": "今しかない！やるなら今だ！",
+      "textbook": "This is our only chance.",
+      "pronunciationTip": "イッツ ナウ オー ネヴァー（neverはrを巻かず「ネヴァー」）",
+      "nuance": "クライマックスの決断シーンで必ず響く覚悟の一言。日常でもセールや大事なチャンスを逃したくないときにユーモア交じりで使える。",
+      "casual": 2,
+      "alt": [
+        "This is our moment. (今が勝負のときだ。)",
+        "It's make or break. (一か八かの大勝負だ。)"
+      ]
+    },
+    {
+      "id": "uk-menc-08",
+      "scene": "encourage",
+      "text": "I believe in you.",
+      "ja": "君を信じてるよ。",
+      "textbook": "I have faith in your ability.",
+      "pronunciationTip": "アイ ビリーヴ イン ユー（believeに温かみを込めて）",
+      "nuance": "シンプルだからこそドラマの名場面で一番胸に刺さる王道フレーズ。大切な人の挑戦を真っ直ぐ応援したいときにそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "I know you can do it. (君ならできるって分かってるよ。)",
+        "I have every faith in you. (君を心から信頼しているよ。)"
+      ]
+    },
+    {
+      "id": "uk-menc-09",
+      "scene": "encourage",
+      "text": "Pull yourself together!",
+      "ja": "しっかりしろ！落ち着いて！",
+      "textbook": "Please calm down and focus.",
+      "pronunciationTip": "プル ユアセルフ トゥゲザー！（togetherはrを巻かず「トゥゲザー」）",
+      "nuance": "パニックになった仲間をハッとさせる英国ドラマの定番セリフ。自分自身に「よし、落ち着け！」と言い聞かせるときにも使える。",
+      "casual": 2,
+      "alt": [
+        "Get a grip! (しっかりしろ！)",
+        "Keep calm and carry on. (落ち着いて進み続けよう。・英国の名言)"
+      ]
+    },
+    {
+      "id": "uk-menc-10",
+      "scene": "encourage",
+      "text": "We're all in this together.",
+      "ja": "みんな一蓮托生だ。一緒に乗り越えよう。",
+      "textbook": "We will face this as a team.",
+      "pronunciationTip": "ウィア オール イン ディス トゥゲザー（allを長めに響かせて）",
+      "nuance": "チームや家族が団結する感動シーンの鉄板フレーズ。職場や仲間内で困難に立ち向かうときにも一体感を生む。",
+      "casual": 2,
+      "alt": [
+        "We'll get through this. (きっと乗り越えられるよ。)",
+        "You're not alone in this. (君ひとりじゃないよ。)"
+      ]
+    },
+    {
+      "id": "uk-msusp-01",
+      "scene": "suspense",
+      "text": "Something doesn't add up.",
+      "ja": "何か辻褄が合わない。",
+      "textbook": "Something seems inconsistent.",
+      "pronunciationTip": "サムシング ダズント アッド アップ（add upをつなげて「アダップ」）",
+      "nuance": "シャーロックのような英国ミステリーで探偵が違和感に気づく瞬間の定番セリフ。日常でも話に不自然な点があるときに使える。",
+      "casual": 2,
+      "alt": [
+        "Something's not right. (何かがおかしい。)",
+        "Something smells fishy. (何か怪しいぞ。)"
+      ]
+    },
+    {
+      "id": "uk-msusp-02",
+      "scene": "suspense",
+      "text": "Watch your back.",
+      "ja": "背後に気をつけろ。油断するなよ。",
+      "textbook": "Please be careful of danger.",
+      "pronunciationTip": "ウォッチ ユア バック（yourは弱く、低いトーンで緊迫感を）",
+      "nuance": "スパイ映画やクライムドラマで仲間を送り出すときの定番の警告。日常でも「気をつけてね」と冗談交じりに使うことがある。",
+      "casual": 2,
+      "alt": [
+        "Stay on your guard. (警戒を怠るな。)",
+        "Mind how you go. (気をつけて行けよ。・UK特有)"
+      ]
+    },
+    {
+      "id": "uk-msusp-03",
+      "scene": "suspense",
+      "text": "Don't move a muscle.",
+      "ja": "一歩も動くな。",
+      "textbook": "Please stay completely still.",
+      "pronunciationTip": "ドント ムーヴ ア マッスル（muscleのcは発音しない）",
+      "nuance": "緊迫の対峙シーンや罠を踏んだ瞬間の定番セリフ。日常では写真を撮るときや虫が肩にとまったときにもユーモアたっぷりに使える。",
+      "casual": 2,
+      "alt": [
+        "Stay completely still. (じっとしていて。)",
+        "Freeze! (動くな！)"
+      ]
+    },
+    {
+      "id": "uk-msusp-04",
+      "scene": "suspense",
+      "text": "We're running out of time.",
+      "ja": "もう時間がない。",
+      "textbook": "We do not have much time left.",
+      "pronunciationTip": "ウィア ラニング アウト オブ タイム（out ofを軽くつなげて切迫感を）",
+      "nuance": "タイムリミットが迫るサスペンスの鉄板セリフ。日常でも電車の時間や締切が迫っているときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Time is ticking. (時間が迫っている。)",
+        "We haven't got long. (もうあまり時間がない。・UK定番)"
+      ]
+    },
+    {
+      "id": "uk-msusp-05",
+      "scene": "suspense",
+      "text": "You'll just have to trust me.",
+      "ja": "今はただ俺を信じてくれ。",
+      "textbook": "Please believe what I am doing.",
+      "pronunciationTip": "ユール ジャスト ハヴ トゥ トラスト ミー（trustに重みを置いて）",
+      "nuance": "説明する時間がない緊迫シーンで主人公が放つ定番セリフ。日常でもサプライズを仕掛けるときにニヤリとしながら使える。",
+      "casual": 2,
+      "alt": [
+        "Trust me on this. (これだけは信じてくれ。)",
+        "Take my word for it. (僕の言葉を信じて。)"
+      ]
+    },
+    {
+      "id": "uk-msusp-06",
+      "scene": "suspense",
+      "text": "Keep your voice down.",
+      "ja": "声を落とせ。静かに話して。",
+      "textbook": "Please speak more quietly.",
+      "pronunciationTip": "キープ ユア ヴォイス ダウン（少しささやくように）",
+      "nuance": "潜入シーンや内緒話の場面で頻出する表現。日常でも図書館やカフェで声が大きくなった友達に優しく注意するときに自然。",
+      "casual": 2,
+      "alt": [
+        "Lower your voice. (声を下げて。)",
+        "Keep it down. (静かにして。)"
+      ]
+    },
+    {
+      "id": "uk-msusp-07",
+      "scene": "suspense",
+      "text": "Don't look back.",
+      "ja": "振り返るな。",
+      "textbook": "Keep looking forward.",
+      "pronunciationTip": "ドント ルック バック（短くキレよく）",
+      "nuance": "逃走劇のスリリングな場面から、過去を断ち切って前へ進む感動シーンまで幅広く使われる名セリフ。",
+      "casual": 2,
+      "alt": [
+        "Just keep running! (ただ走り続けろ！)",
+        "Never look back. (決して振り返るな。)"
+      ]
+    },
+    {
+      "id": "uk-msusp-08",
+      "scene": "suspense",
+      "text": "I've got a bad feeling about this.",
+      "ja": "嫌な予感がする。",
+      "textbook": "I feel something bad may happen.",
+      "pronunciationTip": "アイヴ ゴット ア バッド フィーリング アバウト ディス（have gotがUK流）",
+      "nuance": "映画史に残る超定番のフラグセリフ。イギリス英語では I have よりも I've got を使うのが自然でこなれた響きになる。",
+      "casual": 2,
+      "alt": [
+        "This doesn't look good. (これはまずいぞ。)",
+        "I don't like the look of this. (どうも嫌な感じだ。)"
+      ]
+    },
+    {
+      "id": "uk-msusp-09",
+      "scene": "suspense",
+      "text": "It's a set-up!",
+      "ja": "ハメられた！罠だ！",
+      "textbook": "This is a trap.",
+      "pronunciationTip": "イッツ ア セットアップ！（set-upを強く言い切って）",
+      "nuance": "クライムドラマやスパイ映画で陰謀に気づいた瞬間の定番セリフ。日常でも「仕組まれてたのか！」と冗談で使える。",
+      "casual": 2,
+      "alt": [
+        "It's a trap! (罠だ！)",
+        "We've been stitched up! (完全にハメられた！・UK口語)"
+      ]
+    },
+    {
+      "id": "uk-msusp-10",
+      "scene": "suspense",
+      "text": "Stay put.",
+      "ja": "そこから動くなよ。そこにいて。",
+      "textbook": "Please remain where you are.",
+      "pronunciationTip": "ステイ プット（putを短くはっきり）",
+      "nuance": "緊迫シーンで「絶対にここを離れるな」と指示するときのキレのある一言。日常でも待ち合わせや探し物のときに「そこで待ってて！」と使える。",
+      "casual": 2,
+      "alt": [
+        "Stay right where you are. (そこから動かないで。)",
+        "Don't go anywhere. (どこにも行かないでね。)"
+      ]
+    },
+    {
+      "id": "uk-mrom-01",
+      "scene": "romance",
+      "text": "You mean the world to me.",
+      "ja": "君は僕にとってかけがえのない存在なんだ。",
+      "textbook": "You are very important to me.",
+      "pronunciationTip": "ユー ミーン ザ ワールド トゥ ミー（worldはrを巻かず「ワールド」）",
+      "nuance": "英国ラブコメのクライマックスで語られる真っ直ぐな愛情表現。恋人だけでなく、家族や親友への深い感謝を伝える場面でも響く。",
+      "casual": 2,
+      "alt": [
+        "You mean a lot to me. (君はとても大切な人だよ。)",
+        "I adore you. (君のことが大好きだよ。)"
+      ]
+    },
+    {
+      "id": "uk-mrom-02",
+      "scene": "romance",
+      "text": "I've missed you terribly.",
+      "ja": "すごく会いたかったよ。",
+      "textbook": "I missed you very much.",
+      "pronunciationTip": "アイヴ ミスト ユー テリブリー（terriblyはUKらしい強調表現）",
+      "nuance": "イギリス英語では terribly を「とても・すごく」の意味で愛情や感謝に添えるのがおしゃれ。再会シーンの定番セリフ。",
+      "casual": 2,
+      "alt": [
+        "I've missed you loads. (めちゃくちゃ会いたかったよ。・UK口語)",
+        "It's so lovely to see you. (会えて本当に嬉しいよ。)"
+      ]
+    },
+    {
+      "id": "uk-mrom-03",
+      "scene": "romance",
+      "text": "Be honest with me.",
+      "ja": "正直に言ってくれ。",
+      "textbook": "Please tell me the truth.",
+      "pronunciationTip": "ビー オネスト ウィズ ミー（honestのhは発音しない）",
+      "nuance": "すれ違った二人が本音を確かめ合うドラマの定番シーン。日常でも友達に率直な意見を求めるときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Tell me the truth. (本当のことを教えて。)",
+        "Level with me. (腹を割って話してくれ。)"
+      ]
+    },
+    {
+      "id": "uk-mrom-04",
+      "scene": "romance",
+      "text": "I'm always here for you.",
+      "ja": "いつだって君の味方だよ。",
+      "textbook": "I will always support you.",
+      "pronunciationTip": "アイム オールウェイズ ヒア フォー ユー（hereもforもrを巻かず柔らかく）",
+      "nuance": "落ち込む相手をそっと包み込む、ヒューマンドラマ定番の優しいフレーズ。大切な人に安心感を届けたいときにぴったり。",
+      "casual": 1,
+      "alt": [
+        "I'm here for you. (そばにいるからね。)",
+        "You know where I am. (いつでも頼ってね。・UKらしい控えめな優しさ)"
+      ]
+    },
+    {
+      "id": "uk-mrom-05",
+      "scene": "romance",
+      "text": "I'm rather fond of you.",
+      "ja": "君のこと、かなり好きなんだよね。",
+      "textbook": "I like you very much.",
+      "pronunciationTip": "アイム ラーザー フォンド オブ ユー（ratherは長めの「ラーザー」）",
+      "nuance": "直接 I love you と言わず控えめに深い好意を伝える、最高にイギリスらしいラブコメの名台詞。照れ隠しにも上品さが出る。",
+      "casual": 2,
+      "alt": [
+        "I really fancy you. (君にすごく惹かれてるんだ。・UK定番)",
+        "You're one of a kind. (君みたいな人は他にいないよ。)"
+      ]
+    },
+    {
+      "id": "uk-mrom-06",
+      "scene": "romance",
+      "text": "I can't get you out of my head.",
+      "ja": "君のことが頭から離れないんだ。",
+      "textbook": "I keep thinking about you.",
+      "pronunciationTip": "アイ カーント ゲット ユー アウト オブ マイ ヘッド（can'tはUKらしく「カーント」）",
+      "nuance": "恋に落ちた主人公がついに本音を打ち明ける王道セリフ。日常では「あの曲が頭から離れない！」と曲にも応用できる。",
+      "casual": 2,
+      "alt": [
+        "I can't stop thinking about you. (君のことばかり考えてしまう。)",
+        "You're always on my mind. (いつも君のことを想ってるよ。)"
+      ]
+    },
+    {
+      "id": "uk-mrom-07",
+      "scene": "romance",
+      "text": "Thank you for everything.",
+      "ja": "本当にいろいろありがとう。",
+      "textbook": "I appreciate all you have done.",
+      "pronunciationTip": "サンキュー フォー エヴリシング（everythingに感謝の気持ちを乗せて）",
+      "nuance": "別れや節目の感動シーンで必ず交わされるシンプルで深い感謝。日常でもお世話になった人への挨拶にそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "I really appreciate it. (本当に感謝してるよ。)",
+        "You've been an absolute star. (本当に助かったよ、君は最高だ。・UK定番)"
+      ]
+    },
+    {
+      "id": "uk-mrom-08",
+      "scene": "romance",
+      "text": "You always know what to say.",
+      "ja": "君っていつも欲しい言葉をくれるね。",
+      "textbook": "Your words always comfort me.",
+      "pronunciationTip": "ユー オールウェイズ ノー ワット トゥ セイ（優しく微笑みながら）",
+      "nuance": "励まされたり心を軽くしてもらったりしたときに返す温かい一言。恋愛だけでなく親友や同僚にも使える素敵な褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "That's just what I needed to hear. (まさに今聞きたかった言葉だよ。)",
+        "You know me too well. (僕のことよく分かってるね。)"
+      ]
+    },
+    {
+      "id": "uk-mrom-09",
+      "scene": "romance",
+      "text": "I'm so glad you're here.",
+      "ja": "君がいてくれて本当によかった。",
+      "textbook": "I am very happy that you came.",
+      "pronunciationTip": "アイム ソー グラッド ユア ヒア（gladに安堵と嬉しさを込めて）",
+      "nuance": "不安な夜や大切なイベントに相手が駆けつけてくれたときの定番セリフ。日常でも来てくれたゲストを温かく迎える一言になる。",
+      "casual": 2,
+      "alt": [
+        "I don't know what I'd do without you. (君がいなかったらどうなってたか。)",
+        "It's lovely having you here. (君がいてくれて嬉しいよ。)"
+      ]
+    },
+    {
+      "id": "uk-mrom-10",
+      "scene": "romance",
+      "text": "Don't ever change.",
+      "ja": "そのままでいてね。",
+      "textbook": "Please stay the way you are.",
+      "pronunciationTip": "ドント エヴァー チェンジ（everを優しく強調して）",
+      "nuance": "相手のちょっと抜けたところや優しさに愛おしさを感じたときの定番フレーズ。親友への誕生日メッセージにもぴったり。",
+      "casual": 2,
+      "alt": [
+        "Never change. (変わらないでいてね。)",
+        "I like you just as you are. (ありのままの君が好きだよ。)"
+      ]
+    },
+    {
+      "id": "uk-msarc-01",
+      "scene": "sarcasm",
+      "text": "Oh, brilliant.",
+      "ja": "ああ、そりゃ最高だね。（最悪だ）",
+      "textbook": "That is very unfortunate.",
+      "pronunciationTip": "オー、ブリリアント。（抑揚を落として棒読み気味に）",
+      "nuance": "雨が降ってきたときやトラブル発生時に真逆の褒め言葉を使う、ブリティッシュ・サーカズムの代表格。トーンがすべて！",
+      "casual": 3,
+      "alt": [
+        "Just what I needed. (まさに今欲しかったよ／最悪だ。)",
+        "Splendid. (素晴らしいね／やれやれ。)"
+      ]
+    },
+    {
+      "id": "uk-msarc-02",
+      "scene": "sarcasm",
+      "text": "Nice try.",
+      "ja": "いい線いってたけどね。そうはいかないよ。",
+      "textbook": "That attempt did not work.",
+      "pronunciationTip": "ナイス トライ（ニヤリと余裕のあるトーンで）",
+      "nuance": "相手のごまかしや企みを見抜いたときのキレのあるツッコミ。ミステリーの頭脳戦でも日常の軽口でも大活躍する。",
+      "casual": 3,
+      "alt": [
+        "Good effort, though. (まあ頑張ったけどね。)",
+        "Not a chance! (絶対ムリだね！)"
+      ]
+    },
+    {
+      "id": "uk-msarc-03",
+      "scene": "sarcasm",
+      "text": "Give me a break.",
+      "ja": "勘弁してくれよ。いい加減にして。",
+      "textbook": "Please stop bothering me.",
+      "pronunciationTip": "ギヴ ミー ア ブレイク（呆れたため息交じりに）",
+      "nuance": "理不尽な要求や見え透いた言い訳に対する定番のツッコミ。シットコムでも日常会話でも1日何度も耳にする。",
+      "casual": 3,
+      "alt": [
+        "Oh, please. (おいおい、勘弁してよ。)",
+        "Do me a favour! (冗談はよしてくれよ！・UK特有の皮肉)"
+      ]
+    },
+    {
+      "id": "uk-msarc-04",
+      "scene": "sarcasm",
+      "text": "In your dreams!",
+      "ja": "夢でも見てなよ！ありえないって！",
+      "textbook": "That will never happen.",
+      "pronunciationTip": "イン ユア ドリームズ！（軽快にバッサリ切る感じで）",
+      "nuance": "相手の虫のいいお願いや自慢話を笑って一蹴するときの鉄板フレーズ。ラブコメの掛け合いで頻出する。",
+      "casual": 3,
+      "alt": [
+        "As if! (まさか！ありえない！)",
+        "Fat chance! (見込みゼロだね！)"
+      ]
+    },
+    {
+      "id": "uk-msarc-05",
+      "scene": "sarcasm",
+      "text": "Look who's talking.",
+      "ja": "どの口が言うんだよ。",
+      "textbook": "You do the same thing yourself.",
+      "pronunciationTip": "ルック フーズ トーキング（who'sを強めにツッコむ）",
+      "nuance": "自分のことを棚に上げて説教してくる相手に返す定番のカウンター。バディ映画や家族の掛け合いで必ず出てくる。",
+      "casual": 3,
+      "alt": [
+        "That's a bit rich coming from you. (君に言われたくないよ。・UK定番)",
+        "Pot calling the kettle black. (目くそ鼻くそだよ。)"
+      ]
+    },
+    {
+      "id": "uk-msarc-06",
+      "scene": "sarcasm",
+      "text": "Good luck with that.",
+      "ja": "そりゃご武運を。うまくいくといいね。",
+      "textbook": "I doubt that will succeed.",
+      "pronunciationTip": "グッド ラック ウィズ ザット（少し呆れ気味に淡々と）",
+      "nuance": "無謀な計画を聞いて「絶対ムリだと思うけど頑張ってね」と突き放すときの英国流クールな皮肉。",
+      "casual": 2,
+      "alt": [
+        "Rather you than me. (僕じゃなくてよかったよ。・UK定番)",
+        "Best of luck with that. (まあ頑張ってね。)"
+      ]
+    },
+    {
+      "id": "uk-msarc-07",
+      "scene": "sarcasm",
+      "text": "What a load of rubbish!",
+      "ja": "まったくのデタラメだ！くだらない！",
+      "textbook": "That is complete nonsense.",
+      "pronunciationTip": "ワット ア ロード オブ ラビッシュ！（rubbishはUKの超定番ワード）",
+      "nuance": "米国の nonsense や garbage にあたるイギリス人の愛用語 rubbish。言い訳や嘘を一刀両断するときの定番セリフ。",
+      "casual": 3,
+      "alt": [
+        "Utter nonsense! (全くのナンセンスだ！)",
+        "What a load of cobblers! (まったくデタラメだ！・UKスラング)"
+      ]
+    },
+    {
+      "id": "uk-msarc-08",
+      "scene": "sarcasm",
+      "text": "Thanks for nothing.",
+      "ja": "ありがた迷惑だな。何の役にも立たないな。",
+      "textbook": "You did not help at all.",
+      "pronunciationTip": "サンクス フォー ナッシング（nothingを強調して皮肉っぽく）",
+      "nuance": "頼んだのに全然助けてくれなかった相棒への定番ツッコミ。親しい間柄なら笑いながら冗談としても使える。",
+      "casual": 3,
+      "alt": [
+        "Much obliged. (どうもお世話様。・皮肉で使うと絶妙)",
+        "A fat lot of good that did. (何の役にも立たなかったな。)"
+      ]
+    },
+    {
+      "id": "uk-msarc-09",
+      "scene": "sarcasm",
+      "text": "Suit yourself.",
+      "ja": "好きにすれば？ご自由にどうぞ。",
+      "textbook": "Do as you wish.",
+      "pronunciationTip": "スート ユアセルフ（肩をすくめるように淡々と）",
+      "nuance": "忠告を聞かない相手に「知ーらない、好きにしなよ」と手を引くときの定番フレーズ。日常でも誘いを断られたときに軽く使える。",
+      "casual": 2,
+      "alt": [
+        "Fair enough. (まあ、いいんじゃない。)",
+        "Please yourself. (お好きなように。)"
+      ]
+    },
+    {
+      "id": "uk-msarc-10",
+      "scene": "sarcasm",
+      "text": "Very funny.",
+      "ja": "はは、おもしろいね。（棒読み）",
+      "textbook": "That joke is not amusing.",
+      "pronunciationTip": "ヴェリー ファニー（笑顔なしでフラットに言うと完璧）",
+      "nuance": "寒いギャグやからかいに真顔で返す、万国共通・英国ドラマでも頻出のドライなツッコミ。",
+      "casual": 2,
+      "alt": [
+        "Ha ha, very amusing. (はは、実に面白いね。)",
+        "Don't give up the day job. (本業は辞めない方がいいよ／芸人にはなれないね。)"
+      ]
+    },
+    {
+      "id": "uk-mact-01",
+      "scene": "action",
+      "text": "Right, let's do this!",
+      "ja": "よし、やろうぜ！",
+      "textbook": "Okay, let us begin.",
+      "pronunciationTip": "ライト、レッツ ドゥ ディス！（冒頭のRight!がイギリス流の切り替え合図）",
+      "nuance": "イギリス人は行動を起こす前に必ず Right, と区切りを入れるのが特徴。作戦開始や仕事スタートの最高の掛け声。",
+      "casual": 3,
+      "alt": [
+        "Right then, let's go! (よしじゃあ、行くぞ！)",
+        "Let's get cracking! (さあ取りかかろう！・UK定番)"
+      ]
+    },
+    {
+      "id": "uk-mact-02",
+      "scene": "action",
+      "text": "Off we go!",
+      "ja": "さあ、出発だ！行こう！",
+      "textbook": "Let us leave now.",
+      "pronunciationTip": "オフ ウィ ゴー！（軽快にリズムよく）",
+      "nuance": "冒険の始まりや旅行の出発シーンでイギリス人が愛用する軽やかな一言。日常のお出かけやドライブの出発にもぴったり。",
+      "casual": 2,
+      "alt": [
+        "Here we go! (さあ、行くぞ！始まったな！)",
+        "Away we go! (さあ行こう！)"
+      ]
+    },
+    {
+      "id": "uk-mact-03",
+      "scene": "action",
+      "text": "Time to move on.",
+      "ja": "前に進むときだ。切り替えよう。",
+      "textbook": "It is time to go forward.",
+      "pronunciationTip": "タイム トゥ ムーヴ オン（落ち着いた決意を込めて）",
+      "nuance": "失恋や失敗を乗り越えて新しい一歩を踏み出すドラマの転機シーンの定番。日常でも気持ちを切り替えるときに使える。",
+      "casual": 2,
+      "alt": [
+        "Let's turn the page. (新しいページをめくろう。)",
+        "Onwards and upwards! (前へ、上へ進もう！・UK定番)"
+      ]
+    },
+    {
+      "id": "uk-mact-04",
+      "scene": "action",
+      "text": "Let's get out of here.",
+      "ja": "ここから出よう。",
+      "textbook": "Let us leave this place.",
+      "pronunciationTip": "レッツ ゲット アウト オブ ヒア（out ofをつなげてテンポよく）",
+      "nuance": "アクション映画の脱出シーンから、退屈なパーティーを抜け出すラブコメの定番シーンまで大活躍する一言。",
+      "casual": 2,
+      "alt": [
+        "Let's make a move. (そろそろ移動しよう。・UK定番)",
+        "Let's leg it! (ずらかろう！逃げろ！・UK口語)"
+      ]
+    },
+    {
+      "id": "uk-mact-05",
+      "scene": "action",
+      "text": "Leave it with me.",
+      "ja": "僕に任せておいて。",
+      "textbook": "I will take care of it.",
+      "pronunciationTip": "リーヴ イット ウィズ ミー（落ち着いて頼もしく）",
+      "nuance": "米国の Leave it to me に加え、イギリスでは Leave it with me が職場でもドラマでも超定番。「預かって処理しておくよ」という頼もしい響き。",
+      "casual": 2,
+      "alt": [
+        "Leave it to me. (俺に任せろ。)",
+        "Consider it sorted. (もう片付いたと思っていいよ。・UK定番)"
+      ]
+    },
+    {
+      "id": "uk-mact-06",
+      "scene": "action",
+      "text": "Make up your mind.",
+      "ja": "いい加減、決めてくれ。",
+      "textbook": "Please make a decision.",
+      "pronunciationTip": "メイク アップ ユア マインド（make upをつなげてはっきり）",
+      "nuance": "優柔不断な相棒や恋人に決断を迫るドラマの定番セリフ。日常でもメニュー選びに迷う友達に笑いながら使える。",
+      "casual": 2,
+      "alt": [
+        "It's up to you. (君次第だよ。)",
+        "Decide already! (もう決めなよ！)"
+      ]
+    },
+    {
+      "id": "uk-mact-07",
+      "scene": "action",
+      "text": "Let's call it a day.",
+      "ja": "今日はこの辺にしよう。",
+      "textbook": "Let us finish for today.",
+      "pronunciationTip": "レッツ コール イット ア デイ（ホッと一息つく感じで）",
+      "nuance": "捜査や作業を区切って切り上げるときの定番セリフ。オフィスでもプロジェクト作業でも1日の締めにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Let's wrap it up. (そろそろ締めようか。)",
+        "That'll do for today. (今日はこれで十分だね。)"
+      ]
+    },
+    {
+      "id": "uk-mact-08",
+      "scene": "action",
+      "text": "Enough is enough.",
+      "ja": "もう十分だ。いい加減にしろ。",
+      "textbook": "This has gone too far.",
+      "pronunciationTip": "イナフ イズ イナフ（2つ目のenoughを強く言い切る）",
+      "nuance": "我慢の限界に達した主人公がついに立ち上がる名シーンの定番。日常でもきっぱり線を引きたいときに力強く使える。",
+      "casual": 2,
+      "alt": [
+        "That's quite enough! (もういい加減にして！)",
+        "I've had enough! (もううんざりだ！)"
+      ]
+    },
+    {
+      "id": "uk-mact-09",
+      "scene": "action",
+      "text": "What's the game plan?",
+      "ja": "作戦はどうする？段取りは？",
+      "textbook": "What is our plan?",
+      "pronunciationTip": "ワッツ ザ ゲーム プラン？（テンポよく前向きに）",
+      "nuance": "作戦会議から週末の予定決めまで、何かを始める前に方針を確認する定番フレーズ。ビジネスでも日常でもスマートに使える。",
+      "casual": 2,
+      "alt": [
+        "What's the plan? (予定はどうする？)",
+        "How are we going to play this? (どう進めていこうか？)"
+      ]
+    },
+    {
+      "id": "uk-mact-10",
+      "scene": "action",
+      "text": "Let's get on with it.",
+      "ja": "さあ、とっとと取りかかろう。",
+      "textbook": "Let us proceed with the task.",
+      "pronunciationTip": "レッツ ゲット オン ウィズ イット（get onをつなげて勢いよく）",
+      "nuance": "グズグズせず仕事や作戦を前に進めるイギリス人らしい実務的な一言。ドラマでも職場でも頻出する。",
+      "casual": 2,
+      "alt": [
+        "Let's get started. (さあ始めよう。)",
+        "Let's crack on! (どんどん進めよう！・UK定番)"
+      ]
+    },
+    {
+      "id": "uk-mapol-01",
+      "scene": "apology",
+      "text": "I owe you an apology.",
+      "ja": "君に謝らなきゃいけないことがある。",
+      "textbook": "I need to apologise to you.",
+      "pronunciationTip": "アイ オウ ユー アン アポロジー（誠実なトーンでゆっくり）",
+      "nuance": "誤解や言い過ぎに気づいた主人公が真っ直ぐ頭を下げる感動シーンの定番。大人らしい誠実な謝罪として日常でも信頼される。",
+      "casual": 1,
+      "alt": [
+        "I really must apologise. (本当に謝らなければなりません。)",
+        "I'm terribly sorry. (本当に申し訳ない。・UK定番)"
+      ]
+    },
+    {
+      "id": "uk-mapol-02",
+      "scene": "apology",
+      "text": "I've made a right mess of this.",
+      "ja": "完全にやらかしちゃったよ。",
+      "textbook": "I made a serious mistake.",
+      "pronunciationTip": "アイヴ メイド ア ライト メス オブ ディス（rightはUK口語で「まったくの・完全に」）",
+      "nuance": "失敗を素直に認めるイギリスらしい口語表現。深刻になりすぎず誠実に非を認められるので、ドラマでも日常でも自然。",
+      "casual": 3,
+      "alt": [
+        "I messed up. (やらかした。)",
+        "I've cocked it up. (大失敗しちゃった。・UK口語)"
+      ]
+    },
+    {
+      "id": "uk-mapol-03",
+      "scene": "apology",
+      "text": "I didn't mean to.",
+      "ja": "そんなつもりじゃなかったんだ。",
+      "textbook": "It was not my intention.",
+      "pronunciationTip": "アイ ディドゥント ミーン トゥ（meanに切実さを込めて）",
+      "nuance": "相手を傷つけてしまったときに思わず出る本音の弁明。ドラマのケンカ後の和解シーンでも日常のうっかりミスでも頻出。",
+      "casual": 2,
+      "alt": [
+        "I didn't mean it like that. (そういう意味で言ったんじゃないんだ。)",
+        "It came out all wrong. (言い方がまずかったよ。)"
+      ]
+    },
+    {
+      "id": "uk-mapol-04",
+      "scene": "apology",
+      "text": "Can we start fresh?",
+      "ja": "最初からやり直せるかな？",
+      "textbook": "Can we begin again?",
+      "pronunciationTip": "キャン ウィ スタート フレッシュ？（優しく問いかけるように）",
+      "nuance": "こじれた関係をリセットしてもう一度歩み寄る和解シーンの定番セリフ。恋愛でも友人関係でも使える前向きな一言。",
+      "casual": 2,
+      "alt": [
+        "Can we start over? (やり直せるかな？)",
+        "Let's wipe the slate clean. (白紙に戻そう。)"
+      ]
+    },
+    {
+      "id": "uk-mapol-05",
+      "scene": "apology",
+      "text": "Let's put it behind us.",
+      "ja": "もう水に流そう。",
+      "textbook": "Let us forget about what happened.",
+      "pronunciationTip": "レッツ プット イット ビハインド アス（behind usをつなげて穏やかに）",
+      "nuance": "過去のわだかまりを終わらせて前を向く、大人の和解シーン定番のフレーズ。職場や友人間の仲直りにもスマートに使える。",
+      "casual": 2,
+      "alt": [
+        "Let's let bygones be bygones. (過ぎたことは水に流そう。)",
+        "Water under the bridge. (もう済んだことだよ。)"
+      ]
+    },
+    {
+      "id": "uk-mapol-06",
+      "scene": "apology",
+      "text": "No hard feelings.",
+      "ja": "恨みっこなしだよ。",
+      "textbook": "I am not angry with you.",
+      "pronunciationTip": "ノー ハード フィーリングズ（hardはrを巻かず「ハード」）",
+      "nuance": "勝負のあとや意見がぶつかったあとに爽やかに握手する名シーンの定番。気まずさを一瞬で吹き飛ばせる万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "All is forgiven. (もう全部許したよ。)",
+        "No harm done. (別に大事にはなってないから大丈夫。)"
+      ]
+    },
+    {
+      "id": "uk-mapol-07",
+      "scene": "apology",
+      "text": "I'm ever so sorry.",
+      "ja": "本当にごめんなさい。",
+      "textbook": "I am very sorry.",
+      "pronunciationTip": "アイム エヴァー ソー ソーリー（ever soがUKらしい丁寧で温かな強調）",
+      "nuance": "英国ドラマや日常会話でよく耳にする、品があって心のこもった謝罪。ちょっとした迷惑から本気の謝罪まで幅広く使える。",
+      "casual": 1,
+      "alt": [
+        "I'm truly sorry. (本当に悪かった。)",
+        "I'm dreadfully sorry. (大変申し訳ありません。・UK定番)"
+      ]
+    },
+    {
+      "id": "uk-mapol-08",
+      "scene": "apology",
+      "text": "It's completely my fault.",
+      "ja": "完全に僕のせいなんだ。",
+      "textbook": "I take full responsibility.",
+      "pronunciationTip": "イッツ コンプリートリー マイ フォルト（faultを重みを持って発音）",
+      "nuance": "言い訳せずに潔く責任を引き受けるドラマの誠実なセリフ。日常でも素直に謝ることで信頼を取り戻せる。",
+      "casual": 2,
+      "alt": [
+        "It's all my fault. (全部僕のせいだ。)",
+        "I hold my hands up. (素直に非を認めるよ。・UK定番)"
+      ]
+    },
+    {
+      "id": "uk-mapol-09",
+      "scene": "apology",
+      "text": "Don't mention it.",
+      "ja": "気にしないで。何でもないよ。",
+      "textbook": "It is not a problem at all.",
+      "pronunciationTip": "ドント メンション イット（柔らかく穏やかに）",
+      "nuance": "お礼への返事だけでなく、相手の謝罪をさらりと受け流して安心させるときにも英国人がよく使う上品な表現。",
+      "casual": 2,
+      "alt": [
+        "Forget about it. (気にするなよ。)",
+        "Think nothing of it. (全く気にしないで。)"
+      ]
+    },
+    {
+      "id": "uk-mapol-10",
+      "scene": "apology",
+      "text": "Not to worry.",
+      "ja": "心配しなくて大丈夫だよ。気にしないで。",
+      "textbook": "There is no need to worry.",
+      "pronunciationTip": "ノット トゥ ウォリー（軽く明るいトーンで）",
+      "nuance": "No worries と並んでイギリス人が1日に何度も使う、とても優しくて品のあるフォロー表現。相手をホッとさせる魔法の一言。",
+      "casual": 2,
+      "alt": [
+        "No worries at all. (全く問題ないよ。)",
+        "We're all good. (もう大丈夫だよ。)"
+      ]
+    },
+    {
+      "id": "uk-mfare-01",
+      "scene": "farewell",
+      "text": "See you around.",
+      "ja": "またどこかでね。",
+      "textbook": "I hope to see you again.",
+      "pronunciationTip": "シー ユー アラウンド（さらりと軽やかに）",
+      "nuance": "ドラマのエンディングやパブの別れ際で、重くなりすぎず粋に別れるときの定番セリフ。日常でも気軽に使える。",
+      "casual": 2,
+      "alt": [
+        "Catch you later! (またあとでね！)",
+        "See you soon! (またすぐ会おうね！)"
+      ]
+    },
+    {
+      "id": "uk-mfare-02",
+      "scene": "farewell",
+      "text": "Don't be a stranger.",
+      "ja": "たまには顔を出してよ。連絡してね。",
+      "textbook": "Please keep in touch.",
+      "pronunciationTip": "ドント ビー ア ストレンジャー（温かく微笑みながら）",
+      "nuance": "引っ越しや転勤、久しぶりの再会のあとに交わされる温かな定番セリフ。「水くさいこと言わずにね」という愛情が伝わる。",
+      "casual": 2,
+      "alt": [
+        "Keep in touch! (連絡取り合おうね！)",
+        "Pop in anytime! (いつでもふらっと寄ってね！・UK定番)"
+      ]
+    },
+    {
+      "id": "uk-mfare-03",
+      "scene": "farewell",
+      "text": "Until we meet again.",
+      "ja": "また会う日まで。",
+      "textbook": "Goodbye for now.",
+      "pronunciationTip": "アンティル ウィ ミート アゲイン（余韻を残してゆっくりと）",
+      "nuance": "冒険の終わりや長い旅立ちのシーンで胸に響くクラシカルな別れの言葉。イギリスらしい気品と余韻がある。",
+      "casual": 1,
+      "alt": [
+        "Until next time. (また次回まで。)",
+        "Farewell for now. (ひとまずお別れだね。)"
+      ]
+    },
+    {
+      "id": "uk-mfare-04",
+      "scene": "farewell",
+      "text": "Long time no see!",
+      "ja": "久しぶりだね！",
+      "textbook": "It has been a long time since we met.",
+      "pronunciationTip": "ロング タイム ノー シー！（パッと明るく再会を喜んで）",
+      "nuance": "ドラマで旧友と再会する瞬間の定番フレーズ。カジュアルで親しみやすく、日常会話でもそのまま使える。",
+      "casual": 3,
+      "alt": [
+        "It's been ages! (めちゃくちゃ久しぶり！・UK定番)",
+        "It's been a while. (久しぶりだね。)"
+      ]
+    },
+    {
+      "id": "uk-mfare-05",
+      "scene": "farewell",
+      "text": "Look after yourself.",
+      "ja": "体には気をつけてね。",
+      "textbook": "Please take care of yourself.",
+      "pronunciationTip": "ルック アフター ユアセルフ（afterはUKらしく「アフター」）",
+      "nuance": "米国の Take care of yourself にあたるイギリス人の超定番。家族や恋人を送り出す感動シーンで必ず耳にする温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Take care of yourself. (体に気をつけてね。)",
+        "Mind yourself. (気をつけてね。・UK口語)"
+      ]
+    },
+    {
+      "id": "uk-mfare-06",
+      "scene": "farewell",
+      "text": "Look how far we've come.",
+      "ja": "ずいぶん遠くまで来たね。",
+      "textbook": "We have achieved a great deal.",
+      "pronunciationTip": "ルック ハウ ファー ウィヴ カム（farはrを巻かず「ファー」、しみじみと）",
+      "nuance": "長い旅や苦難を乗り越えたエンディングで仲間と語り合う名セリフ。卒業やプロジェクト完遂の打ち上げにもぴったり。",
+      "casual": 2,
+      "alt": [
+        "What a journey it's been. (本当にすごい旅だったね。)",
+        "We made it. (ついにやり遂げたね。)"
+      ]
+    },
+    {
+      "id": "uk-mfare-07",
+      "scene": "farewell",
+      "text": "It's good to be home.",
+      "ja": "やっぱり帰ってくるとホッとするね。",
+      "textbook": "I am glad to have returned.",
+      "pronunciationTip": "イッツ グッド トゥ ビー ホーム（安堵のため息とともに）",
+      "nuance": "長い旅や事件を終えて日常に戻ってきたラストシーンの定番。旅行から帰宅したときにも思わず口にしたくなる一言。",
+      "casual": 2,
+      "alt": [
+        "It's good to be back. (帰ってこられてよかった。)",
+        "Home sweet home. (やっぱり家が一番だね。)"
+      ]
+    },
+    {
+      "id": "uk-mfare-08",
+      "scene": "farewell",
+      "text": "This isn't goodbye.",
+      "ja": "これでさよならじゃないよ。",
+      "textbook": "We will see each other again.",
+      "pronunciationTip": "ディス イズント グッバイ（優しく希望を込めて）",
+      "nuance": "別れの寂しさを前向きな約束に変えるドラマの名シーン定番。卒業や異動の送別会でも心に残る一言になる。",
+      "casual": 2,
+      "alt": [
+        "It's not goodbye, just see you later. (さよならじゃない、またねだよ。)",
+        "I'll see you on the other side. (また向こうで会おう。)"
+      ]
+    },
+    {
+      "id": "uk-mfare-09",
+      "scene": "farewell",
+      "text": "I'll never forget this.",
+      "ja": "このことは一生忘れないよ。",
+      "textbook": "I will always remember this.",
+      "pronunciationTip": "アイル ネヴァー フォーゲット ディス（forgetはrを巻かず「フォゲット」）",
+      "nuance": "忘れられない冒険や素敵な思い出の締めくくりに語る感動の定番セリフ。旅行やサプライズの感謝を伝えるときにも自然。",
+      "casual": 2,
+      "alt": [
+        "I'll cherish this forever. (ずっと大切にするよ。)",
+        "Thank you for the memories. (素敵な思い出をありがとう。)"
+      ]
+    },
+    {
+      "id": "uk-mfare-10",
+      "scene": "farewell",
+      "text": "Safe journey home!",
+      "ja": "気をつけて帰ってね！道中お気をつけて！",
+      "textbook": "Please travel home safely.",
+      "pronunciationTip": "セイフ ジャーニー ホーム！（journeyはrを巻かず「ジャーニー」）",
+      "nuance": "帰り道を見送るときにイギリス人が必ずかけてくれる温かい言葉。駅や空港、ディナーのあとの別れ際に大活躍する。",
+      "casual": 2,
+      "alt": [
+        "Safe travels! (良い旅を！気をつけてね！)",
+        "Text me when you get in! (家に着いたら連絡してね！)"
+      ]
+    }
+  ]
+}

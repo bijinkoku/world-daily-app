@@ -1,0 +1,1183 @@
+{
+  "series": "movie",
+  "scenes": [
+    {
+      "id": "classic-react",
+      "title": "映画の定番リアクション",
+      "icon": "🎬",
+      "color": "#10b981",
+      "desc": "フランス映画やドラマで毎話のように飛び出す、感情たっぷりの定番リアクション"
+    },
+    {
+      "id": "encourage",
+      "title": "励まし・覚悟・背中を押す",
+      "icon": "🔥",
+      "color": "#f59e0b",
+      "desc": "ヒューマンドラマやスポーツ映画の名場面で胸が熱くなる、応援と覚悟のひとこと"
+    },
+    {
+      "id": "suspense",
+      "title": "サスペンス・緊迫・警告",
+      "icon": "🕵️",
+      "color": "#ef4444",
+      "desc": "フレンチ・サスペンスやミステリーの緊迫シーンで頻出し、日常の注意喚起にも使える表現"
+    },
+    {
+      "id": "romance",
+      "title": "ラブコメ・友情・本音",
+      "icon": "💛",
+      "color": "#ec4899",
+      "desc": "フランス恋愛映画や人間ドラマで心が近づく瞬間に語られる、素直な想いと本音のフレーズ"
+    },
+    {
+      "id": "sarcasm",
+      "title": "皮肉・ジョーク・ツッコミ",
+      "icon": "😏",
+      "color": "#8b5cf6",
+      "desc": "フレンチ・コメディやバディ映画の掛け合いに欠かせない、エスプリの効いた皮肉とツッコミ"
+    },
+    {
+      "id": "action",
+      "title": "決断・行動・切り替え",
+      "icon": "⚡",
+      "color": "#3b82f6",
+      "desc": "アクションや群像劇で作戦開始・気持ちの切り替えを告げる、キレのある一言"
+    },
+    {
+      "id": "apology",
+      "title": "謝罪・和解・許し",
+      "icon": "🤝",
+      "color": "#14b8a6",
+      "desc": "すれ違いやケンカのあとに仲直りする、ドラマの感動シーン定番の謝罪と許し"
+    },
+    {
+      "id": "farewell",
+      "title": "別れ・再会・余韻のひとこと",
+      "icon": "🌅",
+      "color": "#06b6d4",
+      "desc": "エンディングや再会シーンで余韻を残す、あたたかくて粋な別れと再会の表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "fr-mreact-01",
+      "scene": "classic-react",
+      "text": "Tu rigoles ?!",
+      "ja": "冗談でしょ！？嘘だよね！？",
+      "textbook": "Vous plaisantez ?",
+      "pronunciationTip": "テュ リゴル？！（語尾をぐっと上げて驚きを込めて）",
+      "nuance": "フランス映画・ドラマで信じられない話を聞いたときの超定番リアクション。日常でも友達との会話で1日何回も使う。",
+      "casual": 3,
+      "alt": [
+        "Tu te moques de moi ? (からかってるの？)",
+        "C'est une blague ? (冗談だよね？)"
+      ]
+    },
+    {
+      "id": "fr-mreact-02",
+      "scene": "classic-react",
+      "text": "C'est pas vrai !",
+      "ja": "嘘でしょ！信じられない！",
+      "textbook": "Ce n'est pas vrai.",
+      "pronunciationTip": "セ パ ヴレ！（口語ではneを省略し、感嘆を込めて）",
+      "nuance": "嬉しい驚きにもショックな展開にも使える万能セリフ。フランスドラマの毎話のように必ず飛び出す名リアクション。",
+      "casual": 3,
+      "alt": [
+        "Sérieux ?! (マジで！？)",
+        "Sans blague ! (冗談抜きで！マジで！)"
+      ]
+    },
+    {
+      "id": "fr-mreact-03",
+      "scene": "classic-react",
+      "text": "Je le savais !",
+      "ja": "やっぱりね！そうだと思った！",
+      "textbook": "Je m'en doutais.",
+      "pronunciationTip": "ジュ ル サヴェ！（leは軽く、ドヤ顔で言い切る）",
+      "nuance": "ミステリーの真相が明かされた瞬間や、恋の展開が予想通りだったときに飛び出す鉄板セリフ。",
+      "casual": 2,
+      "alt": [
+        "J'en étais sûr ! (絶対そうだと思ってた！)",
+        "Ça ne m'étonne pas. (やっぱりね、驚かないよ。)"
+      ]
+    },
+    {
+      "id": "fr-mreact-04",
+      "scene": "classic-react",
+      "text": "Oh là là !",
+      "ja": "うわあ！あらまあ！大変だ！",
+      "textbook": "Quelle surprise !",
+      "pronunciationTip": "オ ラ ラ！（驚き・呆れ・感嘆まで抑揚ひとつで表現）",
+      "nuance": "フランス語を象徴する超定番リアクション。トラブルに頭を抱えるときから絶景に感動するときまで幅広く使える。",
+      "casual": 2,
+      "alt": [
+        "Mon Dieu ! (なんてこった！)",
+        "Mince alors ! (うわ、まいったな！)"
+      ]
+    },
+    {
+      "id": "fr-mreact-05",
+      "scene": "classic-react",
+      "text": "Attends une seconde.",
+      "ja": "ちょっと待って。",
+      "textbook": "Attendez un instant, s'il vous plaît.",
+      "pronunciationTip": "アタン ユヌ スゴンド（secondeのcは濁って「ゴ」）",
+      "nuance": "サスペンスで違和感に気づいた瞬間や会話の途中でハッとしたときに必ず出る一言。日常でも相手を呼び止めるときに自然。",
+      "casual": 3,
+      "alt": [
+        "Attends un peu. (ちょっと待ってよ。)",
+        "Une minute ! (ちょっと待った！)"
+      ]
+    },
+    {
+      "id": "fr-mreact-06",
+      "scene": "classic-react",
+      "text": "Qu'est-ce qui se passe ?",
+      "ja": "いったい何が起きてるの？",
+      "textbook": "Que se passe-t-il ?",
+      "pronunciationTip": "ケスキ ス パス？（一息でテンポよくつなげて）",
+      "nuance": "騒動の現場や深刻な顔をした友達を見たときに真っ先に飛び出す定番セリフ。日常でも「どうしたの？」と気遣うのに使える。",
+      "casual": 2,
+      "alt": [
+        "Il se passe quoi ? (何が起きてるの？・口語)",
+        "Qu'est-ce qu'il y a ? (どうしたの？)"
+      ]
+    },
+    {
+      "id": "fr-mreact-07",
+      "scene": "classic-react",
+      "text": "Je suis sans voix.",
+      "ja": "言葉が出ないよ。",
+      "textbook": "Je ne sais pas quoi dire.",
+      "pronunciationTip": "ジュ スイ サン ヴォワ（voixのxは発音しない）",
+      "nuance": "サプライズに感極まったときや衝撃の展開に絶句したときの定番セリフ。上品で日常の感動シーンでもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "J'en reste bouche bée. (あんぐり口が開いたよ。)",
+        "Je ne sais pas quoi dire. (何て言えばいいか分からないよ。)"
+      ]
+    },
+    {
+      "id": "fr-mreact-08",
+      "scene": "classic-react",
+      "text": "C'est un truc de fou !",
+      "ja": "それヤバすぎる！信じられない！",
+      "textbook": "C'est incroyable !",
+      "pronunciationTip": "セ アン テュルク ドゥ フ！（fouを強めにテンション高く）",
+      "nuance": "現代のフランス映画・ドラマで若者から大人まで連発するリアルな口語。すごい出来事にも無茶な作戦にも使える。",
+      "casual": 3,
+      "alt": [
+        "C'est dingue ! (クレイジーだね！すごい！)",
+        "C'est de la folie ! (正気じゃないよ！)"
+      ]
+    },
+    {
+      "id": "fr-mreact-09",
+      "scene": "classic-react",
+      "text": "Quand on parle du loup !",
+      "ja": "噂をすれば影！",
+      "textbook": "Nous parlions justement de vous.",
+      "pronunciationTip": "カントン パルル デュ ル！（loupのpは発音しない）",
+      "nuance": "直訳は「オオカミの話をしていると（尻尾が見える）」。誰かの噂をしていたまさにその瞬間に本人が現れるドラマのお決まり表現。",
+      "casual": 2,
+      "alt": [
+        "On parlait justement de toi ! (ちょうど君の話をしてたんだよ！)",
+        "Tiens, te voilà ! (おっ、噂の本人だ！)"
+      ]
+    },
+    {
+      "id": "fr-mreact-10",
+      "scene": "classic-react",
+      "text": "J'y crois pas !",
+      "ja": "信じられないよ！",
+      "textbook": "Je n'y crois pas.",
+      "pronunciationTip": "ジ クロワ パ！（neを落として感情を乗せて）",
+      "nuance": "奇跡的な成功からまさかの裏切りまで、フランス映画のあらゆる名場面で飛び出す超頻出リアクション。",
+      "casual": 3,
+      "alt": [
+        "C'est pas possible ! (ありえないよ！)",
+        "Incroyable ! (信じられない！)"
+      ]
+    },
+    {
+      "id": "fr-menc-01",
+      "scene": "encourage",
+      "text": "Tu vas y arriver !",
+      "ja": "君ならきっとできるよ！",
+      "textbook": "Vous allez réussir.",
+      "pronunciationTip": "テュ ヴァ イ アリヴェ！（明るく力強く背中を押すように）",
+      "nuance": "英語の You've got this! にあたるフランス語の超定番エール。試験・面接・告白の前など日常でも大活躍する。",
+      "casual": 2,
+      "alt": [
+        "Tu peux le faire ! (君ならできるよ！)",
+        "Tu vas assurer ! (きっとバッチリ決められるよ！・口語)"
+      ]
+    },
+    {
+      "id": "fr-menc-02",
+      "scene": "encourage",
+      "text": "Je suis là pour toi.",
+      "ja": "俺がついてるよ。味方だからね。",
+      "textbook": "Vous pouvez compter sur moi.",
+      "pronunciationTip": "ジュ スイ ラ プール トワ（温かく落ち着いたトーンで）",
+      "nuance": "ピンチの仲間や落ち込む恋人を支えるヒューマンドラマの定番セリフ。シンプルだからこそ心に深く届く。",
+      "casual": 2,
+      "alt": [
+        "Tu peux compter sur moi. (僕を頼っていいんだよ。)",
+        "Je te couvre. (俺が援護するよ。・アクション定番)"
+      ]
+    },
+    {
+      "id": "fr-menc-03",
+      "scene": "encourage",
+      "text": "Ne lâche rien !",
+      "ja": "絶対に諦めるな！踏ん張れ！",
+      "textbook": "N'abandonnez pas.",
+      "pronunciationTip": "ヌ ラッシュ リヤン！（lâcheに力を込めて）",
+      "nuance": "スポーツ映画や熱いドラマで「手を離すな＝諦めるな！」と鼓舞する超定番フレーズ。SNSや日常の応援メッセージでも人気。",
+      "casual": 3,
+      "alt": [
+        "N'abandonne pas ! (諦めないで！)",
+        "Lâche pas l'affaire ! (投げ出すなよ！)"
+      ]
+    },
+    {
+      "id": "fr-menc-04",
+      "scene": "encourage",
+      "text": "Vas-y, fonce !",
+      "ja": "行け、思い切ってやってみなよ！",
+      "textbook": "Allez-y, essayez !",
+      "pronunciationTip": "ヴァジ、フォンス！（勢いよくテンポよく）",
+      "nuance": "迷っている相手の背中をポンと押すときのフランス流の掛け声。fonce は「突っ込め・迷わず行け」という勢いのある口語。",
+      "casual": 3,
+      "alt": [
+        "Vas-y ! (行け！やってみな！)",
+        "Lance-toi ! (飛び込んでみなよ！)"
+      ]
+    },
+    {
+      "id": "fr-menc-05",
+      "scene": "encourage",
+      "text": "Tiens bon !",
+      "ja": "持ちこたえて！頑張って！",
+      "textbook": "Courage, tenez bon !",
+      "pronunciationTip": "ティヤン ボン！（短く力強く）",
+      "nuance": "苦しい状況を耐え抜く仲間に送るエール。アクションの危機一髪シーンから日常の忙しい時期の励ましまで使える。",
+      "casual": 2,
+      "alt": [
+        "Courage ! (頑張って！勇気を出して！)",
+        "Tiens le coup ! (踏ん張れ！)"
+      ]
+    },
+    {
+      "id": "fr-menc-06",
+      "scene": "encourage",
+      "text": "Fais-toi confiance.",
+      "ja": "自分を信じろよ。",
+      "textbook": "Ayez confiance en vous.",
+      "pronunciationTip": "フェ トワ コンフィヤンス（静かに自信を与えるように）",
+      "nuance": "不安で足がすくむ主人公に師匠や親友がかける名セリフ。日常でも自信をなくした友達をそっと励ませる。",
+      "casual": 2,
+      "alt": [
+        "Aie confiance en toi. (自分に自信を持って。)",
+        "Crois en toi. (自分を信じて。)"
+      ]
+    },
+    {
+      "id": "fr-menc-07",
+      "scene": "encourage",
+      "text": "C'est maintenant ou jamais !",
+      "ja": "今しかない！やるなら今だ！",
+      "textbook": "C'est notre dernière chance.",
+      "pronunciationTip": "セ マントゥナン ウ ジャメ！（jamaisを力強く言い切る）",
+      "nuance": "クライマックスの勝負どころで必ず響く覚悟の一言。日常でもチャンスを掴みたい瞬間にユーモア交じりで使える。",
+      "casual": 2,
+      "alt": [
+        "C'est le moment ! (今がそのときだ！)",
+        "C'est notre seule chance. (これが唯一のチャンスだ。)"
+      ]
+    },
+    {
+      "id": "fr-menc-08",
+      "scene": "encourage",
+      "text": "Je crois en toi.",
+      "ja": "君を信じてるよ。",
+      "textbook": "J'ai confiance en vous.",
+      "pronunciationTip": "ジュ クロワ アン トワ（真っ直ぐ目を合わせる気持ちで）",
+      "nuance": "どんなジャンルでも胸が熱くなる王道の応援セリフ。大切な人の新しい挑戦を心から応援したいときにぴったり。",
+      "casual": 2,
+      "alt": [
+        "J'ai confiance en toi. (君を信頼してるよ。)",
+        "Je sais que tu peux le faire. (君ならできるって分かってるよ。)"
+      ]
+    },
+    {
+      "id": "fr-menc-09",
+      "scene": "encourage",
+      "text": "Reprends-toi !",
+      "ja": "しっかりしろ！落ち着いて！",
+      "textbook": "Calmez-vous et concentrez-vous.",
+      "pronunciationTip": "ルプラン トワ！（ハッとさせるようにきっぱりと）",
+      "nuance": "取り乱した仲間を正気に戻すドラマの定番セリフ。自分自身を奮い立たせたいときにも頭に浮かぶ力強い一言。",
+      "casual": 3,
+      "alt": [
+        "Ressaisis-toi ! (気を取り直せ！しっかりしろ！)",
+        "Calme-toi ! (落ち着いて！)"
+      ]
+    },
+    {
+      "id": "fr-menc-10",
+      "scene": "encourage",
+      "text": "On est ensemble là-dedans.",
+      "ja": "俺たちは一蓮托生だ。一緒に乗り越えよう。",
+      "textbook": "Nous traverserons cette épreuve ensemble.",
+      "pronunciationTip": "オン エ アンサンブル ラドゥダン（団結のトーンで）",
+      "nuance": "困難に立ち向かう仲間同士の絆を確かめる名セリフ。仕事やチームで同じ目標に向かうときにも心強い一言。",
+      "casual": 2,
+      "alt": [
+        "On va s'en sortir ensemble. (一緒に乗り切ろう。)",
+        "Tu n'es pas seul. (君ひとりじゃないよ。)"
+      ]
+    },
+    {
+      "id": "fr-msusp-01",
+      "scene": "suspense",
+      "text": "Il y a quelque chose qui cloche.",
+      "ja": "何かがおかしいぞ。",
+      "textbook": "Quelque chose semble anormal.",
+      "pronunciationTip": "イリヤ ケルク ショーズ キ クロッシュ（clocheは「ちぐはぐだ・おかしい」）",
+      "nuance": "フレンチ・ミステリーや刑事ドラマで探偵が違和感に気づく瞬間の超定番セリフ。日常でも「なんか変だな」という場面で自然。",
+      "casual": 2,
+      "alt": [
+        "Ça ne tourne pas rond. (何か様子がおかしい。)",
+        "C'est louche. (なんか怪しいな。)"
+      ]
+    },
+    {
+      "id": "fr-msusp-02",
+      "scene": "suspense",
+      "text": "Fais gaffe !",
+      "ja": "気をつけろ！危ないぞ！",
+      "textbook": "Faites attention !",
+      "pronunciationTip": "フェ ガフ！（短く鋭く警告するように）",
+      "nuance": "フランス映画のアクションや日常会話で Fais attention より圧倒的によく聞くリアルな口語表現。危ない瞬間のとっさの一言。",
+      "casual": 3,
+      "alt": [
+        "Fais attention ! (気をつけて！)",
+        "Méfie-toi ! (油断するな！警戒しろ！)"
+      ]
+    },
+    {
+      "id": "fr-msusp-03",
+      "scene": "suspense",
+      "text": "Ne bouge pas !",
+      "ja": "動くな！じっとしてろ！",
+      "textbook": "Restez immobile.",
+      "pronunciationTip": "ヌ ブージュ パ！（口語ではBouge pas !と短く言うことも多い）",
+      "nuance": "緊迫の対峙シーンで必ず飛び出す鉄板セリフ。日常では「ちょっと待って、そこにいて！」や写真を撮るときにも使える。",
+      "casual": 3,
+      "alt": [
+        "Bouge plus ! (もう動くな！)",
+        "Reste où tu es ! (そこにいろ！)"
+      ]
+    },
+    {
+      "id": "fr-msusp-04",
+      "scene": "suspense",
+      "text": "On n'a plus le temps !",
+      "ja": "もう時間がない！",
+      "textbook": "Nous manquons de temps.",
+      "pronunciationTip": "オン ナ プリュ ル タン！（焦りと切迫感を込めて）",
+      "nuance": "タイムリミットが迫るサスペンスの定番セリフ。日常でも終電や飛行機の時間がギリギリなときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Le temps presse ! (時間が迫っている！)",
+        "Il faut faire vite ! (急がなきゃ！)"
+      ]
+    },
+    {
+      "id": "fr-msusp-05",
+      "scene": "suspense",
+      "text": "Fais-moi confiance.",
+      "ja": "俺を信じてくれ。",
+      "textbook": "Veuillez me faire confiance.",
+      "pronunciationTip": "フェ モワ コンフィヤンス（真っ直ぐ真剣なトーンで）",
+      "nuance": "説明する余裕がない緊急時に主人公が相棒に言い放つ名セリフ。日常でもサプライズやおすすめを推すときにサラッと使える。",
+      "casual": 2,
+      "alt": [
+        "Crois-moi sur parole. (僕の言葉を信じて。)",
+        "Tu peux me faire confiance. (僕を信じて大丈夫だよ。)"
+      ]
+    },
+    {
+      "id": "fr-msusp-06",
+      "scene": "suspense",
+      "text": "Parle moins fort.",
+      "ja": "声を落とせ。静かに話して。",
+      "textbook": "Parlez plus bas, s'il vous plaît.",
+      "pronunciationTip": "パルル モワン フォル（ささやくようにトーンを下げて）",
+      "nuance": "潜入シーンや秘密の相談で頻出する表現。日常でもカフェや美術館で声が大きくなった友達に優しく合図できる。",
+      "casual": 2,
+      "alt": [
+        "Baisse la voix. (声を下げて。)",
+        "Chut, moins fort ! (しっ、静かに！)"
+      ]
+    },
+    {
+      "id": "fr-msusp-07",
+      "scene": "suspense",
+      "text": "Ne te retourne pas.",
+      "ja": "振り返るな。",
+      "textbook": "Ne regardez pas en arrière.",
+      "pronunciationTip": "ヌ トゥ ルトゥルヌ パ（緊迫感を込めて小声で）",
+      "nuance": "尾行されているサスペンスシーンの超定番セリフ。日常でも「あの人見てるけど振り向かないで！」とこっそり伝えるときに使える。",
+      "casual": 2,
+      "alt": [
+        "Regarde droit devant toi. (真っ直ぐ前だけ見て。)",
+        "Ne regarde pas derrière. (後ろを見るな。)"
+      ]
+    },
+    {
+      "id": "fr-msusp-08",
+      "scene": "suspense",
+      "text": "Je le sens mal.",
+      "ja": "嫌な予感がするな。",
+      "textbook": "J'ai un mauvais pressentiment.",
+      "pronunciationTip": "ジュ ル サン マル（低くつぶやくように）",
+      "nuance": "フランス映画のサスペンスでも日常会話でも圧倒的によく使われる「なんかまずい気がする」の口語表現。",
+      "casual": 3,
+      "alt": [
+        "Ça sent mauvais. (まずい匂いがする／ヤバそうだ。)",
+        "Ça craint ! (これヤバいぞ！・超口語)"
+      ]
+    },
+    {
+      "id": "fr-msusp-09",
+      "scene": "suspense",
+      "text": "C'est un piège !",
+      "ja": "罠だ！",
+      "textbook": "Il s'agit d'un piège.",
+      "pronunciationTip": "セ アン ピエージュ！（鋭く叫ぶように）",
+      "nuance": "スパイ映画やクライムドラマで敵の策略を見抜いた瞬間の定番セリフ。日常でも「それ引っ掛け問題でしょ！」と冗談で使える。",
+      "casual": 2,
+      "alt": [
+        "On est tombés dans un piège ! (罠にハマった！)",
+        "C'est un coup monté ! (仕組まれた罠だ！)"
+      ]
+    },
+    {
+      "id": "fr-msusp-10",
+      "scene": "suspense",
+      "text": "Reste ici, ne bouge pas.",
+      "ja": "ここにいろ、動くなよ。",
+      "textbook": "Restez ici sans bouger.",
+      "pronunciationTip": "レスト イシ、ヌ ブージュ パ（きっぱり指示する感じで）",
+      "nuance": "危険な場面で仲間を安全な場所に残すときの定番セリフ。日常でも待ち合わせや探し物のときに「そこで待ってて！」とそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Ne bouge pas d'ici ! (ここから一歩も動くな！)",
+        "Attends-moi ici. (ここで待ってて。)"
+      ]
+    },
+    {
+      "id": "fr-mrom-01",
+      "scene": "romance",
+      "text": "Tu comptes beaucoup pour moi.",
+      "ja": "君は僕にとってとても大切な人なんだ。",
+      "textbook": "Vous êtes très important pour moi.",
+      "pronunciationTip": "テュ コント ボク プール モワ（comptesのpは発音しない）",
+      "nuance": "フランス映画の恋愛・友情ドラマで深い想いを伝える名フレーズ。Je t'aime よりさりげなく、でも心に響く本音の言葉。",
+      "casual": 2,
+      "alt": [
+        "Je tiens beaucoup à toi. (君のことをすごく大切に思ってるよ。)",
+        "Tu es tout pour moi. (君が僕のすべてだ。)"
+      ]
+    },
+    {
+      "id": "fr-mrom-02",
+      "scene": "romance",
+      "text": "Tu m'as tellement manqué !",
+      "ja": "ずっとすごく会いたかったよ！",
+      "textbook": "Vous m'avez beaucoup manqué.",
+      "pronunciationTip": "テュ マ テルマン マンケ！（主語が「君」になるのがフランス語流）",
+      "nuance": "再会シーンの超定番セリフ。フランス語では「君が私に欠けていた」という語順で寂しさを表現するのがロマンチック。",
+      "casual": 2,
+      "alt": [
+        "Tu me manques. (会いたいよ／君がいなくて寂しい。)",
+        "Je suis tellement content de te revoir ! (また会えて本当に嬉しい！)"
+      ]
+    },
+    {
+      "id": "fr-mrom-03",
+      "scene": "romance",
+      "text": "Sois honnête avec moi.",
+      "ja": "正直に言ってくれ。",
+      "textbook": "Soyez honnête avec moi.",
+      "pronunciationTip": "ソワ オネット アヴェック モワ（hは発音せず優しくつなげる）",
+      "nuance": "すれ違いのあとに本音を確かめ合うドラマの定番シーン。日常でも友達に率直な気持ちを聞きたいときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Dis-moi la vérité. (本当のことを言って。)",
+        "Franchement, dis-moi. (正直に教えてよ。)"
+      ]
+    },
+    {
+      "id": "fr-mrom-04",
+      "scene": "romance",
+      "text": "Je serai toujours là pour toi.",
+      "ja": "いつだって君のそばにいるよ。",
+      "textbook": "Je resterai toujours à vos côtés.",
+      "pronunciationTip": "ジュ スレ トゥジュール ラ プール トワ（温かく包み込むように）",
+      "nuance": "恋人や親友への揺るぎない支えを約束する感動の名セリフ。落ち込んでいる相手に安心感を届けたいときにぴったり。",
+      "casual": 2,
+      "alt": [
+        "Tu peux toujours compter sur moi. (いつでも頼っていいからね。)",
+        "Je ne te laisserai jamais tomber. (絶対に君を見捨てないよ。)"
+      ]
+    },
+    {
+      "id": "fr-mrom-05",
+      "scene": "romance",
+      "text": "Tu es unique.",
+      "ja": "君みたいな人は他にいないよ。",
+      "textbook": "Vous êtes une personne exceptionnelle.",
+      "pronunciationTip": "テュ エ ユニック（短く心を込めて）",
+      "nuance": "フランス恋愛映画らしいスマートで真っ直ぐな褒め言葉。恋愛だけでなく親友や家族への愛情表現にも素敵に響く。",
+      "casual": 2,
+      "alt": [
+        "Il n'y a personne comme toi. (君みたいな人は他にいない。)",
+        "Tu es incroyable. (君って本当にすごいね。)"
+      ]
+    },
+    {
+      "id": "fr-mrom-06",
+      "scene": "romance",
+      "text": "Je n'arrête pas de penser à toi.",
+      "ja": "君のことばかり考えてしまうんだ。",
+      "textbook": "Je pense constamment à vous.",
+      "pronunciationTip": "ジュ ナレット パ ドゥ パンセ ア トワ（少し照れながら柔らかく）",
+      "nuance": "恋に落ちた主人公が抑えきれない想いを打ち明けるラブコメの王道セリフ。素直な愛情がまっすぐ伝わる。",
+      "casual": 2,
+      "alt": [
+        "Je pense tout le temps à toi. (いつも君のことを考えてるよ。)",
+        "Tu es toujours dans mes pensées. (いつも君が頭の中にいるよ。)"
+      ]
+    },
+    {
+      "id": "fr-mrom-07",
+      "scene": "romance",
+      "text": "Merci pour tout.",
+      "ja": "本当にいろいろありがとう。",
+      "textbook": "Je vous remercie pour tout.",
+      "pronunciationTip": "メルシ プール トゥ（toutのtは発音しない、感謝を込めて）",
+      "nuance": "別れや感謝のクライマックスで必ず交わされるシンプルで深い一言。日常でもホームステイ先やお世話になった人にそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Merci infiniment. (心から感謝します。)",
+        "Je ne sais pas comment te remercier. (どうお礼を言えばいいか分からないよ。)"
+      ]
+    },
+    {
+      "id": "fr-mrom-08",
+      "scene": "romance",
+      "text": "Tu trouves toujours les mots justes.",
+      "ja": "君っていつもぴったりの言葉をくれるね。",
+      "textbook": "Vous savez toujours quoi dire.",
+      "pronunciationTip": "テュ トゥルーヴ トゥジュール レ モ ジュスト（微笑みながら）",
+      "nuance": "励まされたり救われたりしたときに返す、フランスらしいセンスのある感謝と称賛の言葉。",
+      "casual": 2,
+      "alt": [
+        "Tu sais toujours quoi dire. (君はいつも何て言えばいいか分かってるね。)",
+        "Ça me fait du bien d'entendre ça. (それを聞いて救われたよ。)"
+      ]
+    },
+    {
+      "id": "fr-mrom-09",
+      "scene": "romance",
+      "text": "Je suis content que tu sois là.",
+      "ja": "君がいてくれてよかった。",
+      "textbook": "Je suis ravi de votre présence.",
+      "pronunciationTip": "ジュ スイ コンタン ク テュ ソワ ラ（女性話者はcontente）",
+      "nuance": "不安な夜や大切な日に相手が来てくれたときの温かい一言。日常でも友達と合流した瞬間にサラッと言うと喜ばれる。",
+      "casual": 2,
+      "alt": [
+        "Heureusement que tu es là ! (君がいてくれて本当に助かった！)",
+        "Ça me fait plaisir que tu sois là. (君がここにいてくれて嬉しいよ。)"
+      ]
+    },
+    {
+      "id": "fr-mrom-10",
+      "scene": "romance",
+      "text": "Ne change jamais.",
+      "ja": "ずっとそのままでいてね。",
+      "textbook": "Restez comme vous êtes.",
+      "pronunciationTip": "ヌ シャンジュ ジャメ（優しく愛情を込めて）",
+      "nuance": "相手の個性や優しさをまるごと肯定するフランス映画の名セリフ。親友や恋人への温かいメッセージとして日常でも使える。",
+      "casual": 2,
+      "alt": [
+        "Reste comme tu es. (ありのままの君でいてね。)",
+        "Je t'aime comme tu es. (そのままの君が好きだよ。)"
+      ]
+    },
+    {
+      "id": "fr-msarc-01",
+      "scene": "sarcasm",
+      "text": "Oui, c'est ça !",
+      "ja": "はいはい、どうだか。／そうね（棒読み）",
+      "textbook": "Je n'y crois pas vraiment.",
+      "pronunciationTip": "ウィ、セ サ！（少し呆れたように引き延ばして）",
+      "nuance": "英語の Yeah, right. にあたるフランス流の定番皮肉。怪しい言い訳や自慢話を軽くいなすときに絶妙な威力を発揮する。",
+      "casual": 3,
+      "alt": [
+        "Bien sûr, mon œil ! (まさか、嘘つけ！)",
+        "Cause toujours ! (勝手に言ってろよ！・口語)"
+      ]
+    },
+    {
+      "id": "fr-msarc-02",
+      "scene": "sarcasm",
+      "text": "Bien essayé !",
+      "ja": "いい線いってたけどね！そうはいかないよ。",
+      "textbook": "C'était une bonne tentative.",
+      "pronunciationTip": "ビヤン エセイエ！（ニヤリと余裕の笑顔で）",
+      "nuance": "相手のごまかしや小細工を見抜いたときのスマートなツッコミ。コメディでもサスペンスの駆け引きでも頻出する。",
+      "casual": 2,
+      "alt": [
+        "Pas mal essayé ! (なかなかやるね、でもダメだよ。)",
+        "Ça ne marche pas avec moi. (僕にはその手は通じないよ。)"
+      ]
+    },
+    {
+      "id": "fr-msarc-03",
+      "scene": "sarcasm",
+      "text": "Tu m'énerves !",
+      "ja": "もう勘弁してよ！イラッとするな！",
+      "textbook": "Vous m'agacez.",
+      "pronunciationTip": "テュ メネルヴ！（軽口なら笑いながら、本気なら強めに）",
+      "nuance": "フランス映画のカップルや親友同士の掛け合いで頻出するツッコミ。親しい相手には「もう、やめてよ〜！」くらいの愛嬌でも使う。",
+      "casual": 3,
+      "alt": [
+        "Arrête un peu ! (いい加減にしてよ！)",
+        "Lâche-moi la grappe ! (放っておいてくれよ！・口語)"
+      ]
+    },
+    {
+      "id": "fr-msarc-04",
+      "scene": "sarcasm",
+      "text": "Tu rêves !",
+      "ja": "夢でも見てなよ！ありえないって！",
+      "textbook": "N'y comptez pas.",
+      "pronunciationTip": "テュ レーヴ！（バッサリと軽快に）",
+      "nuance": "相手の虫のいいお願いや無謀な期待を一蹴するときの超定番フレーズ。ラブコメやバディ映画の掛け合いで大活躍する。",
+      "casual": 3,
+      "alt": [
+        "Même pas en rêve ! (夢の中でもムリだね！)",
+        "Tu peux toujours rêver ! (いくらでも夢見てなよ！)"
+      ]
+    },
+    {
+      "id": "fr-msarc-05",
+      "scene": "sarcasm",
+      "text": "C'est toi qui dis ça ?!",
+      "ja": "お前がそれを言うか！？どの口が言うんだよ！",
+      "textbook": "Vous êtes mal placé pour dire cela.",
+      "pronunciationTip": "セ トワ キ ディ サ？！（toiを強く強調して）",
+      "nuance": "自分のことを棚に上げて説教してくる相手に返す定番のカウンター。日常の友達同士のツッコミでもそのまま使える。",
+      "casual": 3,
+      "alt": [
+        "Regarde qui parle ! (どの口が言ってるんだ！)",
+        "C'est l'hôpital qui se fout de la charité ! (目くそ鼻くそだよ！・ことわざ)"
+      ]
+    },
+    {
+      "id": "fr-msarc-06",
+      "scene": "sarcasm",
+      "text": "Bon courage !",
+      "ja": "そりゃ頑張ってね。（うまくいくといいね）",
+      "textbook": "Je vous souhaite bonne chance.",
+      "pronunciationTip": "ボン クラージュ！（明るく言うと純粋な応援、呆れ顔なら皮肉に）",
+      "nuance": "普段は「頑張って！」の定番エールだが、無謀な計画に対して肩をすくめながら言うと英語の Good luck with that. になる絶妙な表現。",
+      "casual": 2,
+      "alt": [
+        "Bonne chance avec ça ! (まあそれで頑張ってね！)",
+        "Je te laisse gérer ça. (そっちは君に任せるよ。)"
+      ]
+    },
+    {
+      "id": "fr-msarc-07",
+      "scene": "sarcasm",
+      "text": "C'est n'importe quoi !",
+      "ja": "まったくのデタラメだ！くだらない！",
+      "textbook": "Cela n'a aucun sens.",
+      "pronunciationTip": "セ ナンポルトゥ コワ！（呆れとツッコミを込めて）",
+      "nuance": "フランス人が1日に何度も使う超定番のツッコミ。「何言ってるの！」「ありえない！」と理不尽やボケを一刀両断できる。",
+      "casual": 3,
+      "alt": [
+        "N'importe quoi ! (デタラメだ！)",
+        "Ça ne tient pas debout ! (話が成り立ってないよ！)"
+      ]
+    },
+    {
+      "id": "fr-msarc-08",
+      "scene": "sarcasm",
+      "text": "Merci du cadeau !",
+      "ja": "ありがた迷惑だな！とんだ贈り物だね！",
+      "textbook": "Cela ne m'aide pas du tout.",
+      "pronunciationTip": "メルシ デュ カドー！（ため息交じりの皮肉トーンで）",
+      "nuance": "面倒な仕事やトラブルを押し付けられたときに「いいプレゼントをありがとう（皮肉）」と返すフランスらしいエスプリの効いた一言。",
+      "casual": 3,
+      "alt": [
+        "Merci pour rien ! (何の役にも立たないな！)",
+        "Sympa, merci ! (そりゃどうもご親切に！)"
+      ]
+    },
+    {
+      "id": "fr-msarc-09",
+      "scene": "sarcasm",
+      "text": "Comme tu veux.",
+      "ja": "好きにすれば？君の好きなように。",
+      "textbook": "Faites comme vous voulez.",
+      "pronunciationTip": "コム テュ ヴ（肩をすくめながらさらりと）",
+      "nuance": "優しいトーンなら「君の好きにしていいよ」、少し冷めたトーンなら「知ーらない、好きにしなよ」になる万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "C'est toi qui vois. (君が決めていいよ。)",
+        "Tant pis pour toi. (知らないよ、自業自得だからね。)"
+      ]
+    },
+    {
+      "id": "fr-msarc-10",
+      "scene": "sarcasm",
+      "text": "Très drôle.",
+      "ja": "はは、おもしろいね。（棒読み）",
+      "textbook": "Ce n'est pas amusant.",
+      "pronunciationTip": "トレ ドロール（真顔でフラットに言うと効果抜群）",
+      "nuance": "寒いジョークやからかいにピシャリと返す、フレンチ・コメディでも日常でも頻出するクールなツッコミ。",
+      "casual": 2,
+      "alt": [
+        "Ha ha, très marrant. (はは、実に面白いね。)",
+        "Tu me fais rire. (笑わせるなよ。)"
+      ]
+    },
+    {
+      "id": "fr-mact-01",
+      "scene": "action",
+      "text": "Allez, on y va !",
+      "ja": "よし、行くぞ！始めよう！",
+      "textbook": "Allons-y !",
+      "pronunciationTip": "アレ、オニ ヴァ！（on yをつなげて「オニ」、勢いよく）",
+      "nuance": "アクション映画の突入シーンから旅行の出発まで、フランス人が行動を起こすときの最強の掛け声。",
+      "casual": 2,
+      "alt": [
+        "On y va ! (行こう！)",
+        "C'est parti ! (さあ出発だ！始まったぞ！)"
+      ]
+    },
+    {
+      "id": "fr-mact-02",
+      "scene": "action",
+      "text": "C'est parti !",
+      "ja": "さあ、始まったぞ！行くぞ！",
+      "textbook": "Commençons maintenant.",
+      "pronunciationTip": "セ パルティ！（ワクワク感や気合を込めて）",
+      "nuance": "英語の Here we go! にあたる超定番フレーズ。作戦開始にもイベントの開幕にも、日常のあらゆるスタートに使える。",
+      "casual": 2,
+      "alt": [
+        "Et c'est parti ! (さあ始まったぞ！)",
+        "En avant ! (前へ進もう！)"
+      ]
+    },
+    {
+      "id": "fr-mact-03",
+      "scene": "action",
+      "text": "Il faut tourner la page.",
+      "ja": "前に進むときだ。気持ちを切り替えて。",
+      "textbook": "Il est temps de passer à autre chose.",
+      "pronunciationTip": "イル フォ トゥルネ ラ パージュ（落ち着いた決意を込めて）",
+      "nuance": "直訳は「ページをめくる必要がある」。失恋や失敗を乗り越えて新しい章へ進むフランス映画の名セリフ。",
+      "casual": 2,
+      "alt": [
+        "Passe à autre chose. (次に行こう／切り替えて。)",
+        "On avance ! (前に進もう！)"
+      ]
+    },
+    {
+      "id": "fr-mact-04",
+      "scene": "action",
+      "text": "On se tire d'ici !",
+      "ja": "ここからずらかろう！出よう！",
+      "textbook": "Quittez cet endroit immédiatement.",
+      "pronunciationTip": "オン ス ティール ディシ！（切迫感と勢いのある口語）",
+      "nuance": "アクションやクライム映画の脱出シーンで頻出するこなれた口語。日常でも「そろそろ帰ろうか」と砕けた言い方で使える。",
+      "casual": 3,
+      "alt": [
+        "Sortons d'ici ! (ここから出よう！)",
+        "On y va, on file ! (行こう、急いで出よう！)"
+      ]
+    },
+    {
+      "id": "fr-mact-05",
+      "scene": "action",
+      "text": "Je m'en occupe.",
+      "ja": "俺に任せろ。僕やっておくよ。",
+      "textbook": "Je vais m'en charger.",
+      "pronunciationTip": "ジュ マン ノキュップ（頼もしくサラッと）",
+      "nuance": "ドラマの頼れる相棒から職場・レストランの支払いまで、日常で1日何度も使える超便利な頼もしい一言。",
+      "casual": 2,
+      "alt": [
+        "Laisse-moi faire. (僕に任せて。)",
+        "Je gère ! (任せて、うまくやるよ！・口語)"
+      ]
+    },
+    {
+      "id": "fr-mact-06",
+      "scene": "action",
+      "text": "Décide-toi !",
+      "ja": "いい加減、決めてくれよ！",
+      "textbook": "Prenez une décision.",
+      "pronunciationTip": "デシッドゥ トワ！（テンポよく促すように）",
+      "nuance": "優柔不断な相手に決断を迫るドラマの定番セリフ。日常でもメニュー選びや予定決めに迷う友達に笑いながら使える。",
+      "casual": 3,
+      "alt": [
+        "Il faut choisir ! (選ばなきゃダメだよ！)",
+        "À toi de décider. (君が決める番だよ。)"
+      ]
+    },
+    {
+      "id": "fr-mact-07",
+      "scene": "action",
+      "text": "On s'arrête là pour aujourd'hui.",
+      "ja": "今日はこの辺にしよう。",
+      "textbook": "Arrêtons-nous ici pour aujourd'hui.",
+      "pronunciationTip": "オン サレット ラ プール オジュルドゥイ（ホッと区切る感じで）",
+      "nuance": "捜査会議や仕事・勉強を区切って切り上げるときの自然な一言。日常のチーム作業の締めにもぴったり。",
+      "casual": 2,
+      "alt": [
+        "Ça suffit pour aujourd'hui. (今日はこれで十分だね。)",
+        "On reprend demain. (また明日続きをやろう。)"
+      ]
+    },
+    {
+      "id": "fr-mact-08",
+      "scene": "action",
+      "text": "Ça suffit !",
+      "ja": "もう十分だ！いい加減にしろ！",
+      "textbook": "Cela est suffisant, arrêtez.",
+      "pronunciationTip": "サ スュフィ！（キッパリと言い切る）",
+      "nuance": "我慢の限界に達した主人公が空気を一変させる定番セリフ。日常では「もう十分です（お腹いっぱい等）」と丁寧に使うこともできる。",
+      "casual": 2,
+      "alt": [
+        "J'en ai marre ! (もううんざりだ！・口語)",
+        "Trop, c'est trop ! (もう限界だ！やりすぎだ！)"
+      ]
+    },
+    {
+      "id": "fr-mact-09",
+      "scene": "action",
+      "text": "C'est quoi le plan ?",
+      "ja": "作戦はどうする？予定は？",
+      "textbook": "Quel est notre plan ?",
+      "pronunciationTip": "セ コワ ル プラン？（テンポよく前向きに）",
+      "nuance": "強盗劇の作戦会議から週末の旅行計画まで、何かを始める前に方針を確認する超定番フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Quel est le plan ? (作戦は何だ？)",
+        "On fait quoi maintenant ? (これからどうする？)"
+      ]
+    },
+    {
+      "id": "fr-mact-10",
+      "scene": "action",
+      "text": "Au boulot !",
+      "ja": "さあ、仕事に取りかかろう！",
+      "textbook": "Mettons-nous au travail.",
+      "pronunciationTip": "オ ブロ！（boulotは仕事の口語、元気よく）",
+      "nuance": "休憩や作戦会議を終えて「よし、やるぞ！」と切り替えるフランス人の定番掛け声。日常の勉強や仕事スタートにも最高。",
+      "casual": 3,
+      "alt": [
+        "On s'y met ! (さあ取りかかろう！)",
+        "Allez, au travail ! (よし、仕事だ！)"
+      ]
+    },
+    {
+      "id": "fr-mapol-01",
+      "scene": "apology",
+      "text": "Je te dois des excuses.",
+      "ja": "君に謝らなきゃいけないことがある。",
+      "textbook": "Je vous présente mes excuses.",
+      "pronunciationTip": "ジュ トゥ ドワ デ ゼクスキューズ（誠実にゆっくり）",
+      "nuance": "誤解や言い過ぎに気づいた主人公が真正面から謝罪する感動シーンの定番。大人らしい誠実さが伝わる表現。",
+      "casual": 1,
+      "alt": [
+        "Je m'excuse vraiment. (本当に謝るよ。)",
+        "Je suis vraiment désolé. (本当に申し訳ない。)"
+      ]
+    },
+    {
+      "id": "fr-mapol-02",
+      "scene": "apology",
+      "text": "J'ai tout gâché.",
+      "ja": "全部台無しにしちゃった。やらかした。",
+      "textbook": "J'ai commis une grave erreur.",
+      "pronunciationTip": "ジェ トゥ ガシェ（後悔と素直さを込めて）",
+      "nuance": "取り返しのつかないミスやケンカのあとに素直に非を認めるドラマの定番セリフ。日常でもうっかり失敗したときに使える。",
+      "casual": 2,
+      "alt": [
+        "J'ai fait une bêtise. (馬鹿なことをしちゃった。)",
+        "J'ai merdé. (やらかした。・かなり砕けた口語)"
+      ]
+    },
+    {
+      "id": "fr-mapol-03",
+      "scene": "apology",
+      "text": "Je ne l'ai pas fait exprès.",
+      "ja": "わざとじゃないんだ。そんなつもりじゃなかった。",
+      "textbook": "Ce n'était pas intentionnel.",
+      "pronunciationTip": "ジュ ヌ レ パ フェ エクスプレ（口語では J'ai pas fait exprès）",
+      "nuance": "相手を傷つけたり物を壊したりしたときに必ず出る本音の弁明。ドラマの和解シーンでも日常でも超頻出。",
+      "casual": 2,
+      "alt": [
+        "Ce n'est pas ce que je voulais dire. (そういうつもりで言ったんじゃないんだ。)",
+        "C'était pas mon intention. (そんなつもりじゃなかったんだ。)"
+      ]
+    },
+    {
+      "id": "fr-mapol-04",
+      "scene": "apology",
+      "text": "On peut tout recommencer ?",
+      "ja": "最初からやり直せるかな？",
+      "textbook": "Pouvons-nous repartir à zéro ?",
+      "pronunciationTip": "オン プ トゥ ルコマンセ？（優しく問いかけるように）",
+      "nuance": "すれ違った二人がもう一度やり直そうと歩み寄る和解シーンの定番セリフ。恋愛でも友情でも心に残る一言。",
+      "casual": 2,
+      "alt": [
+        "On repart à zéro ? (ゼロからやり直そうか？)",
+        "Donne-moi une seconde chance. (もう一度チャンスをくれ。)"
+      ]
+    },
+    {
+      "id": "fr-mapol-05",
+      "scene": "apology",
+      "text": "Oublions tout ça.",
+      "ja": "もう全部忘れよう。水に流そう。",
+      "textbook": "Laissons le passé derrière nous.",
+      "pronunciationTip": "ウブリヨン トゥ サ（穏やかに笑顔を戻して）",
+      "nuance": "ケンカやすれ違いを終わらせて前を向く、大人の和解シーン定番のフレーズ。気まずい空気を優しくほぐせる。",
+      "casual": 2,
+      "alt": [
+        "On n'en parle plus. (もうこの話はなしにしよう。)",
+        "Passons à autre chose. (もう切り替えて前に進もう。)"
+      ]
+    },
+    {
+      "id": "fr-mapol-06",
+      "scene": "apology",
+      "text": "Sans rancune !",
+      "ja": "恨みっこなしだよ！",
+      "textbook": "Je ne vous en veux pas.",
+      "pronunciationTip": "サン ランキュヌ！（爽やかに手を差し出す感じで）",
+      "nuance": "英語の No hard feelings! にぴったり対応するフランス語の超定番表現。勝負や議論のあとに爽やかに仲直りできる。",
+      "casual": 2,
+      "alt": [
+        "Je ne t'en veux pas. (怒ってないよ、気にしてないよ。)",
+        "C'est oublié ! (もう忘れたよ！)"
+      ]
+    },
+    {
+      "id": "fr-mapol-07",
+      "scene": "apology",
+      "text": "Je suis vraiment désolé.",
+      "ja": "本当にごめんね。",
+      "textbook": "Je suis sincèrement désolé.",
+      "pronunciationTip": "ジュ スイ ヴレマン デゾレ（女性話者はdésolée、発音は同じ）",
+      "nuance": "心を込めて謝るときの王道フレーズ。ドラマの感動的な謝罪シーンから日常のちょっとしたお詫びまで万能に使える。",
+      "casual": 1,
+      "alt": [
+        "Pardonne-moi. (許してくれ。)",
+        "Désolé ! (ごめん！)"
+      ]
+    },
+    {
+      "id": "fr-mapol-08",
+      "scene": "apology",
+      "text": "C'est entièrement ma faute.",
+      "ja": "全部僕のせいなんだ。",
+      "textbook": "J'assume l'entière responsabilité.",
+      "pronunciationTip": "セ アンティエールマン マ フォト（潔く誠実に）",
+      "nuance": "言い訳せずに真っ直ぐ責任を認める名シーンの定番セリフ。日常でも素直に非を認めることで信頼が深まる。",
+      "casual": 2,
+      "alt": [
+        "C'est ma faute. (僕のせいだ。)",
+        "J'ai eu tort. (僕が間違っていたよ。)"
+      ]
+    },
+    {
+      "id": "fr-mapol-09",
+      "scene": "apology",
+      "text": "Laisse tomber.",
+      "ja": "もういいよ。気にするなよ。",
+      "textbook": "Ce n'est pas important.",
+      "pronunciationTip": "レス トンベ（さらりと流す感じで）",
+      "nuance": "直訳は「落としたままにしておけ」。謝る相手に「いいよ気にしないで」と返すときも、「もうやめておけ」と言うときも頻出する超口語。",
+      "casual": 3,
+      "alt": [
+        "Oublie ça. (忘れてよ、気にしないで。)",
+        "C'est pas grave. (大したことないよ。)"
+      ]
+    },
+    {
+      "id": "fr-mapol-10",
+      "scene": "apology",
+      "text": "T'inquiète pas, c'est bon.",
+      "ja": "心配しないで、もう大丈夫だよ。",
+      "textbook": "Ne vous inquiétez pas, tout va bien.",
+      "pronunciationTip": "タンキエット パ、セ ボン（口語ではT'inquiète !だけでもOK）",
+      "nuance": "フランス映画でも日常でも1日何十回も聞く、相手を安心させる魔法のフォロー表現。仲直りの締めにぴったり。",
+      "casual": 3,
+      "alt": [
+        "C'est bon, on est quittes. (もう大丈夫、お互い様だよ。)",
+        "Tout va bien. (大丈夫だよ。)"
+      ]
+    },
+    {
+      "id": "fr-mfare-01",
+      "scene": "farewell",
+      "text": "On se revoit vite !",
+      "ja": "またすぐ会おうね！",
+      "textbook": "J'espère vous revoir bientôt.",
+      "pronunciationTip": "オン ス ルヴォワ ヴィット！（明るく再会を楽しみに）",
+      "nuance": "ドラマの別れ際やディナーのあとに「また近いうちに！」と温かく締めくくるフランス人の定番表現。",
+      "casual": 2,
+      "alt": [
+        "À très vite ! (またすぐね！)",
+        "On se recroise ! (またどこかで会おう！)"
+      ]
+    },
+    {
+      "id": "fr-mfare-02",
+      "scene": "farewell",
+      "text": "Donne de tes nouvelles !",
+      "ja": "たまには連絡してね！近況を教えてね！",
+      "textbook": "Restons en contact.",
+      "pronunciationTip": "ドンヌ ドゥ テ ヌヴェル！（温かく手を振りながら）",
+      "nuance": "英語の Don't be a stranger. にあたるフランス流の温かい別れの言葉。旅立ちや引っ越しの見送りシーンの定番。",
+      "casual": 2,
+      "alt": [
+        "On reste en contact ! (連絡取り合おうね！)",
+        "Appelle-moi ! (電話してね！)"
+      ]
+    },
+    {
+      "id": "fr-mfare-03",
+      "scene": "farewell",
+      "text": "À la prochaine !",
+      "ja": "また今度！また会う日まで！",
+      "textbook": "À la prochaine fois.",
+      "pronunciationTip": "ア ラ プロシェヌ！（軽やかに余韻を残して）",
+      "nuance": "重くなりすぎず粋に別れるフランス映画の定番セリフ。日常の友達との別れ際にも1番使いやすい表現。",
+      "casual": 2,
+      "alt": [
+        "À plus tard ! (またあとで！)",
+        "À bientôt ! (また近いうちに！)"
+      ]
+    },
+    {
+      "id": "fr-mfare-04",
+      "scene": "farewell",
+      "text": "Ça fait un bail !",
+      "ja": "めちゃくちゃ久しぶりだね！",
+      "textbook": "Cela fait très longtemps.",
+      "pronunciationTip": "サ フェ アン バイユ！（bailはもともと「賃貸契約期間」の意味）",
+      "nuance": "旧友と再会するシーンでフランス人が必ず口にするこなれた定番フレーズ。Ça fait longtemps より一段ネイティブ感が出る。",
+      "casual": 3,
+      "alt": [
+        "Ça fait longtemps ! (久しぶりだね！)",
+        "Ça fait une éternité ! (すっごく久しぶりだね！)"
+      ]
+    },
+    {
+      "id": "fr-mfare-05",
+      "scene": "farewell",
+      "text": "Prends soin de toi.",
+      "ja": "体には気をつけてね。",
+      "textbook": "Prenez soin de vous.",
+      "pronunciationTip": "プラン ソワン ドゥ トワ（優しく心を込めて）",
+      "nuance": "大切な人を送り出す感動シーンの超定番セリフ。メールやメッセージの結びにもそのまま使える温かい一言。",
+      "casual": 2,
+      "alt": [
+        "Fais attention à toi. (自分のこと気をつけてね。)",
+        "Porte-toi bien. (元気でね。)"
+      ]
+    },
+    {
+      "id": "fr-mfare-06",
+      "scene": "farewell",
+      "text": "Regarde tout le chemin parcouru.",
+      "ja": "ずいぶん遠くまで来たね。",
+      "textbook": "Nous avons accompli un long parcours.",
+      "pronunciationTip": "ルガルドゥ トゥ ル シュマン パルクリュ（しみじみと振り返るように）",
+      "nuance": "長い旅や挑戦をやり遂げたエンディングで仲間と語り合う名セリフ。達成感と余韻が美しく響く。",
+      "casual": 2,
+      "alt": [
+        "On y est arrivés ! (ついにやり遂げたね！)",
+        "Quelle aventure ! (なんてすごい冒険だったんだろう！)"
+      ]
+    },
+    {
+      "id": "fr-mfare-07",
+      "scene": "farewell",
+      "text": "Ça fait du bien de rentrer.",
+      "ja": "帰ってこられて本当にホッとするね。",
+      "textbook": "Je suis heureux d'être de retour.",
+      "pronunciationTip": "サ フェ デュ ビヤン ドゥ ラントレ（安堵の息とともに）",
+      "nuance": "長い旅や出来事を終えて地元や家に戻ったラストシーンの定番。旅行帰りの日常でも思わず言いたくなる一言。",
+      "casual": 2,
+      "alt": [
+        "C'est bon d'être de retour. (戻ってこられてよかった。)",
+        "Enfin à la maison ! (やっと家に着いた！)"
+      ]
+    },
+    {
+      "id": "fr-mfare-08",
+      "scene": "farewell",
+      "text": "Ce n'est qu'un au revoir.",
+      "ja": "これはさよならじゃない、また会うための別れだよ。",
+      "textbook": "Nous nous reverrons bientôt.",
+      "pronunciationTip": "ス ネ カン オルヴォワール（優しさと希望を込めて）",
+      "nuance": "フランス語圏で愛される名フレーズ。永遠の別れ（adieu）ではなく「また会おうね（au revoir）」と伝える美しい言葉。",
+      "casual": 1,
+      "alt": [
+        "On se reverra. (またきっと会えるよ。)",
+        "Ce n'est pas un adieu. (永遠の別れじゃないよ。)"
+      ]
+    },
+    {
+      "id": "fr-mfare-09",
+      "scene": "farewell",
+      "text": "Je n'oublierai jamais ça.",
+      "ja": "このことは一生忘れないよ。",
+      "textbook": "Je m'en souviendrai toute ma vie.",
+      "pronunciationTip": "ジュ ヌブリレ ジャメ サ（感動を込めてゆっくりと）",
+      "nuance": "忘れられない冒険や素敵な思い出の締めくくりに語る感動の定番セリフ。旅行や送別の挨拶でも心に響く。",
+      "casual": 2,
+      "alt": [
+        "C'était inoubliable. (忘れられない時間だったよ。)",
+        "Merci pour ces souvenirs. (素敵な思い出をありがとう。)"
+      ]
+    },
+    {
+      "id": "fr-mfare-10",
+      "scene": "farewell",
+      "text": "Rentre bien !",
+      "ja": "気をつけて帰ってね！",
+      "textbook": "Faites un bon retour.",
+      "pronunciationTip": "ラントル ビヤン！（温かく見送りながら）",
+      "nuance": "ディナーやデートの別れ際にフランス人が必ずかける優しい一言。家に着いたら連絡してね、という思いやりが詰まっている。",
+      "casual": 2,
+      "alt": [
+        "Bon retour ! (良い帰り道を！気をつけて！)",
+        "Bon voyage ! (良い旅を！)"
+      ]
+    }
+  ]
+}

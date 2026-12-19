@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "チェックイン・検疫・乗継・荷物トラブルまで豪州旅の空港で役立つ表現"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "CBDへの移動・トラム・電車・タクシーを気さくに乗りこなすオージー表現"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、brekkie（朝食）確認、部屋のトラブル対応表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "カフェ・レストランでの席案内・アレルギー伝達・takeawayなど豪州流注文表現"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "試着・サイズ確認・TRS免税手続き・返品交換まで安心のショッピング表現"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "チケット購入・待ち時間・営業時間・写真撮影など豪州観光の定番表現"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・chemist（薬局）での相談・受診と保険まで体調不良時の必須英語"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・決済エラー・000緊急通報など万が一のときに命を守る豪州フレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "air-01",
+      "scene": "airport",
+      "text": "Hi, I'd like to check in, please.",
+      "ja": "こんにちは、チェックインをお願いします",
+      "textbook": "I want to do the check-in procedure.",
+      "pronunciationTip": "ハイ、アイドゥ ライク トゥ チェッキン、プリーズ",
+      "nuance": "オーストラリアでは空港カウンターでも最初に気さくに Hi! や G'day! と挨拶するととてもスムーズ。",
+      "casual": 1,
+      "alt": [
+        "G'day, checking in for Sydney, please.",
+        "Can I check in here?"
+      ]
+    },
+    {
+      "id": "air-02",
+      "scene": "airport",
+      "text": "Any chance of a window seat?",
+      "ja": "できれば窓側の席は空いていますか？",
+      "textbook": "I would prefer a window seat if it is available.",
+      "pronunciationTip": "エニー チャンス オヴァ ウィンドウ シート？",
+      "nuance": "フレンドリーかつ控えめに希望を伝えるオージー流の頼み方。通路側なら an aisle seat に変えよう。",
+      "casual": 2,
+      "alt": [
+        "Could I grab a window seat, please?",
+        "An aisle seat if possible, thanks."
+      ]
+    },
+    {
+      "id": "air-03",
+      "scene": "airport",
+      "text": "I'm here on holiday.",
+      "ja": "休暇（観光）で来ました",
+      "textbook": "The purpose of my visit is tourism.",
+      "pronunciationTip": "アイム ヒア オン ホリデイ（dayがダイ寄りに響くのが豪州流）",
+      "nuance": "オーストラリアでも vacation ではなく holiday が標準。入国審査や検疫での定番回答。",
+      "casual": 1,
+      "alt": [
+        "Just here for a holiday.",
+        "I'm here for sightseeing."
+      ]
+    },
+    {
+      "id": "air-04",
+      "scene": "airport",
+      "text": "I'm staying for five days.",
+      "ja": "5日間滞在します",
+      "textbook": "I will stay in Australia for five days.",
+      "pronunciationTip": "アイム ステイング フォー ファイヴ デイズ（daysはダイズ寄り）",
+      "nuance": "入国審査で滞在期間を聞かれたときの定番表現。食品の持ち込み申告は I have something to declare. も覚えておくと安心。",
+      "casual": 1,
+      "alt": [
+        "Just five days.",
+        "About a week or so."
+      ]
+    },
+    {
+      "id": "air-05",
+      "scene": "airport",
+      "text": "Where's baggage claim?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Where can I pick up my checked luggage?",
+      "pronunciationTip": "ウェアズ バゲッジ クレイム？",
+      "nuance": "シドニーやメルボルン空港では Baggage Claim や Luggage Carousel と表示されている。",
+      "casual": 1,
+      "alt": [
+        "Which carousel is it for Tokyo?",
+        "Where do I pick up my bags?"
+      ]
+    },
+    {
+      "id": "air-06",
+      "scene": "airport",
+      "text": "Which gate is my flight?",
+      "ja": "私の便は何番ゲートですか？",
+      "textbook": "From which gate does my flight depart?",
+      "pronunciationTip": "ウィッチ ゲイティズ マイ フライト？（gateがガイト寄りに聞こえることも）",
+      "nuance": "国内線（domestic）と国際線（international）でターミナルが分かれていることが多いのでゲート確認は必須。",
+      "casual": 1,
+      "alt": [
+        "Where's gate ten?",
+        "Which way to the domestic terminal?"
+      ]
+    },
+    {
+      "id": "air-07",
+      "scene": "airport",
+      "text": "I've got a connecting flight.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "I need to transfer to another aeroplane.",
+      "pronunciationTip": "アイヴ ゴッタ コネクティング フライト",
+      "nuance": "国内線への乗り継ぎなどで急いでいるとき、スタッフに事情を伝えるのに大活躍する表現。",
+      "casual": 1,
+      "alt": [
+        "Where do I go for domestic transfers?",
+        "I'm catching a connecting flight."
+      ]
+    },
+    {
+      "id": "air-08",
+      "scene": "airport",
+      "text": "My flight's been delayed.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "My flight departure has been postponed.",
+      "pronunciationTip": "マイ フライツ ビーン ディレイド",
+      "nuance": "ホテルや送迎シャトルに遅れる旨を伝える必須フレーズ。欠航なら My flight got cancelled.（AUスペルはLが2つ）。",
+      "casual": 1,
+      "alt": [
+        "Our flight's running late.",
+        "My flight got cancelled. (欠航)"
+      ]
+    },
+    {
+      "id": "air-09",
+      "scene": "airport",
+      "text": "My bag didn't come out.",
+      "ja": "荷物が出てきませんでした",
+      "textbook": "My checked suitcase did not arrive on the carousel.",
+      "pronunciationTip": "マイ バッグ ディドゥン カマウト",
+      "nuance": "ターンテーブルで荷物が見つからないときに手荷物カウンターでそのまま使える自然な一言。",
+      "casual": 2,
+      "alt": [
+        "My suitcase hasn't turned up.",
+        "I can't find my luggage."
+      ]
+    },
+    {
+      "id": "air-10",
+      "scene": "airport",
+      "text": "Is there free Wi-Fi here?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Does this airport provide complimentary Wi-Fi?",
+      "pronunciationTip": "イズ ゼア フリー ワイファイ ヒア？",
+      "nuance": "オーストラリアの主要空港やショッピングモールは無料Wi-Fiが充実。到着直後にそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Do you have free Wi-Fi?",
+        "How do I hop onto the Wi-Fi?"
+      ]
+    },
+    {
+      "id": "trn-01",
+      "scene": "transit",
+      "text": "To this address, please.",
+      "ja": "この住所までお願いします",
+      "textbook": "Please take me to this address.",
+      "pronunciationTip": "トゥ ディス アドレス、プリーズ",
+      "nuance": "タクシーやUberに乗ったらスマホの地図を見せながら一言。オージーの運転手は気さくなので挨拶を添えると◎。",
+      "casual": 1,
+      "alt": [
+        "Could you take me here, please?",
+        "Headed to this hotel, thanks."
+      ]
+    },
+    {
+      "id": "trn-02",
+      "scene": "transit",
+      "text": "Could you drop me off just here?",
+      "ja": "ちょうどここで降ろしてもらえますか？",
+      "textbook": "Please stop the car here so I can get out.",
+      "pronunciationTip": "クジュ ドロップ ミー オフ ジャスト ヒア？",
+      "nuance": "降りるときに Thanks, mate! や Cheers! と言うと最高にオーストラリアらしい。",
+      "casual": 1,
+      "alt": [
+        "Right here is great, cheers.",
+        "Just up ahead is fine, thanks."
+      ]
+    },
+    {
+      "id": "trn-03",
+      "scene": "transit",
+      "text": "Does this train go to the CBD?",
+      "ja": "この電車は中心街（CBD）に行きますか？",
+      "textbook": "Is this train bound for the central business district?",
+      "pronunciationTip": "ダズ ディス トレイン ゴー トゥ ザ シービーディー？",
+      "nuance": "オーストラリアでは街の中心部を downtown ではなく the CBD（または the city）と呼ぶのが超定番！",
+      "casual": 1,
+      "alt": [
+        "Does this tram go into the city?",
+        "Is this the right train for the CBD?"
+      ]
+    },
+    {
+      "id": "trn-04",
+      "scene": "transit",
+      "text": "Which tram should I catch?",
+      "ja": "どのトラムに乗ればいいですか？",
+      "textbook": "Which tram line do I need to use?",
+      "pronunciationTip": "ウィッチ トラム シュダイ キャッチ？",
+      "nuance": "メルボルンやシドニーでトラム・電車に乗る定番表現。オーストラリア英語では take に加えて catch もよく使う。",
+      "casual": 1,
+      "alt": [
+        "Which train line should I take?",
+        "Which platform do I need?"
+      ]
+    },
+    {
+      "id": "trn-05",
+      "scene": "transit",
+      "text": "Where do I change trains?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "At which station should I transfer?",
+      "pronunciationTip": "ウェア ドゥ アイ チェインジ トレインズ？",
+      "nuance": "駅員や周囲の乗客に乗り換え駅を確認するときの自然なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Where should I change?",
+        "Do I need to transfer?"
+      ]
+    },
+    {
+      "id": "trn-06",
+      "scene": "transit",
+      "text": "Is this the right stop for the beach?",
+      "ja": "ビーチへはこの停留所で合っていますか？",
+      "textbook": "Is this the correct stop to get off at for the beach?",
+      "pronunciationTip": "イズ ディス ザ ライト ストップ フォー ザ ビーチ？",
+      "nuance": "ボンダイビーチ行きのバスやトラムを降りる直前に確認できる実用表現。行き先を自由に差し替えよう。",
+      "casual": 1,
+      "alt": [
+        "Should I get off here?",
+        "Is the next stop mine?"
+      ]
+    },
+    {
+      "id": "trn-07",
+      "scene": "transit",
+      "text": "Can I walk there from here?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Is it within walking distance from here?",
+      "pronunciationTip": "キャナイ ウォーク ゼア フロム ヒア？",
+      "nuance": "トラムに乗るべきか歩ける距離か迷ったときにパッと聞ける一言。",
+      "casual": 2,
+      "alt": [
+        "Is it walking distance?",
+        "How far is it on foot?"
+      ]
+    },
+    {
+      "id": "trn-08",
+      "scene": "transit",
+      "text": "Could you point me the right way?",
+      "ja": "どちらの方向か教えてもらえますか？",
+      "textbook": "Could you show me which direction to go?",
+      "pronunciationTip": "クジュ ポイント ミー ザ ライト ウェイ？",
+      "nuance": "親切な人が多いオーストラリアで、道に迷ったときに気軽に声をかけられる一言。",
+      "casual": 1,
+      "alt": [
+        "Which way is the station?",
+        "Am I heading the right way?"
+      ]
+    },
+    {
+      "id": "trn-09",
+      "scene": "transit",
+      "text": "How often do the buses come?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "What is the frequency of the bus service?",
+      "pronunciationTip": "ハウ オフン ドゥ ザ バシズ カム？",
+      "nuance": "郊外やビーチ沿いのバス停で次の便の目安を知りたいときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "When's the next tram?",
+        "How long till the next ferry?"
+      ]
+    },
+    {
+      "id": "trn-10",
+      "scene": "transit",
+      "text": "Can I just tap on with my card?",
+      "ja": "クレジットカードのタッチ決済でそのまま乗れますか？",
+      "textbook": "Can I pay using a contactless card instead of buying a transit card?",
+      "pronunciationTip": "キャナイ ジャスト タップ オン ウィズ マイ カード？",
+      "nuance": "シドニーの交通は tap on / tap off（乗降時タッチ）が定番。メルボルンの無料トラムゾーンか確認するときにも便利。",
+      "casual": 1,
+      "alt": [
+        "Do I need a transport card first?",
+        "Is this inside the Free Tram Zone?"
+      ]
+    },
+    {
+      "id": "htl-01",
+      "scene": "hotel",
+      "text": "Hi, I've got a reservation.",
+      "ja": "こんにちは、予約しています",
+      "textbook": "I have booked a room at this hotel.",
+      "pronunciationTip": "ハイ、アイヴ ゴッタ レザヴェイション",
+      "nuance": "ホテルのフロントで最初に言う定番フレーズ。続けて名前を伝えればスムーズに案内してくれる。",
+      "casual": 1,
+      "alt": [
+        "Checking in under Araki, please.",
+        "I booked a room online."
+      ]
+    },
+    {
+      "id": "htl-02",
+      "scene": "hotel",
+      "text": "Can I leave my bags here for a bit?",
+      "ja": "少しの間ここに荷物を預けられますか？",
+      "textbook": "Could you store my luggage until check-in?",
+      "pronunciationTip": "キャナイ リーヴ マイ バグズ ヒア フォー ラ ビット？",
+      "nuance": "チェックイン前やチェックアウト後に身軽に街歩きやビーチへ行きたいときの鉄板表現。",
+      "casual": 1,
+      "alt": [
+        "Could you hold my luggage for a few hours?",
+        "Do you have luggage storage?"
+      ]
+    },
+    {
+      "id": "htl-03",
+      "scene": "hotel",
+      "text": "What time's check-out?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "When do I need to check out of my room?",
+      "pronunciationTip": "ワット タイムズ チェッカウト？",
+      "nuance": "オーストラリアのホテルは朝10時チェックアウトのところも多いので、到着時に確認しておくと安心。",
+      "casual": 1,
+      "alt": [
+        "What time is check-out?",
+        "When do we need to be out by?"
+      ]
+    },
+    {
+      "id": "htl-04",
+      "scene": "hotel",
+      "text": "What's the Wi-Fi password?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Could you tell me the password for the internet?",
+      "pronunciationTip": "ワッツ ザ ワイファイ パスワード？",
+      "nuance": "ホテルのフロントやおしゃれなメルボルンのカフェでそのまま使える最短フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Could I grab the Wi-Fi password?",
+        "Is there a login for the Wi-Fi?"
+      ]
+    },
+    {
+      "id": "htl-05",
+      "scene": "hotel",
+      "text": "Any chance of a late check-out?",
+      "ja": "レイトチェックアウトはできますか？",
+      "textbook": "Is it possible to extend my check-out time?",
+      "pronunciationTip": "エニー チャンス オヴァ レイト チェッカウト？",
+      "nuance": "夜便で帰国する日など、少し長めに部屋を使いたいときに気さくかつ丁寧に頼めるオージー表現。",
+      "casual": 1,
+      "alt": [
+        "Is late check-out available?",
+        "Could we check out an hour later?"
+      ]
+    },
+    {
+      "id": "htl-06",
+      "scene": "hotel",
+      "text": "My key card isn't working.",
+      "ja": "カードキーが使えません",
+      "textbook": "My room key does not open the door.",
+      "pronunciationTip": "マイ キー カード イズン ワーキング",
+      "nuance": "フロントで部屋番号を添えて伝えれば No worries! と笑顔ですぐ再設定してくれる。",
+      "casual": 1,
+      "alt": [
+        "I've locked myself out of my room.",
+        "Could you reset my key card?"
+      ]
+    },
+    {
+      "id": "htl-07",
+      "scene": "hotel",
+      "text": "The hot water isn't working.",
+      "ja": "お湯が出ません",
+      "textbook": "There is no hot water coming from the shower.",
+      "pronunciationTip": "ザ ホット ウォーター イズン ワーキング",
+      "nuance": "夏のオーストラリアでエアコンが効かないときは The air-con isn't working.（オージーはACを air-con と略す）。",
+      "casual": 1,
+      "alt": [
+        "There's no hot water in my room.",
+        "The air-con isn't working. (エアコン)"
+      ]
+    },
+    {
+      "id": "htl-08",
+      "scene": "hotel",
+      "text": "Could I grab some extra towels, please?",
+      "ja": "タオルを追加でもらえますか？",
+      "textbook": "Could you bring additional towels to my room?",
+      "pronunciationTip": "クダイ グラブ サム エクストラ タウルズ、プリーズ？",
+      "nuance": "オーストラリアでは get の代わりに grab（もらう・取る）を日常的にとてもよく使う。ビーチタオルなら beach towels。",
+      "casual": 1,
+      "alt": [
+        "Can we get a couple more towels?",
+        "Do you have beach towels we can borrow?"
+      ]
+    },
+    {
+      "id": "htl-09",
+      "scene": "hotel",
+      "text": "Is brekkie included?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "Does my room rate include breakfast?",
+      "pronunciationTip": "イズ ブレッキー インクルーディッド？",
+      "nuance": "brekkie（ブレッキー）はオーストラリアで大定番の breakfast の略語！丁寧めに言いたいときは breakfast を使おう。",
+      "casual": 2,
+      "alt": [
+        "Is breakfast included?",
+        "What time does breakfast start?"
+      ]
+    },
+    {
+      "id": "htl-10",
+      "scene": "hotel",
+      "text": "Could you call us a cab, please?",
+      "ja": "タクシーを呼んでもらえますか？",
+      "textbook": "Would you please arrange a taxi for us?",
+      "pronunciationTip": "クジュ コール アサ キャブ、プリーズ？",
+      "nuance": "空港行きや雨の日にフロントへお願いする定番。taxi も cab もどちらも自然に通じる。",
+      "casual": 1,
+      "alt": [
+        "Could you book a taxi for tomorrow morning?",
+        "Can you order us a taxi to the airport?"
+      ]
+    },
+    {
+      "id": "din-01",
+      "scene": "dining",
+      "text": "Table for two, please.",
+      "ja": "2名です",
+      "textbook": "I would like a table for two people.",
+      "pronunciationTip": "テイブル フォー トゥー、プリーズ",
+      "nuance": "人気カフェやレストランに入ったときの定番。1人なら Table for one、テラス席希望なら outside if possible。",
+      "casual": 1,
+      "alt": [
+        "Just two of us, thanks.",
+        "Have you got a table for two?"
+      ]
+    },
+    {
+      "id": "din-02",
+      "scene": "dining",
+      "text": "Could we grab a menu, please?",
+      "ja": "メニューをいただけますか？",
+      "textbook": "Could you please bring us the menu?",
+      "pronunciationTip": "クッド ウィ グラバ メニュー、プリーズ？",
+      "nuance": "オージーらしい気さくで丁寧な表現。QRコード注文やカウンター先払い制のカフェも多いので確認するとスムーズ。",
+      "casual": 1,
+      "alt": [
+        "Could we have a look at the menu?",
+        "Do we order at the counter?"
+      ]
+    },
+    {
+      "id": "din-03",
+      "scene": "dining",
+      "text": "I'm allergic to nuts.",
+      "ja": "ナッツアレルギーがあります",
+      "textbook": "I have an allergy to nuts.",
+      "pronunciationTip": "アイム アラージック トゥ ナッツ",
+      "nuance": "オーストラリアのカフェ・レストランはアレルギーや食事制限への配慮が非常に手厚い。遠慮なく伝えよう。",
+      "casual": 1,
+      "alt": [
+        "I have a nut allergy.",
+        "Does this have any nuts in it?"
+      ]
+    },
+    {
+      "id": "din-04",
+      "scene": "dining",
+      "text": "No onions, please.",
+      "ja": "玉ねぎ抜きでお願いします",
+      "textbook": "Please prepare this dish without onions.",
+      "pronunciationTip": "ノー アニオンズ、プリーズ",
+      "nuance": "豪州ではパクチーは coriander、ピーマン・パプリカは capsicum（カプシカム）と呼ぶので知っておくと超便利！",
+      "casual": 2,
+      "alt": [
+        "Can I get this without coriander? (パクチー抜き)",
+        "No capsicum, please. (ピーマン抜き)"
+      ]
+    },
+    {
+      "id": "din-05",
+      "scene": "dining",
+      "text": "Could I get the sauce on the side?",
+      "ja": "ソースは別添えにしてもらえますか？",
+      "textbook": "Please serve the sauce in a separate container.",
+      "pronunciationTip": "クダイ ゲット ザ ソース オン ザ サイド？",
+      "nuance": "ドレッシングやチリソースを別皿にしてほしいときの定番カスタマイズ。",
+      "casual": 1,
+      "alt": [
+        "Dressing on the side, please.",
+        "Can I have it on the side?"
+      ]
+    },
+    {
+      "id": "din-06",
+      "scene": "dining",
+      "text": "Is this dish spicy?",
+      "ja": "この料理は辛いですか？",
+      "textbook": "Does this menu item have a hot flavour?",
+      "pronunciationTip": "イズ ディス ディッシュ スパイシー？",
+      "nuance": "タイ料理やベトナム料理など多国籍グルメが豊富なオーストラリアで大活躍する確認フレーズ。",
+      "casual": 1,
+      "alt": [
+        "How spicy is this?",
+        "Could you make it mild, please?"
+      ]
+    },
+    {
+      "id": "din-07",
+      "scene": "dining",
+      "text": "Do you have any vegetarian options?",
+      "ja": "ベジタリアン向けのメニューはありますか？",
+      "textbook": "Do you serve any meat-free dishes?",
+      "pronunciationTip": "ドゥユ ハヴ エニー ヴェジタリアン オプションズ？",
+      "nuance": "オージーは veggie（ヴェジー）と略すことも多い。グルテンフリー（GF）やオーツミルク変更もほぼ全店で対応可能。",
+      "casual": 1,
+      "alt": [
+        "Do you have vegan options?",
+        "Is this gluten-free?"
+      ]
+    },
+    {
+      "id": "din-08",
+      "scene": "dining",
+      "text": "Could we grab some tap water, please?",
+      "ja": "お水（無料の水道水）をいただけますか？",
+      "textbook": "Could you bring us complimentary tap water?",
+      "pronunciationTip": "クッド ウィ グラブ サム タップ ウォーター、プリーズ？",
+      "nuance": "オーストラリアでは無料で冷たい水道水を出してくれる店が多い。スパークリング水（有料）と区別して tap water と言おう。",
+      "casual": 1,
+      "alt": [
+        "Just tap water is fine, thanks.",
+        "Could we get a bottle of water for the table?"
+      ]
+    },
+    {
+      "id": "din-09",
+      "scene": "dining",
+      "text": "Could I get a takeaway box for this?",
+      "ja": "これを持ち帰り用の箱に入れてもらえますか？",
+      "textbook": "May I take the leftovers home in a container?",
+      "pronunciationTip": "クダイ ゲラ テイクアウェイ ボックス フォー ディス？",
+      "nuance": "オーストラリアでも持ち帰りは to-go ではなく takeaway！ボリューム満点の料理が余ったときに大活躍。",
+      "casual": 1,
+      "alt": [
+        "Can I get a takeaway container for this?",
+        "Could you pack this up for me, please?"
+      ]
+    },
+    {
+      "id": "din-10",
+      "scene": "dining",
+      "text": "Excuse me, I think there's a mistake on the bill.",
+      "ja": "すみません、お会計に間違いがあるようです",
+      "textbook": "This receipt appears to have an error.",
+      "pronunciationTip": "エクスキュズ ミー、アイ シンク ゼアザ ミステイク オン ザ ビル",
+      "nuance": "豪州では日曜日や祝日にサーチャージ（public holiday surcharge）が加算される店もあるので、確認時にも使える。",
+      "casual": 1,
+      "alt": [
+        "Could we grab the bill, please? (お会計)",
+        "Sorry, could you double-check this item?"
+      ]
+    },
+    {
+      "id": "shp-01",
+      "scene": "shopping",
+      "text": "Can I try this on?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "May I put this garment on to check the size?",
+      "pronunciationTip": "キャナイ トライ ディス オン？",
+      "nuance": "サーフショップやブティックで服を試したいときの定番。複数なら Can I try these on?。",
+      "casual": 2,
+      "alt": [
+        "Mind if I try this on?",
+        "Can I try these on? (靴など)"
+      ]
+    },
+    {
+      "id": "shp-02",
+      "scene": "shopping",
+      "text": "Where are the change rooms?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Where are the fitting rooms located?",
+      "pronunciationTip": "ウェア アー ザ チェインジ ルームズ？",
+      "nuance": "オーストラリアのお店では change rooms（または fitting rooms）という言い方がよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Where's the fitting room?",
+        "Which way to the change rooms?"
+      ]
+    },
+    {
+      "id": "shp-03",
+      "scene": "shopping",
+      "text": "Do you have a smaller size?",
+      "ja": "もう少し小さいサイズはありますか？",
+      "textbook": "Is this item available in a smaller size?",
+      "pronunciationTip": "ドゥユ ハヴァ スモーラー サイズ？",
+      "nuance": "オーストラリアの服や靴はサイズ表記が日本と異なるので、店員さんに気軽に聞いてみよう。",
+      "casual": 1,
+      "alt": [
+        "Have you got this a size down?",
+        "Do you have a bigger size? (大きめ)"
+      ]
+    },
+    {
+      "id": "shp-04",
+      "scene": "shopping",
+      "text": "Is this on sale?",
+      "ja": "これはセール品ですか？",
+      "textbook": "Is this product currently discounted?",
+      "pronunciationTip": "イズ ディス オン セイル？",
+      "nuance": "スーパー（Woolworths や Coles）では割引品に Special の札が付くので Is this on special? も超オージー流！",
+      "casual": 1,
+      "alt": [
+        "Is this on special? (特売品・AU定番)",
+        "Is there a discount on this?"
+      ]
+    },
+    {
+      "id": "shp-05",
+      "scene": "shopping",
+      "text": "Can I get a tax invoice for TRS?",
+      "ja": "免税手続き（TRS）用の領収書をもらえますか？",
+      "textbook": "Could you issue a tax invoice for the Tourist Refund Scheme?",
+      "pronunciationTip": "キャナイ ゲラ タックス インヴォイス フォー ティーアールエス？",
+      "nuance": "オーストラリアの免税制度は TRS（Tourist Refund Scheme）。同一店舗で300豪ドル以上買ったら tax invoice をもらおう。",
+      "casual": 1,
+      "alt": [
+        "Do you offer tax-free shopping?",
+        "I need a tax invoice for the airport refund."
+      ]
+    },
+    {
+      "id": "shp-06",
+      "scene": "shopping",
+      "text": "Could you wrap this as a gift?",
+      "ja": "ギフト用に包んでもらえますか？",
+      "textbook": "Would you please gift-wrap this item for me?",
+      "pronunciationTip": "クジュ ラップ ディス アザ ギフト？",
+      "nuance": "お土産やプレゼントを買うときの丁寧な頼み方。",
+      "casual": 1,
+      "alt": [
+        "Do you do gift wrapping?",
+        "Could I grab a gift receipt?"
+      ]
+    },
+    {
+      "id": "shp-07",
+      "scene": "shopping",
+      "text": "Could I grab a bag, please?",
+      "ja": "袋をもらえますか？",
+      "textbook": "Could you give me a shopping bag?",
+      "pronunciationTip": "クダイ グラバ バッグ、プリーズ？",
+      "nuance": "オーストラリアは環境意識が高くレジ袋は有料。エコバッグを持参しているときは No bag, thanks! でOK。",
+      "casual": 1,
+      "alt": [
+        "Can I get a shopping bag?",
+        "No bag, thanks, I've got my own."
+      ]
+    },
+    {
+      "id": "shp-08",
+      "scene": "shopping",
+      "text": "Can I return this if it doesn't fit?",
+      "ja": "サイズが合わなければ返品できますか？",
+      "textbook": "What is your return policy if the size is wrong?",
+      "pronunciationTip": "キャナイ リターン ディス イフィッ ダズン フィット？",
+      "nuance": "家族や友人へのお土産を買うときに安心な確認表現。",
+      "casual": 1,
+      "alt": [
+        "What's your returns policy?",
+        "Can I exchange it if it's the wrong size?"
+      ]
+    },
+    {
+      "id": "shp-09",
+      "scene": "shopping",
+      "text": "I'd like to exchange this, please.",
+      "ja": "これを交換したいです",
+      "textbook": "I want to replace this item with another one.",
+      "pronunciationTip": "アイドゥ ライク トゥ エクスチェインジ ディス、プリーズ",
+      "nuance": "サイズ違いや不良品の交換を頼む定番。返金希望なら I'd like a refund, please.。",
+      "casual": 1,
+      "alt": [
+        "Could I swap this for a medium?",
+        "I'd like a refund, please. (返金)"
+      ]
+    },
+    {
+      "id": "shp-10",
+      "scene": "shopping",
+      "text": "Could I grab a receipt, please?",
+      "ja": "レシートをもらえますか？",
+      "textbook": "Please give me the receipt for this purchase.",
+      "pronunciationTip": "クダイ グラバ リシート、プリーズ？（pは発音しない）",
+      "nuance": "レジで Would you like a receipt? と聞かれることも多い。TRS免税や返品のためにしっかり受け取ろう。",
+      "casual": 1,
+      "alt": [
+        "Can I get a copy of the receipt?",
+        "No receipt needed, cheers."
+      ]
+    },
+    {
+      "id": "sgt-01",
+      "scene": "sightseeing",
+      "text": "Two adult tickets, please.",
+      "ja": "大人2枚お願いします",
+      "textbook": "I would like to purchase two tickets for adults.",
+      "pronunciationTip": "トゥー アダルト ティケッツ、プリーズ",
+      "nuance": "オペラハウスや動物園（タロンガ動物園など）の窓口でパッと言える基本。割引対象は concession。",
+      "casual": 1,
+      "alt": [
+        "One adult and one child, please.",
+        "Can I grab two tickets?"
+      ]
+    },
+    {
+      "id": "sgt-02",
+      "scene": "sightseeing",
+      "text": "How long's the wait?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "How much time will I have to wait in line?",
+      "pronunciationTip": "ハウ ロングズ ザ ウェイト？",
+      "nuance": "人気カフェのブランチ待ちやフェリー乗り場の行列でサッと聞ける定番。",
+      "casual": 1,
+      "alt": [
+        "How long is the queue?",
+        "About how long till we get in?"
+      ]
+    },
+    {
+      "id": "sgt-03",
+      "scene": "sightseeing",
+      "text": "Do I need to book online?",
+      "ja": "オンラインで予約する必要がありますか？",
+      "textbook": "Is it necessary to reserve a ticket on the internet?",
+      "pronunciationTip": "ドゥ アイ ニード トゥ ブック オンライン？",
+      "nuance": "人気ツアーや島へのフェリーは事前予約必須のことも多いので確認しておくと安心。",
+      "casual": 1,
+      "alt": [
+        "Can I book a ticket online?",
+        "Do I need a booking?"
+      ]
+    },
+    {
+      "id": "sgt-04",
+      "scene": "sightseeing",
+      "text": "What time do you close?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Until what time is this place open?",
+      "pronunciationTip": "ワット タイム ドゥ ユ クローズ？",
+      "nuance": "オーストラリアのカフェは午後2〜3時に閉まることも珍しくない！早めに確認しておこう。",
+      "casual": 1,
+      "alt": [
+        "What time are you open till?",
+        "When's last entry?"
+      ]
+    },
+    {
+      "id": "sgt-05",
+      "scene": "sightseeing",
+      "text": "Do you have an audio guide in Japanese?",
+      "ja": "日本語の音声ガイドはありますか？",
+      "textbook": "Do you rent out Japanese audio guide devices here?",
+      "pronunciationTip": "ドゥユ ハヴァン オーディオ ガイド イン ジャパニーズ？",
+      "nuance": "美術館やオペラハウスツアーなどで大活躍。パンフレットなら brochure / map に差し替えられる。",
+      "casual": 1,
+      "alt": [
+        "Is there an audio guide?",
+        "Do you have a map in Japanese?"
+      ]
+    },
+    {
+      "id": "sgt-06",
+      "scene": "sightseeing",
+      "text": "Is it okay to take photos here?",
+      "ja": "ここで写真を撮っても大丈夫ですか？",
+      "textbook": "Is photography permitted in this area?",
+      "pronunciationTip": "イジット オーケイ トゥ テイク フォトズ ヒア？",
+      "nuance": "博物館や先住民アートの展示など撮影制限がある場所もあるため、一言確認するとスマート。",
+      "casual": 1,
+      "alt": [
+        "Can I take photos here?",
+        "Are photos fine without flash?"
+      ]
+    },
+    {
+      "id": "sgt-07",
+      "scene": "sightseeing",
+      "text": "Where's the entrance?",
+      "ja": "入口はどこですか？",
+      "textbook": "Could you tell me where the main entrance is?",
+      "pronunciationTip": "ウェアズ ジ エントランス？",
+      "nuance": "広い公園やフェリーターミナル、展示施設で入口を探すときのシンプルな一言。",
+      "casual": 1,
+      "alt": [
+        "Which way is the entrance?",
+        "Where's the exit? (出口)"
+      ]
+    },
+    {
+      "id": "sgt-08",
+      "scene": "sightseeing",
+      "text": "Excuse me, where are the toilets?",
+      "ja": "すみません、お手洗いはどこですか？",
+      "textbook": "Could you tell me where the lavatory is?",
+      "pronunciationTip": "エクスキュズ ミー、ウェア アー ザ トイレッツ？",
+      "nuance": "オーストラリアでは toilets（または bathroom）が標準。オージースラングでは the dunny（ダニー）と言うことも！",
+      "casual": 1,
+      "alt": [
+        "Where's the bathroom?",
+        "Where's the loo? (口語)"
+      ]
+    },
+    {
+      "id": "sgt-09",
+      "scene": "sightseeing",
+      "text": "Is re-entry allowed?",
+      "ja": "再入場はできますか？",
+      "textbook": "Can I leave and come back in later?",
+      "pronunciationTip": "イズ リーエントリー アラウド？",
+      "nuance": "水族館や動物園、イベント会場から一度外に出て戻りたいときに確認する一言。",
+      "casual": 1,
+      "alt": [
+        "Can we come back in later?",
+        "Do I need a stamp to get back in?"
+      ]
+    },
+    {
+      "id": "sgt-10",
+      "scene": "sightseeing",
+      "text": "Would you mind taking one more?",
+      "ja": "もう一枚撮ってもらってもいいですか？",
+      "textbook": "Would you mind taking another photograph?",
+      "pronunciationTip": "ウジュ マインド テイキング ワン モア？",
+      "nuance": "オペラハウス前やビーチで写真をお願いしたあと、もう一枚頼みたいときの丁寧な一言。お礼は Cheers! で完璧。",
+      "casual": 1,
+      "alt": [
+        "Could we do one more, just in case?",
+        "Can you grab one more vertically?"
+      ]
+    },
+    {
+      "id": "med-01",
+      "scene": "medical",
+      "text": "I'm not feeling too well.",
+      "ja": "あまり体調がよくありません",
+      "textbook": "I am experiencing poor physical condition.",
+      "pronunciationTip": "アイム ノット フィーリング トゥー ウェル",
+      "nuance": "体調が優れないときの第一声。オージーは「調子が悪い」を feeling a bit crook（クルック）と言うこともある！",
+      "casual": 1,
+      "alt": [
+        "I don't feel too good.",
+        "I'm feeling a bit crook. (豪州口語)"
+      ]
+    },
+    {
+      "id": "med-02",
+      "scene": "medical",
+      "text": "I've got a really bad headache.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "I am suffering from a severe headache.",
+      "pronunciationTip": "アイヴ ゴッタ リアリー バッド ヘデイク",
+      "nuance": "強い日差しや脱水による頭痛にも使える。喉なら a sore throat、日焼けなら bad sunburn に応用しよう。",
+      "casual": 1,
+      "alt": [
+        "My head is killing me.",
+        "I've got a sore throat. (喉が痛い)"
+      ]
+    },
+    {
+      "id": "med-03",
+      "scene": "medical",
+      "text": "I think I've got a fever.",
+      "ja": "熱があるみたいです",
+      "textbook": "I believe my body temperature is elevated.",
+      "pronunciationTip": "アイ シンク アイヴ ゴッタ フィーヴァー",
+      "nuance": "体温計がなくても熱っぽさを伝えられる定番。have a temperature も自然に通じる。",
+      "casual": 1,
+      "alt": [
+        "I think I've got a temperature.",
+        "I feel feverish."
+      ]
+    },
+    {
+      "id": "med-04",
+      "scene": "medical",
+      "text": "My stomach hurts.",
+      "ja": "お腹が痛いです",
+      "textbook": "I am experiencing abdominal pain.",
+      "pronunciationTip": "マイ スタマック ハーツ",
+      "nuance": "旅先での腹痛をシンプルに伝える表現。「〜が痛い」は My + 部位 + hurts. で何でも言える。",
+      "casual": 2,
+      "alt": [
+        "I've got a bad stomach ache.",
+        "I've got an upset stomach."
+      ]
+    },
+    {
+      "id": "med-05",
+      "scene": "medical",
+      "text": "I feel nauseous.",
+      "ja": "吐き気がします",
+      "textbook": "I feel like I am going to vomit.",
+      "pronunciationTip": "アイ フィール ノーシャス",
+      "nuance": "フェリーでの船酔いや食あたりのときに薬局や病院で正確に伝わる表現。めまいなら I feel dizzy.。",
+      "casual": 2,
+      "alt": [
+        "I feel sick.",
+        "I'm feeling really dizzy. (めまい)"
+      ]
+    },
+    {
+      "id": "med-06",
+      "scene": "medical",
+      "text": "Do you have anything for a cold?",
+      "ja": "風邪に効く薬はありますか？",
+      "textbook": "Could you recommend some cold medicine?",
+      "pronunciationTip": "ドゥユ ハヴ エニシング フォー ラ コールド？",
+      "nuance": "豪州の薬局（Chemist Warehouse など）で薬剤師に相談する万能フレーズ。鎮痛剤は Panadol（パナドール）が国民的定番。",
+      "casual": 1,
+      "alt": [
+        "What do you reckon for a cold? (おすすめは？・AU流)",
+        "Could I grab some Panadol? (鎮痛剤)"
+      ]
+    },
+    {
+      "id": "med-07",
+      "scene": "medical",
+      "text": "How often should I take this?",
+      "ja": "これはどのくらいの間隔で飲めばいいですか？",
+      "textbook": "What is the recommended dosage for this medicine?",
+      "pronunciationTip": "ハウ オフン シュダイ テイク ディス？",
+      "nuance": "海外の薬は日本のものより用量が多い場合があるので、服用回数と食後かどうかを必ず確認しよう。",
+      "casual": 1,
+      "alt": [
+        "How many should I take?",
+        "Should I take this with food?"
+      ]
+    },
+    {
+      "id": "med-08",
+      "scene": "medical",
+      "text": "I need to see a doctor.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "I require a medical consultation.",
+      "pronunciationTip": "アイ ニード トゥ シー ア ドクター",
+      "nuance": "オーストラリアでは街のクリニックを medical centre、一般医を GP と呼ぶ。ホテルのフロントに相談しよう。",
+      "casual": 1,
+      "alt": [
+        "Where's the nearest medical centre?",
+        "Is there a GP clinic nearby?"
+      ]
+    },
+    {
+      "id": "med-09",
+      "scene": "medical",
+      "text": "Where's the nearest chemist?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Could you direct me to the closest pharmacy?",
+      "pronunciationTip": "ウェアズ ザ ニアレスト ケミスト？",
+      "nuance": "オーストラリアでは薬局は chemist（ケミスト）が圧倒的に一般的！日焼け止め（sunscreen）や虫除けも買える。",
+      "casual": 1,
+      "alt": [
+        "Is there a pharmacy nearby?",
+        "Where's the closest Chemist Warehouse?"
+      ]
+    },
+    {
+      "id": "med-10",
+      "scene": "medical",
+      "text": "I've got travel insurance.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "I am covered by overseas travel insurance.",
+      "pronunciationTip": "アイヴ ゴット トラヴェル インシュアランス",
+      "nuance": "病院や医療センターの受付で保険証券を見せながら伝える必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Here's my travel insurance info.",
+        "I need a receipt for my insurance claim."
+      ]
+    },
+    {
+      "id": "emg-01",
+      "scene": "emergency",
+      "text": "Help! Call the police!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Please assist me and contact the police immediately.",
+      "pronunciationTip": "ヘルプ！コール ザ ポリース！",
+      "nuance": "緊急時に周囲へ助けを求める最優先フレーズ。オーストラリアの緊急通報番号は 000（トリプルゼロ）！",
+      "casual": 2,
+      "alt": [
+        "Someone, call Triple Zero! (000番)",
+        "Please help me!"
+      ]
+    },
+    {
+      "id": "emg-02",
+      "scene": "emergency",
+      "text": "I need an ambulance!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Please call for an emergency medical vehicle.",
+      "pronunciationTip": "アイ ニーダン アンビュランス！",
+      "nuance": "急病やケガの緊急表現。000（Triple Zero）にかけると「警察・消防・救急のどれか」と聞かれるので Ambulance! と伝えよう。",
+      "casual": 2,
+      "alt": [
+        "Call an ambulance, please!",
+        "Call Triple Zero for an ambulance!"
+      ]
+    },
+    {
+      "id": "emg-03",
+      "scene": "emergency",
+      "text": "My wallet's been stolen.",
+      "ja": "財布を盗まれました",
+      "textbook": "Someone has stolen my wallet.",
+      "pronunciationTip": "マイ ウォレッツ ビーン ストールン",
+      "nuance": "盗難被害を警察やホテルに伝える一言。保険請求用のポリスレポート（police report）の発行をお願いしよう。",
+      "casual": 1,
+      "alt": [
+        "Someone stole my wallet.",
+        "I need a police report for insurance."
+      ]
+    },
+    {
+      "id": "emg-04",
+      "scene": "emergency",
+      "text": "I've lost my passport.",
+      "ja": "パスポートをなくしました",
+      "textbook": "I have misplaced my passport.",
+      "pronunciationTip": "アイヴ ロスト マイ パスポート",
+      "nuance": "紛失に気づいた直後の緊急フレーズ。すぐに警察と日本領事館・大使館へ連絡する流れを作ろう。",
+      "casual": 1,
+      "alt": [
+        "My passport is missing.",
+        "I can't find my passport."
+      ]
+    },
+    {
+      "id": "emg-05",
+      "scene": "emergency",
+      "text": "I left my mobile on the tram.",
+      "ja": "トラムにスマホを忘れました",
+      "textbook": "I accidentally left my mobile phone on the tram.",
+      "pronunciationTip": "アイ レフト マイ モウバイル オン ザ トラム",
+      "nuance": "オーストラリアでも携帯電話は mobile（または phone）。電車なら on the train、タクシーなら in a cab。",
+      "casual": 2,
+      "alt": [
+        "I left my phone on the train.",
+        "I think I left my bag in an Uber."
+      ]
+    },
+    {
+      "id": "emg-06",
+      "scene": "emergency",
+      "text": "Where's lost property?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Where is the lost property office located?",
+      "pronunciationTip": "ウェアズ ロスト プロパティー？",
+      "nuance": "オーストラリアの駅・空港・ショッピングセンターではイギリスと同じく lost property が標準。",
+      "casual": 1,
+      "alt": [
+        "Where's the lost and found?",
+        "Has anyone handed in a phone?"
+      ]
+    },
+    {
+      "id": "emg-07",
+      "scene": "emergency",
+      "text": "My card's not going through.",
+      "ja": "カードが通りません",
+      "textbook": "My credit card payment is being declined.",
+      "pronunciationTip": "マイ カーズ ノット ゴーイング スルー",
+      "nuance": "キャッシュレス超先進国のオーストラリアでカード（EFTPOS）がエラーになったときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "My card was declined.",
+        "Let me try tapping another card."
+      ]
+    },
+    {
+      "id": "emg-08",
+      "scene": "emergency",
+      "text": "My phone's dead.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "My mobile phone battery has completely run out.",
+      "pronunciationTip": "マイ フォンズ デッド",
+      "nuance": "「充電が切れた」の定番口語。電源プラグの形状（Oタイプ）が違うのでホテルでアダプターを借りる場面にも。",
+      "casual": 2,
+      "alt": [
+        "My battery's flat. (電池切れ・AU定番)",
+        "Is there somewhere I can charge my phone?"
+      ]
+    },
+    {
+      "id": "emg-09",
+      "scene": "emergency",
+      "text": "Could I borrow your phone for a sec?",
+      "ja": "少しだけ電話を借りてもいいですか？",
+      "textbook": "May I borrow your telephone to make a call?",
+      "pronunciationTip": "クダイ ボロウ ユア フォン フォー ラ セック？",
+      "nuance": "for a sec（ちょっとだけ）を添えると自然。緊急時は It's an emergency. をしっかり付け加えよう。",
+      "casual": 1,
+      "alt": [
+        "Could I make a quick call, please?",
+        "It's an emergency, can I use your phone?"
+      ]
+    },
+    {
+      "id": "emg-10",
+      "scene": "emergency",
+      "text": "I need to contact the Japanese Consulate.",
+      "ja": "日本領事館に連絡したいです",
+      "textbook": "I must get in touch with the Consulate-General of Japan.",
+      "pronunciationTip": "アイ ニード トゥ コンタクト ザ ジャパニーズ コンシュレット",
+      "nuance": "オーストラリアでは大使館はキャンベラにあり、シドニー・メルボルン・ブリスベン・パース等では総領事館（Consulate）が窓口になる。",
+      "casual": 1,
+      "alt": [
+        "I need to contact the Japanese Embassy.",
+        "Could you help me call the Japanese Consulate?"
+      ]
+    }
+  ]
+}

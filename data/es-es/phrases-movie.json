@@ -1,0 +1,1183 @@
+{
+  "series": "movie",
+  "scenes": [
+    {
+      "id": "classic-react",
+      "title": "映画の定番リアクション",
+      "icon": "🎬",
+      "color": "#10b981",
+      "desc": "スペイン映画やドラマで毎話のように飛び出す、感情たっぷりの定番リアクション"
+    },
+    {
+      "id": "encourage",
+      "title": "励まし・覚悟・背中を押す",
+      "icon": "🔥",
+      "color": "#f59e0b",
+      "desc": "ヒューマンドラマやスポーツ映画の名場面で胸が熱くなる、応援と覚悟のひとこと"
+    },
+    {
+      "id": "suspense",
+      "title": "サスペンス・緊迫・警告",
+      "icon": "🕵️",
+      "color": "#ef4444",
+      "desc": "スペイン・サスペンスやスリラーの緊迫シーンで頻出し、日常の注意喚起にも使える表現"
+    },
+    {
+      "id": "romance",
+      "title": "ラブコメ・友情・本音",
+      "icon": "💛",
+      "color": "#ec4899",
+      "desc": "スペイン恋愛映画や人間ドラマで心が近づく瞬間に語られる、素直な想いと本音のフレーズ"
+    },
+    {
+      "id": "sarcasm",
+      "title": "皮肉・ジョーク・ツッコミ",
+      "icon": "😏",
+      "color": "#8b5cf6",
+      "desc": "コメディやバディ映画の掛け合いに欠かせない、キレのある皮肉とツッコミ"
+    },
+    {
+      "id": "action",
+      "title": "決断・行動・切り替え",
+      "icon": "⚡",
+      "color": "#3b82f6",
+      "desc": "アクションやクライム劇で作戦開始・気持ちの切り替えを告げる、キレのある一言"
+    },
+    {
+      "id": "apology",
+      "title": "謝罪・和解・許し",
+      "icon": "🤝",
+      "color": "#14b8a6",
+      "desc": "すれ違いやケンカのあとに仲直りする、ドラマの感動シーン定番の謝罪と許し"
+    },
+    {
+      "id": "farewell",
+      "title": "別れ・再会・余韻のひとこと",
+      "icon": "🌅",
+      "color": "#06b6d4",
+      "desc": "エンディングや再会シーンで余韻を残す、あたたかくて粋な別れと再会の表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "es-mreact-01",
+      "scene": "classic-react",
+      "text": "¿Me estás tomando el pelo?",
+      "ja": "からかってるの？冗談でしょ？",
+      "textbook": "¿Estás bromeando?",
+      "pronunciationTip": "メ エスタス トマンド エル ペロ？（語尾を上げて驚きを込めて）",
+      "nuance": "直訳は「髪の毛を引っ張ってるの？」。スペイン映画・ドラマで信じられない話を聞いたときの超定番リアクション。",
+      "casual": 3,
+      "alt": [
+        "¿Estás de broma? (冗談でしょ？)",
+        "¿En serio me lo dices? (本気で言ってるの？)"
+      ]
+    },
+    {
+      "id": "es-mreact-02",
+      "scene": "classic-react",
+      "text": "¡No me lo puedo creer!",
+      "ja": "信じられない！マジで！？",
+      "textbook": "Es increíble.",
+      "pronunciationTip": "ノ メ ロ プエド クレール！（感情たっぷりに一息で）",
+      "nuance": "嬉しいサプライズにも衝撃の展開にも毎話のように飛び出す万能セリフ。日常会話でも感動や驚きをそのまま伝えられる。",
+      "casual": 2,
+      "alt": [
+        "¡No puede ser! (ありえない！)",
+        "¡Qué dices! (何言ってるの！マジで！？)"
+      ]
+    },
+    {
+      "id": "es-mreact-03",
+      "scene": "classic-react",
+      "text": "¡Lo sabía!",
+      "ja": "やっぱりね！そうだと思った！",
+      "textbook": "Ya me lo imaginaba.",
+      "pronunciationTip": "ロ サビア！（biを強く弾むように）",
+      "nuance": "サスペンスの真相が当たった瞬間やラブコメで恋心がバレた瞬間の鉄板セリフ。日常でも予想的中のときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "¡Te lo dije! (言ったでしょ！)",
+        "¡Me lo temía! (やっぱりそうか！嫌な予感が当たった！)"
+      ]
+    },
+    {
+      "id": "es-mreact-04",
+      "scene": "classic-react",
+      "text": "¡Venga ya!",
+      "ja": "おいおい、嘘でしょ！勘弁してよ！",
+      "textbook": "No puedo creer eso.",
+      "pronunciationTip": "ベンガ ジャ！（呆れやツッコミの抑揚でテンポよく）",
+      "nuance": "スペイン本土ならではの超頻出リアクション。相手のボケや信じられない話に「まさか〜！」「いい加減にしてよ！」と返す万能ワード。",
+      "casual": 3,
+      "alt": [
+        "¡Anda ya! (またまた〜！嘘つけ！・スペイン定番)",
+        "¡Por favor! (おいおい、勘弁してよ！)"
+      ]
+    },
+    {
+      "id": "es-mreact-05",
+      "scene": "classic-react",
+      "text": "Espera un momento.",
+      "ja": "ちょっと待って。",
+      "textbook": "Espere un instante, por favor.",
+      "pronunciationTip": "エスペラ ウン モメント（ハッと気づいた感じで）",
+      "nuance": "ミステリーで違和感に気づいた瞬間や、会話の途中で相手を呼び止めるときに必ず出る基本かつ必須のセリフ。",
+      "casual": 2,
+      "alt": [
+        "Espera un segundo. (ちょっと1秒待って。)",
+        "Un momento. (ちょっと待って。)"
+      ]
+    },
+    {
+      "id": "es-mreact-06",
+      "scene": "classic-react",
+      "text": "¡Madre mía!",
+      "ja": "うわあ！なんてこった！",
+      "textbook": "¡Qué barbaridad!",
+      "pronunciationTip": "マドレ ミア！（驚き・感嘆・呆れまで万能に使える）",
+      "nuance": "スペイン映画・ドラマでも日常でも老若男女が1日何回も口にする、スペイン語を代表する定番の感嘆フレーズ。",
+      "casual": 2,
+      "alt": [
+        "¡Dios mío! (なんてこった！)",
+        "¡Qué locura! (なんてクレイジーな！)"
+      ]
+    },
+    {
+      "id": "es-mreact-07",
+      "scene": "classic-react",
+      "text": "Me he quedado sin palabras.",
+      "ja": "言葉が出ないよ。",
+      "textbook": "No sé qué decir.",
+      "pronunciationTip": "メ エ ケダド シン パラブラス（感極まったトーンで）",
+      "nuance": "感動のサプライズや衝撃的な展開で絶句する名シーンの定番。スペイン本土では現在完了（he quedado）を使うのがとても自然。",
+      "casual": 2,
+      "alt": [
+        "No tengo palabras. (言葉がないよ。)",
+        "Estoy alucinando. (衝撃で頭が追いつかない！・スペイン口語)"
+      ]
+    },
+    {
+      "id": "es-mreact-08",
+      "scene": "classic-react",
+      "text": "¡Qué fuerte!",
+      "ja": "それヤバすぎる！衝撃だね！",
+      "textbook": "¡Qué sorprendente!",
+      "pronunciationTip": "ケ フエルテ！（fuerteを強めにテンション高く）",
+      "nuance": "スペインのドラマや日常会話で、衝撃ニュース・すごい展開・まさかの出来事に対して真っ先に飛び出す超定番リアクション。",
+      "casual": 3,
+      "alt": [
+        "¡Qué pasada! (すごすぎ！ヤバい！・スペイン定番)",
+        "¡Es una locura! (正気じゃないよ！ヤバすぎる！)"
+      ]
+    },
+    {
+      "id": "es-mreact-09",
+      "scene": "classic-react",
+      "text": "¡Hablando del rey de Roma!",
+      "ja": "噂をすれば影！",
+      "textbook": "Justo hablábamos de ti.",
+      "pronunciationTip": "アブランド デル レイ デ ローマ！（笑顔で軽快に）",
+      "nuance": "直訳は「ローマの王の話をしていると（戸口に現れる）」。誰かの噂をしていた瞬間に本人が登場するドラマのお決まり表現。",
+      "casual": 2,
+      "alt": [
+        "¡Justo estábamos hablando de ti! (ちょうど君の話をしてたんだよ！)",
+        "¡Mira quién está aquí! (ほら、誰が来たか見てよ！)"
+      ]
+    },
+    {
+      "id": "es-mreact-10",
+      "scene": "classic-react",
+      "text": "¿Pero qué está pasando aquí?",
+      "ja": "いったいここで何が起きてるんだ？",
+      "textbook": "¿Qué sucede aquí?",
+      "pronunciationTip": "ペロ ケ エスタ パサンド アキ？（冒頭のPeroがスペインらしい驚き強調）",
+      "nuance": "騒動の現場に飛び込んだ主人公が放つ定番セリフ。疑問文の頭に Pero をつけると「いったい〜？」と感情がぐっと乗る。",
+      "casual": 2,
+      "alt": [
+        "¿Qué pasa aquí? (ここで何が起きてるの？)",
+        "¿Qué demonios pasa? (いったい何なんだ？)"
+      ]
+    },
+    {
+      "id": "es-menc-01",
+      "scene": "encourage",
+      "text": "¡Tú puedes!",
+      "ja": "君ならできるよ！いけるって！",
+      "textbook": "Sé que lograrás hacerlo.",
+      "pronunciationTip": "トゥ プエデス！（力強く背中を押すように）",
+      "nuance": "スポーツ映画や熱いドラマで必ず響くシンプル最強のエール。日常でも試験・プレゼン・挑戦の前にそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "¡Claro que puedes! (もちろんできるよ！)",
+        "¡Vas a arrasar! (絶対大成功するよ！・口語)"
+      ]
+    },
+    {
+      "id": "es-menc-02",
+      "scene": "encourage",
+      "text": "Cuentas conmigo.",
+      "ja": "俺がついてる。頼っていいよ。",
+      "textbook": "Puede contar con mi apoyo.",
+      "pronunciationTip": "クエンタス コンミゴ（落ち着いて頼もしく）",
+      "nuance": "バディ映画やクライムドラマで仲間への揺るぎない信頼を伝える名セリフ。仕事や日常でも心強い味方であることを伝えられる。",
+      "casual": 2,
+      "alt": [
+        "Te cubro las espaldas. (背後は俺が守るよ。)",
+        "Estoy contigo. (僕は君の味方だよ。)"
+      ]
+    },
+    {
+      "id": "es-menc-03",
+      "scene": "encourage",
+      "text": "¡No te rindas!",
+      "ja": "諦めるなよ！",
+      "textbook": "No se dé por vencido.",
+      "pronunciationTip": "ノ テ リンダス！（rinを強く、熱く励ますように）",
+      "nuance": "挫けそうな主人公を奮い立たせる王道の応援セリフ。日常でも頑張っている友達へのメッセージとしてそのまま響く。",
+      "casual": 2,
+      "alt": [
+        "¡Sigue adelante! (そのまま前へ進め！)",
+        "¡No tires la toalla! (タオルを投げるな＝諦めるな！)"
+      ]
+    },
+    {
+      "id": "es-menc-04",
+      "scene": "encourage",
+      "text": "¡A por ello!",
+      "ja": "思い切って行こう！やってやろうぜ！",
+      "textbook": "Vamos a intentarlo con ganas.",
+      "pronunciationTip": "ア ポル エジョ！（スペイン本土の超定番エール）",
+      "nuance": "スペインで試合前や大事な勝負の前に1番よく使われる熱い掛け声。「獲りに行こう！思い切って挑戦しよう！」という前向きな一言。",
+      "casual": 3,
+      "alt": [
+        "¡A por todas! (全力でぶつかれ！・スペイン定番)",
+        "¡Anímate! (思い切ってやってみなよ！)"
+      ]
+    },
+    {
+      "id": "es-menc-05",
+      "scene": "encourage",
+      "text": "¡Ánimo, tú puedes!",
+      "ja": "元気出して、踏ん張れ！",
+      "textbook": "Mucho ánimo.",
+      "pronunciationTip": "アニモ、トゥ プエデス！（Ánimoはスペインで1番温かい励まし）",
+      "nuance": "落ち込んでいる人や大変な時期を乗り越えようとしている人へかける、スペインの日常でもドラマでも欠かせない優しいエール。",
+      "casual": 2,
+      "alt": [
+        "¡Mucho ánimo! (頑張ってね！元気出して！)",
+        "¡Aguanta un poco más! (もう少し踏ん張れ！)"
+      ]
+    },
+    {
+      "id": "es-menc-06",
+      "scene": "encourage",
+      "text": "Confía en ti mismo.",
+      "ja": "自分を信じろ。",
+      "textbook": "Tenga confianza en sí mismo.",
+      "pronunciationTip": "コンフィア エン ティ ミスモ（女性相手ならmisma）",
+      "nuance": "不安に揺れる主人公の目を真っ直ぐ見て伝える名セリフ。日常でも自信をなくした仲間を落ち着いて励ますのにぴったり。",
+      "casual": 2,
+      "alt": [
+        "Cree en ti. (自分を信じて。)",
+        "Sabes que puedes hacerlo. (自分ならできるって分かってるはずだよ。)"
+      ]
+    },
+    {
+      "id": "es-menc-07",
+      "scene": "encourage",
+      "text": "¡Ahora o nunca!",
+      "ja": "今しかない！やるなら今だ！",
+      "textbook": "Esta es nuestra única oportunidad.",
+      "pronunciationTip": "アオラ オ ヌンカ！（hは発音せず、力強く言い切る）",
+      "nuance": "クライマックスの勝負どころで必ず飛び出す覚悟のセリフ。日常でも大事なチャンスに踏み出すときの掛け声として使える。",
+      "casual": 2,
+      "alt": [
+        "Es nuestro momento. (今が僕らの出番だ。)",
+        "No hay vuelta atrás. (もう後戻りはできない。)"
+      ]
+    },
+    {
+      "id": "es-menc-08",
+      "scene": "encourage",
+      "text": "Creo en ti.",
+      "ja": "君を信じてるよ。",
+      "textbook": "Tengo mucha fe en usted.",
+      "pronunciationTip": "クレオ エン ティ（短く心を込めて）",
+      "nuance": "シンプルだからこそドラマの感動シーンで胸に刺さる王道フレーズ。大切な人の夢や挑戦を応援するときに真っ直ぐ伝わる。",
+      "casual": 2,
+      "alt": [
+        "Confío plenamente en ti. (君を心から信頼してるよ。)",
+        "Sé que lo conseguirás. (君ならきっとやり遂げるよ。)"
+      ]
+    },
+    {
+      "id": "es-menc-09",
+      "scene": "encourage",
+      "text": "¡Cálmate y respira!",
+      "ja": "落ち着いて深呼吸しろ！しっかりしろ！",
+      "textbook": "Por favor, tranquilícese.",
+      "pronunciationTip": "カルマテ イ レスピラ！（相手を落ち着かせるように強く優しく）",
+      "nuance": "パニックになった仲間をハッとさせるサスペンスやドラマの定番セリフ。日常でも緊張している友達を落ち着かせるときに自然。",
+      "casual": 2,
+      "alt": [
+        "¡Tranquilo, respira! (落ち着いて、息をして！)",
+        "¡Reacciona! (しっかりしろ！目を覚ませ！)"
+      ]
+    },
+    {
+      "id": "es-menc-10",
+      "scene": "encourage",
+      "text": "Estamos juntos en esto.",
+      "ja": "俺たちは一蓮托生だ。一緒に乗り越えよう。",
+      "textbook": "Superaremos esto juntos.",
+      "pronunciationTip": "エスタモス フントス エン エスト（団結のトーンで）",
+      "nuance": "仲間や家族が困難を前に結束する名シーンの定番セリフ。仕事やチームで一体感を作りたいときにもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Saldremos de esta juntos. (一緒にこれを乗り切ろう。)",
+        "No estás solo en esto. (君ひとりじゃないよ。)"
+      ]
+    },
+    {
+      "id": "es-msusp-01",
+      "scene": "suspense",
+      "text": "Aquí pasa algo raro.",
+      "ja": "何かがおかしいぞ。",
+      "textbook": "Algo parece extraño aquí.",
+      "pronunciationTip": "アキ パサ アルゴ ラロ（低く疑うようなトーンで）",
+      "nuance": "スペイン・サスペンスやミステリーで主人公が違和感に気づく瞬間の定番セリフ。日常でも「なんか変だな」と気づいたときに自然。",
+      "casual": 2,
+      "alt": [
+        "Algo no cuadra. (何か辻褄が合わないぞ。)",
+        "Esto me huele mal. (どうも嫌な匂いがする／怪しいぞ。)"
+      ]
+    },
+    {
+      "id": "es-msusp-02",
+      "scene": "suspense",
+      "text": "¡Ojo, ten mucho cuidado!",
+      "ja": "気をつけろ！油断するなよ！",
+      "textbook": "Tenga mucho cuidado.",
+      "pronunciationTip": "オホ、テン ムチョ クイダド！（Ojo＝目はスペイン流の「要注意！」）",
+      "nuance": "スペイン本土で注意喚起に1番よく使うのが ¡Ojo!。ドラマの緊迫シーンから日常の「足元気をつけて！」まで幅広く活躍する。",
+      "casual": 2,
+      "alt": [
+        "¡Cuidado! (危ない！気をつけて！)",
+        "No bajes la guardia. (警戒を緩めるな。)"
+      ]
+    },
+    {
+      "id": "es-msusp-03",
+      "scene": "suspense",
+      "text": "¡No te muevas!",
+      "ja": "動くな！一歩も動くな！",
+      "textbook": "Permanezca inmóvil.",
+      "pronunciationTip": "ノ テ ムエバス！（鋭くキレよく）",
+      "nuance": "緊迫の対峙シーンや捜査ドラマで必ず飛び出す鉄板セリフ。日常では写真を撮るときや虫がついたときにも使える。",
+      "casual": 3,
+      "alt": [
+        "¡Quieto ahí! (そこで止まれ！動くな！)",
+        "No muevas ni un músculo. (筋肉ひとつ動かすな。)"
+      ]
+    },
+    {
+      "id": "es-msusp-04",
+      "scene": "suspense",
+      "text": "Se nos acaba el tiempo.",
+      "ja": "もう時間がない。",
+      "textbook": "Nos queda muy poco tiempo.",
+      "pronunciationTip": "セ ノス アカバ エル ティエンポ（切迫感を込めて）",
+      "nuance": "タイムリミットが迫る強盗劇やサスペンスの鉄板セリフ。日常でも電車の時間や締切が迫っているときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "No tenemos tiempo. (時間がないんだ。)",
+        "¡Date prisa! (急いで！)"
+      ]
+    },
+    {
+      "id": "es-msusp-05",
+      "scene": "suspense",
+      "text": "Confía en mí.",
+      "ja": "俺を信じてくれ。",
+      "textbook": "Por favor, confíe en mí.",
+      "pronunciationTip": "コンフィア エン ミ（真剣に目を合わせて）",
+      "nuance": "説明する時間がない緊急時に主人公が相棒へ言い放つ定番セリフ。日常でもサプライズを仕掛けるときにニヤリと使える。",
+      "casual": 2,
+      "alt": [
+        "Fíate de mí. (僕を信用して。・スペイン定番)",
+        "Hazme caso. (俺の言うことを聞いてくれ。)"
+      ]
+    },
+    {
+      "id": "es-msusp-06",
+      "scene": "suspense",
+      "text": "Habla más bajo.",
+      "ja": "声を落とせ。静かに話して。",
+      "textbook": "Hable más despacio, por favor.",
+      "pronunciationTip": "アブラ マス バホ（hは発音せず、ささやくように）",
+      "nuance": "潜入シーンや内緒話の場面で頻出する表現。日常でも図書館やレストランで声が大きくなった友達に優しく合図できる。",
+      "casual": 2,
+      "alt": [
+        "Baja la voz. (声を下げて。)",
+        "¡Silencio! (静かに！)"
+      ]
+    },
+    {
+      "id": "es-msusp-07",
+      "scene": "suspense",
+      "text": "No mires atrás.",
+      "ja": "振り返るな。",
+      "textbook": "Siga mirando hacia delante.",
+      "pronunciationTip": "ノ ミレス アトラス（短く緊迫感を込めて）",
+      "nuance": "逃走劇のスリリングな場面から、過去を吹っ切って前へ進む感動シーンまで幅広く使われる名セリフ。",
+      "casual": 2,
+      "alt": [
+        "No te des la vuelta. (後ろを振り向くな。)",
+        "¡Sigue corriendo! (走り続けろ！)"
+      ]
+    },
+    {
+      "id": "es-msusp-08",
+      "scene": "suspense",
+      "text": "Tengo un mal presentimiento.",
+      "ja": "嫌な予感がする。",
+      "textbook": "Presiento que algo saldrá mal.",
+      "pronunciationTip": "テンゴ ウン マル プレセンティミエント（低くつぶやくように）",
+      "nuance": "映画史に残る王道のフラグセリフ。サスペンスや冒険映画の静けさの中で必ず一度は耳にする定番表現。",
+      "casual": 2,
+      "alt": [
+        "Esto tiene mala pinta. (これはまずい予感がするぞ。・スペイン定番)",
+        "No me da buena espina. (どうも嫌な感じがする。・スペイン慣用句)"
+      ]
+    },
+    {
+      "id": "es-msusp-09",
+      "scene": "suspense",
+      "text": "¡Es una trampa!",
+      "ja": "罠だ！",
+      "textbook": "Nos han tendido una trampa.",
+      "pronunciationTip": "エス ウナ トランパ！（鋭く叫ぶように）",
+      "nuance": "クライムドラマやアクション映画で敵の策略を見抜いた瞬間の定番セリフ。日常でも冗談交じりに「それ罠でしょ！」と使える。",
+      "casual": 2,
+      "alt": [
+        "¡Nos han tendido una trampa! (罠にハメられた！)",
+        "¡Es una encerrona! (仕組まれた罠だ！・スペイン口語)"
+      ]
+    },
+    {
+      "id": "es-msusp-10",
+      "scene": "suspense",
+      "text": "Quédate aquí.",
+      "ja": "ここにいろ。動くなよ。",
+      "textbook": "Permanezca en este lugar.",
+      "pronunciationTip": "ケダテ アキ（きっぱり指示する感じで）",
+      "nuance": "緊迫シーンで「絶対にここから動くな」と伝える定番セリフ。日常でも待ち合わせや買い物中に「ここで待ってて！」とそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "No te muevas de aquí. (ここから一歩も動くなよ。)",
+        "Espérame aquí. (ここで待ってて。)"
+      ]
+    },
+    {
+      "id": "es-mrom-01",
+      "scene": "romance",
+      "text": "Significas mucho para mí.",
+      "ja": "君は僕にとってとても大切な人なんだ。",
+      "textbook": "Usted es muy importante para mí.",
+      "pronunciationTip": "シグニフィカス ムチョ パラ ミ（心を込めてゆっくり）",
+      "nuance": "スペイン恋愛映画や人間ドラマで深い想いを伝える名セリフ。恋人だけでなく親友や家族への愛情表現にもまっすぐ響く。",
+      "casual": 2,
+      "alt": [
+        "Eres muy especial para mí. (君は僕にとって特別な存在だよ。)",
+        "Lo eres todo para mí. (君が僕のすべてだ。)"
+      ]
+    },
+    {
+      "id": "es-mrom-02",
+      "scene": "romance",
+      "text": "Te he echado muchísimo de menos.",
+      "ja": "ずっとすごく会いたかったよ。",
+      "textbook": "Le he echado mucho de menos.",
+      "pronunciationTip": "テ エ エチャド ムチシモ デ メノス（echar de menosがスペイン本土定番）",
+      "nuance": "中南米の extrañar に対し、スペイン本土では echar de menos を使うのが圧倒的に自然。再会シーンで必ず胸が熱くなる一言。",
+      "casual": 2,
+      "alt": [
+        "Te echo de menos. (会いたいよ／君がいなくて寂しい。)",
+        "¡Qué ganas tenía de verte! (すごく会いたかったよ！)"
+      ]
+    },
+    {
+      "id": "es-mrom-03",
+      "scene": "romance",
+      "text": "Sé sincero conmigo.",
+      "ja": "正直に言ってくれ。",
+      "textbook": "Por favor, dígame la verdad.",
+      "pronunciationTip": "セ シンセロ コンミゴ（cはスペイン本土では軽くth音で「シンセロ」、女性相手はsincera）",
+      "nuance": "すれ違った二人が本音を確かめ合うドラマの定番シーン。日常でも友達に率直な意見を求めるときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Dime la verdad. (本当のことを言って。)",
+        "Háblame claro. (はっきり本音を話してくれ。)"
+      ]
+    },
+    {
+      "id": "es-mrom-04",
+      "scene": "romance",
+      "text": "Siempre voy a estar aquí para ti.",
+      "ja": "いつだって君のそばにいるよ。",
+      "textbook": "Siempre contarás con mi apoyo.",
+      "pronunciationTip": "シエンプレ ボイ ア エスタル アキ パラ ティ（温かく包み込むように）",
+      "nuance": "落ち込む相手をそっと支えるヒューマンドラマの定番フレーズ。大切な人に安心感を届けたいときにぴったりの一言。",
+      "casual": 2,
+      "alt": [
+        "Aquí estoy para lo que necesites. (何でもあったらそばにいるからね。)",
+        "Nunca te dejaré solo. (絶対に君を一人にしないよ。)"
+      ]
+    },
+    {
+      "id": "es-mrom-05",
+      "scene": "romance",
+      "text": "No hay nadie como tú.",
+      "ja": "君みたいな人は他にいないよ。",
+      "textbook": "Eres una persona única.",
+      "pronunciationTip": "ノ アイ ナディエ コモ トゥ（優しく微笑みながら）",
+      "nuance": "スペイン映画らしい情熱的で真っ直ぐな褒め言葉。恋愛だけでなく親友への最高の賛辞としても日常で使える。",
+      "casual": 2,
+      "alt": [
+        "Eres único. (君はかけがえのない人だよ。・女性相手はúnica)",
+        "Eres increíble. (君って本当に素敵だね。)"
+      ]
+    },
+    {
+      "id": "es-mrom-06",
+      "scene": "romance",
+      "text": "No dejo de pensar en ti.",
+      "ja": "君のことが頭から離れないんだ。",
+      "textbook": "Pienso constantemente en ti.",
+      "pronunciationTip": "ノ デホ デ ペンサル エン ティ（素直な気持ちを乗せて）",
+      "nuance": "恋に落ちた主人公がついに本音を打ち明けるラブコメの王道セリフ。まっすぐでロマンチックな響きがある。",
+      "casual": 2,
+      "alt": [
+        "No puedo sacarte de mi cabeza. (君を頭から追い出せないんだ。)",
+        "Pienso en ti todo el tiempo. (いつも君のことを考えてるよ。)"
+      ]
+    },
+    {
+      "id": "es-mrom-07",
+      "scene": "romance",
+      "text": "Gracias por todo.",
+      "ja": "本当にいろいろありがとう。",
+      "textbook": "Le agradezco mucho por todo.",
+      "pronunciationTip": "グラシアス ポル トド（cはスペイン本土では軽くth音で、感謝を込めて）",
+      "nuance": "別れや感謝のクライマックスで必ず交わされるシンプルで深い一言。日常でもお世話になった人への挨拶にそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Mil gracias por todo. (本当に本当にありがとう。)",
+        "No sé cómo agradecértelo. (どうお礼を言えばいいか分からないよ。)"
+      ]
+    },
+    {
+      "id": "es-mrom-08",
+      "scene": "romance",
+      "text": "Siempre sabes qué decir.",
+      "ja": "君っていつも欲しい言葉をくれるね。",
+      "textbook": "Tus palabras siempre me ayudan.",
+      "pronunciationTip": "シエンプレ サベス ケ デシル（cは軽くth音、微笑みながら）",
+      "nuance": "励まされたり救われたりしたときに返す温かい一言。恋愛だけでなく親友や家族との何気ない会話でも心に響く。",
+      "casual": 2,
+      "alt": [
+        "Justo necesitaba oír eso. (まさに今聞きたかった言葉だよ。)",
+        "Me conoces demasiado bien. (僕のことよく分かってるね。)"
+      ]
+    },
+    {
+      "id": "es-mrom-09",
+      "scene": "romance",
+      "text": "Me alegro mucho de que estés aquí.",
+      "ja": "君がいてくれて本当によかった。",
+      "textbook": "Estoy muy contento de que hayas venido.",
+      "pronunciationTip": "メ アレグロ ムチョ デ ケ エステス アキ（安堵と嬉しさを込めて）",
+      "nuance": "不安な夜や大切な日に相手が駆けつけてくれたときの定番セリフ。日常でも来てくれた友達を温かく迎える一言になる。",
+      "casual": 2,
+      "alt": [
+        "Qué bien que estés aquí. (君がここにいてくれて嬉しいよ。)",
+        "Menos mal que estás aquí. (君がいてくれて本当に助かった。)"
+      ]
+    },
+    {
+      "id": "es-mrom-10",
+      "scene": "romance",
+      "text": "No cambies nunca.",
+      "ja": "ずっとそのままでいてね。",
+      "textbook": "Sigue siendo como eres.",
+      "pronunciationTip": "ノ カンビエス ヌンカ（愛情を込めて優しく）",
+      "nuance": "相手の優しさやチャーミングな一面に愛おしさを感じたときの定番セリフ。親友への誕生日メッセージにもぴったり。",
+      "casual": 2,
+      "alt": [
+        "Me gustas tal como eres. (ありのままの君が好きだよ。)",
+        "Sigue así siempre. (ずっとそのままでいてね。)"
+      ]
+    },
+    {
+      "id": "es-msarc-01",
+      "scene": "sarcasm",
+      "text": "Sí, claro.",
+      "ja": "はいはい、どうだか。／まさかね。",
+      "textbook": "No lo creo realmente.",
+      "pronunciationTip": "シ、クラロ。（抑揚を落として少し引き延ばすと完璧な皮肉に）",
+      "nuance": "英語の Yeah, right. にあたる超定番の皮肉。怪しい言い訳や大げさな自慢話をさらりと受け流すときに大活躍する。",
+      "casual": 3,
+      "alt": [
+        "¡Qué va! (まさか！全然そんなことないよ！・スペイン定番)",
+        "¡Y un cuerno! (そんなわけあるか！・スペイン口語)"
+      ]
+    },
+    {
+      "id": "es-msarc-02",
+      "scene": "sarcasm",
+      "text": "Buen intento.",
+      "ja": "いい線いってたけどね。そうはいかないよ。",
+      "textbook": "Fue un buen esfuerzo, pero no.",
+      "pronunciationTip": "ブエン インテント（ニヤリと余裕のあるトーンで）",
+      "nuance": "相手のごまかしや企みを見抜いたときのキレのあるツッコミ。サスペンスの頭脳戦でも日常の軽口でも頻出する。",
+      "casual": 2,
+      "alt": [
+        "Casi cuela. (あやうく騙されるとこだったね。・スペイン口語)",
+        "Conmigo no funciona. (僕にはその手は通じないよ。)"
+      ]
+    },
+    {
+      "id": "es-msarc-03",
+      "scene": "sarcasm",
+      "text": "¡Déjame en paz!",
+      "ja": "勘弁してくれよ！放っておいて！",
+      "textbook": "Por favor, no me moleste.",
+      "pronunciationTip": "デハメ エン パス！（zはスペイン本土では軽くth音）",
+      "nuance": "しつこい相棒やからかってくる相手に返す定番のツッコミ。本気の怒りから親しい友達同士の軽口まで幅広く使える。",
+      "casual": 3,
+      "alt": [
+        "¡Qué pesado! (しつこいなあ！・スペイン定番)",
+        "¡Ya vale! (もういい加減にして！)"
+      ]
+    },
+    {
+      "id": "es-msarc-04",
+      "scene": "sarcasm",
+      "text": "¡Ni en sueños!",
+      "ja": "夢でも見てなよ！絶対ありえない！",
+      "textbook": "Eso nunca ocurrirá.",
+      "pronunciationTip": "ニ エン スエニョス！（軽快にバッサリ切る感じで）",
+      "nuance": "相手の虫のいいお願いや無謀な期待を一蹴するときの鉄板フレーズ。ラブコメやバディ映画の掛け合いで頻出する。",
+      "casual": 3,
+      "alt": [
+        "¡Ni hablar! (絶対ダメ！論外だよ！)",
+        "¡Sigue soñando! (夢見てなよ！)"
+      ]
+    },
+    {
+      "id": "es-msarc-05",
+      "scene": "sarcasm",
+      "text": "¡Mira quién habla!",
+      "ja": "どの口が言うんだよ！",
+      "textbook": "Tú haces exactamente lo mismo.",
+      "pronunciationTip": "ミラ キエン アブラ！（quiénを強くツッコむ）",
+      "nuance": "自分のことを棚に上げて説教してくる相手に返す定番のカウンター。家族ドラマや友達同士の掛け合いで必ず出てくる。",
+      "casual": 3,
+      "alt": [
+        "¡Tú precisamente me lo dices! (お前がそれを言うか！)",
+        "Dijo la sartén al cazo. (目くそ鼻くそだよ。・スペインのことわざ)"
+      ]
+    },
+    {
+      "id": "es-msarc-06",
+      "scene": "sarcasm",
+      "text": "Pues mucha suerte con eso.",
+      "ja": "そりゃご武運を。うまくいくといいね。",
+      "textbook": "Dudo que eso funcione.",
+      "pronunciationTip": "プエス ムチャ スエルテ コン エソ（呆れ気味に淡々と）",
+      "nuance": "無謀な計画を聞いて「絶対ムリだと思うけど頑張ってね」と突き放すときのクールな皮肉。冒頭の Pues がスペイン語らしい自然な間合いを作る。",
+      "casual": 2,
+      "alt": [
+        "Buena suerte con eso. (まあ頑張ってね。)",
+        "Allá tú. (知らないよ、好きにしなよ。)"
+      ]
+    },
+    {
+      "id": "es-msarc-07",
+      "scene": "sarcasm",
+      "text": "¡Vaya tela!",
+      "ja": "いやはや、とんでもないな！／呆れたね！",
+      "textbook": "Qué situación tan complicada.",
+      "pronunciationTip": "バジャ テラ！（ため息交じりに呆れやツッコミを込めて）",
+      "nuance": "スペイン本土ならではの超頻出フレーズ。とんでもないトラブルや信じられない言い訳に対して「やれやれ、まいったね！」とツッコむ一言。",
+      "casual": 3,
+      "alt": [
+        "¡Qué morro tienes! (ずうずうしいな！・スペイン定番)",
+        "¡Menuda tontería! (まったくくだらない！)"
+      ]
+    },
+    {
+      "id": "es-msarc-08",
+      "scene": "sarcasm",
+      "text": "Gracias por nada.",
+      "ja": "ありがた迷惑だな。何の役にも立たないな。",
+      "textbook": "No has sido de ninguna ayuda.",
+      "pronunciationTip": "グラシアス ポル ナダ（nadaを強調して皮肉っぽく）",
+      "nuance": "頼んだのに全然助けてくれなかった相棒への定番ツッコミ。親しい間柄なら笑いながら冗談としても使える。",
+      "casual": 3,
+      "alt": [
+        "¡Qué gran ayuda! (そりゃ大助かりだね！・皮肉)",
+        "No te molestes. (もう結構だよ、無理しないで。)"
+      ]
+    },
+    {
+      "id": "es-msarc-09",
+      "scene": "sarcasm",
+      "text": "Como tú veas.",
+      "ja": "好きにすれば？君の好きなように。",
+      "textbook": "Haga lo que considere mejor.",
+      "pronunciationTip": "コモ トゥ ベアス（肩をすくめるようにさらりと）",
+      "nuance": "穏やかに言えば「君に任せるよ」、少し冷めたトーンなら「知ーらない、好きにしなよ」になる日常でも超頻出の万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Haz lo que quieras. (好きなようにすれば？)",
+        "Tú mismo. (ご自由にどうぞ。・スペイン定番)"
+      ]
+    },
+    {
+      "id": "es-msarc-10",
+      "scene": "sarcasm",
+      "text": "Qué gracioso.",
+      "ja": "はは、おもしろいね。（棒読み）",
+      "textbook": "Eso no tiene gracia.",
+      "pronunciationTip": "ケ グラシオーソ（笑顔なしでフラットに言うと完璧）",
+      "nuance": "寒いギャグやからかいに真顔で返す、スペイン・コメディでも日常でも頻出のドライなツッコミ。",
+      "casual": 2,
+      "alt": [
+        "Ja, ja, qué risa. (はは、笑えるね。・棒読み)",
+        "No tiene ni pizca de gracia. (ちっとも面白くないよ。)"
+      ]
+    },
+    {
+      "id": "es-mact-01",
+      "scene": "action",
+      "text": "¡Venga, vamos a hacerlo!",
+      "ja": "よし、やろうぜ！",
+      "textbook": "Muy bien, comencemos.",
+      "pronunciationTip": "ベンガ、バモス ア アセルロ！（冒頭のVengaがスペイン流の掛け声）",
+      "nuance": "スペイン人が行動を起こす前に必ず口にする ¡Venga!。作戦開始や気合を入れたいときの最高のスターター。",
+      "casual": 3,
+      "alt": [
+        "¡Vamos a por ello! (よし、やってやろう！)",
+        "¡Hagámoslo! (やろうぜ！)"
+      ]
+    },
+    {
+      "id": "es-mact-02",
+      "scene": "action",
+      "text": "¡Vamos allá!",
+      "ja": "さあ、行くぞ！始まったな！",
+      "textbook": "Empecemos ahora.",
+      "pronunciationTip": "バモス アジャ！（勢いよくテンポよく）",
+      "nuance": "英語の Here we go! にあたるスペインの超定番フレーズ。アクションの突入からライブ・旅行のスタートまで万能に使える。",
+      "casual": 2,
+      "alt": [
+        "¡Allá vamos! (さあ行くぞ！)",
+        "¡En marcha! (出発だ！動き出そう！)"
+      ]
+    },
+    {
+      "id": "es-mact-03",
+      "scene": "action",
+      "text": "Es hora de pasar página.",
+      "ja": "前に進むときだ。気持ちを切り替えて。",
+      "textbook": "Es momento de seguir adelante.",
+      "pronunciationTip": "エス オラ デ パサル パヒナ（落ち着いた決意を込めて）",
+      "nuance": "直訳は「ページをめくる時間だ」。失恋や過去の失敗を乗り越えて新しい一歩を踏み出すドラマの転機シーン定番。",
+      "casual": 2,
+      "alt": [
+        "Hay que seguir adelante. (前へ進まなきゃ。)",
+        "Borrón y cuenta nueva. (過去を消して心機一転やり直そう！)"
+      ]
+    },
+    {
+      "id": "es-mact-04",
+      "scene": "action",
+      "text": "¡Salgamos de aquí!",
+      "ja": "ここから出よう！",
+      "textbook": "Vámonos de este lugar.",
+      "pronunciationTip": "サルガモス デ アキ！（切迫感や勢いを込めて）",
+      "nuance": "アクション映画の脱出シーンから、退屈なパーティーを抜け出すラブコメの定番シーンまで大活躍する一言。",
+      "casual": 2,
+      "alt": [
+        "¡Vámonos de aquí! (ここから離れよう！)",
+        "¡Piremos! (ずらかろう！・スペイン口語)"
+      ]
+    },
+    {
+      "id": "es-mact-05",
+      "scene": "action",
+      "text": "Déjamelo a mí.",
+      "ja": "俺に任せろ。",
+      "textbook": "Yo me encargaré de esto.",
+      "pronunciationTip": "デハメロ ア ミ（頼もしくサラッと）",
+      "nuance": "頼れる相棒がすべてを引き受けるドラマの名セリフ。職場や日常でも「僕がやっておくよ！」とスマートに使える。",
+      "casual": 2,
+      "alt": [
+        "Yo me encargo. (僕が担当するよ、任せて。)",
+        "Tranquilo, yo lo arreglo. (安心して、僕が片付けるよ。)"
+      ]
+    },
+    {
+      "id": "es-mact-06",
+      "scene": "action",
+      "text": "¡Decídete ya!",
+      "ja": "いい加減、決めてくれ！",
+      "textbook": "Por favor, tome una decisión.",
+      "pronunciationTip": "デシデテ ジャ！（cはスペイン本土では軽くth音）",
+      "nuance": "優柔不断な相棒や恋人に決断を迫る定番セリフ。日常でもメニュー選びや服選びに迷う友達に笑いながら使える。",
+      "casual": 3,
+      "alt": [
+        "Tienes que elegir. (選ばなきゃダメだよ。)",
+        "Tú decides. (君が決めて。)"
+      ]
+    },
+    {
+      "id": "es-mact-07",
+      "scene": "action",
+      "text": "Lo dejamos aquí por hoy.",
+      "ja": "今日はこの辺にしよう。",
+      "textbook": "Terminemos el trabajo por hoy.",
+      "pronunciationTip": "ロ デハモス アキ ポル オイ（ホッと一息つく感じで）",
+      "nuance": "捜査や作業を区切って切り上げるときの自然な一言。仕事・勉強・ミーティングの締めにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Ya es suficiente por hoy. (今日はもう十分だね。)",
+        "Mañana seguimos. (また明日続きをやろう。)"
+      ]
+    },
+    {
+      "id": "es-mact-08",
+      "scene": "action",
+      "text": "¡Ya basta!",
+      "ja": "もう十分だ！いい加減にしろ！",
+      "textbook": "Esto ya es demasiado.",
+      "pronunciationTip": "ジャ バスタ！（キッパリ言い切る）",
+      "nuance": "我慢の限界に達した主人公が空気を一変させる定番セリフ。日常でも騒がしい場や無茶な要求をきっぱり止めたいときに使える。",
+      "casual": 2,
+      "alt": [
+        "¡Se acabó! (もう終わりだ！いい加減にしろ！)",
+        "¡Hasta aquí hemos llegado! (もう限界だ！ここまでだ！)"
+      ]
+    },
+    {
+      "id": "es-mact-09",
+      "scene": "action",
+      "text": "¿Cuál es el plan?",
+      "ja": "作戦はどうする？予定は？",
+      "textbook": "¿Qué tenemos planeado?",
+      "pronunciationTip": "クアル エス エル プラン？（テンポよく前向きに）",
+      "nuance": "強盗劇の作戦会議から週末のバル巡りまで、何かを始める前に方針を確認する超定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "¿Qué hacemos ahora? (これからどうする？)",
+        "¿Tienes algún plan? (何か作戦はある？)"
+      ]
+    },
+    {
+      "id": "es-mact-10",
+      "scene": "action",
+      "text": "¡Manos a la obra!",
+      "ja": "さあ、取りかかろう！",
+      "textbook": "Comencemos a trabajar.",
+      "pronunciationTip": "マノス ア ラ オブラ！（元気よく手を叩くイメージで）",
+      "nuance": "直訳は「仕事に手をかけよう」。作戦会議や休憩を終えて「よし、始めよう！」と切り替えるスペイン語の定番掛け声。",
+      "casual": 2,
+      "alt": [
+        "¡Al lío! (さあ本番だ！取りかかろう！・スペイン口語)",
+        "¡Empecemos! (始めよう！)"
+      ]
+    },
+    {
+      "id": "es-mapol-01",
+      "scene": "apology",
+      "text": "Te debo una disculpa.",
+      "ja": "君に謝らなきゃいけないことがある。",
+      "textbook": "Debo pedirle disculpas.",
+      "pronunciationTip": "テ デボ ウナ ディスクルパ（誠実にゆっくり）",
+      "nuance": "誤解や言い過ぎに気づいた主人公が真っ直ぐ頭を下げる感動シーンの定番。大人らしい誠実な謝罪として日常でも信頼される。",
+      "casual": 1,
+      "alt": [
+        "Te pido perdón. (許してくれ、本当に謝るよ。)",
+        "Lo siento de verdad. (本当に悪かった。)"
+      ]
+    },
+    {
+      "id": "es-mapol-02",
+      "scene": "apology",
+      "text": "La he liado.",
+      "ja": "やらかしちゃったよ。僕のミスだ。",
+      "textbook": "He cometido un error.",
+      "pronunciationTip": "ラ エ リアド（スペイン本土の超定番口語表現）",
+      "nuance": "英語の I messed up. にぴったり対応するスペイン本土の愛用語。うっかりミスから大失敗まで素直に非を認めるときに自然。",
+      "casual": 3,
+      "alt": [
+        "Metí la pata. (ドジを踏んだ／失言した。)",
+        "Me he equivocado. (僕が間違っていたよ。)"
+      ]
+    },
+    {
+      "id": "es-mapol-03",
+      "scene": "apology",
+      "text": "No era mi intención.",
+      "ja": "そんなつもりじゃなかったんだ。",
+      "textbook": "No quise hacerlo a propósito.",
+      "pronunciationTip": "ノ エラ ミ インテンシオン（cはスペイン本土では軽くth音）",
+      "nuance": "相手を傷つけてしまったときに思わず出る本音の弁明。ドラマのケンカ後の和解シーンでも日常のうっかりでも頻出。",
+      "casual": 2,
+      "alt": [
+        "No lo hice a propósito. (わざとじゃないんだ。)",
+        "No quería decir eso. (そういう意味で言ったんじゃないんだ。)"
+      ]
+    },
+    {
+      "id": "es-mapol-04",
+      "scene": "apology",
+      "text": "¿Podemos empezar de nuevo?",
+      "ja": "最初からやり直せるかな？",
+      "textbook": "¿Podríamos comenzar otra vez?",
+      "pronunciationTip": "ポデモス エンペサル デ ヌエボ？（zは軽くth音、優しく問いかけて）",
+      "nuance": "こじれた関係をリセットしてもう一度歩み寄る和解シーンの定番セリフ。恋愛でも友人関係でも使える前向きな一言。",
+      "casual": 2,
+      "alt": [
+        "¿Empezamos de cero? (ゼロからやり直そうか？)",
+        "Dame otra oportunidad. (もう一度チャンスをくれ。)"
+      ]
+    },
+    {
+      "id": "es-mapol-05",
+      "scene": "apology",
+      "text": "Olvidemos todo esto.",
+      "ja": "もう全部忘れて水に流そう。",
+      "textbook": "Dejemos esto en el pasado.",
+      "pronunciationTip": "オルビデモス トド エスト（穏やかに笑顔を戻して）",
+      "nuance": "過去のわだかまりを終わらせて前を向く、大人の和解シーン定番のフレーズ。気まずい空気を優しくほぐせる。",
+      "casual": 2,
+      "alt": [
+        "Dejémoslo atrás. (もう後ろに置いて前へ進もう。)",
+        "No hablemos más del tema. (この話はもう終わりにしよう。)"
+      ]
+    },
+    {
+      "id": "es-mapol-06",
+      "scene": "apology",
+      "text": "Sin rencores.",
+      "ja": "恨みっこなしだよ。",
+      "textbook": "No guardo ningún rencor.",
+      "pronunciationTip": "シン レンコレス（爽やかに手を差し出す感じで）",
+      "nuance": "英語の No hard feelings. にぴったり対応する定番表現。勝負や議論のあとに爽やかに仲直りできる万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "En paz. (これでチャラだね／お互い様だよ。)",
+        "No te guardo rencor. (根に持ってないよ。)"
+      ]
+    },
+    {
+      "id": "es-mapol-07",
+      "scene": "apology",
+      "text": "Lo siento muchísimo.",
+      "ja": "本当にごめんなさい。",
+      "textbook": "Lamento mucho lo ocurrido.",
+      "pronunciationTip": "ロ シエント ムチシモ（心を込めてゆっくりと）",
+      "nuance": "本気の謝罪からお悔やみまで、深い誠意が伝わる王道の謝罪フレーズ。ドラマの感動的な和解シーンで必ず響く。",
+      "casual": 1,
+      "alt": [
+        "Perdóname. (許してくれ。)",
+        "Lo siento de todo corazón. (心から謝るよ。)"
+      ]
+    },
+    {
+      "id": "es-mapol-08",
+      "scene": "apology",
+      "text": "Es todo culpa mía.",
+      "ja": "全部僕のせいなんだ。",
+      "textbook": "Asumo toda la responsabilidad.",
+      "pronunciationTip": "エス トド クルパ ミア（潔く誠実に）",
+      "nuance": "言い訳せずに真っ直ぐ責任を引き受ける名シーンの定番セリフ。日常でも素直に非を認めることで信頼を取り戻せる。",
+      "casual": 2,
+      "alt": [
+        "Ha sido culpa mía. (僕のせいだったよ。)",
+        "Tienes razón, fue mi error. (君の言う通りだ、僕のミスだよ。)"
+      ]
+    },
+    {
+      "id": "es-mapol-09",
+      "scene": "apology",
+      "text": "No pasa nada.",
+      "ja": "気にしないで。何でもないよ。",
+      "textbook": "No hay ningún problema.",
+      "pronunciationTip": "ノ パサ ナダ（明るくさらりと）",
+      "nuance": "スペインで1日何十回も耳にする最強のフォロー表現。謝罪を受けたときに「全然大丈夫だよ！」と相手を安心させられる。",
+      "casual": 2,
+      "alt": [
+        "Olvídalo. (もう忘れて、気にしないで。)",
+        "No te preocupes. (心配しないでね。)"
+      ]
+    },
+    {
+      "id": "es-mapol-10",
+      "scene": "apology",
+      "text": "Todo bien, tranquilo.",
+      "ja": "もう大丈夫だよ、安心して。",
+      "textbook": "Está todo arreglado, no se preocupe.",
+      "pronunciationTip": "トド ビエン、トランキロ（女性相手ならtranquila）",
+      "nuance": "仲直りのあとに「もう気にしてないよ！」と笑顔で締めくくる自然な一言。日常でも相手をホッとさせる魔法のフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Estamos bien. (もう大丈夫だよ。)",
+        "No le des más vueltas. (もうくよくよ考えないで。・スペイン定番)"
+      ]
+    },
+    {
+      "id": "es-mfare-01",
+      "scene": "farewell",
+      "text": "Nos vemos pronto.",
+      "ja": "またすぐ会おうね。",
+      "textbook": "Espero verle pronto.",
+      "pronunciationTip": "ノス ベモス プロント（明るく再会を楽しみに）",
+      "nuance": "ドラマの別れ際やバルを出るときに「また近いうちに！」と温かく締めくくる定番表現。",
+      "casual": 2,
+      "alt": [
+        "¡Hasta pronto! (またすぐね！)",
+        "Nos vemos por ahí. (またどこかで会おうね。)"
+      ]
+    },
+    {
+      "id": "es-mfare-02",
+      "scene": "farewell",
+      "text": "No desaparezcas, ¿eh?",
+      "ja": "たまには顔を出してよ、連絡してね。",
+      "textbook": "Mantengamos el contacto.",
+      "pronunciationTip": "ノ デサパレスカス、エ？（zは軽くth音、温かく笑いながら）",
+      "nuance": "英語の Don't be a stranger. にあたる自然なスペイン語表現。「音信不通にならないでね！」という親しみと愛情が伝わる。",
+      "casual": 2,
+      "alt": [
+        "¡Llámame cuando quieras! (いつでも電話してね！)",
+        "Seguimos en contacto. (連絡取り合おうね。)"
+      ]
+    },
+    {
+      "id": "es-mfare-03",
+      "scene": "farewell",
+      "text": "Hasta la próxima.",
+      "ja": "また今度。また会う日まで。",
+      "textbook": "Hasta la próxima ocasión.",
+      "pronunciationTip": "アスタ ラ プロクシマ（余韻を残して軽やかに）",
+      "nuance": "重くなりすぎず粋に別れるドラマのエンディング定番セリフ。日常の別れ際にもスマートに使える。",
+      "casual": 2,
+      "alt": [
+        "Hasta siempre. (ずっと元気でね／またいつか。)",
+        "¡Hasta luego! (またね！)"
+      ]
+    },
+    {
+      "id": "es-mfare-04",
+      "scene": "farewell",
+      "text": "¡Cuánto tiempo!",
+      "ja": "久しぶりだね！",
+      "textbook": "Hace mucho tiempo que no nos vemos.",
+      "pronunciationTip": "クアント ティエンポ！（パッと明るく再会を喜んで）",
+      "nuance": "旧友と再会するシーンでスペイン人が必ず叫ぶ超定番フレーズ。短くて言いやすく、日常会話でもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "¡Hace siglos que no nos vemos! (何世紀ぶりってくらい久しぶり！)",
+        "¡Qué alegría verte! (会えて本当に嬉しいよ！)"
+      ]
+    },
+    {
+      "id": "es-mfare-05",
+      "scene": "farewell",
+      "text": "Cuídate mucho.",
+      "ja": "体には気をつけてね。",
+      "textbook": "Cuídese mucho, por favor.",
+      "pronunciationTip": "クイダテ ムチョ（優しく心を込めて）",
+      "nuance": "大切な人を送り出す感動シーンの超定番セリフ。メッセージの結びや別れ際に添えるだけで温かさがぐっと増す。",
+      "casual": 2,
+      "alt": [
+        "Cuídate, ¿vale? (気をつけてね、いい？)",
+        "Que te vaya muy bien. (うまくいきますように／元気でね。)"
+      ]
+    },
+    {
+      "id": "es-mfare-06",
+      "scene": "farewell",
+      "text": "Mira lo lejos que hemos llegado.",
+      "ja": "ずいぶん遠くまで来たね。",
+      "textbook": "Hemos recorrido un largo camino.",
+      "pronunciationTip": "ミラ ロ レホス ケ エモス ジェガド（しみじみと振り返るように）",
+      "nuance": "長い旅や苦難を乗り越えたエンディングで仲間と語り合う名セリフ。卒業や大きな目標を達成した瞬間にもぴったり。",
+      "casual": 2,
+      "alt": [
+        "¡Lo hemos conseguido! (ついにやり遂げたね！)",
+        "Qué viaje tan increíble. (なんて素晴らしい旅だったんだろう。)"
+      ]
+    },
+    {
+      "id": "es-mfare-07",
+      "scene": "farewell",
+      "text": "Qué bien sienta volver a casa.",
+      "ja": "やっぱり帰ってくるとホッとするね。",
+      "textbook": "Es muy agradable regresar a casa.",
+      "pronunciationTip": "ケ ビエン シエンタ ボルベル ア カサ（安堵の息とともに）",
+      "nuance": "長い旅や事件を終えて日常に戻ったラストシーンの定番。旅行から帰宅したときにも思わず口にしたくなる一言。",
+      "casual": 2,
+      "alt": [
+        "Qué bueno estar de vuelta. (戻ってこられてよかった。)",
+        "Como en casa, en ningún sitio. (やっぱり家が一番だね。)"
+      ]
+    },
+    {
+      "id": "es-mfare-08",
+      "scene": "farewell",
+      "text": "Esto no es un adiós.",
+      "ja": "これでさよならじゃないよ。",
+      "textbook": "No nos despedimos para siempre.",
+      "pronunciationTip": "エスト ノ エス ウン アディオス（優しさと希望を込めて）",
+      "nuance": "別れの寂しさを前向きな約束に変えるドラマの名シーン定番。送別会や旅立ちの場面で心に残る一言になる。",
+      "casual": 2,
+      "alt": [
+        "Es solo un hasta luego. (ただの「またね」だよ。)",
+        "Volveremos a vernos. (またきっと会えるよ。)"
+      ]
+    },
+    {
+      "id": "es-mfare-09",
+      "scene": "farewell",
+      "text": "Nunca olvidaré esto.",
+      "ja": "このことは一生忘れないよ。",
+      "textbook": "Siempre recordaré este momento.",
+      "pronunciationTip": "ヌンカ オルビダレ エスト（感動を込めてゆっくりと）",
+      "nuance": "忘れられない冒険や素敵な思い出の締めくくりに語る感動の定番セリフ。旅行やサプライズの感謝を伝えるときにも自然。",
+      "casual": 2,
+      "alt": [
+        "Ha sido inolvidable. (忘れられない時間だったよ。)",
+        "Gracias por estos recuerdos. (素敵な思い出をありがとう。)"
+      ]
+    },
+    {
+      "id": "es-mfare-10",
+      "scene": "farewell",
+      "text": "¡Buen viaje de vuelta!",
+      "ja": "気をつけて帰ってね！良い帰り道を！",
+      "textbook": "Le deseo un buen regreso.",
+      "pronunciationTip": "ブエン ビアヘ デ ブエルタ！（温かく見送りながら）",
+      "nuance": "駅や空港、ディナーのあとの別れ際にスペイン人が必ずかけてくれる温かい言葉。日常の見送りにもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "¡Buen viaje! (良い旅を！)",
+        "¡Avísame cuando llegues! (着いたら連絡してね！)"
+      ]
+    }
+  ]
+}

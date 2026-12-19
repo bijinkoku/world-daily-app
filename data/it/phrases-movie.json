@@ -1,0 +1,1183 @@
+{
+  "series": "movie",
+  "scenes": [
+    {
+      "id": "classic-react",
+      "title": "映画の定番リアクション",
+      "icon": "🎬",
+      "color": "#10b981",
+      "desc": "イタリア映画やドラマで毎話のように飛び出す、感情たっぷりの定番リアクション"
+    },
+    {
+      "id": "encourage",
+      "title": "励まし・覚悟・背中を押す",
+      "icon": "🔥",
+      "color": "#f59e0b",
+      "desc": "ヒューマンドラマや青春映画の名場面で胸が熱くなる、応援と覚悟のひとこと"
+    },
+    {
+      "id": "suspense",
+      "title": "サスペンス・緊迫・警告",
+      "icon": "🕵️",
+      "color": "#ef4444",
+      "desc": "ミステリーやサスペンスの緊迫シーンで頻出し、日常の注意喚起にも応用できる表現"
+    },
+    {
+      "id": "romance",
+      "title": "ラブコメ・友情・本音",
+      "icon": "💛",
+      "color": "#ec4899",
+      "desc": "イタリアのラブコメや人間ドラマで心が近づく瞬間に語られる、素直な想いと本音のフレーズ"
+    },
+    {
+      "id": "sarcasm",
+      "title": "皮肉・ジョーク・ツッコミ",
+      "icon": "😏",
+      "color": "#8b5cf6",
+      "desc": "コメディやバディ映画の掛け合いに欠かせない、ウィットに富んだ皮肉とツッコミ"
+    },
+    {
+      "id": "action",
+      "title": "決断・行動・切り替え",
+      "icon": "⚡",
+      "color": "#3b82f6",
+      "desc": "アクションや群像劇で作戦開始・気持ちの切り替えを告げる、キレのある一言"
+    },
+    {
+      "id": "apology",
+      "title": "謝罪・和解・許し",
+      "icon": "🤝",
+      "color": "#14b8a6",
+      "desc": "すれ違いやケンカのあとに仲直りする、ドラマの感動シーン定番の謝罪と許し"
+    },
+    {
+      "id": "farewell",
+      "title": "別れ・再会・余韻のひとこと",
+      "icon": "🌅",
+      "color": "#06b6d4",
+      "desc": "エンディングや再会シーンで余韻を残す、あたたかくて粋な別れと再会の表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "mreact-01",
+      "scene": "classic-react",
+      "text": "Ma dai!",
+      "ja": "うそでしょ！まさか！",
+      "textbook": "Non è possibile.",
+      "pronunciationTip": "マ ダーイ！（語尾を少し伸ばして驚きやツッコミを込める）",
+      "nuance": "イタリア映画や日常会話で1日何度も飛び出す超定番リアクション。驚きにも軽いツッコミにも万能に使える。",
+      "casual": 3,
+      "alt": [
+        "Non ci posso credere! (信じられない！)",
+        "Ma scherzi?! (冗談でしょ！？)"
+      ]
+    },
+    {
+      "id": "mreact-02",
+      "scene": "classic-react",
+      "text": "Stai scherzando?",
+      "ja": "冗談言ってるよね？ウソだろ？",
+      "textbook": "Sta scherzando?",
+      "pronunciationTip": "スタイ スケルツァンド？（語尾を上げて呆れや驚きを表現）",
+      "nuance": "信じられないニュースや突拍子もない提案を受けたときの定番セリフ。コメディからサスペンスまで頻出。",
+      "casual": 3,
+      "alt": [
+        "Scherzi?! (冗談でしょ！？)",
+        "Dici sul serio? (本気で言ってるの？)"
+      ]
+    },
+    {
+      "id": "mreact-03",
+      "scene": "classic-react",
+      "text": "Lo sapevo!",
+      "ja": "やっぱりね！そうだと思った！",
+      "textbook": "Ne ero certo.",
+      "pronunciationTip": "ロ サペーヴォ！（ぺーにアクセントを置いて満足げに）",
+      "nuance": "ミステリーの真相や恋の展開が予想通りだった瞬間の鉄板セリフ。日常でも予想が的中したときにぴったり。",
+      "casual": 2,
+      "alt": [
+        "Te l'avevo detto! (だから言ったでしょ！)",
+        "Immaginavo! (そんな気がしたよ！)"
+      ]
+    },
+    {
+      "id": "mreact-04",
+      "scene": "classic-react",
+      "text": "Non ci credo!",
+      "ja": "信じられない！マジで！？",
+      "textbook": "Non riesco a crederci.",
+      "pronunciationTip": "ノン チ クレード！（クレーを強調して感情たっぷりに）",
+      "nuance": "嬉しいサプライズにも衝撃のトラブルにも使える万能フレーズ。イタリア人らしい表情豊かな一言。",
+      "casual": 2,
+      "alt": [
+        "Incredibile! (信じられない！)",
+        "Impossibile! (ありえない！)"
+      ]
+    },
+    {
+      "id": "mreact-05",
+      "scene": "classic-react",
+      "text": "Aspetta un attimo.",
+      "ja": "ちょっと待って。",
+      "textbook": "Attenda un momento.",
+      "pronunciationTip": "アスペッタ ウナッティモ（un attimoをつなげて軽快に）",
+      "nuance": "会話の途中でハッと気づいたときや相手を呼び止めるときの定番。日常でもお店でもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Aspetta! (待って！)",
+        "Un secondo! (ちょっと1秒待って！)"
+      ]
+    },
+    {
+      "id": "mreact-06",
+      "scene": "classic-react",
+      "text": "Ma che succede?",
+      "ja": "いったい何が起きてるの？",
+      "textbook": "Che cosa sta succedendo?",
+      "pronunciationTip": "マ ケ スッチェーデ？（cheを強めて困惑のトーンで）",
+      "nuance": "騒動の現場に居合わせた主人公が思わず口にする定番セリフ。日常でも急なハプニングを尋ねるときに自然。",
+      "casual": 2,
+      "alt": [
+        "Cos'è successo? (何があったの？)",
+        "Che sta succedendo? (何が起きているんだ？)"
+      ]
+    },
+    {
+      "id": "mreact-07",
+      "scene": "classic-react",
+      "text": "Sono senza parole.",
+      "ja": "言葉が出ないよ。",
+      "textbook": "Non trovo le parole.",
+      "pronunciationTip": "ソーノ センツァ パローレ（パローレを少しゆっくり噛みしめるように）",
+      "nuance": "感動的なサプライズにも、開いた口が塞がらない衝撃にも使えるドラマ頻出のエレガントな表現。",
+      "casual": 2,
+      "alt": [
+        "Non so che dire. (何て言えばいいかわからない)",
+        "Rimango a bocca aperta. (開いた口が塞がらない)"
+      ]
+    },
+    {
+      "id": "mreact-08",
+      "scene": "classic-react",
+      "text": "È pazzesco!",
+      "ja": "それヤバすぎる！クレイジーだね！",
+      "textbook": "È davvero incredibile.",
+      "pronunciationTip": "エ パッツェスコ！（ッツェを力強く、テンション高めに）",
+      "nuance": "ありえない展開やとんでもなく凄いものを見たときの口語定番。良い驚きにも悪い驚きにも大活躍。",
+      "casual": 3,
+      "alt": [
+        "È assurdo! (ありえないよ！)",
+        "Ma sei matto?! (正気かよ！？)"
+      ]
+    },
+    {
+      "id": "mreact-09",
+      "scene": "classic-react",
+      "text": "Parli del diavolo!",
+      "ja": "噂をすれば影！",
+      "textbook": "Stavamo proprio parlando di te.",
+      "pronunciationTip": "パルリ デル ディアヴォロ！（笑顔で軽快にテンポよく）",
+      "nuance": "誰かの噂をしていたちょうどその瞬間に本人が現れる映画のお決まりセリフ。日常で使うと一気に場が和む。",
+      "casual": 2,
+      "alt": [
+        "Ecco chi si rivede! (おっ、誰かと思ったら！)",
+        "Parlavamo proprio di te! (ちょうど君の話をしてたんだよ！)"
+      ]
+    },
+    {
+      "id": "mreact-10",
+      "scene": "classic-react",
+      "text": "Dici sul serio?",
+      "ja": "本気で言ってるの？",
+      "textbook": "Parla seriamente?",
+      "pronunciationTip": "ディーチ スル セーリオ？（セーリオの語尾を上げて確認のトーン）",
+      "nuance": "相手の大胆な決断や意外な告白を聞き返すドラマの定番表現。友達との会話でも頻繁に使える。",
+      "casual": 2,
+      "alt": [
+        "Sul serio?! (本気で！？)",
+        "Davvero?! (本当に！？)"
+      ]
+    },
+    {
+      "id": "menc-01",
+      "scene": "encourage",
+      "text": "Ce la puoi fare!",
+      "ja": "君ならできるよ！",
+      "textbook": "Puoi riuscirci.",
+      "pronunciationTip": "チェ ラ プオイ ファーレ！（ファーレに力を込めて背中を押す）",
+      "nuance": "イタリアの青春映画やスポーツドラマで本番直前にかける王道の応援フレーズ。試験や挑戦前の相手へ最適。",
+      "casual": 2,
+      "alt": [
+        "Ce la farai! (きっとできるよ！)",
+        "Forza! (頑張れ！)"
+      ]
+    },
+    {
+      "id": "menc-02",
+      "scene": "encourage",
+      "text": "Ci sono io con te.",
+      "ja": "俺がついてるよ。／私がそばにいるから。",
+      "textbook": "Sono al tuo fianco.",
+      "pronunciationTip": "チ ソーノ イーオ コン テ（イーオを温かく強調して）",
+      "nuance": "不安な相棒や恋人を安心させる心強い名セリフ。日常でも「一人じゃないよ」と支えたいときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Puoi contare su di me. (俺を頼りにしていいよ)",
+        "Non sei solo. (君は一人じゃない)"
+      ]
+    },
+    {
+      "id": "menc-03",
+      "scene": "encourage",
+      "text": "Non mollare!",
+      "ja": "諦めるなよ！踏ん張れ！",
+      "textbook": "Non ti arrendere.",
+      "pronunciationTip": "ノン モッラーレ！（ッラをしっかり溜めて力強く）",
+      "nuance": "挫折しかけた主人公を奮い立たせる定番の応援表現。スポーツ観戦から友達へのエールまで幅広く使える。",
+      "casual": 3,
+      "alt": [
+        "Non arrenderti! (降参しないで！)",
+        "Tieni duro! (踏ん張って！)"
+      ]
+    },
+    {
+      "id": "menc-04",
+      "scene": "encourage",
+      "text": "Buttati!",
+      "ja": "思い切って飛び込め！やってみなよ！",
+      "textbook": "Provaci con coraggio.",
+      "pronunciationTip": "ブッタティ！（短く弾むように背中を押す感じ）",
+      "nuance": "迷っている相手の背中を押すイタリアらしい情熱的な一言。直訳は「飛び込め」、恋や挑戦の後押しに最高。",
+      "casual": 3,
+      "alt": [
+        "Provaci! (やってみなよ！)",
+        "Dai, fallo! (さあ、やっちゃえ！)"
+      ]
+    },
+    {
+      "id": "menc-05",
+      "scene": "encourage",
+      "text": "Andrà tutto bene.",
+      "ja": "きっと全部うまくいくよ。",
+      "textbook": "Tutto si sistemerà.",
+      "pronunciationTip": "アンドラ トゥット ベーネ（優しく穏やかなトーンで）",
+      "nuance": "イタリアで最も愛される希望と安心のフレーズ。ドラマの感動シーンでも日常の励ましでも心にしみる一言。",
+      "casual": 2,
+      "alt": [
+        "Vedrai che andrà bene. (きっとうまくいくから見てて)",
+        "Stai tranquillo. (安心して)"
+      ]
+    },
+    {
+      "id": "menc-06",
+      "scene": "encourage",
+      "text": "Non preoccuparti.",
+      "ja": "心配しないで。",
+      "textbook": "Non si preoccupi.",
+      "pronunciationTip": "ノン プレオックパルティ（滑らかに安心感を与えて）",
+      "nuance": "トラブルが起きたときや別れ際に相手をホッとさせる定番の気遣い。日常会話の必須フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Tranquillo! (大丈夫、安心して！)",
+        "Ci penso io. (俺に任せておけ)"
+      ]
+    },
+    {
+      "id": "menc-07",
+      "scene": "encourage",
+      "text": "Fidati di me.",
+      "ja": "俺を信じろ。／私に任せて。",
+      "textbook": "Abbia fiducia in me.",
+      "pronunciationTip": "フィーダティ ディ メ（フィーを強く、まっすぐ目を見て）",
+      "nuance": "アクション映画の相棒やラブコメの決めシーンで必ず出るキメ台詞。日常でもおすすめを推すときに楽しく使える。",
+      "casual": 2,
+      "alt": [
+        "Fidati! (信じて！)",
+        "Lascia fare a me. (私に任せて)"
+      ]
+    },
+    {
+      "id": "menc-08",
+      "scene": "encourage",
+      "text": "Su con la vita!",
+      "ja": "元気を出して！顔上げて！",
+      "textbook": "Fatti coraggio.",
+      "pronunciationTip": "ス コン ラ ヴィータ！（明るく軽快なリズムで）",
+      "nuance": "落ち込んだ友達をパッと明るく励ますイタリアらしい名表現。「人生を上向きに！」というポジティブな響き。",
+      "casual": 2,
+      "alt": [
+        "Dai, su! (ほら、元気出して！)",
+        "Coraggio! (勇気を出して！)"
+      ]
+    },
+    {
+      "id": "menc-09",
+      "scene": "encourage",
+      "text": "In bocca al lupo!",
+      "ja": "幸運を祈るよ！頑張って！",
+      "textbook": "Buona fortuna!",
+      "pronunciationTip": "イン ボッカ アル ルーポ！（直訳は「狼の口の中へ」）",
+      "nuance": "イタリア映画の舞台裏や試験前シーンの鉄板エール。言われたら「Crepi!（狼なんてくたばれ！）」と返すのが粋。",
+      "casual": 2,
+      "alt": [
+        "Buona fortuna! (幸運を！)",
+        "Faccio il tifo per te! (応援してるよ！)"
+      ]
+    },
+    {
+      "id": "menc-10",
+      "scene": "encourage",
+      "text": "È il tuo momento.",
+      "ja": "今が君の晴れ舞台だ。",
+      "textbook": "Questa è la tua occasione.",
+      "pronunciationTip": "エ イル トゥオ モメント（トゥオに気持ちを込めて）",
+      "nuance": "大舞台に立つ主人公の肩を叩く映画の名シーン定番。プレゼンや試合に挑む仲間に贈ると最高にカッコいい。",
+      "casual": 2,
+      "alt": [
+        "Tocca a te! (君の番だ！)",
+        "Fatti valere! (実力を見せてやれ！)"
+      ]
+    },
+    {
+      "id": "msusp-01",
+      "scene": "suspense",
+      "text": "Qualcosa non va.",
+      "ja": "何かおかしいぞ。",
+      "textbook": "C'è qualcosa che non funziona.",
+      "pronunciationTip": "クアルコーザ ノン ヴァ（低く抑えたトーンで）",
+      "nuance": "イタリアのミステリーや刑事ドラマで異変を察知する鉄板セリフ。日常でも機器の不具合や相手の元気がないときに使える。",
+      "casual": 2,
+      "alt": [
+        "C'è qualcosa di strano. (何か変だぞ)",
+        "Ho un brutto presentimento. (嫌な予感がする)"
+      ]
+    },
+    {
+      "id": "msusp-02",
+      "scene": "suspense",
+      "text": "Stai attento!",
+      "ja": "気をつけて！危ない！",
+      "textbook": "Faccia attenzione.",
+      "pronunciationTip": "スタイ アッテント！（女性には Stai attenta!）",
+      "nuance": "緊迫した警告から、街歩きで段差や車に注意を促す日常シーンまで毎日使える必須フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Attenzione! (気をつけて！)",
+        "Occhio! (危ない！気をつけろ！)"
+      ]
+    },
+    {
+      "id": "msusp-03",
+      "scene": "suspense",
+      "text": "Non ti muovere!",
+      "ja": "動くな！じっとして！",
+      "textbook": "Rimanga fermo.",
+      "pronunciationTip": "ノン ティ ムオーヴェレ！（きっぱりと制止するトーンで）",
+      "nuance": "サスペンスの緊迫シーンの定番だが、日常でも写真を撮るときや服のゴミを取ってあげるときにそのまま使える。",
+      "casual": 3,
+      "alt": [
+        "Fermo lì! (そこを動くな！)",
+        "Stai fermo! (じっとしてて！)"
+      ]
+    },
+    {
+      "id": "msusp-04",
+      "scene": "suspense",
+      "text": "Hai sentito?",
+      "ja": "今の音、聞いた？",
+      "textbook": "Ha sentito quel rumore?",
+      "pronunciationTip": "アイ センティート？（語尾を上げて耳を澄ます感じ）",
+      "nuance": "スリラーで物音にハッとする瞬間の定番。日常会話では「今のニュース聞いた？」「あの人の話聞いた？」にも応用できる。",
+      "casual": 2,
+      "alt": [
+        "Senti questo rumore? (この音聞こえる？)",
+        "Cos'era? (今のは何だったんだ？)"
+      ]
+    },
+    {
+      "id": "msusp-05",
+      "scene": "suspense",
+      "text": "Non c'è tempo!",
+      "ja": "時間がない！急げ！",
+      "textbook": "Non abbiamo abbastanza tempo.",
+      "pronunciationTip": "ノン チェ テンポ！（テンポを強めて切迫感を出す）",
+      "nuance": "タイムリミットが迫るアクションやサスペンスの定番。日常でも電車の出発直前や締切前にすぐ出る一言。",
+      "casual": 2,
+      "alt": [
+        "Siamo in ritardo! (遅れちゃうよ！)",
+        "Sbrigati! (急いで！)"
+      ]
+    },
+    {
+      "id": "msusp-06",
+      "scene": "suspense",
+      "text": "Chi è?",
+      "ja": "誰だ？／どなたですか？",
+      "textbook": "Chi parla?",
+      "pronunciationTip": "キ エ？（短くハッキリと語尾を上げる）",
+      "nuance": "ドアのノックや見知らぬ気配に対する定番の一言。インターホンや電話の応対など日常でもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "C'è qualcuno? (誰かいるの？)",
+        "Chi va là? (そこにいるのは誰だ？)"
+      ]
+    },
+    {
+      "id": "msusp-07",
+      "scene": "suspense",
+      "text": "Mi stai nascondendo qualcosa.",
+      "ja": "何か隠してるでしょ。",
+      "textbook": "Lei mi nasconde qualcosa.",
+      "pronunciationTip": "ミ スタイ ナスコンデンド クアルコーザ（探るような視線で）",
+      "nuance": "ミステリーの核心に迫る場面やラブコメの駆け引きで頻出。友達が秘密を抱えていそうなときにも軽く使える。",
+      "casual": 2,
+      "alt": [
+        "Dimmi la verità. (本当のことを言って)",
+        "Cosa mi nascondi? (何を隠してるの？)"
+      ]
+    },
+    {
+      "id": "msusp-08",
+      "scene": "suspense",
+      "text": "Non dirlo a nessuno.",
+      "ja": "誰にも言わないでね。",
+      "textbook": "La prego di mantenere il segreto.",
+      "pronunciationTip": "ノン ディルロ ア ネッスーノ（声を少し落として秘密めいて）",
+      "nuance": "重大な秘密を打ち明けるシーンの定番。日常でもサプライズの相談や内緒話を共有するときにぴったり。",
+      "casual": 2,
+      "alt": [
+        "Resta tra di noi. (ここだけの話にしてね)",
+        "È un segreto. (秘密だよ)"
+      ]
+    },
+    {
+      "id": "msusp-09",
+      "scene": "suspense",
+      "text": "È pericoloso!",
+      "ja": "危ないよ！危険だ！",
+      "textbook": "È una situazione pericolosa.",
+      "pronunciationTip": "エ ペリコローゾ！（ローを強めて真剣に警告する）",
+      "nuance": "無茶をしようとする仲間を止める緊迫の一言。旅行先や日常で危険な場所・行動を注意するときにもすぐ使える。",
+      "casual": 2,
+      "alt": [
+        "Non farlo! (やめて！するな！)",
+        "Troppo rischioso! (リスクが高すぎる！)"
+      ]
+    },
+    {
+      "id": "msusp-10",
+      "scene": "suspense",
+      "text": "Vieni subito qui.",
+      "ja": "今すぐここに来て。",
+      "textbook": "Venga immediatamente qui.",
+      "pronunciationTip": "ヴィエーニ スービト クイ（スービトを強調して急ぎのニュアンス）",
+      "nuance": "緊急事態を知らせる電話や現場での呼びかけの定番。日常でも急いで何かを見せたいときにそのまま使える。",
+      "casual": 3,
+      "alt": [
+        "Corri qui! (急いでここに来て！)",
+        "Vieni a vedere! (ちょっと見に来て！)"
+      ]
+    },
+    {
+      "id": "mrom-01",
+      "scene": "romance",
+      "text": "Mi sei mancato.",
+      "ja": "会いたかったよ。／寂しかったよ。",
+      "textbook": "Ho sentito la tua mancanza.",
+      "pronunciationTip": "ミ セイ マンカート（相手が女性なら mancata に変化）",
+      "nuance": "イタリアの恋愛映画や再会シーンで必ず胸に響く王道フレーズ。恋人だけでなく久々に会う大切な友人にも使える。",
+      "casual": 2,
+      "alt": [
+        "Mi manchi tantissimo. (すごく会いたいよ)",
+        "Quanto mi sei mancato! (どれだけ会いたかったか！)"
+      ]
+    },
+    {
+      "id": "mrom-02",
+      "scene": "romance",
+      "text": "Ti dico la verità.",
+      "ja": "正直に言うね。",
+      "textbook": "A essere sincero.",
+      "pronunciationTip": "ティ ディーコ ラ ヴェリタ（ヴェリタの語尾をハッキリと）",
+      "nuance": "飾らない本音を打ち明ける感動シーンの切り出し。日常でも「実はね、正直に言うと…」と話すときにとても自然。",
+      "casual": 2,
+      "alt": [
+        "A essere sincero... (正直なところ…)",
+        "Parliamoci chiaro. (ハッキリ話し合おう)"
+      ]
+    },
+    {
+      "id": "mrom-03",
+      "scene": "romance",
+      "text": "Ti voglio bene.",
+      "ja": "大切に思ってるよ。／大好きだよ。",
+      "textbook": "Tengo molto a te.",
+      "pronunciationTip": "ティ ヴォーリョ ベーネ（イタリア人らしい温かい響きで）",
+      "nuance": "恋人への「Ti amo」より広く、家族・親友・大切な人に贈るイタリアで最も愛される愛情表現。",
+      "casual": 2,
+      "alt": [
+        "Ti voglio un mondo di bene. (この上なく大好きだよ)",
+        "Ti amo. (愛してる・恋人向け)"
+      ]
+    },
+    {
+      "id": "mrom-04",
+      "scene": "romance",
+      "text": "Sei speciale per me.",
+      "ja": "君は私にとって特別な存在だよ。",
+      "textbook": "Sei una persona molto importante per me.",
+      "pronunciationTip": "セイ スペチャーレ ペル メ（スペチャーレを心を込めて）",
+      "nuance": "ラブコメや人間ドラマで距離がグッと縮まる瞬間の名セリフ。誕生日や感謝を伝える日にも素敵に使える。",
+      "casual": 2,
+      "alt": [
+        "Sei unico! (君は唯一無二だよ！)",
+        "Per me conti tantissimo. (私にとってすごく大事な存在だよ)"
+      ]
+    },
+    {
+      "id": "mrom-05",
+      "scene": "romance",
+      "text": "A cosa pensi?",
+      "ja": "何を考えてるの？",
+      "textbook": "A che cosa stai pensando?",
+      "pronunciationTip": "ア コーザ ペンシ？（優しく寄り添うようなイントネーションで）",
+      "nuance": "窓の外を見つめる相手や考え込む相手にそっとかける定番の問いかけ。恋人や親しい友人との会話でよく使える。",
+      "casual": 2,
+      "alt": [
+        "Che hai? (どうしたの？)",
+        "Tutto bene? (大丈夫？)"
+      ]
+    },
+    {
+      "id": "mrom-06",
+      "scene": "romance",
+      "text": "Grazie di esserci sempre.",
+      "ja": "いつもそばにいてくれてありがとう。",
+      "textbook": "Ti ringrazio per la tua presenza costante.",
+      "pronunciationTip": "グラッツィエ ディ エッセルチ センプレ（温かく感謝を込めて）",
+      "nuance": "どんなときも支えてくれる親友や恋人への深い感謝。ヒューマンドラマのクライマックスで涙を誘う一言。",
+      "casual": 2,
+      "alt": [
+        "Grazie di tutto. (何から何までありがとう)",
+        "Che farei senza di te? (君がいなかったらどうしてたかな)"
+      ]
+    },
+    {
+      "id": "mrom-07",
+      "scene": "romance",
+      "text": "Resta ancora un po'.",
+      "ja": "もう少しだけいてよ。",
+      "textbook": "Rimani ancora un momento.",
+      "pronunciationTip": "レスタ アンコーラ ウン ポ（少し名残惜しそうに優しく）",
+      "nuance": "デートの終わりや別れ際にそっと引き留めるロマンチックな定番セリフ。友達との楽しい時間の締めにも自然。",
+      "casual": 2,
+      "alt": [
+        "Non andare via. (行かないで)",
+        "Stiamo ancora un po' insieme. (もう少し一緒にいよう)"
+      ]
+    },
+    {
+      "id": "mrom-08",
+      "scene": "romance",
+      "text": "Con te sto bene.",
+      "ja": "君といると落ち着くんだ。／幸せだよ。",
+      "textbook": "Mi trovo molto bene con te.",
+      "pronunciationTip": "コン テ スト ベーネ（飾らない素直なトーンで）",
+      "nuance": "大げさな愛の言葉よりもリアルに心が伝わるイタリア映画定番の本音。恋人にも親友にも喜ばれる一言。",
+      "casual": 2,
+      "alt": [
+        "Mi fai stare bene. (君は私を幸せにしてくれる)",
+        "Sono felice con te. (君といると幸せだよ)"
+      ]
+    },
+    {
+      "id": "mrom-09",
+      "scene": "romance",
+      "text": "Non devi fare finta.",
+      "ja": "強がらなくていいんだよ。",
+      "textbook": "Non è necessario fingere.",
+      "pronunciationTip": "ノン デーヴィ ファーレ フィンタ（優しく包み込むように）",
+      "nuance": "平気なふりをする相手の本音を見抜くドラマの名セリフ。大切な人が無理しているときに寄り添える温かい表現。",
+      "casual": 2,
+      "alt": [
+        "Con me puoi essere te stesso. (俺の前ではありのままでいいよ)",
+        "Sfogati pure. (遠慮なく吐き出していいよ)"
+      ]
+    },
+    {
+      "id": "mrom-10",
+      "scene": "romance",
+      "text": "Mi piaci davvero tanto.",
+      "ja": "君のことが本当に大好きなんだ。",
+      "textbook": "Provo un forte sentimento per te.",
+      "pronunciationTip": "ミ ピアーチ ダッヴェーロ タント（ダッヴェーロに実感を込めて）",
+      "nuance": "告白シーンで誠実な好意をストレートに伝える表現。「Ti amo」より軽やかで、恋が始まる瞬間にぴったり。",
+      "casual": 2,
+      "alt": [
+        "Mi piaci un sacco! (君のことめっちゃ好き！)",
+        "Mi sono innamorato di te. (君に恋をしてしまった)"
+      ]
+    },
+    {
+      "id": "msarc-01",
+      "scene": "sarcasm",
+      "text": "Bella idea, genio!",
+      "ja": "そりゃ名案だね、天才さん（皮肉）。",
+      "textbook": "Non mi sembra una buona idea.",
+      "pronunciationTip": "ベッラ イデーア、ジェーニオ！（ジェーニオをわざとらしく）",
+      "nuance": "イタリアコメディで相棒の無茶な計画やドジにツッコむ定番の皮肉。仲の良い友達同士なら笑いが起きる一言。",
+      "casual": 3,
+      "alt": [
+        "Bravo, genio! (お見事だね、天才！)",
+        "Ma che genialata! (なんて大発明だこと！)"
+      ]
+    },
+    {
+      "id": "msarc-02",
+      "scene": "sarcasm",
+      "text": "Ma va'!",
+      "ja": "へえ〜、そりゃすごいね（棒読み）。／まさか！",
+      "textbook": "Davvero? Non lo sapevo.",
+      "pronunciationTip": "マ ヴァ！（呆れや軽いツッコミのイントネーションで）",
+      "nuance": "相手が当たり前のことを得意げに言ったときの皮肉にも、驚きの「うそでしょ！」にも使える超イタリア的口語。",
+      "casual": 3,
+      "alt": [
+        "Ma dai, davvero?! (へえ、本当に！？)",
+        "Non mi dire! (まさか、知らなかったよ！)"
+      ]
+    },
+    {
+      "id": "msarc-03",
+      "scene": "sarcasm",
+      "text": "Ci mancava solo questa!",
+      "ja": "よりによってこれかよ！泣きっ面に蜂だ！",
+      "textbook": "Questo complica ulteriormente la situazione.",
+      "pronunciationTip": "チ マンカーヴァ ソーロ クエスタ！（ため息混じりに大げさに）",
+      "nuance": "トラブル続きのところにさらに問題が降ってきたときのコメディ鉄板セリフ。日常のちょっとした不運にも笑える。",
+      "casual": 3,
+      "alt": [
+        "Ci voleva proprio! (まさにこれが欲しかったんだよ・皮肉)",
+        "Non è giornata! (今日はついてないな！)"
+      ]
+    },
+    {
+      "id": "msarc-04",
+      "scene": "sarcasm",
+      "text": "Smettila!",
+      "ja": "いい加減にして！やめてよ！",
+      "textbook": "La prego di smettere.",
+      "pronunciationTip": "ズメッティラ！（ッティにアクセントを置いてビシッと）",
+      "nuance": "からかわれたときやくだらない冗談を止めるときの超定番ツッコミ。真剣な制止にも、笑いながらの返しにも使える。",
+      "casual": 3,
+      "alt": [
+        "Basta così! (もう十分！)",
+        "Piantala! (いい加減にやめろ！)"
+      ]
+    },
+    {
+      "id": "msarc-05",
+      "scene": "sarcasm",
+      "text": "Che sorpresa...",
+      "ja": "へえ、それは驚きだね（棒読み）。",
+      "textbook": "È un risultato prevedibile.",
+      "pronunciationTip": "ケ ソルプレーザ…（あえて平坦なトーンで皮肉を出す）",
+      "nuance": "予想通りのオチや毎度おなじみの遅刻などに対してニヤリと返すウィットな一言。表情ひとつで本気にも皮肉にもなる。",
+      "casual": 2,
+      "alt": [
+        "Chi l'avrebbe mai detto! (誰が予想できただろうか！)",
+        "Come al solito! (いつものことだね！)"
+      ]
+    },
+    {
+      "id": "msarc-06",
+      "scene": "sarcasm",
+      "text": "Ma sei fuori?",
+      "ja": "頭おかしくなった？正気かよ！",
+      "textbook": "Non credo sia una scelta sensata.",
+      "pronunciationTip": "マ セイ フオーリ？（語尾を上げて呆れ顔でツッコむ）",
+      "nuance": "無謀なアイデアや突拍子もない行動にツッコむバディ映画定番フレーズ。直訳は「外に出てる（正気を失ってる）」。",
+      "casual": 3,
+      "alt": [
+        "Sei impazzito?! (気が狂ったの！？)",
+        "Non ci pensare nemmeno! (考えるのもやめろ！)"
+      ]
+    },
+    {
+      "id": "msarc-07",
+      "scene": "sarcasm",
+      "text": "Sì, come no!",
+      "ja": "はいはい、そうだね（絶対ウソ）。",
+      "textbook": "Non ci credo affatto.",
+      "pronunciationTip": "スィ、コメ ノー！（軽快に呆れ笑いしながら）",
+      "nuance": "見え透いた言い訳やありえない自慢話をバッサリ受け流すイタリア語の超定番皮肉表現。日常会話でも大人気。",
+      "casual": 3,
+      "alt": [
+        "Come no! (そりゃそうだよね・皮肉)",
+        "Credici! (そう信じてなよ！)"
+      ]
+    },
+    {
+      "id": "msarc-08",
+      "scene": "sarcasm",
+      "text": "Guarda chi parla!",
+      "ja": "どの口が言うの！お前が言うな！",
+      "textbook": "Anche tu fai lo stesso.",
+      "pronunciationTip": "グアルダ キ パルラ！（パルラを強めて笑いながらツッコむ）",
+      "nuance": "同じことをしている相手から説教やツッコミを受けたときの痛快なカウンター。コメディの掛け合いで頻出。",
+      "casual": 3,
+      "alt": [
+        "Da che pulpito! (どの口が説教してるの！)",
+        "Parli proprio tu! (よりによって君が言う？)"
+      ]
+    },
+    {
+      "id": "msarc-09",
+      "scene": "sarcasm",
+      "text": "Non ci arrivi proprio, eh?",
+      "ja": "ほんと察しが悪いね？／ピンとこない？",
+      "textbook": "Non hai ancora capito?",
+      "pronunciationTip": "ノン チ アッリーヴィ プロプリオ、エ？（ニヤリと笑いながら）",
+      "nuance": "ラブコメで鈍感な相手にツッコんだり、ジョークが通じない友達をからかったりするリアルな口語表現。",
+      "casual": 3,
+      "alt": [
+        "Non l'hai capita? (今のわかんなかった？)",
+        "Sveglia! (起きて！しっかりして！)"
+      ]
+    },
+    {
+      "id": "msarc-10",
+      "scene": "sarcasm",
+      "text": "E quindi?",
+      "ja": "で、それがどうしたの？",
+      "textbook": "E dunque, quale sarebbe il punto?",
+      "pronunciationTip": "エ クインディ？（短く肩をすくめるジェスチャー付きで）",
+      "nuance": "長い前置きをバッサリ切ったり、相手の指摘に開き直ったりするときの定番。会話のテンポを上げるのにも便利。",
+      "casual": 3,
+      "alt": [
+        "E allora? (だから何？)",
+        "Dove vuoi arrivare? (何が言いたいの？)"
+      ]
+    },
+    {
+      "id": "mact-01",
+      "scene": "action",
+      "text": "Andiamo!",
+      "ja": "行くぞ！／行こう！",
+      "textbook": "Partiamo ora.",
+      "pronunciationTip": "アンディアーモ！（アーモを力強く、勢いよく）",
+      "nuance": "アクション映画の出発から友達との外出まで、あらゆる場面でテンションを上げるイタリア語最強の掛け声。",
+      "casual": 2,
+      "alt": [
+        "Dai, andiamo! (さあ、行こう！)",
+        "Si parte! (出発だ！)"
+      ]
+    },
+    {
+      "id": "mact-02",
+      "scene": "action",
+      "text": "Ho deciso.",
+      "ja": "決めたよ。／決心した。",
+      "textbook": "Ho preso una decisione.",
+      "pronunciationTip": "オ デチーゾ（きっぱりと迷いなく言い切る）",
+      "nuance": "人生の転機や大きな選択を下すドラマの名場面定番。日常でもメニューや旅行先をスパッと決めるときに使える。",
+      "casual": 2,
+      "alt": [
+        "È deciso! (決まりだ！)",
+        "Faccio così. (そうすることにするよ)"
+      ]
+    },
+    {
+      "id": "mact-03",
+      "scene": "action",
+      "text": "Adesso o mai più!",
+      "ja": "今やらなきゃ一生できない！今だ！",
+      "textbook": "Questa è l'unica occasione.",
+      "pronunciationTip": "アデッソ オ マイ ピウ！（リズムよく覚悟を込めて）",
+      "nuance": "告白や作戦決行など、絶好のチャンスに踏み出す映画屈指のキメ台詞。日常でも思い切るときの気合入れに最高。",
+      "casual": 2,
+      "alt": [
+        "È il momento! (今がその時だ！)",
+        "Ora! (今だ！)"
+      ]
+    },
+    {
+      "id": "mact-04",
+      "scene": "action",
+      "text": "Basta così.",
+      "ja": "もう十分だ。／これで終わりにしよう。",
+      "textbook": "È sufficiente così.",
+      "pronunciationTip": "バスタ コズィ（ピシャリと区切りをつけるトーンで）",
+      "nuance": "不毛な口論や迷いを断ち切るキレのある一言。日常では料理を盛りつけてもらうときの「もう十分です」にも使える。",
+      "casual": 2,
+      "alt": [
+        "Chiudiamola qui. (この話はここで終わりにしよう)",
+        "Voltiamo pagina. (気持ちを切り替えて次へ行こう)"
+      ]
+    },
+    {
+      "id": "mact-05",
+      "scene": "action",
+      "text": "Ci penso io.",
+      "ja": "俺に任せておけ。／私が片づけるよ。",
+      "textbook": "Me ne occupo io.",
+      "pronunciationTip": "チ ペンソ イーオ（イーオに頼もしさを込めて）",
+      "nuance": "トラブル処理からレストランのお会計まで、「ここは俺がやる！」とカッコよく引き受けるイタリア語の鉄板フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Lascia fare a me. (私に任せて)",
+        "Risolvo io. (俺が解決するよ)"
+      ]
+    },
+    {
+      "id": "mact-06",
+      "scene": "action",
+      "text": "Proviamoci!",
+      "ja": "とにかくやってみよう！",
+      "textbook": "Facciamo un tentativo.",
+      "pronunciationTip": "プロヴィアーモチ！（前向きに明るく弾むように）",
+      "nuance": "迷う仲間を前に進ませる爽やかな一言。作戦会議から日常のちょっとしたチャレンジまで使い勝手抜群。",
+      "casual": 2,
+      "alt": [
+        "Tentare non nuoce. (試して損はないよ)",
+        "Facciamolo! (やろうぜ！)"
+      ]
+    },
+    {
+      "id": "mact-07",
+      "scene": "action",
+      "text": "Datti una mossa!",
+      "ja": "シャキッとしろ！急げよ！",
+      "textbook": "Si affretti, per favore.",
+      "pronunciationTip": "ダッティ ウナ モッサ！（テンポよくハッパをかける感じ）",
+      "nuance": "グズグズしている相棒の尻を叩くアクション・コメディ定番の口語表現。直訳は「自分にひと動き与えろ」。",
+      "casual": 3,
+      "alt": [
+        "Muoviti! (動け！急げ！)",
+        "Sbrigati! (急いで！)"
+      ]
+    },
+    {
+      "id": "mact-08",
+      "scene": "action",
+      "text": "Facciamo in fretta!",
+      "ja": "手早く済ませよう！急ごう！",
+      "textbook": "Dobbiamo fare velocemente.",
+      "pronunciationTip": "ファッチャーモ イン フレッタ！（フレッタをキレよく）",
+      "nuance": "作戦行動や時間がない移動シーンの定番掛け声。日常でも急いで準備を済ませたいときに自然に出る一言。",
+      "casual": 2,
+      "alt": [
+        "Presto! (早く！)",
+        "Non perdiamo tempo! (時間を無駄にしないでおこう！)"
+      ]
+    },
+    {
+      "id": "mact-09",
+      "scene": "action",
+      "text": "Seguiamo il piano.",
+      "ja": "計画通りにやろう。",
+      "textbook": "Procediamo secondo il piano.",
+      "pronunciationTip": "セグイアーモ イル ピアーノ（落ち着いて確認するように）",
+      "nuance": "ケイパー映画やチームの作戦開始時に必ず登場する一言。旅行スケジュールや仕事の進行確認にもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Tutto secondo i piani. (すべて計画通りだ)",
+        "Restiamo sul piano. (計画通りに進めよう)"
+      ]
+    },
+    {
+      "id": "mact-10",
+      "scene": "action",
+      "text": "Nessun rimpianto.",
+      "ja": "後悔はなしだ。",
+      "textbook": "Non avrò alcun rimpianto.",
+      "pronunciationTip": "ネッスン リンピアント（きっぱりと潔く）",
+      "nuance": "大きな決断をした主人公が前を向いて言い切るクールな名セリフ。自分の選択に胸を張るときにカッコよく決まる。",
+      "casual": 2,
+      "alt": [
+        "Non me ne pento. (後悔してないよ)",
+        "Guardiamo avanti. (前を向こう)"
+      ]
+    },
+    {
+      "id": "mapol-01",
+      "scene": "apology",
+      "text": "Scusa, è colpa mia.",
+      "ja": "ごめん、俺のせいだよ。",
+      "textbook": "Mi dispiace, ho sbagliato io.",
+      "pronunciationTip": "スクーザ、エ コルパ ミーア（素直に非を認めるトーンで）",
+      "nuance": "言い訳せず潔く謝るドラマ和解シーンの王道。日常でも自分のミスを誠実に認めたいときに一番伝わる表現。",
+      "casual": 2,
+      "alt": [
+        "Ho sbagliato io. (私が間違っていたよ)",
+        "Mi dispiace davvero. (本当にごめんなさい)"
+      ]
+    },
+    {
+      "id": "mapol-02",
+      "scene": "apology",
+      "text": "Non l'ho fatto apposta.",
+      "ja": "わざとやったんじゃないんだ。",
+      "textbook": "Non era mia intenzione.",
+      "pronunciationTip": "ノン ロ ファット アッポスタ（アッポスタを強めて誠実に）",
+      "nuance": "誤解やすれ違いを解くときの必須フレーズ。うっかり失敗したときや相手を傷つけてしまったときの弁明に自然。",
+      "casual": 2,
+      "alt": [
+        "Non volevo! (そんなつもりじゃなかったんだ！)",
+        "È stato un malinteso. (誤解だったんだよ)"
+      ]
+    },
+    {
+      "id": "mapol-03",
+      "scene": "apology",
+      "text": "Dai, non fare così.",
+      "ja": "ねえ、そんなに怒らないでよ。",
+      "textbook": "Ti prego, non arrabbiarti.",
+      "pronunciationTip": "ダーイ、ノン ファーレ コズィ（優しくなだめるように）",
+      "nuance": "ラブコメや家族ドラマで拗ねた相手や怒っている相手をなだめる超頻出表現。親しみやすくて温かみがある。",
+      "casual": 3,
+      "alt": [
+        "Non ti arrabbiare. (怒らないで)",
+        "Facciamo pace? (仲直りしよう？)"
+      ]
+    },
+    {
+      "id": "mapol-04",
+      "scene": "apology",
+      "text": "Non importa, tranquillo.",
+      "ja": "気にしないで、大丈夫だよ。",
+      "textbook": "Non fa niente, non si preoccupi.",
+      "pronunciationTip": "ノン インポルタ、トランクイッロ（女性相手なら tranquilla）",
+      "nuance": "謝ってきた相手を笑顔で許す大人のフォロー表現。日常でも誰かの小さなミスをさらっと受け流すのに最高。",
+      "casual": 2,
+      "alt": [
+        "Non fa niente! (全然大丈夫だよ！)",
+        "Figurati! (気にしないで！どういたしまして！)"
+      ]
+    },
+    {
+      "id": "mapol-05",
+      "scene": "apology",
+      "text": "Perdonami.",
+      "ja": "許して。／どうか許してくれ。",
+      "textbook": "Ti chiedo perdono.",
+      "pronunciationTip": "ペルドナミ（ドにアクセント、心を込めてまっすぐ）",
+      "nuance": "単なる「Scusa」よりも深い謝罪を伝える感動シーンの定番。本当に悪かったと思ったときに心に響く一言。",
+      "casual": 2,
+      "alt": [
+        "Ti prego, perdonami. (お願いだから許して)",
+        "Non succederà più. (二度としないよ)"
+      ]
+    },
+    {
+      "id": "mapol-06",
+      "scene": "apology",
+      "text": "Ho esagerato, lo so.",
+      "ja": "言いすぎたよ、わかってる。",
+      "textbook": "Riconosco di aver esagerato.",
+      "pronunciationTip": "オ エザジェラート、ロ ソー（少し照れくさそうに素直に）",
+      "nuance": "感情的になったあとに冷静になって歩み寄るイタリア映画らしい人間味あふれる一言。ケンカの後の仲直りに効果抜群。",
+      "casual": 2,
+      "alt": [
+        "Sono andato troppo oltre. (やりすぎたよ)",
+        "Avevi ragione tu. (君の言う通りだった)"
+      ]
+    },
+    {
+      "id": "mapol-07",
+      "scene": "apology",
+      "text": "Acqua passata!",
+      "ja": "もう水に流そう！過ぎたことだよ！",
+      "textbook": "Dimentichiamo il passato.",
+      "pronunciationTip": "アックア パッサータ！（爽やかに笑い飛ばすように）",
+      "nuance": "直訳は「流れ去った水」。過去のわだかまりをカラッと許すイタリアならではの粋な和解フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Dimentichiamolo! (もう忘れよう！)",
+        "Non ci pensiamo più. (もうそのことは考えないでおこう)"
+      ]
+    },
+    {
+      "id": "mapol-08",
+      "scene": "apology",
+      "text": "Ti chiedo scusa.",
+      "ja": "謝ります。／本当にすみませんでした。",
+      "textbook": "Le porgo le mie scuse.",
+      "pronunciationTip": "ティ キエード スクーザ（丁寧に誠意を込めて）",
+      "nuance": "「Scusa」より一歩踏み込んで誠実にお詫びしたいときの定番。改まった和解シーンや仕事でも好印象。",
+      "casual": 1,
+      "alt": [
+        "Mi scusi tanto. (大変申し訳ありません)",
+        "Chiedo scusa. (謝罪します)"
+      ]
+    },
+    {
+      "id": "mapol-09",
+      "scene": "apology",
+      "text": "Facciamo pace.",
+      "ja": "仲直りしよう。",
+      "textbook": "Riconciliamoci.",
+      "pronunciationTip": "ファッチャーモ パーチェ（笑顔で手を差し出すように）",
+      "nuance": "気まずい空気をパッと明るく変えるラブコメ・家族ドラマの定番。直訳は「平和を作ろう」という素敵な表現。",
+      "casual": 2,
+      "alt": [
+        "Amici come prima? (前みたいに友達でいよう？)",
+        "Basta litigare. (もうケンカはやめよう)"
+      ]
+    },
+    {
+      "id": "mapol-10",
+      "scene": "apology",
+      "text": "Scusa il ritardo!",
+      "ja": "遅れてごめん！",
+      "textbook": "Mi scuso per il ritardo.",
+      "pronunciationTip": "スクーザ イル リタルド！（息を切らしながら駆け寄る感じ）",
+      "nuance": "待ち合わせに駆け込むシーンの超定番。日常の待ち合わせやオンライン会議でもそのまま使える実用フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Scusa se ti ho fatto aspettare. (待たせてごめん)",
+        "Eccomi, scusa! (着いたよ、ごめん！)"
+      ]
+    },
+    {
+      "id": "mfare-01",
+      "scene": "farewell",
+      "text": "Stammi bene.",
+      "ja": "元気でね。／体を大事にね。",
+      "textbook": "Stia bene.",
+      "pronunciationTip": "スタンミ ベーネ（温かく余韻を残すように）",
+      "nuance": "旅立ちやしばらく会えない別れのシーンで心を込めて贈るイタリア定番の別れの言葉。親愛の情がたっぷりこもる。",
+      "casual": 2,
+      "alt": [
+        "Abbi cura di te. (自分の体を大切にしてね)",
+        "In bocca al lupo per tutto. (これからも頑張ってね)"
+      ]
+    },
+    {
+      "id": "mfare-02",
+      "scene": "farewell",
+      "text": "Quanto tempo!",
+      "ja": "久しぶり！どれくらいぶり！？",
+      "textbook": "È passato molto tempo.",
+      "pronunciationTip": "クアント テンポ！（明るく弾むように再会を喜ぶ）",
+      "nuance": "久しぶりの再会シーンで笑顔とともに飛び出す鉄板フレーズ。日常でも旧友にバッタリ会ったときの第一声に最適。",
+      "casual": 2,
+      "alt": [
+        "Che bello rivederti! (また会えて嬉しいよ！)",
+        "Da quanto tempo! (本当に久しぶりだね！)"
+      ]
+    },
+    {
+      "id": "mfare-03",
+      "scene": "farewell",
+      "text": "Fai buon viaggio.",
+      "ja": "気をつけて行ってきてね。／よい旅を。",
+      "textbook": "Le auguro un buon viaggio.",
+      "pronunciationTip": "ファイ ブオン ヴィアッジョ（ヴィアッジョを温かく）",
+      "nuance": "駅や空港での見送りシーンの王道セリフ。旅行や出張に出かける友人を見送るときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Buon rientro! (気をつけて帰ってね！)",
+        "Scrivimi quando arrivi. (着いたら連絡してね)"
+      ]
+    },
+    {
+      "id": "mfare-04",
+      "scene": "farewell",
+      "text": "Ci vediamo presto!",
+      "ja": "またすぐ会おうね！",
+      "textbook": "Spero di rivederla presto.",
+      "pronunciationTip": "チ ヴェディアーモ プレスト！（明るく軽やかに）",
+      "nuance": "名残惜しさを前向きな約束に変える爽やかな別れ。デートの帰り際や旅先での友人との別れにぴったり。",
+      "casual": 2,
+      "alt": [
+        "A presto! (またね！)",
+        "Alla prossima! (また今度！)"
+      ]
+    },
+    {
+      "id": "mfare-05",
+      "scene": "farewell",
+      "text": "Teniamoci in contatto.",
+      "ja": "連絡取り合おうね。",
+      "textbook": "Restiamo in contatto.",
+      "pronunciationTip": "テニアーモチ イン コンタット（スマートに笑顔で）",
+      "nuance": "映画のエンディングや新しい出会いとの別れ際で使える洗練された一言。SNS交換のあとにもとても自然。",
+      "casual": 2,
+      "alt": [
+        "Ci sentiamo! (また連絡しようね！)",
+        "Scrivimi! (メッセージしてね！)"
+      ]
+    },
+    {
+      "id": "mfare-06",
+      "scene": "farewell",
+      "text": "Grazie per questa serata.",
+      "ja": "今夜は本当にありがとう。",
+      "textbook": "La ringrazio per la splendida serata.",
+      "pronunciationTip": "グラッツィエ ペル クエスタ セラータ（余韻を味わうように）",
+      "nuance": "ロマンチックなディナーや楽しい夜の帰り道に贈る粋な感謝。イタリア映画のエンディングのような余韻が残る。",
+      "casual": 2,
+      "alt": [
+        "Sono stato benissimo. (すごく楽しかったよ)",
+        "È stata una serata bellissima. (最高の夜だったよ)"
+      ]
+    },
+    {
+      "id": "mfare-07",
+      "scene": "farewell",
+      "text": "Non sei cambiato per niente!",
+      "ja": "全然変わってないね！",
+      "textbook": "Sei rimasto esattamente lo stesso.",
+      "pronunciationTip": "ノン セイ カンビアート ペル ニエンテ！（女性には cambiata）",
+      "nuance": "何年ぶりかの再会シーンで笑顔がこぼれる定番の褒め言葉。「昔のまま素敵だね」という温かい気持ちが伝わる。",
+      "casual": 2,
+      "alt": [
+        "Sei sempre lo stesso! (相変わらずだね！)",
+        "Ti trovo benissimo! (すごく元気そうだね！)"
+      ]
+    },
+    {
+      "id": "mfare-08",
+      "scene": "farewell",
+      "text": "Non ti dimenticherò mai.",
+      "ja": "君のことは絶対に忘れないよ。",
+      "textbook": "Ti porterò sempre nel cuore.",
+      "pronunciationTip": "ノン ティ ディメンティケロ マイ（マイを噛みしめるように）",
+      "nuance": "一生の思い出や切ない別れを飾る映画の名セリフ。大切な人への感謝や旅先での深い出会いに心から言える一言。",
+      "casual": 2,
+      "alt": [
+        "Ti porterò sempre nel cuore. (ずっと心に留めておくよ)",
+        "Non dimenticherò mai questo giorno. (この日は絶対に忘れない)"
+      ]
+    },
+    {
+      "id": "mfare-09",
+      "scene": "farewell",
+      "text": "Prendiamoci un caffè uno di questi giorni!",
+      "ja": "近いうちにコーヒーでも飲もうよ！",
+      "textbook": "Potremmo prendere un caffè insieme presto.",
+      "pronunciationTip": "プレンディアーモチ ウン カッフェ ウノ ディ クエスティ ジョルニ！",
+      "nuance": "イタリアならではの親しみやすい別れ際の約束。街でバッタリ会った友人や同僚との自然な締めに大活躍。",
+      "casual": 2,
+      "alt": [
+        "Ci prendiamo un caffè presto! (近々コーヒー飲もうね！)",
+        "Ci vediamo per un aperitivo! (アペリティーボしようね！)"
+      ]
+    },
+    {
+      "id": "mfare-10",
+      "scene": "farewell",
+      "text": "Ci rivedremo, promesso.",
+      "ja": "また必ず会おう、約束だよ。",
+      "textbook": "Sono certo che ci incontreremo di nuovo.",
+      "pronunciationTip": "チ リヴェドレーモ、プロメッソ（静かに力強く約束を込めて）",
+      "nuance": "映画のラストシーンを飾る余韻たっぷりの約束フレーズ。大きな旅立ちや大切な人との別れに温かく響く一言。",
+      "casual": 2,
+      "alt": [
+        "È una promessa. (約束だよ)",
+        "Alla prossima avventura! (また次の冒険で！)"
+      ]
+    }
+  ]
+}
