@@ -95,7 +95,7 @@
           {
             "series": "food",
             "title": "グルメ・カフェ・ローカル食 80選（通し版）",
-            "desc": "カフェ注文・レストラン・ダイナー・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
             "duration": "14分57秒",
             "size": "21MB",
             "badge": "NEW",
@@ -350,6 +350,16 @@
             "badge": "NEW",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_ES_MX_TravelPhrases80.mp3",
             "filename": "WorldDaily_ES_MX_TravelPhrases80.mp3"
+          },
+          {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "18分31秒",
+            "size": "25MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_ES_MX_FoodPhrases80.mp3",
+            "filename": "WorldDaily_ES_MX_FoodPhrases80.mp3"
           }
         ]
       }
@@ -398,6 +408,16 @@
             "badge": "NEW",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_ES_ES_TravelPhrases80.mp3",
             "filename": "WorldDaily_ES_ES_TravelPhrases80.mp3"
+          },
+          {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "18分22秒",
+            "size": "25MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_ES_ES_FoodPhrases80.mp3",
+            "filename": "WorldDaily_ES_ES_FoodPhrases80.mp3"
           },
           {
             "series": "movie",
@@ -458,6 +478,16 @@
             "filename": "WorldDaily_FR_TravelPhrases80.mp3"
           },
           {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "17分21秒",
+            "size": "24MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_FR_FoodPhrases80.mp3",
+            "filename": "WorldDaily_FR_FoodPhrases80.mp3"
+          },
+          {
             "series": "movie",
             "title": "映画・ドラマ定番ワンフレーズ 80選（通し版）",
             "desc": "映画や海外ドラマの名シーンで頻出するリアクション・励まし・皮肉・別れまで8シーン×10フレーズを一気に聞き流し",
@@ -516,6 +546,16 @@
             "filename": "WorldDaily_IT_TravelPhrases80.mp3"
           },
           {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "18分49秒",
+            "size": "26MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_IT_FoodPhrases80.mp3",
+            "filename": "WorldDaily_IT_FoodPhrases80.mp3"
+          },
+          {
             "series": "movie",
             "title": "映画・ドラマ定番ワンフレーズ 80選（通し版）",
             "desc": "映画や海外ドラマの名シーンで頻出するリアクション・励まし・皮肉・別れまで8シーン×10フレーズを一気に聞き流し",
@@ -572,6 +612,16 @@
             "badge": "NEW",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_DE_TravelPhrases80.mp3",
             "filename": "WorldDaily_DE_TravelPhrases80.mp3"
+          },
+          {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "18分44秒",
+            "size": "26MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_DE_FoodPhrases80.mp3",
+            "filename": "WorldDaily_DE_FoodPhrases80.mp3"
           }
         ]
       }
@@ -620,6 +670,16 @@
             "badge": "NEW",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_EN_GB_TravelPhrases80.mp3",
             "filename": "WorldDaily_EN_GB_TravelPhrases80.mp3"
+          },
+          {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "21分11秒",
+            "size": "29MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_EN_GB_FoodPhrases80.mp3",
+            "filename": "WorldDaily_EN_GB_FoodPhrases80.mp3"
           },
           {
             "series": "movie",
@@ -725,6 +785,16 @@
             "badge": "おすすめ",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_PT_BR_DailyPhrases90.mp3",
             "filename": "WorldDaily_PT_BR_DailyPhrases90.mp3"
+          },
+          {
+            "series": "travel",
+            "title": "旅行・緊急サバイバル 80選（通し版）",
+            "desc": "空港・移動・ホテル・食事・買い物・観光・病院・紛失トラブルまで8シーン×10フレーズを一気に聞き流し",
+            "duration": "16分53秒",
+            "size": "23MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_PT_BR_TravelPhrases80.mp3",
+            "filename": "WorldDaily_PT_BR_TravelPhrases80.mp3"
           }
         ]
       }
@@ -982,6 +1052,16 @@
             "badge": "NEW",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_EN_AU_TravelPhrases80.mp3",
             "filename": "WorldDaily_EN_AU_TravelPhrases80.mp3"
+          },
+          {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "21分48秒",
+            "size": "30MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_EN_AU_FoodPhrases80.mp3",
+            "filename": "WorldDaily_EN_AU_FoodPhrases80.mp3"
           }
         ]
       }
@@ -1096,6 +1176,16 @@
             "badge": "おすすめ",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_NL_DailyPhrases90.mp3",
             "filename": "WorldDaily_NL_DailyPhrases90.mp3"
+          },
+          {
+            "series": "travel",
+            "title": "旅行・緊急サバイバル 80選（通し版）",
+            "desc": "空港・移動・ホテル・食事・買い物・観光・病院・紛失トラブルまで8シーン×10フレーズを一気に聞き流し",
+            "duration": "17分07秒",
+            "size": "23MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_NL_TravelPhrases80.mp3",
+            "filename": "WorldDaily_NL_TravelPhrases80.mp3"
           }
         ]
       }
@@ -1134,6 +1224,16 @@
             "badge": "おすすめ",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_PT_PT_DailyPhrases90.mp3",
             "filename": "WorldDaily_PT_PT_DailyPhrases90.mp3"
+          },
+          {
+            "series": "travel",
+            "title": "旅行・緊急サバイバル 80選（通し版）",
+            "desc": "空港・移動・ホテル・食事・買い物・観光・病院・紛失トラブルまで8シーン×10フレーズを一気に聞き流し",
+            "duration": "17分20秒",
+            "size": "24MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_PT_PT_TravelPhrases80.mp3",
+            "filename": "WorldDaily_PT_PT_TravelPhrases80.mp3"
           }
         ]
       }
@@ -1210,6 +1310,16 @@
             "badge": "おすすめ",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_FI_DailyPhrases90.mp3",
             "filename": "WorldDaily_FI_DailyPhrases90.mp3"
+          },
+          {
+            "series": "travel",
+            "title": "旅行・緊急サバイバル 80選（通し版）",
+            "desc": "空港・移動・ホテル・食事・買い物・観光・病院・紛失トラブルまで8シーン×10フレーズを一気に聞き流し",
+            "duration": "17分39秒",
+            "size": "24MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_FI_TravelPhrases80.mp3",
+            "filename": "WorldDaily_FI_TravelPhrases80.mp3"
           }
         ]
       }
