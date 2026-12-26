@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "パリのカフェ・コーヒー注文",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "アロンジェやノワゼット、オーツミルク変更までパリのカフェでスマートに頼めるフランス語"
+    },
+    {
+      "id": "restaurant",
+      "title": "ビストロ入店・メニュー相談",
+      "icon": "🍽️",
+      "color": "#d97706",
+      "desc": "テラス席の希望・本日の料理（plat du jour）・無料の水（carafe d'eau）などビストロの定番"
+    },
+    {
+      "id": "diner",
+      "title": "ブラッスリー・パン屋・ブランチ",
+      "icon": "🥐",
+      "color": "#ea580c",
+      "desc": "ステーキの焼き加減・よく焼けたバゲット・ランチセットなど日常の食卓フレーズ"
+    },
+    {
+      "id": "street",
+      "title": "マルシェ・クレープ屋・食べ歩き",
+      "icon": "🥞",
+      "color": "#dc2626",
+      "desc": "マルシェでの試食・焼きたてクレープ・持ち帰り指定などローカル市場の活きた表現"
+    },
+    {
+      "id": "bar",
+      "title": "ワインバー・アペロ・生ビール",
+      "icon": "🍷",
+      "color": "#7c3aed",
+      "desc": "グラスワインの相談・生ビール（un demi）・おかわり・乾杯までフランスの夜を楽しむ表現"
+    },
+    {
+      "id": "dietary",
+      "title": "食の好み・アレルギー・カスタム",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "グルテンフリー・乳糖不耐症・パクチー抜きなど安心して楽しむカスタム表現"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・リアルな味の感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "口の中でとろける・サクサク食感・ちょうどいい甘さなどフランス流の美味しさ表現"
+    },
+    {
+      "id": "checkout",
+      "title": "お会計・持ち帰り・ごちそうさま",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "l'additionのお願い・別会計・サービス料確認・シェフへの感謝までスマートな締めくくり"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "fr-fcafe-01",
+      "scene": "cafe",
+      "text": "Je peux l'avoir avec du lait d'avoine ?",
+      "ja": "これ、オーツミルクに変更できますか？",
+      "textbook": "Pourriez-vous remplacer le lait par du lait d'avoine ?",
+      "pronunciationTip": "ジュ プ ラヴォワール アヴェック デュ レ ダヴォワンヌ？（l'avoirを滑らかにつなげる）",
+      "nuance": "パリのスペシャルティカフェで定番のカスタム表現。lait de soja（豆乳）や lait d'amande（アーモンドミルク）にも応用できる。",
+      "casual": 1,
+      "alt": [
+        "Vous avez du lait d'avoine ?",
+        "Avec du lait végétal, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-fcafe-02",
+      "scene": "cafe",
+      "text": "Un café allongé, s'il vous plaît.",
+      "ja": "アロンジェ（少し薄めのエスプレッソ）を1つください。",
+      "textbook": "Je voudrais un café allongé, s'il vous plaît.",
+      "pronunciationTip": "アン カフェ アロンジェ、シル ヴ プレ（最後のtは発音しない）",
+      "nuance": "フランスで単に un café と頼むと濃いエスプレッソが出る。日本のコーヒーに近い量を飲みたいなら allongé が定番。",
+      "casual": 1,
+      "alt": [
+        "Un expresso, s'il vous plaît.",
+        "Un café noisette, s'il vous plaît. (ミルクをほんの一滴)"
+      ]
+    },
+    {
+      "id": "fr-fcafe-03",
+      "scene": "cafe",
+      "text": "Vous le faites en déca ?",
+      "ja": "デカフェにできますか？",
+      "textbook": "Est-il possible de l'avoir décaféiné ?",
+      "pronunciationTip": "ヴ ル フェット アン デカ？（décaはdécaféinéの自然な略称）",
+      "nuance": "午後や夜にカフェインを控えたいときの必須表現。フランスでは décaféiné を短く déca と呼ぶのがネイティブ流。",
+      "casual": 1,
+      "alt": [
+        "Un déca, s'il vous plaît.",
+        "Je peux l'avoir sans caféine ?"
+      ]
+    },
+    {
+      "id": "fr-fcafe-04",
+      "scene": "cafe",
+      "text": "Pas trop sucré, s'il vous plaît.",
+      "ja": "甘さ控えめでお願いします。",
+      "textbook": "Veuillez ne pas mettre trop de sucre, s'il vous plaît.",
+      "pronunciationTip": "パ トロ シュクレ、シル ヴ プレ（Pasのsは発音しない）",
+      "nuance": "ショコラショーやアイスティー、シロップ入りラテなどを甘すぎず仕上げてほしいときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Peu sucré, s'il vous plaît.",
+        "Sans sucre, s'il vous plaît. (無糖で)"
+      ]
+    },
+    {
+      "id": "fr-fcafe-05",
+      "scene": "cafe",
+      "text": "Avec peu de glaçons, s'il vous plaît.",
+      "ja": "氷少なめでお願いします。",
+      "textbook": "Pourriez-vous mettre moins de glaçons ?",
+      "pronunciationTip": "アヴェック プ ドゥ グラソン、シル ヴ プレ",
+      "nuance": "夏のカフェでアイスコーヒーやレモネードを頼むときに便利。氷なしなら Sans glaçons, s'il vous plaît. で通じる。",
+      "casual": 1,
+      "alt": [
+        "Pas trop de glaçons, s'il vous plaît.",
+        "Sans glaçons, s'il vous plaît. (氷なし)"
+      ]
+    },
+    {
+      "id": "fr-fcafe-06",
+      "scene": "cafe",
+      "text": "Sur place, s'il vous plaît.",
+      "ja": "店内でいただきます。",
+      "textbook": "Je vais le consommer sur place.",
+      "pronunciationTip": "シュール プラス、シル ヴ プレ",
+      "nuance": "レジで「Sur place ou à emporter ?（店内ですか、お持ち帰りですか？）」と聞かれたときの即答フレーズ。",
+      "casual": 1,
+      "alt": [
+        "C'est pour ici.",
+        "À emporter, s'il vous plaît. (持ち帰りで)"
+      ]
+    },
+    {
+      "id": "fr-fcafe-07",
+      "scene": "cafe",
+      "text": "Vous pouvez le réchauffer un peu ?",
+      "ja": "少し温めてもらえますか？",
+      "textbook": "Pourriez-vous réchauffer cela, s'il vous plaît ?",
+      "pronunciationTip": "ヴ プヴェ ル レショフェ アン プ？",
+      "nuance": "キッシュやクロックムッシュ、クロワッサンなどを温め直してほしいときにカフェやパン屋でそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "C'est possible de le faire chauffer ?",
+        "Vous pouvez le toaster ? (トーストで)"
+      ]
+    },
+    {
+      "id": "fr-fcafe-08",
+      "scene": "cafe",
+      "text": "Vous avez des boissons de saison ?",
+      "ja": "季節限定のドリンクはありますか？",
+      "textbook": "Proposez-vous des boissons spéciales de saison ?",
+      "pronunciationTip": "ヴ ザヴェ デ ボワソン ドゥ セゾン？（Vous avezをリエゾンしてヴザヴェ）",
+      "nuance": "パリのモダンなカフェやサロン・ド・テで、その時期ならではのスペシャルメニューを尋ねるスマートな一言。",
+      "casual": 1,
+      "alt": [
+        "Quelle est votre boisson du moment ?",
+        "Vous avez une spécialité de saison ?"
+      ]
+    },
+    {
+      "id": "fr-fcafe-09",
+      "scene": "cafe",
+      "text": "Je vais prendre un café crème.",
+      "ja": "カフェクレーム（カフェオレ）をいただきます。",
+      "textbook": "Je souhaiterais commander un café crème.",
+      "pronunciationTip": "ジュ ヴェ プランドル アン カフェ クレーム",
+      "nuance": "Je vais prendre 〜 はカフェでもレストランでも使える万能の注文フレーズ。パリの朝の王道は un café crème。",
+      "casual": 1,
+      "alt": [
+        "Un double expresso, s'il vous plaît.",
+        "Un cappuccino, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-fcafe-10",
+      "scene": "cafe",
+      "text": "Je peux avoir un verre d'eau avec ?",
+      "ja": "お水も一杯もらえますか？",
+      "textbook": "Pourrais-je également avoir un verre d'eau ?",
+      "pronunciationTip": "ジュ プ アヴォワール アン ヴェール ドー アヴェック？",
+      "nuance": "パリのカフェではエスプレッソに小さなグラスの水を添えてくれることが多い。付いていないときに気軽に頼める一言。",
+      "casual": 1,
+      "alt": [
+        "Un petit verre d'eau, s'il vous plaît.",
+        "Vous avez un couvercle ? (テイクアウト用のフタ)"
+      ]
+    },
+    {
+      "id": "fr-frest-01",
+      "scene": "restaurant",
+      "text": "On peut s'installer en terrasse ?",
+      "ja": "テラス席に座ってもいいですか？",
+      "textbook": "Pouvons-nous avoir une table en terrasse ?",
+      "pronunciationTip": "オン プ サンスタレ アン テラス？",
+      "nuance": "パリっ子が大好きなテラス席を希望するときの超定番。天気が良い日はまずこれを聞いてみよう。",
+      "casual": 1,
+      "alt": [
+        "Vous avez une table dehors ?",
+        "Il reste de la place en terrasse ?"
+      ]
+    },
+    {
+      "id": "fr-frest-02",
+      "scene": "restaurant",
+      "text": "Quel est le plat du jour ?",
+      "ja": "本日の日替わり料理は何ですか？",
+      "textbook": "Pourriez-vous m'indiquer le plat du jour ?",
+      "pronunciationTip": "ケ レ ル プラ デュ ジュール？（Quel estをつなげてケレ）",
+      "nuance": "フランスのビストロでは黒板に書かれた plat du jour が一番新鮮でお得なことが多い。必須の確認フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Qu'est-ce que vous avez à l'ardoise ? (黒板メニューは？)",
+        "C'est quoi la suggestion du chef ?"
+      ]
+    },
+    {
+      "id": "fr-frest-03",
+      "scene": "restaurant",
+      "text": "Qu'est-ce que vous recommandez ?",
+      "ja": "おすすめはどれですか？",
+      "textbook": "Quel plat me recommanderiez-vous ?",
+      "pronunciationTip": "ケスク ヴ ルコマンデ？（Qu'est-ce queをケスクと一気に）",
+      "nuance": "ビストロの店員さんは料理に誇りを持っているので、おすすめを聞くと喜んで丁寧に教えてくれる。",
+      "casual": 1,
+      "alt": [
+        "Quelle est la spécialité de la maison ?",
+        "Quel est le plat le plus populaire ?"
+      ]
+    },
+    {
+      "id": "fr-frest-04",
+      "scene": "restaurant",
+      "text": "On va partager ça.",
+      "ja": "これはみんなでシェアします。",
+      "textbook": "Nous allons partager ce plat ensemble.",
+      "pronunciationTip": "オン ヴァ パルタジェ サ",
+      "nuance": "前菜やチーズの盛り合わせ、デザートなどをテーブルのみんなで分けるときに伝える自然な表現。",
+      "casual": 1,
+      "alt": [
+        "C'est à partager.",
+        "On prend une entrée pour deux."
+      ]
+    },
+    {
+      "id": "fr-frest-05",
+      "scene": "restaurant",
+      "text": "On peut avoir des petites assiettes ?",
+      "ja": "取り皿をもらえますか？",
+      "textbook": "Pourrions-nous avoir quelques petites assiettes supplémentaires ?",
+      "pronunciationTip": "オン プ アヴォワール デ プティット ザシェット？（petites assiettesをリエゾン）",
+      "nuance": "シェアするときに取り皿をお願いする丁寧で自然な言い方。フランスでは人数分を言えばすぐ持ってきてくれる。",
+      "casual": 1,
+      "alt": [
+        "Vous auriez deux assiettes en plus ?",
+        "Des assiettes pour partager, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-frest-06",
+      "scene": "restaurant",
+      "text": "Les portions sont copieuses ?",
+      "ja": "一皿の量は多めですか？",
+      "textbook": "Les plats sont-ils servis en grande quantité ?",
+      "pronunciationTip": "レ ポルスィオン ソン コピユーズ？",
+      "nuance": "copieux（ボリュームたっぷり）はフランスの食会話でよく出る語。前菜とメインの両方を頼むか迷ったときに便利。",
+      "casual": 1,
+      "alt": [
+        "C'est assez pour deux ?",
+        "C'est un gros plat ?"
+      ]
+    },
+    {
+      "id": "fr-frest-07",
+      "scene": "restaurant",
+      "text": "On va commencer par des entrées.",
+      "ja": "まず前菜からお願いします。",
+      "textbook": "Nous souhaiterions d'abord commander des entrées.",
+      "pronunciationTip": "オン ヴァ コマンセ パール デ ザントレ（des entréesをリエゾン）",
+      "nuance": "フランスでは entrée が「前菜」、plat が「メイン」。英語と意味が違うので覚えておくと安心。",
+      "casual": 1,
+      "alt": [
+        "On commence juste avec l'apéro.",
+        "D'abord les entrées, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-frest-08",
+      "scene": "restaurant",
+      "text": "Je vais prendre la même chose.",
+      "ja": "私も同じものにします。",
+      "textbook": "Je voudrais commander exactement le même plat.",
+      "pronunciationTip": "ジュ ヴェ プランドル ラ メーム ショーズ",
+      "nuance": "同行者や隣のテーブルの料理と同じものを頼むときのスマートな一言。カフェでもビストロでも大活躍。",
+      "casual": 1,
+      "alt": [
+        "Pareil pour moi, s'il vous plaît !",
+        "C'est quoi le plat là-bas ? (あちらの料理は何ですか？)"
+      ]
+    },
+    {
+      "id": "fr-frest-09",
+      "scene": "restaurant",
+      "text": "On réfléchit encore deux minutes.",
+      "ja": "あと少しだけ考えさせてください。",
+      "textbook": "Pourriez-vous nous accorder quelques minutes supplémentaires ?",
+      "pronunciationTip": "オン レフレシ アンコール ドゥ ミニュット",
+      "nuance": "注文を取りに来たギャルソンに「まだ決めきれていない」と柔らかく伝える定番表現。deux minutes は「ちょっとだけ」のニュアンス。",
+      "casual": 1,
+      "alt": [
+        "On n'a pas encore choisi, désolé.",
+        "Encore une petite minute, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-frest-10",
+      "scene": "restaurant",
+      "text": "Une carafe d'eau, s'il vous plaît.",
+      "ja": "無料のお水（カラフェ）をください。",
+      "textbook": "Pourrions-nous avoir une carafe d'eau du robinet ?",
+      "pronunciationTip": "ユヌ カラフ ドー、シル ヴ プレ",
+      "nuance": "フランスのレストランで無料の水を頼む魔法の言葉！単に de l'eau と言うと有料のボトル水が出ることがあるので要注意。",
+      "casual": 1,
+      "alt": [
+        "Juste une carafe d'eau, merci.",
+        "De l'eau gazeuse, s'il vous plaît. (炭酸水)"
+      ]
+    },
+    {
+      "id": "fr-fdin-01",
+      "scene": "diner",
+      "text": "Saignant, s'il vous plaît.",
+      "ja": "レア（ミディアムレア寄り）でお願いします。",
+      "textbook": "Je voudrais la cuisson saignante, s'il vous plaît.",
+      "pronunciationTip": "セニャン、シル ヴ プレ（gnは「ニャ」と柔らかく）",
+      "nuance": "フランスでステーキの焼き加減（Quelle cuisson ?）を聞かれたときの定番。ミディアムなら À point、よく焼きなら Bien cuit。",
+      "casual": 1,
+      "alt": [
+        "À point, s'il vous plaît. (ミディアム)",
+        "Bien cuit, s'il vous plaît. (ウェルダン)"
+      ]
+    },
+    {
+      "id": "fr-fdin-02",
+      "scene": "diner",
+      "text": "Une baguette tradition, bien cuite.",
+      "ja": "トラディションのバゲット、よく焼けたものをください。",
+      "textbook": "Je voudrais une baguette de tradition bien cuite.",
+      "pronunciationTip": "ユヌ バゲット トラディスィオン、ビヤン キュイット",
+      "nuance": "フランスのパン屋（boulangerie）で通っぽく頼む定番！tradition は本格製法のバゲット。薄焼き派なら pas trop cuite。",
+      "casual": 1,
+      "alt": [
+        "Une demi-baguette, s'il vous plaît. (半分)",
+        "Pas trop cuite, s'il vous plaît. (焼き色控えめ)"
+      ]
+    },
+    {
+      "id": "fr-fdin-03",
+      "scene": "diner",
+      "text": "Je peux avoir de la salade à la place des frites ?",
+      "ja": "ポテトの代わりにサラダにできますか？",
+      "textbook": "Serait-il possible de remplacer les frites par de la salade ?",
+      "pronunciationTip": "ジュ プ アヴォワール ドゥ ラ サラド ア ラ プラス デ フリット？",
+      "nuance": "ブラッスリーの肉料理には定番でフライドポテト（frites）が付く。ヘルシーにサラダへ変更したいときにそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "À la place des frites, je peux avoir des légumes ?",
+        "Sans frites, juste de la salade."
+      ]
+    },
+    {
+      "id": "fr-fdin-04",
+      "scene": "diner",
+      "text": "Vous auriez des serviettes en plus ?",
+      "ja": "紙ナプキンをもう少しもらえますか？",
+      "textbook": "Pourriez-vous nous apporter des serviettes supplémentaires ?",
+      "pronunciationTip": "ヴ ゾリエ デ セルヴィエット アン プリュス？（Vous auriezをリエゾン）",
+      "nuance": "パン屋で買ったサンドイッチやムール貝を食べるときに大活躍。Vous auriez 〜 ? は丁寧で柔らかいお願い表現。",
+      "casual": 1,
+      "alt": [
+        "Je peux avoir une serviette ?",
+        "Vous avez des rince-doigts ? (フィンガーウェット)"
+      ]
+    },
+    {
+      "id": "fr-fdin-05",
+      "scene": "diner",
+      "text": "On peut ajouter une portion de frites ?",
+      "ja": "フライドポテトを1つ追加できますか？",
+      "textbook": "Pourrions-nous commander une portion de frites en supplément ?",
+      "pronunciationTip": "オン プ アジュテ ユヌ ポルスィオン ドゥ フリット？",
+      "nuance": "テーブルでつまむ用にポテトやパンを追加したいときの自然な表現。une assiette de frites とも言える。",
+      "casual": 1,
+      "alt": [
+        "On va prendre des frites en plus.",
+        "On peut avoir un peu plus de pain ? (パンのおかわり)"
+      ]
+    },
+    {
+      "id": "fr-fdin-06",
+      "scene": "diner",
+      "text": "Vous faites la formule midi ?",
+      "ja": "ランチセットはありますか？",
+      "textbook": "Proposez-vous un menu spécial pour le déjeuner ?",
+      "pronunciationTip": "ヴ フェット ラ フォルミュル ミディ？",
+      "nuance": "フランスのお得なランチセット（前菜＋メイン、またはメイン＋デザート）は formule midi や menu déjeuner と呼ぶ。",
+      "casual": 1,
+      "alt": [
+        "Vous servez le brunch le week-end ?",
+        "Il y a un menu entrée-plat ?"
+      ]
+    },
+    {
+      "id": "fr-fdin-07",
+      "scene": "diner",
+      "text": "Je vais prendre la formule avec boisson.",
+      "ja": "ドリンク付きのセットにします。",
+      "textbook": "Je souhaite choisir le menu comprenant une boisson.",
+      "pronunciationTip": "ジュ ヴェ プランドル ラ フォルミュル アヴェック ボワソン",
+      "nuance": "パン屋のランチセット（サンドイッチ＋飲み物＋デザート）を頼むときの超実践フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Juste le sandwich, merci. (単品で)",
+        "Je prends la formule complète."
+      ]
+    },
+    {
+      "id": "fr-fdin-08",
+      "scene": "diner",
+      "text": "Des œufs brouillés, s'il vous plaît.",
+      "ja": "スクランブルエッグでお願いします。",
+      "textbook": "Je voudrais des œufs brouillés pour mon petit-déjeuner.",
+      "pronunciationTip": "デ ズ ブルイエ、シル ヴ プレ（Des œufsをリエゾンしてデズ）",
+      "nuance": "ホテルの朝食やパリのブランチで卵の調理法を聞かれたときの定番。目玉焼きは œuf au plat、ポーチドエッグは œuf poché。",
+      "casual": 1,
+      "alt": [
+        "Un œuf au plat, s'il vous plaît. (目玉焼き)",
+        "Une omelette nature, s'il vous plaît. (プレーンオムレツ)"
+      ]
+    },
+    {
+      "id": "fr-fdin-09",
+      "scene": "diner",
+      "text": "Un croissant et un pain au chocolat, s'il vous plaît.",
+      "ja": "クロワッサンとパン・オ・ショコラを1つずつください。",
+      "textbook": "Je voudrais un croissant ainsi qu'un pain au chocolat.",
+      "pronunciationTip": "アン クロワッサン エ アン パン オ ショコラ、シル ヴ プレ",
+      "nuance": "フランスの朝の象徴！南西フランス（ボルドー周辺など）では pain au chocolat を chocolatine と呼ぶ地域差も有名。",
+      "casual": 1,
+      "alt": [
+        "Deux croissants au beurre, s'il vous plaît.",
+        "Une chocolatine, s'il vous plaît. (南西地方)"
+      ]
+    },
+    {
+      "id": "fr-fdin-10",
+      "scene": "diner",
+      "text": "Vous pouvez couper le pain en tranches ?",
+      "ja": "パンをスライスしてもらえますか？",
+      "textbook": "Pourriez-vous trancher le pain, s'il vous plaît ?",
+      "pronunciationTip": "ヴ プヴェ クペ ル パン アン トランシュ？",
+      "nuance": "パン屋でカンパーニュなどの大きなパンを買うとき、スライサーで切ってもらう定番のお願い。",
+      "casual": 1,
+      "alt": [
+        "Vous pouvez me le trancher ?",
+        "Coupé en deux, s'il vous plaît. (半分に切って)"
+      ]
+    },
+    {
+      "id": "fr-fstr-01",
+      "scene": "street",
+      "text": "Je peux goûter un petit bout ?",
+      "ja": "少し試食してもいいですか？",
+      "textbook": "Puis-je goûter un petit morceau avant d'acheter ?",
+      "pronunciationTip": "ジュ プ グテ アン プティ ブ？（boutのtは発音しない）",
+      "nuance": "マルシェのチーズ屋やオリーブ屋、フルーツスタンドで味見をお願いするときのフレンドリーな一言。",
+      "casual": 2,
+      "alt": [
+        "On peut goûter ?",
+        "Je peux essayer celui-là ?"
+      ]
+    },
+    {
+      "id": "fr-fstr-02",
+      "scene": "street",
+      "text": "Pas trop épicé, s'il vous plaît.",
+      "ja": "あまり辛くしないでください。",
+      "textbook": "Veuillez ne pas mettre trop d'épices, s'il vous plaît.",
+      "pronunciationTip": "パ トロ エピセ、シル ヴ プレ",
+      "nuance": "マルシェの多国籍屋台やケバブ、ファラフェル屋で辛さを控えめにしてほしいときの定番。唐辛子抜きは sans piment。",
+      "casual": 1,
+      "alt": [
+        "Juste un peu pimenté.",
+        "Sans piment, s'il vous plaît. (唐辛子なしで)"
+      ]
+    },
+    {
+      "id": "fr-fstr-03",
+      "scene": "street",
+      "text": "Vous pouvez mettre bien de la sauce piquante !",
+      "ja": "辛いソースをたっぷりかけてください！",
+      "textbook": "Pourriez-vous ajouter beaucoup de sauce piquante ?",
+      "pronunciationTip": "ヴ プヴェ メットル ビヤン ドゥ ラ ソース ピカント！",
+      "nuance": "ハリッサ（harissa）やチリソースを効かせたいときの元気な一言。パリのマレ地区のファラフェル屋台などでも活躍。",
+      "casual": 2,
+      "alt": [
+        "Avec beaucoup de piment !",
+        "Bien relevé, s'il vous plaît. (しっかりスパイス効かせて)"
+      ]
+    },
+    {
+      "id": "fr-fstr-04",
+      "scene": "street",
+      "text": "Qu'est-ce qu'il y a dedans ?",
+      "ja": "これ、中身は何が入っていますか？",
+      "textbook": "Quels sont les ingrédients à l'intérieur ?",
+      "pronunciationTip": "ケスキ リヤ ドゥダン？（Qu'est-ce qu'il y aを滑らかに）",
+      "nuance": "マルシェの惣菜やガレット、パイの中身を指さしながら確認するときの超実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "C'est fait avec quoi ?",
+        "C'est quoi comme viande ? (お肉は何ですか？)"
+      ]
+    },
+    {
+      "id": "fr-fstr-05",
+      "scene": "street",
+      "text": "C'est fait minute ?",
+      "ja": "これ、注文してから作るんですか（出来立てですか）？",
+      "textbook": "Est-ce préparé à la commande ?",
+      "pronunciationTip": "セ フェ ミニュット？",
+      "nuance": "fait minute は「注文を受けてからその場で作る」という意味のフランス語ならではのグルメ表現。",
+      "casual": 1,
+      "alt": [
+        "Ça vient de sortir du four ? (焼き立てですか？)",
+        "C'est fait maison ? (自家製ですか？)"
+      ]
+    },
+    {
+      "id": "fr-fstr-06",
+      "scene": "street",
+      "text": "Je vais en prendre deux comme ça.",
+      "ja": "それを2つください。",
+      "textbook": "Je voudrais acheter deux pièces de celui-ci.",
+      "pronunciationTip": "ジュ ヴェ ザン プランドル ドゥ コム サ（vais enをリエゾン）",
+      "nuance": "マルシェやクレープスタンド、マカロン屋でショーケースを指さしながらテンポよく頼める定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Deux comme ça, s'il vous plaît.",
+        "Je vous en prends trois."
+      ]
+    },
+    {
+      "id": "fr-fstr-07",
+      "scene": "street",
+      "text": "Une crêpe beurre-sucre, s'il vous plaît.",
+      "ja": "バターと砂糖のクレープを1つください。",
+      "textbook": "Je souhaiterais commander une crêpe au beurre et au sucre.",
+      "pronunciationTip": "ユヌ クレープ ブール シュクル、シル ヴ プレ",
+      "nuance": "パリの街角クレープ屋の王道にして至高のメニュー。そば粉の食事系クレープなら une galette complète（ハム・卵・チーズ）。",
+      "casual": 1,
+      "alt": [
+        "Une crêpe au Nutella, s'il vous plaît.",
+        "Une galette complète, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-fstr-08",
+      "scene": "street",
+      "text": "Vous prenez la carte ?",
+      "ja": "クレジットカードは使えますか？",
+      "textbook": "Acceptez-vous le paiement par carte bancaire ?",
+      "pronunciationTip": "ヴ プルネ ラ カルト？",
+      "nuance": "マルシェや小さなスタンドでは現金のみ（en espèces uniquement）や最低利用額があることも多いので事前確認が安心。",
+      "casual": 1,
+      "alt": [
+        "Il y a un minimum pour la carte ?",
+        "C'est uniquement en espèces ? (現金のみですか？)"
+      ]
+    },
+    {
+      "id": "fr-fstr-09",
+      "scene": "street",
+      "text": "Excusez-moi, vous faites la queue ?",
+      "ja": "すみません、並んでいますか？",
+      "textbook": "Excusez-moi, êtes-vous en train de faire la queue ?",
+      "pronunciationTip": "エクスキュゼ モワ、ヴ フェット ラ クー？",
+      "nuance": "人気のパン屋やクレープ屋の前で列の最後尾を確認するときの丁寧で自然なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "La queue commence ici ?",
+        "C'est bien ici pour commander ?"
+      ]
+    },
+    {
+      "id": "fr-fstr-10",
+      "scene": "street",
+      "text": "Ça sent trop bon ici !",
+      "ja": "ここ、めちゃくちゃいい匂いがしますね！",
+      "textbook": "Il y a une odeur vraiment délicieuse ici.",
+      "pronunciationTip": "サ サン トロ ボン イシ！（sentのtは発音しない）",
+      "nuance": "焼きたてパンやローストチキンの屋台の前で笑顔で言うと、店員さんとも一気に打ち解けられる魔法の一言。",
+      "casual": 2,
+      "alt": [
+        "Mmm, ça sent divinement bon !",
+        "Ça donne trop envie ! (すごく食べたくなる！)"
+      ]
+    },
+    {
+      "id": "fr-fbar-01",
+      "scene": "bar",
+      "text": "Qu'est-ce que vous avez à la pression ?",
+      "ja": "生ビールは何がありますか？",
+      "textbook": "Quelles bières pression proposez-vous actuellement ?",
+      "pronunciationTip": "ケスク ヴ ザヴェ ア ラ プレスィオン？",
+      "nuance": "フランスのバーで樽生ビールは bière pression。小さめ（250ml）は un demi、大きめ（500ml）は une pinte と頼む。",
+      "casual": 1,
+      "alt": [
+        "Un demi, s'il vous plaît. (生ビール小)",
+        "Une pinte de blonde, s'il vous plaît. (白・ブロンド生大)"
+      ]
+    },
+    {
+      "id": "fr-fbar-02",
+      "scene": "bar",
+      "text": "Un verre de blanc sec, s'il vous plaît.",
+      "ja": "辛口の白ワインをグラスで1杯ください。",
+      "textbook": "Je voudrais un verre de vin blanc sec, s'il vous plaît.",
+      "pronunciationTip": "アン ヴェール ドゥ ブラン セック、シル ヴ プレ",
+      "nuance": "フランスでは白ワインの辛口は sec、甘口は moelleux / doux。軽めの赤なら un rouge léger と伝えるとスマート。",
+      "casual": 1,
+      "alt": [
+        "Un verre de rouge léger, s'il vous plaît.",
+        "Quelque chose de frais et fruité."
+      ]
+    },
+    {
+      "id": "fr-fbar-03",
+      "scene": "bar",
+      "text": "Je peux goûter ce vin avant ?",
+      "ja": "このワイン、少し試飲できますか？",
+      "textbook": "Serait-il possible de déguster ce vin avant de commander ?",
+      "pronunciationTip": "ジュ プ グテ ス ヴァン アヴァン？",
+      "nuance": "ワインバー（bar à vins）やカーヴでボトルやグラスを選ぶ前にテイスティングをお願いするときの自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Vous me conseillez quel vin avec ça ?",
+        "Vous avez un vin naturel ? (自然派ワインはありますか？)"
+      ]
+    },
+    {
+      "id": "fr-fbar-04",
+      "scene": "bar",
+      "text": "Sec, sans glaçons, s'il vous plaît.",
+      "ja": "ストレート（氷なし）でお願いします。",
+      "textbook": "Je le voudrais pur, sans glaçons, s'il vous plaît.",
+      "pronunciationTip": "セック、サン グラソン、シル ヴ プレ",
+      "nuance": "ウイスキーやカルヴァドス、コニャックなどを氷なしで楽しむときの表現。pur（ピュール）もよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Juste pur, merci.",
+        "Avec un peu d'eau à côté. (チェイサー付きで)"
+      ]
+    },
+    {
+      "id": "fr-fbar-05",
+      "scene": "bar",
+      "text": "Avec des glaçons, s'il vous plaît.",
+      "ja": "ロック（氷入り）でお願いします。",
+      "textbook": "Pourriez-vous le servir avec des glaçons ?",
+      "pronunciationTip": "アヴェック デ グラソン、シル ヴ プレ",
+      "nuance": "リキュールやパスティス、ウイスキーを氷入りで頼むときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Sur glace, s'il vous plaît.",
+        "Juste un gros glaçon."
+      ]
+    },
+    {
+      "id": "fr-fbar-06",
+      "scene": "bar",
+      "text": "On remet la même chose !",
+      "ja": "同じものをもう一杯お願いします！",
+      "textbook": "Nous voudrions la même commande encore une fois.",
+      "pronunciationTip": "オン ルメ ラ メーム ショーズ！",
+      "nuance": "グラスが空いたときに店員さんへ軽快におかわりを頼むフランス流の粋な表現。La même chose, s'il vous plaît ! でもOK。",
+      "casual": 2,
+      "alt": [
+        "La même chose, s'il vous plaît !",
+        "Encore un verre, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-fbar-07",
+      "scene": "bar",
+      "text": "On peut prendre une planche pour l'apéro ?",
+      "ja": "アペロ用にチーズや生ハムの盛り合わせを頼めますか？",
+      "textbook": "Pouvons-nous commander une planche apéritive ?",
+      "pronunciationTip": "オン プ プランドル ユヌ プランシュ プール ラペロ？",
+      "nuance": "フランスの夕方のお楽しみ「アペロ（apéro）」の主役が planche（木の板に盛られたチーズやシャルキュトリー）。",
+      "casual": 1,
+      "alt": [
+        "Une planche mixte, s'il vous plaît. (チーズ＆生ハム盛り)",
+        "Une planche de fromages, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-fbar-08",
+      "scene": "bar",
+      "text": "Vous avez des cocktails sans alcool ?",
+      "ja": "ノンアルコールカクテルはありますか？",
+      "textbook": "Proposez-vous des cocktails sans alcool sur votre carte ?",
+      "pronunciationTip": "ヴ ザヴェ デ コクテル サン ザルコル？（sans alcoolをリエゾン）",
+      "nuance": "お酒を飲まない日でもアペロを楽しめる定番質問。フランスでも mocktail が通じるバーが増えている。",
+      "casual": 1,
+      "alt": [
+        "Vous avez une bière sans alcool ?",
+        "Un diabolo menthe, s'il vous plaît. (ミントレモネード)"
+      ]
+    },
+    {
+      "id": "fr-fbar-09",
+      "scene": "bar",
+      "text": "C'est ma tournée !",
+      "ja": "この一杯は私のおごりね！",
+      "textbook": "Je paie cette tournée pour tout le monde.",
+      "pronunciationTip": "セ マ トゥルネ！",
+      "nuance": "バーで友達と1杯ずつおごり合うときの決めゼリフ。tournée は「みんな分の1ラウンド」という意味。",
+      "casual": 2,
+      "alt": [
+        "C'est pour moi cette fois !",
+        "Je vous offre un verre."
+      ]
+    },
+    {
+      "id": "fr-fbar-10",
+      "scene": "bar",
+      "text": "Santé ! À cette super soirée !",
+      "ja": "乾杯！最高の夜に！",
+      "textbook": "À votre santé ! Portons un toast à cette merveilleuse soirée.",
+      "pronunciationTip": "サンテ！ ア セット スュペール ソワレ！",
+      "nuance": "フランスでは乾杯のとき相手の目を見るのがマナー。Tchin-tchin !（チンチン）もカジュアルで定番だが日本語の響きに注意。",
+      "casual": 2,
+      "alt": [
+        "Santé ! (乾杯！)",
+        "À la nôtre ! (私たちに乾杯！)"
+      ]
+    },
+    {
+      "id": "fr-fdiet-01",
+      "scene": "dietary",
+      "text": "C'est sans gluten ?",
+      "ja": "これはグルテンフリーですか？",
+      "textbook": "Ce plat est-il garanti sans gluten ?",
+      "pronunciationTip": "セ サン グリュテン？",
+      "nuance": "パンやパスタが多いフランスで小麦を避けたいときの必須フレーズ。そば粉100%のガレットはグルテンフリーの強い味方。",
+      "casual": 1,
+      "alt": [
+        "Vous avez du pain sans gluten ?",
+        "Il y a du gluten dedans ?"
+      ]
+    },
+    {
+      "id": "fr-fdiet-02",
+      "scene": "dietary",
+      "text": "Il y a des produits laitiers dedans ?",
+      "ja": "これに乳製品は入っていますか？",
+      "textbook": "Ce plat contient-il des produits laitiers ?",
+      "pronunciationTip": "イリヤ デ プロデュイ レティエ ドゥダン？",
+      "nuance": "フランス料理はバター（beurre）や生クリーム（crème）を多用するので、乳製品を避けたいときは必ず確認しよう。",
+      "casual": 1,
+      "alt": [
+        "C'est cuit au beurre ou à l'huile ?",
+        "Il y a de la crème dedans ?"
+      ]
+    },
+    {
+      "id": "fr-fdiet-03",
+      "scene": "dietary",
+      "text": "Sans coriandre, s'il vous plaît.",
+      "ja": "パクチー抜きでお願いします。",
+      "textbook": "Pourriez-vous préparer ce plat sans coriandre ?",
+      "pronunciationTip": "サン コリアンドル、シル ヴ プレ",
+      "nuance": "Sans 〜 は「〜抜きで」の万能表現。玉ねぎ抜きなら sans oignons、にんにく抜きなら sans ail。",
+      "casual": 1,
+      "alt": [
+        "Sans oignons, s'il vous plaît.",
+        "Vous pouvez enlever la coriandre ?"
+      ]
+    },
+    {
+      "id": "fr-fdiet-04",
+      "scene": "dietary",
+      "text": "La sauce à part, s'il vous plaît.",
+      "ja": "ソース（ドレッシング）は別添えでお願いします。",
+      "textbook": "Pourriez-vous servir la sauce séparément ?",
+      "pronunciationTip": "ラ ソース ア パール、シル ヴ プレ（partのtは発音しない）",
+      "nuance": "味の濃さを自分で調整したいときに大活躍するスマートな頼み方。サラダのドレッシング（vinaigrette）にも使える。",
+      "casual": 1,
+      "alt": [
+        "Avec un peu moins de sauce.",
+        "La vinaigrette à part, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-fdiet-05",
+      "scene": "dietary",
+      "text": "Je suis intolérant au lactose.",
+      "ja": "乳糖不耐症なんです。",
+      "textbook": "Je souffre d'une intolérance au lactose.",
+      "pronunciationTip": "ジュ スュイ ザントレラン オ ラクトーズ（女性は intolérante アントレラント）",
+      "nuance": "牛乳やクリームでお腹を壊しやすい人が正確に伝える定番表現。女性は語尾に e を付けて「アントレラント」と発音する。",
+      "casual": 1,
+      "alt": [
+        "Je ne digère pas le lait.",
+        "Je ne prends pas de produits laitiers."
+      ]
+    },
+    {
+      "id": "fr-fdiet-06",
+      "scene": "dietary",
+      "text": "Vous avez des options véganes ?",
+      "ja": "ヴィーガン対応のメニューはありますか？",
+      "textbook": "Proposez-vous des plats adaptés aux végans ?",
+      "pronunciationTip": "ヴ ザヴェ デ ゾプスィオン ヴェガンヌ？",
+      "nuance": "パリでもヴィーガン（végane）やベジタリアン（végétarien）対応のビストロが増えている。事前確認に便利。",
+      "casual": 1,
+      "alt": [
+        "Vous avez des plats végétariens ?",
+        "C'est possible en version végane ?"
+      ]
+    },
+    {
+      "id": "fr-fdiet-07",
+      "scene": "dietary",
+      "text": "Je suis allergique aux crustacés.",
+      "ja": "甲殻類アレルギーがあります。",
+      "textbook": "J'ai une allergie aux crustacés et aux fruits de mer.",
+      "pronunciationTip": "ジュ スュイ ザレルジック オ クリュスタセ",
+      "nuance": "エビ・カニは crustacés、魚介全般は fruits de mer。アレルギーは命に関わるので、はっきり allergique と伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Je ne peux pas manger de fruits de mer.",
+        "Il y a des crevettes dans le bouillon ?"
+      ]
+    },
+    {
+      "id": "fr-fdiet-08",
+      "scene": "dietary",
+      "text": "Sans sucre ajouté, s'il vous plaît.",
+      "ja": "砂糖は加えないでください。",
+      "textbook": "Je le souhaiterais sans aucun sucre ajouté.",
+      "pronunciationTip": "サン シュクル アジュテ、シル ヴ プレ",
+      "nuance": "フレッシュジュースやスムージー、アイスティーを無糖で楽しみたいときのすっきりした頼み方。",
+      "casual": 1,
+      "alt": [
+        "Nature, sans sirop, s'il vous plaît.",
+        "Sans sucre, merci."
+      ]
+    },
+    {
+      "id": "fr-fdiet-09",
+      "scene": "dietary",
+      "text": "Il y a des noix ou des cacahuètes dedans ?",
+      "ja": "ナッツやピーナッツは入っていますか？",
+      "textbook": "Ce plat contient-il des fruits à coque ou des arachides ?",
+      "pronunciationTip": "イリヤ デ ノワ ウ デ カカウェット ドゥダン？",
+      "nuance": "フランスのサラダやケーキにはくるみ（noix）やヘーゼルナッツ（noisettes）がよく使われる。アレルギー確認の必須句。",
+      "casual": 1,
+      "alt": [
+        "Je suis allergique aux noix.",
+        "C'est cuit à l'huile d'arachide ?"
+      ]
+    },
+    {
+      "id": "fr-fdiet-10",
+      "scene": "dietary",
+      "text": "C'est possible sans porc ?",
+      "ja": "豚肉なしにできますか？",
+      "textbook": "Serait-il possible de préparer ce plat sans viande de porc ?",
+      "pronunciationTip": "セ ポスィブル サン ポール？（porcのcは発音しない）",
+      "nuance": "宗教上や好みの理由で豚肉・ベーコン（lardons）を抜いたり鶏肉に変えたりしたいときにスマートに聞ける表現。",
+      "casual": 1,
+      "alt": [
+        "On peut remplacer le porc par du poulet ?",
+        "Sans lardons, s'il vous plaît. (ベーコン抜きで)"
+      ]
+    },
+    {
+      "id": "fr-ftast-01",
+      "scene": "taste",
+      "text": "Ça fond dans la bouche !",
+      "ja": "口の中でとろける！",
+      "textbook": "C'est si tendre que cela fond immédiatement en bouche.",
+      "pronunciationTip": "サ フォン ダン ラ ブッシュ！（fondのdは発音しない）",
+      "nuance": "フォンダンショコラや煮込み料理（ブッフ・ブルギニョン）を食べたときのフランス語らしい王道リアクション。",
+      "casual": 2,
+      "alt": [
+        "C'est super fondant !",
+        "Quelle tendreté ! (なんて柔らかさ！)"
+      ]
+    },
+    {
+      "id": "fr-ftast-02",
+      "scene": "taste",
+      "text": "C'est juste assez sucré.",
+      "ja": "ちょうどいい甘さだね。",
+      "textbook": "Le dosage du sucre est parfaitement équilibré.",
+      "pronunciationTip": "セ ジュスト アセ シュクレ",
+      "nuance": "パティスリーのケーキやタルトが甘すぎず絶妙なバランスだったときにぴったりの褒め言葉。",
+      "casual": 1,
+      "alt": [
+        "Pas trop sucré, parfait !",
+        "C'est super bien équilibré."
+      ]
+    },
+    {
+      "id": "fr-ftast-03",
+      "scene": "taste",
+      "text": "C'est une tuerie !",
+      "ja": "これ、ヤバいくらいうまい！",
+      "textbook": "Ce plat est absolument délicieux.",
+      "pronunciationTip": "セ ユヌ テュリー！",
+      "nuance": "フランス人が本当に感動した料理に使う超ネイティブな口語表現。直訳は「殺人級のうまさ」だが、上品な人も普通に使う。",
+      "casual": 3,
+      "alt": [
+        "C'est un vrai délice ! (本当に絶品！)",
+        "C'est incroyable ! (信じられない美味しさ！)"
+      ]
+    },
+    {
+      "id": "fr-ftast-04",
+      "scene": "taste",
+      "text": "Croustillant dehors, moelleux dedans !",
+      "ja": "外はサクサク、中はふわっふわ！",
+      "textbook": "La texture est croustillante à l'extérieur et moelleuse à l'intérieur.",
+      "pronunciationTip": "クルスティヤン ドゥオール、モワルー ドゥダン！",
+      "nuance": "焼きたてのバゲット、クロワッサン、カヌレの食感を褒めるためのフランス語食レポ最強フレーズ。",
+      "casual": 2,
+      "alt": [
+        "C'est bien croustillant !",
+        "Super moelleux ! (超ふわふわ！)"
+      ]
+    },
+    {
+      "id": "fr-ftast-05",
+      "scene": "taste",
+      "text": "Je pourrais manger ça tous les jours.",
+      "ja": "これ毎日でも食べられるわ。",
+      "textbook": "Ce plat est si bon que je pourrais en manger quotidiennement.",
+      "pronunciationTip": "ジュ プレ マンジェ サ トゥ レ ジュール",
+      "nuance": "素朴で飽きのこないビストロ料理や絶品パンに出会ったとき、心からの称賛として自然に使える一言。",
+      "casual": 2,
+      "alt": [
+        "Je ne m'en lasse pas ! (全然飽きない！)",
+        "J'en reprendrais bien ! (おかわりしたい！)"
+      ]
+    },
+    {
+      "id": "fr-ftast-06",
+      "scene": "taste",
+      "text": "C'est un peu riche pour moi.",
+      "ja": "私にはちょっと濃厚すぎるかも。",
+      "textbook": "Ce plat est légèrement trop copieux et crémeux pour moi.",
+      "pronunciationTip": "セ アン プ リッシュ プール モワ",
+      "nuance": "バターやクリームがたっぷりのフランス料理を、失礼にならずに「ちょっと重たい・濃厚」と伝える便利な表現。",
+      "casual": 1,
+      "alt": [
+        "C'est très gourmand ! (贅沢で濃厚！)",
+        "Un peu lourd, mais super bon."
+      ]
+    },
+    {
+      "id": "fr-ftast-07",
+      "scene": "taste",
+      "text": "C'est bien relevé, j'adore !",
+      "ja": "スパイスがしっかり効いてて最高！",
+      "textbook": "L'assaisonnement est très bien relevé, j'apprécie beaucoup.",
+      "pronunciationTip": "セ ビヤン ルルヴェ、ジャドール！",
+      "nuance": "relevé は「スパイスや胡椒、マスタードがピリッと効いている」というグルメ用語。味にキレがあるときの褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Il y a un petit goût piquant sympa !",
+        "Super bien assaisonné ! (味付けが絶妙！)"
+      ]
+    },
+    {
+      "id": "fr-ftast-08",
+      "scene": "taste",
+      "text": "C'est tellement frais !",
+      "ja": "すっごくフレッシュな味！",
+      "textbook": "Les ingrédients sont d'une fraîcheur remarquable.",
+      "pronunciationTip": "セ テルマン フレ！（fraisのsは発音しない）",
+      "nuance": "生牡蠣（huîtres）やタルタル、夏野菜のサラダ、フルーツタルトの瑞々しさに感動したときの素直なリアクション。",
+      "casual": 1,
+      "alt": [
+        "On sent que c'est super frais !",
+        "Léger et rafraîchissant ! (軽くて爽やか！)"
+      ]
+    },
+    {
+      "id": "fr-ftast-09",
+      "scene": "taste",
+      "text": "Je suis complètement accro à ça.",
+      "ja": "これ完全にハマっちゃった。",
+      "textbook": "Je suis devenu complètement dépendant de cette saveur.",
+      "pronunciationTip": "ジュ スュイ コンプレットマン アクロ ア サ",
+      "nuance": "accro は「病みつき・中毒」のカジュアル語。止まらなくなるサブレや塩バターキャラメルにぴったり。",
+      "casual": 2,
+      "alt": [
+        "C'est tellement addictif !",
+        "Je n'arrive plus à m'arrêter !"
+      ]
+    },
+    {
+      "id": "fr-ftast-10",
+      "scene": "taste",
+      "text": "C'est le meilleur repas de tout mon voyage !",
+      "ja": "今回の旅で一番おいしい食事だよ！",
+      "textbook": "C'est le meilleur repas que j'aie pris durant tout mon séjour.",
+      "pronunciationTip": "セ ル メイユール ルパ ドゥ トゥ モン ヴォワイヤージュ！",
+      "nuance": "大当たりのビストロに出会ったときの最高の褒め言葉。お店の人に言ったら満面の笑顔で返してくれる。",
+      "casual": 1,
+      "alt": [
+        "On s'est vraiment régalés ! (本当に美味しくいただきました！)",
+        "Ça valait vraiment le détour ! (わざわざ来た甲斐があった！)"
+      ]
+    },
+    {
+      "id": "fr-fchk-01",
+      "scene": "checkout",
+      "text": "L'addition, s'il vous plaît.",
+      "ja": "お会計をお願いします。",
+      "textbook": "Pourrions-nous avoir l'addition, s'il vous plaît ?",
+      "pronunciationTip": "ラディスィオン、シル ヴ プレ",
+      "nuance": "フランスのカフェ・レストラン会計の絶対的定番！席で会計するのが基本なので、店員さんと目を合わせて呼ぼう。",
+      "casual": 1,
+      "alt": [
+        "Je peux avoir l'addition ?",
+        "On va régler, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-fchk-02",
+      "scene": "checkout",
+      "text": "On peut payer séparément ?",
+      "ja": "別々にお会計できますか？",
+      "textbook": "Serait-il possible de régler nos parts séparément ?",
+      "pronunciationTip": "オン プ ペイエ セパレマン？",
+      "nuance": "友達と割り勘や個別会計をしたいときの定番フレーズ。均等割りなら On divise en deux.（2人で割ります）。",
+      "casual": 1,
+      "alt": [
+        "On fait moitié-moitié. (割り勘で)",
+        "Chacun sa part, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "fr-fchk-03",
+      "scene": "checkout",
+      "text": "Le service est compris ?",
+      "ja": "サービス料は含まれていますか？",
+      "textbook": "Les frais de service sont-ils inclus dans l'addition ?",
+      "pronunciationTip": "ル セルヴィス エ コンプリ？（comprisのsは発音しない）",
+      "nuance": "フランスの飲食店は基本的にサービス料込み（service compris）。満足したら数ユーロをチップ（pourboire）で残すのが粋。",
+      "casual": 1,
+      "alt": [
+        "Gardez la monnaie. (お釣りは取っておいてください)",
+        "Je peux laisser un pourboire par carte ?"
+      ]
+    },
+    {
+      "id": "fr-fchk-04",
+      "scene": "checkout",
+      "text": "Je peux emporter le reste ?",
+      "ja": "食べ残しを持ち帰ってもいいですか？",
+      "textbook": "Pourriez-vous emballer les restes afin que je les emporte ?",
+      "pronunciationTip": "ジュ プ アンポルテ ル レスト？",
+      "nuance": "フランスでも近年は食品ロス対策で持ち帰り（doggy bag）が法律で義務化され一般的になった。遠慮せず頼んでOK。",
+      "casual": 1,
+      "alt": [
+        "Vous avez un doggy bag ?",
+        "Vous pouvez me l'emballer ?"
+      ]
+    },
+    {
+      "id": "fr-fchk-05",
+      "scene": "checkout",
+      "text": "Je peux payer sans contact ?",
+      "ja": "タッチ決済で払えますか？",
+      "textbook": "Est-il possible de régler par paiement sans contact ?",
+      "pronunciationTip": "ジュ プ ペイエ サン コンタクト？",
+      "nuance": "パリはタッチ決済（sans contact）天国。パン1個でもカードやスマホをかざしてスマートに支払える。",
+      "casual": 1,
+      "alt": [
+        "Par carte, s'il vous plaît.",
+        "Vous prenez Apple Pay ?"
+      ]
+    },
+    {
+      "id": "fr-fchk-06",
+      "scene": "checkout",
+      "text": "Tout était délicieux, merci beaucoup !",
+      "ja": "どれもすごくおいしかったです、ありがとうございます！",
+      "textbook": "L'ensemble du repas était excellent, je vous remercie.",
+      "pronunciationTip": "トゥ テテ デリスィユー、メルシー ボクー！（Tout étaitをリエゾン）",
+      "nuance": "「ごちそうさまでした」に一番近い温かい感謝。レジや出口で笑顔で言うとお店の人もすごく喜ぶ。",
+      "casual": 1,
+      "alt": [
+        "On s'est régalés, merci !",
+        "C'était vraiment top, merci !"
+      ]
+    },
+    {
+      "id": "fr-fchk-07",
+      "scene": "checkout",
+      "text": "Mes compliments au chef !",
+      "ja": "シェフに最高だったとお伝えください！",
+      "textbook": "Veuillez transmettre mes félicitations au chef cuisinier.",
+      "pronunciationTip": "メ コンプリマン オ シェフ！",
+      "nuance": "美食の国フランスで最も喜ばれる粋な褒め言葉。本当に感動したビストロでぜひ使ってみよう。",
+      "casual": 1,
+      "alt": [
+        "Félicitations au chef !",
+        "Bravo à la cuisine !"
+      ]
+    },
+    {
+      "id": "fr-fchk-08",
+      "scene": "checkout",
+      "text": "On reviendra sûrement !",
+      "ja": "また必ず来ますね！",
+      "textbook": "Nous reviendrons très certainement dans votre établissement.",
+      "pronunciationTip": "オン ルヴィヤンドラ シュールマン！",
+      "nuance": "お気に入りのカフェやビストロを出るときの一言。これだけで一気に常連のような温かい関係になれる。",
+      "casual": 1,
+      "alt": [
+        "À très bientôt ! (またすぐ来ます！)",
+        "On reviendra avec plaisir !"
+      ]
+    },
+    {
+      "id": "fr-fchk-09",
+      "scene": "checkout",
+      "text": "On garde une petite place pour le dessert !",
+      "ja": "デザートの分のお腹は空けておこうね！",
+      "textbook": "Il faut garder un peu d'appétit pour le dessert.",
+      "pronunciationTip": "オン ギャルド ユヌ プティット プラス プール ル デセール！",
+      "nuance": "「デザートは別腹」のフランス版。クレームブリュレやタルトタタンを前に食事仲間と盛り上がる一言。",
+      "casual": 2,
+      "alt": [
+        "Il y a toujours de la place pour le dessert !",
+        "On regarde la carte des desserts ?"
+      ]
+    },
+    {
+      "id": "fr-fchk-10",
+      "scene": "checkout",
+      "text": "Merci pour l'accueil, bonne soirée !",
+      "ja": "素敵なおもてなしをありがとう、良い夜を！",
+      "textbook": "Merci pour votre chaleureux accueil, passez une excellente soirée.",
+      "pronunciationTip": "メルシー プール ラクイユ、ボンヌ ソワレ！",
+      "nuance": "accueil は「おもてなし・出迎え」。帰り際に Merci, bonne soirée ! / bonne journée ! を添えるのがフランス流の美しいマナー。",
+      "casual": 1,
+      "alt": [
+        "Merci pour le service, bonne journée !",
+        "Merci beaucoup, au revoir !"
+      ]
+    }
+  ]
+}

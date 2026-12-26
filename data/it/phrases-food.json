@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "イタリアのバール・エスプレッソ注文",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "バールでのエスプレッソやマキアート、立ち飲み（al banco）までイタリア流カフェ表現"
+    },
+    {
+      "id": "restaurant",
+      "title": "トラットリア入店・メニュー相談",
+      "icon": "🍽️",
+      "color": "#d97706",
+      "desc": "テラス席・本日の料理（piatto del giorno）・お水の指定などイタリア外食の定番"
+    },
+    {
+      "id": "diner",
+      "title": "ピッツェリア・パスタ・軽食ランチ",
+      "icon": "🍕",
+      "color": "#ea580c",
+      "desc": "パスタやピッツァの注文・肉の焼き加減・前菜盛り合わせなど本場イタリアの日常グルメ"
+    },
+    {
+      "id": "street",
+      "title": "ジェラテリア・市場・食べ歩き",
+      "icon": "🍨",
+      "color": "#dc2626",
+      "desc": "ジェラートの試食・コーンかカップか・焼きたてフォカッチャなど街歩きグルメ表現"
+    },
+    {
+      "id": "bar",
+      "title": "アペリティーボ・エノテカ・ワイン",
+      "icon": "🥂",
+      "color": "#7c3aed",
+      "desc": "スプリッツ・グラスワイン・樽生ビール・乾杯までイタリアの夕暮れと夜を楽しむ表現"
+    },
+    {
+      "id": "dietary",
+      "title": "食の好み・アレルギー・カスタム",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "グルテンフリー・乳糖不耐症・チーズ抜き・甲殻類確認など安心カスタム表現"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・リアルな味の感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "È squisito! や口の中でとろける、サクサク食感など陽気なイタリア流食レポ表現"
+    },
+    {
+      "id": "checkout",
+      "title": "お会計・持ち帰り・ごちそうさま",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "Il conto, per favore・別会計・コペルト確認・シェフへの称賛までスマートな締めくくり"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "it-fcafe-01",
+      "scene": "cafe",
+      "text": "Posso averlo con il latte d'avena?",
+      "ja": "これ、オーツミルクに変更できますか？",
+      "textbook": "Sarebbe possibile prepararlo con il latte di avena?",
+      "pronunciationTip": "ポッソ アヴェールロ コン イル ラッテ ダヴェーナ？",
+      "nuance": "イタリアのバールでも植物性ミルクが定番化。豆乳は latte di soia、無乳糖ミルクは latte senza lattosio。",
+      "casual": 1,
+      "alt": [
+        "Avete il latte d'avena?",
+        "Con latte di soia, per favore."
+      ]
+    },
+    {
+      "id": "it-fcafe-02",
+      "scene": "cafe",
+      "text": "Un caffè, per favore.",
+      "ja": "エスプレッソを1つください。",
+      "textbook": "Vorrei ordinare un caffè espresso, per favore.",
+      "pronunciationTip": "ウン カッフェ、ペル ファヴォーレ（っを効かせてカッフェ）",
+      "nuance": "イタリアで un caffè と言えば問答無用で濃いエスプレッソ！少し薄めなら caffè lungo、お湯割りなら caffè americano。",
+      "casual": 1,
+      "alt": [
+        "Un caffè macchiato, per favore. (少量の泡ミルク入り)",
+        "Un caffè lungo, per favore. (少し長め抽出)"
+      ]
+    },
+    {
+      "id": "it-fcafe-03",
+      "scene": "cafe",
+      "text": "Posso averlo decaffeinato?",
+      "ja": "デカフェにしてもらえますか？",
+      "textbook": "Potrei averlo in versione decaffeinata?",
+      "pronunciationTip": "ポッソ アヴェールロ デカッフェイナート？",
+      "nuance": "イタリアではカフェインレスを decaffeinato（短く deca でもOK）と呼ぶ。大麦コーヒー（caffè d'orzo）もノンカフェインの定番！",
+      "casual": 1,
+      "alt": [
+        "Un decaffeinato, per favore.",
+        "Un caffè d'orzo, per favore. (大麦コーヒー)"
+      ]
+    },
+    {
+      "id": "it-fcafe-04",
+      "scene": "cafe",
+      "text": "Non troppo dolce, per favore.",
+      "ja": "甘さ控えめでお願いします。",
+      "textbook": "Per favore, preferirei che non fosse troppo dolce.",
+      "pronunciationTip": "ノン トロッポ ドルチェ、ペル ファヴォーレ",
+      "nuance": "イタリアのバールではエスプレッソは自分で砂糖を入れるが、シェケラート（アイスエスプレッソ）などを頼むときに重宝する一言。",
+      "casual": 1,
+      "alt": [
+        "Poco zuccherato, per favore.",
+        "Senza zucchero, per favore. (砂糖なしで)"
+      ]
+    },
+    {
+      "id": "it-fcafe-05",
+      "scene": "cafe",
+      "text": "Con poco ghiaccio, per favore.",
+      "ja": "氷少なめでお願いします。",
+      "textbook": "Potrebbe mettere meno ghiaccio nella bevanda?",
+      "pronunciationTip": "コン ポーコ ギアッチョ、ペル ファヴォーレ",
+      "nuance": "夏のイタリアでアイスティーやレモネード、アペリティーボを頼むときに大活躍。氷なしなら Senza ghiaccio, per favore.。",
+      "casual": 1,
+      "alt": [
+        "Senza ghiaccio, per favore. (氷なしで)",
+        "Un caffè shakerato, per favore. (イタリア流シェイクアイスコーヒー)"
+      ]
+    },
+    {
+      "id": "it-fcafe-06",
+      "scene": "cafe",
+      "text": "Al banco, per favore.",
+      "ja": "カウンター（立ち飲み）でいただきます。",
+      "textbook": "Lo consumo in piedi al bancone, grazie.",
+      "pronunciationTip": "アル バンコ、ペル ファヴォーレ",
+      "nuance": "イタリアのバール最大の特徴！立ち飲み（al banco）は安くてサッと飲め、席に座る（al tavolo）とテーブル料が加算されることが多い。",
+      "casual": 1,
+      "alt": [
+        "Possiamo sederci al tavolo? (席に座れますか？)",
+        "Da portare via, per favore. (持ち帰りで)"
+      ]
+    },
+    {
+      "id": "it-fcafe-07",
+      "scene": "cafe",
+      "text": "Può scaldarlo un po'?",
+      "ja": "少し温めてもらえますか？",
+      "textbook": "Potrebbe riscaldarlo leggermente, per favore?",
+      "pronunciationTip": "プオ スカルダールロ ウン ポ？",
+      "nuance": "バールでパニーノ（panino）やフォカッチャ、コルネット（イタリア版クロワッサン）を温めてもらう定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Me lo scalda un attimo, per favore?",
+        "Ben caldo, per favore. (アツアツで)"
+      ]
+    },
+    {
+      "id": "it-fcafe-08",
+      "scene": "cafe",
+      "text": "Avete qualcosa di stagione?",
+      "ja": "季節限定のものはありますか？",
+      "textbook": "Avete qualche proposta speciale di stagione?",
+      "pronunciationTip": "アヴェーテ クアルコーザ ディ スタジョーネ？",
+      "nuance": "バールやパスティッチェリア（お菓子屋）で、その季節ならではのドリンクやスイーツを尋ねるスマートな一言。",
+      "casual": 1,
+      "alt": [
+        "Qual è la specialità del momento?",
+        "Avete spremuta fresca? (生搾りジュースありますか？)"
+      ]
+    },
+    {
+      "id": "it-fcafe-09",
+      "scene": "cafe",
+      "text": "Un cappuccino e un cornetto, per favore.",
+      "ja": "カプチーノとコルネットを1つずつください。",
+      "textbook": "Vorrei ordinare un cappuccino e un cornetto.",
+      "pronunciationTip": "ウン カップッチーノ エ ウン コルネット、ペル ファヴォーレ",
+      "nuance": "イタリアの朝の王道コンビ！なおイタリアではカプチーノは午前中だけ飲む習慣があり、食後に頼むと驚かれることも（笑）。",
+      "casual": 1,
+      "alt": [
+        "Un cornetto alla crema, per favore. (カスタード入り)",
+        "Un caffè doppio, per favore. (ダブルエスプレッソ)"
+      ]
+    },
+    {
+      "id": "it-fcafe-10",
+      "scene": "cafe",
+      "text": "Posso avere un bicchiere d'acqua?",
+      "ja": "お水を1杯もらえますか？",
+      "textbook": "Potrei avere un bicchiere d'acqua, per favore?",
+      "pronunciationTip": "ポッソ アヴェーレ ウン ビッキエーレ ダックア？",
+      "nuance": "エスプレッソの前後にお口直しで水を飲むのはイタリアの美しいバール習慣。常温なら naturale、炭酸なら frizzante。",
+      "casual": 1,
+      "alt": [
+        "Un bicchierino d'acqua, grazie.",
+        "Naturale, per favore. (炭酸なしで)"
+      ]
+    },
+    {
+      "id": "it-frest-01",
+      "scene": "restaurant",
+      "text": "Avete un tavolo all'aperto?",
+      "ja": "外のテラス席は空いていますか？",
+      "textbook": "Avete disponibilità per un tavolo all'esterno?",
+      "pronunciationTip": "アヴェーテ ウン ターヴォロ アッラペルト？",
+      "nuance": "ローマやフィレンツェの石畳の広場で外席を希望するときの定番。fuori（外）を使って Un tavolo fuori? でも通じる。",
+      "casual": 1,
+      "alt": [
+        "Possiamo sederci fuori?",
+        "Un tavolo per due all'aperto, per favore."
+      ]
+    },
+    {
+      "id": "it-frest-02",
+      "scene": "restaurant",
+      "text": "Qual è il piatto del giorno?",
+      "ja": "本日のおすすめ料理は何ですか？",
+      "textbook": "Potrebbe dirmi qual è il piatto speciale di oggi?",
+      "pronunciationTip": "クアル エ イル ピアット デル ジョルノ？",
+      "nuance": "トラットリアでメニューに載っていない旬の料理（fuori menù）を聞き出すための鉄板フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Avete piatti fuori menù?",
+        "Cosa c'è di fresco oggi? (今日の新鮮なものは？)"
+      ]
+    },
+    {
+      "id": "it-frest-03",
+      "scene": "restaurant",
+      "text": "Qual è la specialità della casa?",
+      "ja": "このお店の看板料理は何ですか？",
+      "textbook": "Quale piatto rappresenta la specialità del locale?",
+      "pronunciationTip": "クアル エ ラ スペチャリタ デッラ カーザ？",
+      "nuance": "郷土料理の宝庫イタリアではお店ごとの名物を聞くのが一番！笑顔で聞けばオーナーが熱く語ってくれる。",
+      "casual": 1,
+      "alt": [
+        "Cosa ci consiglia?",
+        "Qual è il piatto più richiesto?"
+      ]
+    },
+    {
+      "id": "it-frest-04",
+      "scene": "restaurant",
+      "text": "Vorremmo dividere questo piatto.",
+      "ja": "この料理はみんなでシェアしたいです。",
+      "textbook": "Desideriamo condividere questa portata tra di noi.",
+      "pronunciationTip": "ヴォッレンモ ディヴィーデレ クエスト ピアット",
+      "nuance": "イタリアでは前菜（antipasto）や大きなビステッカをシェアするのが自然。最初から分けて盛ってくれるお店も多い。",
+      "casual": 1,
+      "alt": [
+        "Questo lo dividiamo in due.",
+        "Un antipasto da condividere, per favore."
+      ]
+    },
+    {
+      "id": "it-frest-05",
+      "scene": "restaurant",
+      "text": "Possiamo avere due piattini in più?",
+      "ja": "取り皿を2枚もらえますか？",
+      "textbook": "Potrebbe portarci due piattini aggiuntivi?",
+      "pronunciationTip": "ポッシアーモ アヴェーレ ドゥエ ピアッティーニ イン ピュ？",
+      "nuance": "piatto に -ino を付けた piattini（小皿）で自然な響きに。シェアするときにスマートにお願いできる。",
+      "casual": 1,
+      "alt": [
+        "Ci porta dei piattini per dividere?",
+        "Un piatto vuoto, per favore."
+      ]
+    },
+    {
+      "id": "it-frest-06",
+      "scene": "restaurant",
+      "text": "Le porzioni sono abbondanti?",
+      "ja": "一皿の量は多めですか？",
+      "textbook": "Le porzioni servite sono generose?",
+      "pronunciationTip": "レ ポルツィオーニ ソーノ アッボンダンティ？",
+      "nuance": "イタリアのコースは前菜→プリモ（パスタ）→セコンド（肉魚）と続くので、量を確認して調整するのがコツ。",
+      "casual": 1,
+      "alt": [
+        "Basta per due persone?",
+        "È un piatto grande?"
+      ]
+    },
+    {
+      "id": "it-frest-07",
+      "scene": "restaurant",
+      "text": "Cominciamo con un antipasto.",
+      "ja": "まず前菜からお願いします。",
+      "textbook": "Desideriamo iniziare con un antipasto.",
+      "pronunciationTip": "コミンチャーモ コン ウン アンティパスト",
+      "nuance": "メインをじっくり決める前に、まずワインと前菜（ブルスケッタや生ハムメロン）から始めるイタリア流の優雅な注文。",
+      "casual": 1,
+      "alt": [
+        "Per cominciare, una bruschetta.",
+        "Intanto prendiamo da bere. (まず飲み物を)"
+      ]
+    },
+    {
+      "id": "it-frest-08",
+      "scene": "restaurant",
+      "text": "Prendo lo stesso anch'io.",
+      "ja": "私も同じものにします。",
+      "textbook": "Vorrei ordinare esattamente lo stesso piatto.",
+      "pronunciationTip": "プレンド ロ ステッソ アンキーオ",
+      "nuance": "同行者や隣のテーブルのパスタがおいしそうだったときの軽快な一言。Prendo 〜 はイタリア外食の万能注文フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Cos'è quel piatto laggiù? (あちらの料理は何ですか？)",
+        "Anche per me lo stesso!"
+      ]
+    },
+    {
+      "id": "it-frest-09",
+      "scene": "restaurant",
+      "text": "Ci dà ancora un paio di minuti?",
+      "ja": "あと少しだけ考える時間をもらえますか？",
+      "textbook": "Potrebbe concederci ancora qualche minuto per scegliere?",
+      "pronunciationTip": "チ ダ アンコーラ ウン パーイオ ディ ミヌーティ？",
+      "nuance": "メニューが豊富で決めきれないときに丁寧かつ自然に使える表現。店員さんも笑顔で待ってくれる。",
+      "casual": 1,
+      "alt": [
+        "Non abbiamo ancora scelto, scusi.",
+        "Ancora un minutino, grazie."
+      ]
+    },
+    {
+      "id": "it-frest-10",
+      "scene": "restaurant",
+      "text": "Una bottiglia d'acqua naturale, per favore.",
+      "ja": "ガスなしのお水を1本お願いします。",
+      "textbook": "Vorremmo ordinare una bottiglia di acqua minerale naturale.",
+      "pronunciationTip": "ウナ ボッティリア ダックア ナトゥラーレ、ペル ファヴォーレ",
+      "nuance": "イタリアのレストランでは有料のボトル水を頼むのが基本！「Naturale o frizzante?（ガスなしか炭酸か）」と必ず聞かれる。",
+      "casual": 1,
+      "alt": [
+        "Acqua frizzante, per favore. (炭酸水)",
+        "Acqua leggermente frizzante. (微炭酸)"
+      ]
+    },
+    {
+      "id": "it-fdin-01",
+      "scene": "diner",
+      "text": "Al sangue, per favore.",
+      "ja": "レアでお願いします。",
+      "textbook": "Desidero la cottura della carne al sangue.",
+      "pronunciationTip": "アル サングエ、ペル ファヴォーレ",
+      "nuance": "フィレンツェ名物ビステッカ（Tボーンステーキ）はレア（al sangue）が本場の掟！ミディアムは cottura media、よく焼きは ben cotta。",
+      "casual": 1,
+      "alt": [
+        "Cottura media, per favore. (ミディアム)",
+        "Ben cotta, per favore. (ウェルダン)"
+      ]
+    },
+    {
+      "id": "it-fdin-02",
+      "scene": "diner",
+      "text": "La pasta fatta in casa, per favore.",
+      "ja": "自家製手打ちパスタをお願いします。",
+      "textbook": "Vorrei ordinare un piatto di pasta fresca fatta in casa.",
+      "pronunciationTip": "ラ パスタ ファッタ イン カーザ、ペル ファヴォーレ",
+      "nuance": "トラットリアの醍醐味といえば手打ち生パスタ（pasta fresca / fatta in casa）！もちろんアルデンテ（al dente）が基本。",
+      "casual": 1,
+      "alt": [
+        "La pasta è fatta a mano? (手打ちですか？)",
+        "Avete la cacio e pepe? (ローマ名物チーズ＆黒胡椒パスタ)"
+      ]
+    },
+    {
+      "id": "it-fdin-03",
+      "scene": "diner",
+      "text": "Posso avere l'insalata al posto delle patatine?",
+      "ja": "ポテトの代わりにサラダにできますか？",
+      "textbook": "Sarebbe possibile sostituire le patatine con un'insalata?",
+      "pronunciationTip": "ポッソ アヴェーレ リンサラータ アル ポスト デッレ パタティーネ？",
+      "nuance": "付け合わせ（contorno）を変更したいときの自然な言い方。イタリアでは付け合わせは別注文することも多い。",
+      "casual": 1,
+      "alt": [
+        "Come contorno, verdura grigliata. (付け合わせは焼き野菜で)",
+        "Senza patatine, grazie."
+      ]
+    },
+    {
+      "id": "it-fdin-04",
+      "scene": "diner",
+      "text": "Posso avere dei tovaglioli in più?",
+      "ja": "ナプキンをもう少しもらえますか？",
+      "textbook": "Potrebbe portarci altri tovaglioli di carta?",
+      "pronunciationTip": "ポッソ アヴェーレ デイ トヴァリオーリ イン ピュ？",
+      "nuance": "焼きたてピッツァや切り売りピッツァ、揚げ物を食べるときに便利な一言。",
+      "casual": 1,
+      "alt": [
+        "Avete un altro tovagliolo?",
+        "Avete salviettine umide? (ウェットティッシュ)"
+      ]
+    },
+    {
+      "id": "it-fdin-05",
+      "scene": "diner",
+      "text": "Ci porta un po' di olio piccante?",
+      "ja": "辛いオリーブオイルを少し持ってきてもらえますか？",
+      "textbook": "Potrebbe portarci dell'olio extravergine piccante?",
+      "pronunciationTip": "チ ポルタ ウン ポ ディ オーリオ ピッカンテ？",
+      "nuance": "ピッツェリアでピッツァに垂らすと絶品なのが唐辛子オイル（olio piccante）！パルミジャーノが欲しいときも同様に頼める。",
+      "casual": 1,
+      "alt": [
+        "Posso avere del parmigiano? (パルミジャーノチーズもらえますか？)",
+        "Un po' più di pane, per favore. (パンをもう少し)"
+      ]
+    },
+    {
+      "id": "it-fdin-06",
+      "scene": "diner",
+      "text": "La cucina è ancora aperta?",
+      "ja": "キッチンはまだ開いていますか？",
+      "textbook": "È ancora possibile ordinare dalla cucina?",
+      "pronunciationTip": "ラ クチーナ エ アンコーラ アペルタ？",
+      "nuance": "イタリアのトラットリアは昼（12:30〜14:30）と夜（19:30〜22:30）で中休みがあることが多い。入る前にサッと確認しよう。",
+      "casual": 1,
+      "alt": [
+        "A che ora chiude la cucina?",
+        "Servite anche a pranzo?"
+      ]
+    },
+    {
+      "id": "it-fdin-07",
+      "scene": "diner",
+      "text": "Una pizza Margherita, per favore.",
+      "ja": "ピッツァ・マルゲリータを1枚ください。",
+      "textbook": "Vorrei ordinare una pizza Margherita, per favore.",
+      "pronunciationTip": "ウナ ピッツァ マルゲリータ、ペル ファヴォーレ",
+      "nuance": "イタリアのピッツェリアでは1人1枚をナイフとフォークで食べるのが基本！水牛モッツァレラ版なら Margherita con bufala。",
+      "casual": 1,
+      "alt": [
+        "Una Diavola, per favore. (ピリ辛サラミのピッツァ)",
+        "La pizza è cotta nel forno a legna? (薪窯焼きですか？)"
+      ]
+    },
+    {
+      "id": "it-fdin-08",
+      "scene": "diner",
+      "text": "Un tagliere di salumi e formaggi, per favore.",
+      "ja": "生ハム・サラミとチーズの盛り合わせをください。",
+      "textbook": "Vorremmo un tagliere misto di salumi e formaggi locali.",
+      "pronunciationTip": "ウン タリエーレ ディ サルーミ エ フォルマッジ、ペル ファヴォーレ",
+      "nuance": "ワインのお供に最強のイタリア定番ボード（tagliere）。オステリアやエノテカで迷ったらまずこれを頼もう！",
+      "casual": 1,
+      "alt": [
+        "Un tagliere per due, per favore.",
+        "Prosciutto e melone, per favore. (生ハムメロン)"
+      ]
+    },
+    {
+      "id": "it-fdin-09",
+      "scene": "diner",
+      "text": "Un piatto di spaghetti alle vongole.",
+      "ja": "ボンゴレ・スパゲッティを1つ。",
+      "textbook": "Vorrei ordinare degli spaghetti alle vongole veraci.",
+      "pronunciationTip": "ウン ピアット ディ スパゲッティ アッレ ヴォンゴレ",
+      "nuance": "イタリアの王道パスタ注文。ちなみに魚介系パスタにチーズをかけるのはイタリアではNGとされているので注意！",
+      "casual": 1,
+      "alt": [
+        "Una carbonara, per favore. (ローマ名物カルボナーラ)",
+        "Un risotto ai funghi porcini. (ポルチーニのリゾット)"
+      ]
+    },
+    {
+      "id": "it-fdin-10",
+      "scene": "diner",
+      "text": "Ben croccante, per favore.",
+      "ja": "カリッと香ばしく焼いてください。",
+      "textbook": "La preferisco ben cotta e croccante.",
+      "pronunciationTip": "ベン クロッカンテ、ペル ファヴォーレ",
+      "nuance": "ローマ風の薄焼きピッツァやパニーノ、ローストポテトを香ばしく仕上げてほしいときの気持ちいい一言。",
+      "casual": 1,
+      "alt": [
+        "La pizza ben cotta, per favore.",
+        "Bello croccante!"
+      ]
+    },
+    {
+      "id": "it-fstr-01",
+      "scene": "street",
+      "text": "Posso assaggiare questo gusto?",
+      "ja": "このフレーバー、少し味見してもいいですか？",
+      "textbook": "Potrei assaggiare un cucchiaino di questo gusto?",
+      "pronunciationTip": "ポッソ アッサッジャーレ クエスト グスト？",
+      "nuance": "イタリアのジェラテリアでは小さなスプーンで試食させてくれる店が多い。ピスタチオ（pistacchio）やストラッチャテッラを試してみよう！",
+      "casual": 1,
+      "alt": [
+        "Posso provare il pistacchio?",
+        "Si può assaggiare?"
+      ]
+    },
+    {
+      "id": "it-fstr-02",
+      "scene": "street",
+      "text": "Non troppo piccante, per favore.",
+      "ja": "あまり辛くしないでください。",
+      "textbook": "Per favore, non lo faccia troppo piccante.",
+      "pronunciationTip": "ノン トロッポ ピッカンテ、ペル ファヴォーレ",
+      "nuance": "南イタリアの唐辛子（peperoncino）を使った屋台料理やパニーノで辛さを抑えてほしいときの定番。",
+      "casual": 1,
+      "alt": [
+        "Senza peperoncino, per favore. (唐辛子なしで)",
+        "Solo un pizzico piccante. (ほんの少しだけ辛く)"
+      ]
+    },
+    {
+      "id": "it-fstr-03",
+      "scene": "street",
+      "text": "Un cono medio con due gusti, per favore.",
+      "ja": "中サイズのコーンで、ジェラートを2種類お願いします。",
+      "textbook": "Vorrei un cono di misura media con due gusti.",
+      "pronunciationTip": "ウン コーノ メディオ コン ドゥエ グスティ、ペル ファヴォーレ",
+      "nuance": "イタリアのジェラテリア必須フレーズ！カップなら una coppetta。生クリーム（panna）を無料で乗せてくれる店も多い！",
+      "casual": 1,
+      "alt": [
+        "Una coppetta piccola, per favore. (小カップで)",
+        "Con la panna, grazie! (生クリームのせで！)"
+      ]
+    },
+    {
+      "id": "it-fstr-04",
+      "scene": "street",
+      "text": "Cosa c'è dentro questo?",
+      "ja": "これ、中身は何が入っていますか？",
+      "textbook": "Quali ingredienti sono contenuti all'interno?",
+      "pronunciationTip": "コーザ チェ デントロ クエスト？",
+      "nuance": "ローマのライスコロッケ（supplì）やシチリアのアランチーニ、フォカッチャの具材を指さしながら聞く超実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Di che gusto è?",
+        "Che ripieno ha? (具材は何ですか？)"
+      ]
+    },
+    {
+      "id": "it-fstr-05",
+      "scene": "street",
+      "text": "È appena sfornata?",
+      "ja": "これ、今焼き上がったばかりですか？",
+      "textbook": "È stata appena tolta dal forno?",
+      "pronunciationTip": "エ アッペーナ スフォルナータ？",
+      "nuance": "forno（窯・オーブン）から出したばかりの焼きたてを指すイタリア語ならではの美味しい表現！切り売りピッツァやフォカッチャに。",
+      "casual": 1,
+      "alt": [
+        "È calda? (温かいですか？)",
+        "È fatta oggi? (今日作ったものですか？)"
+      ]
+    },
+    {
+      "id": "it-fstr-06",
+      "scene": "street",
+      "text": "Me ne dà due pezzi di questa?",
+      "ja": "これを2切れください。",
+      "textbook": "Potrebbe darmi due tranci di questa pizza?",
+      "pronunciationTip": "メ ネ ダ ドゥエ ペッツィ ディ クエスタ？",
+      "nuance": "ローマの切り売りピッツァ（pizza al taglio）はハサミで切って量り売りしてくれる！Un pezzo così（これくらいの大きさで）と手で示せば完璧。",
+      "casual": 1,
+      "alt": [
+        "Un pezzo piccolo così, grazie.",
+        "Due supplì, per favore. (スップリを2つ)"
+      ]
+    },
+    {
+      "id": "it-fstr-07",
+      "scene": "street",
+      "text": "Una focaccia con mortadella, per favore.",
+      "ja": "モルタデッラ（ボローニャソーセージ）のフォカッチャを1つ。",
+      "textbook": "Vorrei una focaccia farcita con mortadella.",
+      "pronunciationTip": "ウナ フォカッチャ コン モルタデッラ、ペル ファヴォーレ",
+      "nuance": "イタリアの街歩きグルメの王道！ローマでは薄い白ピッツァにモルタデッラを挟んだ pizza e mortazza が地元のソウル・フード。",
+      "casual": 1,
+      "alt": [
+        "Un panino col lampredotto! (フィレンツェ名物モツサンド)",
+        "Con tutto, per favore! (全部のせで！)"
+      ]
+    },
+    {
+      "id": "it-fstr-08",
+      "scene": "street",
+      "text": "Posso pagare con la carta?",
+      "ja": "カードで払えますか？",
+      "textbook": "Accettate pagamenti con carta di credito?",
+      "pronunciationTip": "ポッソ パガーレ コン ラ カルタ？",
+      "nuance": "イタリアでは法律で全店舗にカード決済（POS）対応が義務付けられているが、市場の露店などでは念のため確認すると安心。",
+      "casual": 1,
+      "alt": [
+        "Solo contanti? (現金のみですか？)",
+        "Bancomat va bene? (デビットカード大丈夫ですか？)"
+      ]
+    },
+    {
+      "id": "it-fstr-09",
+      "scene": "street",
+      "text": "Scusi, è in fila?",
+      "ja": "すみません、並んでいますか？",
+      "textbook": "Mi scusi, sta facendo la fila?",
+      "pronunciationTip": "スクーズィ、エ イン フィーラ？",
+      "nuance": "人気のジェラテリアや老舗パニーノ屋（フィレンツェなど）の前で列を確認するときの丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Chi è l'ultimo? (最後尾はどなたですか？)",
+        "Si paga prima alla cassa? (先にレジで払いますか？)"
+      ]
+    },
+    {
+      "id": "it-fstr-10",
+      "scene": "street",
+      "text": "Che profumo meraviglioso!",
+      "ja": "なんて素晴らしい香りなんだろう！",
+      "textbook": "Si sente un profumo davvero delizioso qui.",
+      "pronunciationTip": "ケ プロフーモ メラヴィリオーゾ！",
+      "nuance": "焼きたてのピッツァやトリュフ、焼き栗の香りに包まれて思わず出る陽気な一言。イタリア人は食べ物を褒められると本当に嬉しそうにする。",
+      "casual": 2,
+      "alt": [
+        "Mamma mia, che profumo!",
+        "Ha un aspetto fantastico! (見た目最高！)"
+      ]
+    },
+    {
+      "id": "it-fbar-01",
+      "scene": "bar",
+      "text": "Che birre avete alla spina?",
+      "ja": "樽生ビールは何がありますか？",
+      "textbook": "Quali birre alla spina sono disponibili oggi?",
+      "pronunciationTip": "ケ ビッレ アヴェーテ アッラ スピーナ？",
+      "nuance": "生ビールは birra alla spina。サイズは piccola（小・約200ml）か media（中・約400ml）で頼むのがイタリア流。",
+      "casual": 1,
+      "alt": [
+        "Una media bionda, per favore. (生ラガー中サイズ)",
+        "Avete birre artigianali? (クラフトビールありますか？)"
+      ]
+    },
+    {
+      "id": "it-fbar-02",
+      "scene": "bar",
+      "text": "Uno Spritz, per favore!",
+      "ja": "スプリッツを1杯お願いします！",
+      "textbook": "Vorrei ordinare un Aperol Spritz, per favore.",
+      "pronunciationTip": "ウノ スプリッツ、ペル ファヴォーレ！",
+      "nuance": "イタリアの夕方「アペリティーボ（aperitivo）」の象徴！プロセッコ＋アペロール＋炭酸水の鮮やかなオレンジ色のカクテル。苦め好きなら Campari Spritz。",
+      "casual": 1,
+      "alt": [
+        "Un Aperol Spritz, per favore.",
+        "Un Negroni, per favore. (イタリア定番ネグローニ)"
+      ]
+    },
+    {
+      "id": "it-fbar-03",
+      "scene": "bar",
+      "text": "Un calice di rosso della casa, per favore.",
+      "ja": "ハウスワインの赤をグラスで1杯ください。",
+      "textbook": "Vorrei un calice di vino rosso della casa.",
+      "pronunciationTip": "ウン カーリチェ ディ ロッソ デッラ カーザ、ペル ファヴォーレ",
+      "nuance": "ワイングラスは bicchiere より calice（カーリチェ）と言うとぐっと上品でネイティブっぽい！白なら bianco、泡なら Prosecco。",
+      "casual": 1,
+      "alt": [
+        "Un calice di bianco secco. (辛口白ワイン)",
+        "Cosa ci consiglia da abbinare? (料理に合うワインは？)"
+      ]
+    },
+    {
+      "id": "it-fbar-04",
+      "scene": "bar",
+      "text": "Liscio, senza ghiaccio, per favore.",
+      "ja": "ストレート（氷なし）でお願いします。",
+      "textbook": "Lo preferisco liscio e senza ghiaccio.",
+      "pronunciationTip": "リーショ、センツァ ギアッチョ、ペル ファヴォーレ",
+      "nuance": "イタリアの食後酒（digestivo）の定番、グラッパ（grappa）やアマーロ（amaro）をストレートで頼むときのスマートな表現。",
+      "casual": 1,
+      "alt": [
+        "Un limoncello freddo, per favore. (冷えたリモンチェッロ)",
+        "Una grappa liscia, grazie."
+      ]
+    },
+    {
+      "id": "it-fbar-05",
+      "scene": "bar",
+      "text": "Con ghiaccio e una fetta d'arancia.",
+      "ja": "ロックで、オレンジスライスを添えてください。",
+      "textbook": "Con cubetti di ghiaccio e una fettina di arancia, per favore.",
+      "pronunciationTip": "コン ギアッチョ エ ウナ フェッタ ダランチャ",
+      "nuance": "アマーロやカンパリ、ネグローニなどを香り豊かに楽しむときのバーの定番指定。",
+      "casual": 1,
+      "alt": [
+        "Con ghiaccio, per favore.",
+        "Con una scorza di limone. (レモンピール添えで)"
+      ]
+    },
+    {
+      "id": "it-fbar-06",
+      "scene": "bar",
+      "text": "Un altro uguale, per favore!",
+      "ja": "同じものをもう一杯お願いします！",
+      "textbook": "Potrei avere un altro bicchiere della stessa bevanda?",
+      "pronunciationTip": "ウン アルトロ ウグアーレ、ペル ファヴォーレ！",
+      "nuance": "グラスが空いたときにバーテンダーへ笑顔で頼む軽快なおかわりフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Facciamo il bis! (もう一杯おかわりしよう！)",
+        "Un altro giro, per favore! (全員分もう1ラウンド！)"
+      ]
+    },
+    {
+      "id": "it-fbar-07",
+      "scene": "bar",
+      "text": "L'aperitivo include anche qualcosa da mangiare?",
+      "ja": "アペリティーボには軽食（おつまみ）も付きますか？",
+      "textbook": "Il prezzo dell'aperitivo comprende anche gli stuzzichini?",
+      "pronunciationTip": "ラペリティーヴォ インクルーデ アンケ クアルコーザ ダ マンジャーレ？",
+      "nuance": "ミラノやローマの夕方のアペリティーボでは、ドリンク1杯の料金にオリーブやチップス、豪華なビュッフェまで付くお店も多い！",
+      "casual": 1,
+      "alt": [
+        "Possiamo fare l'aperitivo qui?",
+        "Paghiamo subito o alla fine? (先払いですか、後払いですか？)"
+      ]
+    },
+    {
+      "id": "it-fbar-08",
+      "scene": "bar",
+      "text": "Avete un aperitivo analcolico?",
+      "ja": "ノンアルコールのアペリティーボはありますか？",
+      "textbook": "Avete delle proposte analcoliche per l'aperitivo?",
+      "pronunciationTip": "アヴェーテ ウン アペリティーヴォ アナルコーリコ？",
+      "nuance": "イタリアではノンアルの定番 Crodino（クロディーノ）や Sanbittèr（サンビッテル）がどのバールにも必ず置いてある！",
+      "casual": 1,
+      "alt": [
+        "Un Crodino con ghiaccio, per favore.",
+        "Una birra analcolica, per favore."
+      ]
+    },
+    {
+      "id": "it-fbar-09",
+      "scene": "bar",
+      "text": "Questo giro lo offro io!",
+      "ja": "この一杯は私のおごりね！",
+      "textbook": "Questa consumazione è offerta da me.",
+      "pronunciationTip": "クエスト ジーロ ロ オッフロ イオ！",
+      "nuance": "offrire は「おごる」。イタリア人はおごり合うのが大好きなので、さらっと言えるとすごく粋！",
+      "casual": 2,
+      "alt": [
+        "Offro io stavolta!",
+        "La prossima è mia!"
+      ]
+    },
+    {
+      "id": "it-fbar-10",
+      "scene": "bar",
+      "text": "Cin cin! Alla salute!",
+      "ja": "乾杯！健康に！",
+      "textbook": "Brindiamo alla nostra salute e a questa splendida serata!",
+      "pronunciationTip": "チン チン！ アッラ サルーテ！",
+      "nuance": "イタリアの乾杯は Alla salute! または Salute!（Cin cin も一般的だが日本人は少し照れるかも）。相手の目を見てグラスを合わせるのがマナー。",
+      "casual": 2,
+      "alt": [
+        "Alla nostra! (私たちに乾杯！)",
+        "Salute! A una serata fantastica!"
+      ]
+    },
+    {
+      "id": "it-fdiet-01",
+      "scene": "dietary",
+      "text": "È senza glutine?",
+      "ja": "これはグルテンフリーですか？",
+      "textbook": "Questo piatto è preparato senza glutine?",
+      "pronunciationTip": "エ センツァ グルーティネ？",
+      "nuance": "実はイタリアは世界トップクラスのグルテンフリー先進国！多くのトラットリアに senza glutine のパスタやピッツァがある。",
+      "casual": 1,
+      "alt": [
+        "Avete pasta senza glutine?",
+        "Sono celiaco / celiaca. (グルテン不耐症です)"
+      ]
+    },
+    {
+      "id": "it-fdiet-02",
+      "scene": "dietary",
+      "text": "Contiene latticini questo piatto?",
+      "ja": "この料理に乳製品は入っていますか？",
+      "textbook": "Questo piatto contiene latte o derivati?",
+      "pronunciationTip": "コンティエーネ ラッティチーニ クエスト ピアット？",
+      "nuance": "チーズ（formaggio）や生クリーム（panna）、バター（burro）など乳製品全般は latticini。確認しておくと安心。",
+      "casual": 1,
+      "alt": [
+        "C'è formaggio o panna dentro?",
+        "È senza lattosio?"
+      ]
+    },
+    {
+      "id": "it-fdiet-03",
+      "scene": "dietary",
+      "text": "Senza formaggio, per favore.",
+      "ja": "チーズ抜きでお願いします。",
+      "textbook": "Potrebbe prepararlo senza formaggio, per favore?",
+      "pronunciationTip": "センツァ フォルマッジョ、ペル ファヴォーレ",
+      "nuance": "Senza 〜 は「〜抜きで」の万能表現。にんにく抜きなら senza aglio、パクチー抜きなら senza coriandolo。",
+      "casual": 1,
+      "alt": [
+        "Senza aglio, per favore. (にんにく抜きで)",
+        "Senza coriandolo, per favore. (パクチー抜きで)"
+      ]
+    },
+    {
+      "id": "it-fdiet-04",
+      "scene": "dietary",
+      "text": "Il condimento a parte, per favore.",
+      "ja": "ドレッシング（味付け）は別添えでお願いします。",
+      "textbook": "Potrebbe servire il condimento separatamente?",
+      "pronunciationTip": "イル コンディメント ア パルテ、ペル ファヴォーレ",
+      "nuance": "イタリアではサラダにはオリーブオイル・バルサミコ・塩がテーブルに置かれ自分でかけるのが基本だが、ソース別添えにしたいときに使える。",
+      "casual": 1,
+      "alt": [
+        "La salsa a parte, per favore.",
+        "Poco sale, per favore. (塩控えめで)"
+      ]
+    },
+    {
+      "id": "it-fdiet-05",
+      "scene": "dietary",
+      "text": "Sono intollerante al lattosio.",
+      "ja": "乳糖不耐症なんです。",
+      "textbook": "Soffro di intolleranza al lattosio.",
+      "pronunciationTip": "ソーノ イントッレランテ アル ラットーズィオ",
+      "nuance": "ジェラテリアでも乳製品不使用のフルーツ系シャーベット（sorbetto）やダークチョコを選んでくれるので、遠慮なく伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Avete gusti senza latte? (乳製品なしのジェラートは？)",
+        "Non posso mangiare latticini."
+      ]
+    },
+    {
+      "id": "it-fdiet-06",
+      "scene": "dietary",
+      "text": "Avete opzioni vegane?",
+      "ja": "ヴィーガン対応のメニューはありますか？",
+      "textbook": "Proponete piatti adatti a una dieta vegana?",
+      "pronunciationTip": "アヴェーテ オプツィオーニ ヴェガーネ？",
+      "nuance": "マリナーラピッツァ（トマト・にんにく・オレガノ）やアラビアータ、野菜のグリルなどイタリア料理は実はヴィーガン対応しやすい！",
+      "casual": 1,
+      "alt": [
+        "Avete piatti vegetariani?",
+        "Si può fare in versione vegana?"
+      ]
+    },
+    {
+      "id": "it-fdiet-07",
+      "scene": "dietary",
+      "text": "Sono allergico ai crostacei.",
+      "ja": "甲殻類アレルギーがあります。",
+      "textbook": "Ho un'allergia grave ai crostacei e ai molluschi.",
+      "pronunciationTip": "ソーノ アッレルジコ アイ クロスターチェイ（女性は allergica）",
+      "nuance": "エビ・カニは crostacei、貝類は molluschi / frutti di mare。魚介パスタが有名なイタリアではしっかり伝えて安全に楽しもう。",
+      "casual": 1,
+      "alt": [
+        "Non posso mangiare frutti di mare.",
+        "C'è pesce nel sugo? (ソースに魚介は入っていますか？)"
+      ]
+    },
+    {
+      "id": "it-fdiet-08",
+      "scene": "dietary",
+      "text": "Senza zuccheri aggiunti, per favore.",
+      "ja": "砂糖は加えないでください。",
+      "textbook": "Lo preferisco senza l'aggiunta di zuccheri.",
+      "pronunciationTip": "センツァ ズッケリ アッジュンティ、ペル ファヴォーレ",
+      "nuance": "生搾りオレンジジュース（spremuta）やフルーツスムージーを素材そのままの味で楽しみたいときに。",
+      "casual": 1,
+      "alt": [
+        "Al naturale, senza zucchero.",
+        "Senza sciroppo, grazie."
+      ]
+    },
+    {
+      "id": "it-fdiet-09",
+      "scene": "dietary",
+      "text": "Ci sono noci o arachidi dentro?",
+      "ja": "ナッツやピーナッツは入っていますか？",
+      "textbook": "Questo piatto contiene frutta a guscio o arachidi?",
+      "pronunciationTip": "チ ソーノ ノーチ オ アラーキディ デントロ？",
+      "nuance": "ジェノヴェーゼ（松の実 pinoli）やピスタチオ（pistacchio）、ヘーゼルナッツ（nocciole）が多いイタリアではナッツ確認が超重要！",
+      "casual": 1,
+      "alt": [
+        "Sono allergico alla frutta secca.",
+        "Ci sono pinoli nel pesto?"
+      ]
+    },
+    {
+      "id": "it-fdiet-10",
+      "scene": "dietary",
+      "text": "Si può fare senza maiale?",
+      "ja": "豚肉なしにできますか？",
+      "textbook": "Sarebbe possibile preparare questo piatto senza carne di maiale?",
+      "pronunciationTip": "シ プオ ファーレ センツァ マイアーレ？",
+      "nuance": "パンチェッタ（pancetta）やグアンチャーレ、生ハム（prosciutto）を多用するイタリア料理で豚肉を避けたいときの必須表現。",
+      "casual": 1,
+      "alt": [
+        "Senza prosciutto, per favore.",
+        "Non mangio carne di maiale."
+      ]
+    },
+    {
+      "id": "it-ftast-01",
+      "scene": "taste",
+      "text": "Si scioglie in bocca!",
+      "ja": "口の中でとろける！",
+      "textbook": "È così tenero che si scioglie letteralmente in bocca.",
+      "pronunciationTip": "シ ショーリエ イン ボッカ！",
+      "nuance": "極上の生ハムやティラミス、ブッラータチーズを食べたときのイタリア語王道リアクション！",
+      "casual": 2,
+      "alt": [
+        "È morbidissimo! (めちゃくちゃ柔らかい！)",
+        "Che bontà! (なんて美味しいの！)"
+      ]
+    },
+    {
+      "id": "it-ftast-02",
+      "scene": "taste",
+      "text": "È dolce al punto giusto.",
+      "ja": "ちょうどいい甘さだね。",
+      "textbook": "Il grado di dolcezza è perfettamente equilibrato.",
+      "pronunciationTip": "エ ドルチェ アル プント ジュスト",
+      "nuance": "al punto giusto は「ちょうど完璧な加減」。ティラミスやパンナコッタ、ジェラートを褒めるときにぴったり。",
+      "casual": 1,
+      "alt": [
+        "Non è troppo dolce, perfetto!",
+        "Equilibratissimo!"
+      ]
+    },
+    {
+      "id": "it-ftast-03",
+      "scene": "taste",
+      "text": "È squisito! Da perdere la testa!",
+      "ja": "絶品！頭がおかしくなりそうなくらい美味しい！",
+      "textbook": "Questo piatto è davvero squisito e straordinario.",
+      "pronunciationTip": "エ スクィズィート！ ダ ペルデレ ラ テスタ！",
+      "nuance": "squisito はイタリア語で最上級の「絶品」。さらに「Mamma mia, che buono!（うわぁ、おいしすぎ！）」とジェスチャー付きで言えば完璧！",
+      "casual": 2,
+      "alt": [
+        "Mamma mia, che buono!",
+        "È una delizia! (至福の味！)"
+      ]
+    },
+    {
+      "id": "it-ftast-04",
+      "scene": "taste",
+      "text": "Croccante fuori e morbido dentro!",
+      "ja": "外はカリカリ、中はふわふわ！",
+      "textbook": "Ha una consistenza croccante all'esterno e soffice all'interno.",
+      "pronunciationTip": "クロッカンテ フオーリ エ モルビド デントロ！",
+      "nuance": "薪窯で焼いたナポリピッツァの縁（コルニチョーネ）やフォカッチャ、揚げたてスップリにぴったりの食レポ。",
+      "casual": 2,
+      "alt": [
+        "Che bella croccantezza!",
+        "Soffice e leggero! (ふわっと軽い！)"
+      ]
+    },
+    {
+      "id": "it-ftast-05",
+      "scene": "taste",
+      "text": "Potrei mangiarlo tutti i giorni!",
+      "ja": "これ毎日でも食べられるわ！",
+      "textbook": "È talmente buono che lo mangerei ogni singolo giorno.",
+      "pronunciationTip": "ポトレイ マンジャールロ トゥッティ イ ジョルニ！",
+      "nuance": "シンプルなトマトパスタやジェラートに感動したとき、心から口をつく素直な褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Non mi stanco mai di questo!",
+        "Ne vorrei un altro piatto! (もう一皿食べたい！)"
+      ]
+    },
+    {
+      "id": "it-ftast-06",
+      "scene": "taste",
+      "text": "È un po' pesante per me, ma buonissimo.",
+      "ja": "私にはちょっと濃厚だけど、めちゃくちゃ美味しい！",
+      "textbook": "Risulta leggermente ricco per me, tuttavia è squisito.",
+      "pronunciationTip": "エ ウン ポ ペザンテ ペル メ、マ ブオニッシモ",
+      "nuance": "チーズたっぷりのラザニアやカルボナーラの濃厚さを、ポジティブに伝える自然な表現。",
+      "casual": 1,
+      "alt": [
+        "È molto ricco e cremoso!",
+        "Che sapore intenso! (濃厚な味わい！)"
+      ]
+    },
+    {
+      "id": "it-ftast-07",
+      "scene": "taste",
+      "text": "Ha un bel tocco piccante!",
+      "ja": "ピリッといい感じに辛さが効いてるね！",
+      "textbook": "Presenta una piacevole nota piccante.",
+      "pronunciationTip": "ア ウン ベル トッコ ピッカンテ！",
+      "nuance": "ペンネ・アラビアータやペペロンチーノ、カラブリア風サラミ（ンドゥイヤ）の刺激を褒めるときの粋な表現。",
+      "casual": 2,
+      "alt": [
+        "Giusto quel pizzico di peperoncino!",
+        "Saporitissimo! (旨味たっぷり！)"
+      ]
+    },
+    {
+      "id": "it-ftast-08",
+      "scene": "taste",
+      "text": "Si sente che è freschissimo!",
+      "ja": "すっごく新鮮なのがわかる！",
+      "textbook": "Si percepisce chiaramente la freschezza degli ingredienti.",
+      "pronunciationTip": "シ センテ ケ エ フレスキッシモ！",
+      "nuance": "モッツァレラチーズやカプレーゼ、港町の魚介料理を食べて素材の鮮度に感動したときの定番リアクション。",
+      "casual": 1,
+      "alt": [
+        "Che ingredienti freschi!",
+        "Leggero e freschissimo!"
+      ]
+    },
+    {
+      "id": "it-ftast-09",
+      "scene": "taste",
+      "text": "Non riesco a smettere di mangiarlo!",
+      "ja": "美味しすぎて食べる手が止まらない！",
+      "textbook": "È così gustoso che non riesco proprio a fermarmi.",
+      "pronunciationTip": "ノン リエスコ ア ズメッテレ ディ マンジャールロ！",
+      "nuance": "ピスタチオのジェラートやフォカッチャ、カンノーリに完全にハマったときのリアルな一言。",
+      "casual": 2,
+      "alt": [
+        "Crea dipendenza! (中毒性ある！)",
+        "Uno tira l'altro! (1つ食べたら次々止まらない！)"
+      ]
+    },
+    {
+      "id": "it-ftast-10",
+      "scene": "taste",
+      "text": "Il miglior pasto di tutto il viaggio!",
+      "ja": "今回の旅で一番おいしい食事だよ！",
+      "textbook": "Questo è stato il miglior pasto dell'intero viaggio.",
+      "pronunciationTip": "イル ミリョール パスト ディ トゥット イル ヴィアッジョ！",
+      "nuance": "大当たりのトラットリアで感動したときの最高の褒め言葉。家族経営のお店で言えば大喜びしてくれること間違いなし！",
+      "casual": 1,
+      "alt": [
+        "Ne è valsa davvero la pena! (来た甲斐があった！)",
+        "Una vera meraviglia!"
+      ]
+    },
+    {
+      "id": "it-fchk-01",
+      "scene": "checkout",
+      "text": "Il conto, per favore.",
+      "ja": "お会計をお願いします。",
+      "textbook": "Potrebbe portarci il conto, per favore?",
+      "pronunciationTip": "イル コント、ペル ファヴォーレ",
+      "nuance": "イタリアのレストラン会計の絶対定番！なおイタリアでは店員さんは呼ぶまで伝票を持ってこないので、自分から声をかけよう。",
+      "casual": 1,
+      "alt": [
+        "Possiamo avere il conto?",
+        "Scusi, il conto quando può!"
+      ]
+    },
+    {
+      "id": "it-fchk-02",
+      "scene": "checkout",
+      "text": "Possiamo pagare separatamente?",
+      "ja": "別々にお会計できますか？",
+      "textbook": "Sarebbe possibile effettuare pagamenti separati?",
+      "pronunciationTip": "ポッシアーモ パガーレ セパラタメンテ？",
+      "nuance": "友達と割り勘や個別払いをしたいときの定番フレーズ。均等割りなら Facciamo alla romana（ローマ流＝割り勘にしよう）という面白い表現も！",
+      "casual": 1,
+      "alt": [
+        "Facciamo alla romana! (割り勘にしよう！)",
+        "Paghiamo diviso due."
+      ]
+    },
+    {
+      "id": "it-fchk-03",
+      "scene": "checkout",
+      "text": "Il coperto è incluso?",
+      "ja": "コペルト（席料・パン代）は含まれていますか？",
+      "textbook": "Il costo del coperto e del servizio è già compreso?",
+      "pronunciationTip": "イル コペルト エ インクルーゾ？",
+      "nuance": "イタリア特有の席料が coperto（1人2〜4ユーロ前後）。基本チップは不要だが、満足したら小銭を置くとスマート。",
+      "casual": 1,
+      "alt": [
+        "Il servizio è incluso?",
+        "Tenga pure il resto. (お釣りは取っておいてください)"
+      ]
+    },
+    {
+      "id": "it-fchk-04",
+      "scene": "checkout",
+      "text": "Me lo può impacchettare da portare via?",
+      "ja": "食べ残しを持ち帰り用に包んでもらえますか？",
+      "textbook": "Potrebbe confezionare gli avanzi per portarli via?",
+      "pronunciationTip": "メ ロ プオ インパッケッターレ ダ ポルターレ ヴィーア？",
+      "nuance": "ピッツァやドルチェを食べきれなかったときに包んでもらう丁寧な表現。イタリアでも最近は普通に持ち帰りできる。",
+      "casual": 1,
+      "alt": [
+        "Posso portare via il resto?",
+        "Ha una scatola per la pizza? (ピッツァの箱ありますか？)"
+      ]
+    },
+    {
+      "id": "it-fchk-05",
+      "scene": "checkout",
+      "text": "Posso pagare contactless?",
+      "ja": "タッチ決済で払えますか？",
+      "textbook": "Posso effettuare il pagamento con carta contactless?",
+      "pronunciationTip": "ポッソ パガーレ コンタクトレス？",
+      "nuance": "イタリアでもタッチ決済（contactless）が広く普及。レジで払うお店と席で払うお店があるので「Pago qui o alla cassa?」も便利。",
+      "casual": 1,
+      "alt": [
+        "Si paga alla cassa? (レジで払いますか？)",
+        "Con la carta, per favore."
+      ]
+    },
+    {
+      "id": "it-fchk-06",
+      "scene": "checkout",
+      "text": "Tutto era squisito, grazie mille!",
+      "ja": "どれも絶品でした、本当にありがとう！",
+      "textbook": "Ogni portata era eccellente, la ringrazio molto.",
+      "pronunciationTip": "トゥット エーラ スクィズィート、グラッツィエ ミッレ！",
+      "nuance": "「ごちそうさまでした」に一番近いイタリア語の温かい感謝。笑顔で言えば陽気な店員さんから「Grazie a voi!（こちらこそ！）」と返ってくる。",
+      "casual": 1,
+      "alt": [
+        "Abbiamo mangiato benissimo, grazie!",
+        "Tutto buonissimo, grazie!"
+      ]
+    },
+    {
+      "id": "it-fchk-07",
+      "scene": "checkout",
+      "text": "Complimenti allo chef!",
+      "ja": "シェフに最高だったとお伝えください！",
+      "textbook": "Faccia i nostri più sinceri complimenti allo chef.",
+      "pronunciationTip": "コンプリメンティ アッロ シェフ！",
+      "nuance": "食を愛する国イタリアで一番喜ばれる決めゼリフ。キッチンに向かって言うとシェフが顔を出してくれることも！",
+      "casual": 1,
+      "alt": [
+        "Complimenti alla cucina!",
+        "Davvero bravissimi!"
+      ]
+    },
+    {
+      "id": "it-fchk-08",
+      "scene": "checkout",
+      "text": "Torneremo sicuramente!",
+      "ja": "また絶対来ますね！",
+      "textbook": "Torneremo senza dubbio a trovarvi.",
+      "pronunciationTip": "トルネレーモ シクラメンテ！",
+      "nuance": "お気に入りのトラットリアやバールを出るときの一言。温かいイタリア流の別れ際を演出できる。",
+      "casual": 1,
+      "alt": [
+        "A presto! (またすぐ来ます！)",
+        "Ci rivediamo presto!"
+      ]
+    },
+    {
+      "id": "it-fchk-09",
+      "scene": "checkout",
+      "text": "C'è sempre spazio per il dolce!",
+      "ja": "デザートはいつでも別腹だよ！",
+      "textbook": "Rimane sempre un po' di spazio per il dessert.",
+      "pronunciationTip": "チェ センプレ スパッツィオ ペル イル ドルチェ！",
+      "nuance": "お腹いっぱいでもティラミスやパンナコッタ、カンノーリを前に思わず言いたくなる定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Un tiramisù ce la facciamo! (ティラミスならいける！)",
+        "Vediamo i dolci?"
+      ]
+    },
+    {
+      "id": "it-fchk-10",
+      "scene": "checkout",
+      "text": "Grazie per la gentilezza, buona serata!",
+      "ja": "親切にしてくれてありがとう、良い夜を！",
+      "textbook": "La ringrazio per la squisita cortesia, buona serata.",
+      "pronunciationTip": "グラッツィエ ペル ラ ジェンティレッツァ、ブオナ セラータ！",
+      "nuance": "昼なら buona giornata、夜なら buona serata を添えて店を出るのがイタリア流の美しいマナー。",
+      "casual": 1,
+      "alt": [
+        "Grazie di tutto, buona giornata!",
+        "Arrivederci, grazie mille!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "チェックイン・入国審査・乗継・荷物トラブルまでリスボン・ポルトの空港で即役立つ表現"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "タクシー・メトロ・comboio（電車）・autocarro（バス）の移動をスムーズにこなす表現"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、pequeno-almoço（朝食）・部屋のトラブル対応まで頼れる表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "レストランやタスカでの席案内・ementa（メニュー）・アレルギー伝達をスマートにこなす表現"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "試着・サイズ確認・免税（Tax Free）手続き・返品交換まで安心のポルトガル買い物表現"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "世界遺産や美術館でのチケット購入・待ち時間・営業時間・写真撮影の定番"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・薬局での相談・受診と保険まで体調不良時のサバイバル表現"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・決済エラー・112緊急通報など万が一のときに命を守るフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "pt-pt-air-01",
+      "scene": "airport",
+      "text": "Olá, queria fazer o check-in, se faz favor.",
+      "ja": "こんにちは、チェックインをお願いします",
+      "textbook": "Gostaria de efetuar o registo de embarque, por favor.",
+      "pronunciationTip": "オラー、キリーア ファゼール ウ チェッキン、ス ファシュ ファヴォール（語末のz/sはシュ）",
+      "nuance": "ポルトガルでは「se faz favor（ス ファシュ ファヴォール）」が por favor と並んで超頻出の丁寧表現。",
+      "casual": 1,
+      "alt": [
+        "Queria despachar esta mala. (このスーツケースを預けたいです)",
+        "Posso fazer o check-in aqui? (ここでチェックインできますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-air-02",
+      "scene": "airport",
+      "text": "Lugar à janela, se for possível.",
+      "ja": "できれば窓側の席でお願いします",
+      "textbook": "Preferia um lugar junto à janela, caso exista disponibilidade.",
+      "pronunciationTip": "ルガール ア ジャネーラ、ス フォル ポシーヴェル（語末のlはル）",
+      "nuance": "欧州ポルトガル語では座席は lugar が自然。通路側なら lugar de corredor（コッフドール）。",
+      "casual": 1,
+      "alt": [
+        "Pode dar-me um lugar à janela? (窓側の席にしてもらえますか？)",
+        "Lugar de corredor, se faz favor. (通路側でお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-air-03",
+      "scene": "airport",
+      "text": "Venho em turismo.",
+      "ja": "観光で来ました",
+      "textbook": "O objetivo da minha visita é o turismo.",
+      "pronunciationTip": "ヴェーニュ エン トゥリジュム（sはジュ、語末のoはウ）",
+      "nuance": "リスボン空港の入国審査で目的を聞かれたときの簡潔な答え方。仕事なら em trabalho。",
+      "casual": 1,
+      "alt": [
+        "Estou cá de férias. (休暇でこちらに来ています)",
+        "Venho em trabalho. (仕事で来ました)"
+      ]
+    },
+    {
+      "id": "pt-pt-air-04",
+      "scene": "airport",
+      "text": "Vou ficar cinco dias.",
+      "ja": "5日間滞在します",
+      "textbook": "Permanecerei em Portugal durante cinco dias.",
+      "pronunciationTip": "ヴォウ フィカール シンク ディーアシュ（語末のoはウ、sはシュ、diはジではなくディ）",
+      "nuance": "滞在日数を聞かれたときの定番回答。1週間なら uma semana。",
+      "casual": 1,
+      "alt": [
+        "Cerca de uma semana. (だいたい1週間です)",
+        "Apenas cinco dias. (5日間だけです)"
+      ]
+    },
+    {
+      "id": "pt-pt-air-05",
+      "scene": "airport",
+      "text": "Onde fica a recolha de bagagem?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Onde posso levantar a minha bagagem de porão?",
+      "pronunciationTip": "オンドゥ フィカ ア フコーリャ ドゥ バガージェイン？（deはドゥ）",
+      "nuance": "ポルトガルの空港表示は「Recolha de Bagagem」（ブラジルの retirada との違い！）。",
+      "casual": 1,
+      "alt": [
+        "Onde levanto a minha mala? (スーツケースはどこで受け取りますか？)",
+        "Qual é o tapete da minha bagagem? (荷物のターンテーブルは何番ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-air-06",
+      "scene": "airport",
+      "text": "Qual é a porta do meu voo?",
+      "ja": "私の便は何番ゲートですか？",
+      "textbook": "De qual porta de embarque parte o meu voo?",
+      "pronunciationTip": "クアル エ ア ポルタ ドゥ メウ ヴォーウ？",
+      "nuance": "ポルトガルの空港では搭乗ゲートは porta de embarque（ブラジルの portão との違い！）。",
+      "casual": 1,
+      "alt": [
+        "Onde fica a porta doze? (12番ゲートはどこですか？)",
+        "De que porta sai este voo? (この便は何番ゲートから出ますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-air-07",
+      "scene": "airport",
+      "text": "Tenho um voo de ligação.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "Tenho de apanhar um voo de ligação.",
+      "pronunciationTip": "テーニュ ウン ヴォーウ ドゥ リガサゥン",
+      "nuance": "欧州ポルトガル語では乗り継ぎは voo de ligação（ブラジルの conexão との違い！）。",
+      "casual": 1,
+      "alt": [
+        "Estou em trânsito. (乗り継ぎ中です)",
+        "Onde é a zona de ligações? (乗り継ぎエリアはどこですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-air-08",
+      "scene": "airport",
+      "text": "O meu voo atrasou-se.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "O meu voo sofreu um atraso.",
+      "pronunciationTip": "ウ メウ ヴォーウ アトラゾウス（語末のseはス）",
+      "nuance": "再帰代名詞を動詞の後ろにハイフンで繋ぐのが欧州ポルトガル語らしい自然な形。欠航は foi cancelado。",
+      "casual": 1,
+      "alt": [
+        "O meu voo está atrasado. (私の便が遅れています)",
+        "O meu voo foi cancelado. (便が欠航になりました)"
+      ]
+    },
+    {
+      "id": "pt-pt-air-09",
+      "scene": "airport",
+      "text": "A minha mala não apareceu.",
+      "ja": "荷物が出てきませんでした",
+      "textbook": "A minha bagagem não chegou ao tapete rolante.",
+      "pronunciationTip": "ア ミーニャ マーラ ナゥン アパレスウ",
+      "nuance": "ターンテーブルで荷物が見つからないとき、手荷物カウンターでそのまま伝えられる自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Não encontro a minha mala. (スーツケースが見つかりません)",
+        "A minha bagagem perdeu-se. (荷物が紛失しました)"
+      ]
+    },
+    {
+      "id": "pt-pt-air-10",
+      "scene": "airport",
+      "text": "Há Wi-Fi gratuito aqui?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Este aeroporto disponibiliza rede Wi-Fi sem custos?",
+      "pronunciationTip": "アー ワイファイ グラトゥイートゥ アキ？（語末のoはウ）",
+      "nuance": "存在を尋ねるとき欧州ポルトガル語では「Há〜?（アー〜？）」を使うのが王道（ブラジルは Tem〜?）。",
+      "casual": 1,
+      "alt": [
+        "Como me ligo ao Wi-Fi? (Wi-Fiにはどうやって繋ぎますか？)",
+        "Têm Wi-Fi grátis aqui? (ここに無料Wi-Fiはありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-trn-01",
+      "scene": "transit",
+      "text": "Para esta morada, se faz favor.",
+      "ja": "この住所までお願いします",
+      "textbook": "Por favor, leve-me a esta morada.",
+      "pronunciationTip": "パラ エシュタ ムラーダ、ス ファシュ ファヴォール（stはシュト）",
+      "nuance": "欧州ポルトガル語では住所は morada（ブラジルの endereço との違い！）。スマホ画面を見せながら言おう。",
+      "casual": 1,
+      "alt": [
+        "Pode levar-me a esta morada? (この住所まで連れて行ってもらえますか？)",
+        "Para este hotel, se faz favor. (このホテルまでお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-trn-02",
+      "scene": "transit",
+      "text": "Pode deixar-me aqui, se faz favor?",
+      "ja": "ここで降ろしてもらえますか？",
+      "textbook": "Poderia imobilizar o táxi neste local para eu sair?",
+      "pronunciationTip": "ポドゥ デイシャルム アキ、ス ファシュ ファヴォール？（deはドゥ、meは後ろに付く）",
+      "nuance": "代名詞を動詞の後ろに置く（deixar-me）のが欧州ポルトガル語の基本語順！タクシーやBoltで頻出。",
+      "casual": 1,
+      "alt": [
+        "Aqui está ótimo, obrigado! (ここでバッチリです、ありがとう！)",
+        "Pode parar aqui? (ここで停めてもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-trn-03",
+      "scene": "transit",
+      "text": "Este comboio vai para o centro?",
+      "ja": "この電車は中心街に行きますか？",
+      "textbook": "Este comboio tem como destino o centro da cidade?",
+      "pronunciationTip": "エシュトゥ コンボイウ ヴァイ パラ ウ セントゥル？",
+      "nuance": "ポルトガルでは電車は comboio（ブラジルの trem ではない！）。バスなら autocarro、路面電車は elétrico。",
+      "casual": 1,
+      "alt": [
+        "Este autocarro vai para a Baixa? (このバスはバイシャ地区に行きますか？)",
+        "Este elétrico passa no castelo? (この路面電車はお城を通りますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-trn-04",
+      "scene": "transit",
+      "text": "Que linha devo apanhar?",
+      "ja": "どの路線に乗ればいいですか？",
+      "textbook": "Qual é a linha de metro que devo utilizar?",
+      "pronunciationTip": "ク リーニャ デーヴ アパニャール？",
+      "nuance": "乗り物に「乗る」は欧州ポルトガル語では apanhar（ブラジルは pegar）。リスボンのメトロは色分け（Linha Azulなど）で分かりやすい。",
+      "casual": 1,
+      "alt": [
+        "Qual é o comboio que devo apanhar? (どの電車に乗ればいいですか？)",
+        "Qual é a linha para o aeroporto? (空港行きは何線ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-trn-05",
+      "scene": "transit",
+      "text": "Onde tenho de trocar de linha?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "Em que estação devo efetuar o transbordo?",
+      "pronunciationTip": "オンドゥ テーニュ ドゥ トゥロカール ドゥ リーニャ？",
+      "nuance": "「〜しなければならない」は欧州では ter de（ブラジルは ter que）。メトロや電車の乗り換え確認に即使える。",
+      "casual": 1,
+      "alt": [
+        "Onde mudo de comboio? (どこで電車を乗り換えますか？)",
+        "Tenho de fazer transbordo? (乗り換えが必要ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-trn-06",
+      "scene": "transit",
+      "text": "É aqui que tenho de sair?",
+      "ja": "ここで合っていますか？（ここで降りますか？）",
+      "textbook": "Esta é a paragem correta para sair?",
+      "pronunciationTip": "エ アキ ク テーニュ ドゥ サイール？",
+      "nuance": "ポルトガルではバス停・停留所は paragem（ブラジルは ponto）。降りる直前の確認に超便利。",
+      "casual": 1,
+      "alt": [
+        "É esta a paragem certa? (ここが合っている停留所ですか？)",
+        "A próxima paragem é a minha? (次が私の降りる停留所ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-trn-07",
+      "scene": "transit",
+      "text": "Dá para ir a pé daqui?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "É possível deslocar-me a pé a partir daqui?",
+      "pronunciationTip": "ダ パラ イール ア ペ ダキ？",
+      "nuance": "リスボンは坂道が多いので、歩く前に距離や坂のキツさを確認しておくと安心！",
+      "casual": 2,
+      "alt": [
+        "É muito longe a pé? (歩いてすごく遠いですか？)",
+        "Consigo ir a pé? (歩いて行けますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-trn-08",
+      "scene": "transit",
+      "text": "Pode indicar-me a direção?",
+      "ja": "どちらの方向か教えてもらえますか？",
+      "textbook": "Poderia indicar-me qual o caminho correto a seguir?",
+      "pronunciationTip": "ポドゥ インディカルム ア ディレサゥン？（diはディ、meは後ろ）",
+      "nuance": "旧市街の入り組んだ路地で方向がわからなくなったときに役立つ丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Para que lado fica? (どっちの方向ですか？)",
+        "Estou a ir na direção certa? (合っている方向に行っていますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-trn-09",
+      "scene": "transit",
+      "text": "De quanto em quanto tempo passa o autocarro?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "Qual é a frequência dos autocarros nesta paragem?",
+      "pronunciationTip": "ドゥ クアントゥ エン クアントゥ テンプ パッサ ウ アウトカッフ？",
+      "nuance": "欧州ポルトガル語の代表語彙 autocarro（バス）！ブラジルの ônibus としっかり使い分けよう。",
+      "casual": 1,
+      "alt": [
+        "Quando passa o próximo autocarro? (次のバスはいつ来ますか？)",
+        "Falta muito para o próximo comboio? (次の電車まで長く待ちますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-trn-10",
+      "scene": "transit",
+      "text": "Tenho de comprar o bilhete antes?",
+      "ja": "先に切符を買う必要がありますか？",
+      "textbook": "É obrigatório adquirir o título de transporte antes de entrar?",
+      "pronunciationTip": "テーニュ ドゥ コンプラール ウ ビリェトゥ アンティシュ？",
+      "nuance": "リスボンの Navegante カードや券売機で買うべきか、車内で買えるか確認するときの定番。",
+      "casual": 1,
+      "alt": [
+        "Onde compro o bilhete? (切符はどこで買えますか？)",
+        "Posso pagar no autocarro? (バスの中で払えますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-htl-01",
+      "scene": "hotel",
+      "text": "Tenho uma reserva.",
+      "ja": "予約しています",
+      "textbook": "Efetuei uma reserva neste estabelecimento.",
+      "pronunciationTip": "テーニュ ウマ フゼルヴァ（語頭のrは喉の奥のハ行）",
+      "nuance": "ポルトガルのホテルフロントで最初に言う基本フレーズ。主語の Eu は省くのが自然。",
+      "casual": 1,
+      "alt": [
+        "Queria fazer o check-in, tenho reserva. (チェックインをお願いします、予約しています)",
+        "Reservei um quarto online. (オンラインで部屋を予約しました)"
+      ]
+    },
+    {
+      "id": "pt-pt-htl-02",
+      "scene": "hotel",
+      "text": "Posso deixar aqui as minhas malas?",
+      "ja": "ここに荷物を預けられますか？",
+      "textbook": "Poderia guardar a minha bagagem na receção?",
+      "pronunciationTip": "ポッス デイシャール アキ アジュ ミーニャシュ マーラシュ？（sはシュ/ジュ）",
+      "nuance": "チェックイン前後に荷物を預けて街歩きしたいときの鉄板フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Podem guardar a minha mala? (荷物を預かってもらえますか？)",
+        "Têm sala de bagagens? (荷物預かり部屋はありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-htl-03",
+      "scene": "hotel",
+      "text": "A que horas é o check-out?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "Qual é a hora limite para o check-out?",
+      "pronunciationTip": "ア ク オーラシュ エ ウ チェッカウトゥ？",
+      "nuance": "ポルトガルでは「何時に」は前置詞 a を付けて A que horas〜? と言うのが自然（ブラジルは Que horas〜?）。",
+      "casual": 1,
+      "alt": [
+        "Até que horas posso fazer o check-out? (何時までチェックアウトできますか？)",
+        "A que horas é o pequeno-almoço? (朝食は何時ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-htl-04",
+      "scene": "hotel",
+      "text": "Qual é a palavra-passe do Wi-Fi?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Poderia fornecer-me a palavra-passe de acesso à internet?",
+      "pronunciationTip": "クアル エ ア パラーヴラ パッス ドゥ ワイファイ？",
+      "nuance": "欧州ポルトガル語ではパスワードは palavra-passe や código（ブラジルは senha）。英語の password も通じる。",
+      "casual": 2,
+      "alt": [
+        "Qual é o código do Wi-Fi? (Wi-Fiのコードは何ですか？)",
+        "Pode apontar a palavra-passe? (パスワードをメモしてもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-htl-05",
+      "scene": "hotel",
+      "text": "É possível fazer late check-out?",
+      "ja": "レイトチェックアウトはできますか？",
+      "textbook": "Seria possível prolongar o horário do check-out?",
+      "pronunciationTip": "エ ポシーヴェル ファゼール レイトゥ チェッカウトゥ？",
+      "nuance": "フロントで遅めのチェックアウトを相談する丁寧な表現。",
+      "casual": 1,
+      "alt": [
+        "Posso fazer o check-out mais tarde? (遅めにチェックアウトできますか？)",
+        "Posso ficar mais uma hora no quarto? (もう1時間部屋にいられますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-htl-06",
+      "scene": "hotel",
+      "text": "O cartão do meu quarto não está a funcionar.",
+      "ja": "カードキーが使えません",
+      "textbook": "O cartão de acesso do meu quarto não abre a porta.",
+      "pronunciationTip": "ウ カルタゥン ドゥ メウ クアルトゥ ナゥン シュター ア フンシオナール",
+      "nuance": "欧州ポルトガル語の進行形は「estar a + 不定詞（está a funcionar）」！ブラジルとの決定的な文法差。",
+      "casual": 1,
+      "alt": [
+        "A chave do quarto não abre. (部屋の鍵が開きません)",
+        "Pode reativar o meu cartão? (カードを再設定してもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-htl-07",
+      "scene": "hotel",
+      "text": "Não está a sair água quente.",
+      "ja": "お湯が出ません",
+      "textbook": "O duche do meu quarto não tem água quente.",
+      "pronunciationTip": "ナゥン シュター ア サイール アーグア ケントゥ（teはトゥ）",
+      "nuance": "エアコンなら O ar condicionado não está a funcionar. に変えるだけ。フロントですぐ対応してもらえる。",
+      "casual": 1,
+      "alt": [
+        "Não há água quente no quarto. (部屋にお湯がありません)",
+        "O ar condicionado não está a funcionar. (エアコンが動きません)"
+      ]
+    },
+    {
+      "id": "pt-pt-htl-08",
+      "scene": "hotel",
+      "text": "Pode trazer-me mais toalhas, se faz favor?",
+      "ja": "タオルを追加でもらえますか？",
+      "textbook": "Poderia disponibilizar toalhas adicionais para o quarto?",
+      "pronunciationTip": "ポドゥ トゥラゼルム マイシュ トゥアーリャシュ、ス ファシュ ファヴォール？",
+      "nuance": "枕なら almofada（ブラジルの travesseiro との違い！）、毛布なら cobertor に変えればOK。",
+      "casual": 1,
+      "alt": [
+        "Podem enviar mais duas toalhas? (タオルをあと2枚送ってもらえますか？)",
+        "Pode trazer-me mais uma almofada? (枕をもう一つもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-htl-09",
+      "scene": "hotel",
+      "text": "O pequeno-almoço está incluído?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "O pequeno-almoço encontra-se incluído na tarifa?",
+      "pronunciationTip": "ウ プケーヌ アルモース シュター インクルイードゥ？",
+      "nuance": "欧州ポルトガル語を代表する語彙 pequeno-almoço（朝食）！ブラジルの café da manhã と区別して覚えよう。",
+      "casual": 1,
+      "alt": [
+        "Já inclui o pequeno-almoço? (もう朝食は含まれていますか？)",
+        "Onde é servido o pequeno-almoço? (朝食はどこで食べられますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-htl-10",
+      "scene": "hotel",
+      "text": "Pode chamar-me um táxi, se faz favor?",
+      "ja": "タクシーを呼んでもらえますか？",
+      "textbook": "Poderia solicitar um táxi para mim, por favor?",
+      "pronunciationTip": "ポドゥ シャマルム ウン タクシ、ス ファシュ ファヴォール？",
+      "nuance": "chamar-me（私のために呼ぶ）のハイフン語順が欧州流。空港行きなら para o aeroporto を添える。",
+      "casual": 1,
+      "alt": [
+        "Pode chamar um táxi para o aeroporto? (空港行きのタクシーを呼んでもらえますか？)",
+        "Pode reservar um táxi para amanhã cedo? (明日の朝にタクシーを予約してもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-din-01",
+      "scene": "dining",
+      "text": "Uma mesa para dois, se faz favor.",
+      "ja": "2名です",
+      "textbook": "Gostaria de uma mesa para duas pessoas.",
+      "pronunciationTip": "ウマ メーザ パラ ドイシュ、ス ファシュ ファヴォール（sはシュ）",
+      "nuance": "レストランやタスカ（大衆食堂）に入ってすぐ人数を伝える定番。1人なら para um。",
+      "casual": 1,
+      "alt": [
+        "Somos dois. (2人です)",
+        "Têm mesa para dois? (2人用の席はありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-din-02",
+      "scene": "dining",
+      "text": "Têm ementa em inglês?",
+      "ja": "英語のメニューはありますか？",
+      "textbook": "Dispõem da ementa traduzida para inglês?",
+      "pronunciationTip": "テイエイン エメンタ エン イングレーシュ？",
+      "nuance": "ポルトガルではメニューは ementa（ブラジルは cardápio）。日本語なら em japonês。",
+      "casual": 1,
+      "alt": [
+        "Têm ementa com fotografias? (写真付きのメニューはありますか？)",
+        "Têm a carta em inglês? (英語のメニューはありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-din-03",
+      "scene": "dining",
+      "text": "Sou alérgico a frutos secos.",
+      "ja": "ナッツアレルギーがあります",
+      "textbook": "Tenho alergia a frutos de casca rija.",
+      "pronunciationTip": "ソウ アレルジク ア フルトゥシュ セークシュ（女性は alérgica）",
+      "nuance": "ポルトガルではナッツ類全般を frutos secos と言う。甲殻類は marisco、卵は ovos、乳製品は laticínios。",
+      "casual": 1,
+      "alt": [
+        "Tenho alergia a nozes e amendoins. (クルミやピーナッツのアレルギーがあります)",
+        "Este prato leva frutos secos? (この料理にナッツは入っていますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-din-04",
+      "scene": "dining",
+      "text": "Sem cebola, se faz favor.",
+      "ja": "玉ねぎ抜きでお願いします",
+      "textbook": "Por favor, prepare este prato sem cebola.",
+      "pronunciationTip": "セイン スボーラ、ス ファシュ ファヴォール",
+      "nuance": "ポルトガル料理はパクチー（coentros）をよく使うので、苦手な人は Sem coentros, se faz favor. も必須！",
+      "casual": 2,
+      "alt": [
+        "Pode fazer sem cebola? (玉ねぎ抜きで作れますか？)",
+        "Sem coentros, se faz favor. (パクチー抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-din-05",
+      "scene": "dining",
+      "text": "Pode pôr o molho à parte?",
+      "ja": "ソースを別添えにしてもらえますか？",
+      "textbook": "Poderia servir o molho num recipiente separado?",
+      "pronunciationTip": "ポドゥ ポール ウ モーリュ ア パルトゥ？（teはトゥ）",
+      "nuance": "ドレッシングやピリ辛ソース（piri-piri）を別皿にしてほしいときのスマートな一言。",
+      "casual": 2,
+      "alt": [
+        "O molho à parte, se faz favor. (ソースは別添えでお願いします)",
+        "Pode trazer o tempero separado? (ドレッシングを別で持ってきてもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-din-06",
+      "scene": "dining",
+      "text": "Este prato é picante?",
+      "ja": "この料理は辛いですか？",
+      "textbook": "Este prato tem um sabor muito picante?",
+      "pronunciationTip": "エシュトゥ プラートゥ エ ピカントゥ？",
+      "nuance": "欧州では「辛い」は picante が定番（ブラジルは apimentado も多い）。辛さ控えめは Pouco picante。",
+      "casual": 1,
+      "alt": [
+        "Leva muito picante? (辛味はたくさん入っていますか？)",
+        "Pode fazer sem picante? (辛くせずに作れますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-din-07",
+      "scene": "dining",
+      "text": "Têm opções vegetarianas?",
+      "ja": "ベジタリアン向けのメニューはありますか？",
+      "textbook": "Dispõem de pratos vegetarianos na ementa?",
+      "pronunciationTip": "テイエイン オプソインシュ ヴェジュタリアーナシュ？",
+      "nuance": "リスボンやポルトはベジタリアン対応の店も多い。グルテンフリーは sem glúten。",
+      "casual": 1,
+      "alt": [
+        "Têm algum prato sem carne? (お肉なしの料理はありますか？)",
+        "Têm opções veganas? (ヴィーガン向けはありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-din-08",
+      "scene": "dining",
+      "text": "Pode trazer-me mais um pouco?",
+      "ja": "おかわりをもらえますか？",
+      "textbook": "Poderia servir-me mais uma dose desta bebida?",
+      "pronunciationTip": "ポドゥ トゥラゼルム マイシュ ウン ポウク？",
+      "nuance": "お水や飲み物をもう少しほしいときの丁寧表現。同じものをもう一杯なら Mais um, se faz favor.。",
+      "casual": 1,
+      "alt": [
+        "Pode trazer mais água, se faz favor? (お水をもう少しもらえますか？)",
+        "Mais uma bica, se faz favor. (エスプレッソをもう一杯お願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-din-09",
+      "scene": "dining",
+      "text": "Pode embalar isto para levar?",
+      "ja": "これを持ち帰り用に包んでもらえますか？",
+      "textbook": "Poderia colocar o restante numa caixa para levar para casa?",
+      "pronunciationTip": "ポドゥ エンバラール イシュトゥ パラ ルヴァール？",
+      "nuance": "ポルトガル料理は1人前（meia dose＝ハーフでも十分！）が多いので、残りを持ち帰るのも一般的。",
+      "casual": 2,
+      "alt": [
+        "Posso levar o resto para casa? (残りを持ち帰ってもいいですか？)",
+        "Pode pôr numa caixinha para levar? (持ち帰り用の箱に入れてもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-din-10",
+      "scene": "dining",
+      "text": "Acho que há um engano na conta.",
+      "ja": "お会計に間違いがあるようです",
+      "textbook": "Parece-me que existe um erro nesta conta.",
+      "pronunciationTip": "アシュ ク アー ウン エンガーヌ ナ コンタ",
+      "nuance": "ポルトガルでは席に着くと出るパンやオリーブ（couvert）は食べた分だけ課金される仕組み。食べていなければ確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Desculpe, pode verificar a conta? (すみません、お会計を確認してもらえますか？)",
+        "Não pedimos isto. (これは注文していません)"
+      ]
+    },
+    {
+      "id": "pt-pt-shp-01",
+      "scene": "shopping",
+      "text": "Posso experimentar isto?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "Poderia experimentar esta peça de vestuário?",
+      "pronunciationTip": "ポッス シュプリメンタール イシュトゥ？（exはシュ）",
+      "nuance": "服や靴を試したいときの定番フレーズ。ポルトガル発音では ex- が「シュ」になるのがポイント。",
+      "casual": 2,
+      "alt": [
+        "Posso provar isto? (これを試着してもいいですか？)",
+        "Posso experimentar estes sapatos? (この靴を試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-shp-02",
+      "scene": "shopping",
+      "text": "Onde ficam os provadores?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Onde estão situados os provadores?",
+      "pronunciationTip": "オンドゥ フィーカゥン ウシュ プロヴァドーリシュ？",
+      "nuance": "お店で試着室の場所を尋ねる定番。単数で Onde fica o provador? でももちろんOK。",
+      "casual": 1,
+      "alt": [
+        "Onde posso experimentar? (どこで試着できますか？)",
+        "O provador está livre? (試着室は空いていますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-shp-03",
+      "scene": "shopping",
+      "text": "Têm um tamanho mais pequeno?",
+      "ja": "もう少し小さいサイズはありますか？",
+      "textbook": "Dispõem deste artigo num tamanho inferior?",
+      "pronunciationTip": "テイエイン ウン タマーニュ マイシュ プケーヌ？",
+      "nuance": "欧州では menor より mais pequeno が口語で非常によく使われる。大きいサイズは mais grande / maior。",
+      "casual": 1,
+      "alt": [
+        "Têm o número abaixo? (一つ下のサイズはありますか？)",
+        "Têm um tamanho maior? (もう少し大きいサイズはありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-shp-04",
+      "scene": "shopping",
+      "text": "Isto está em saldos?",
+      "ja": "これはセール品ですか？",
+      "textbook": "Este artigo encontra-se em período de saldos?",
+      "pronunciationTip": "イシュトゥ シュター エン サルドゥシュ？",
+      "nuance": "ポルトガルではセール・バーゲンは saldos（ブラジルの promoção / liquidação との違い！）。街中の看板も SALDOS。",
+      "casual": 1,
+      "alt": [
+        "Isto tem desconto? (これは割引がありますか？)",
+        "Está em promoção? (セール中ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-shp-05",
+      "scene": "shopping",
+      "text": "Fazem Tax Free aqui?",
+      "ja": "免税は対応していますか？",
+      "textbook": "Esta loja efetua reembolso de IVA para turistas?",
+      "pronunciationTip": "ファゼイン タックスフリー アキ？",
+      "nuance": "EU圏のポルトガルでは一定額以上の買い物で免税（Tax Free / e-Taxfree Portugal）が利用可能。パスポートを持参しよう。",
+      "casual": 1,
+      "alt": [
+        "Têm serviço de Tax Free? (免税サービスはありますか？)",
+        "Posso pedir o reembolso do IVA? (付加価値税の還付を受けられますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-shp-06",
+      "scene": "shopping",
+      "text": "Pode embrulhar para presente?",
+      "ja": "ギフト用に包んでもらえますか？",
+      "textbook": "Poderia fazer um embrulho de oferta para este artigo?",
+      "pronunciationTip": "ポドゥ エンブルリャール パラ プルゼントゥ？",
+      "nuance": "お土産やプレゼントを買うときの丁寧な表現。値札を隠す「talão de oferta（ギフトレシート）」をもらえる店も多い。",
+      "casual": 1,
+      "alt": [
+        "É para oferta, pode embrulhar? (プレゼント用なので包んでもらえますか？)",
+        "Pode dar-me um talão de oferta? (金額なしのギフトレシートをもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-shp-07",
+      "scene": "shopping",
+      "text": "Pode dar-me um saco, se faz favor?",
+      "ja": "袋をもらえますか？",
+      "textbook": "Poderia fornecer-me um saco para as compras?",
+      "pronunciationTip": "ポドゥ ダルム ウン サーク、ス ファシュ ファヴォール？",
+      "nuance": "ポルトガルではレジ袋は saco（ブラジルの sacola との違い！）。スーパーなどでは有料。",
+      "casual": 1,
+      "alt": [
+        "Queria um saco, se faz favor. (袋を一つお願いします)",
+        "Não preciso de saco, obrigado. (袋はいりません、ありがとう)"
+      ]
+    },
+    {
+      "id": "pt-pt-shp-08",
+      "scene": "shopping",
+      "text": "Posso devolver se não servir?",
+      "ja": "サイズが合わなければ返品できますか？",
+      "textbook": "Qual é a vossa política de trocas e devoluções?",
+      "pronunciationTip": "ポッス ドゥヴォルヴェール ス ナゥン セルヴィール？",
+      "nuance": "お土産に服や靴を買うときに確認しておきたい一言。交換のみか返金もできるかチェックしよう。",
+      "casual": 1,
+      "alt": [
+        "Posso trocar se o tamanho não estiver bom? (サイズが合わなければ交換できますか？)",
+        "Qual é o prazo para devoluções? (返品期限はいつまでですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-shp-09",
+      "scene": "shopping",
+      "text": "Queria trocar isto, se faz favor.",
+      "ja": "これを交換したいです",
+      "textbook": "Gostaria de efetuar a troca deste artigo.",
+      "pronunciationTip": "キリーア トゥロカール イシュトゥ、ス ファシュ ファヴォール",
+      "nuance": "レシート（talão / fatura）と商品を見せながらカウンターでそのまま言える丁寧表現。",
+      "casual": 1,
+      "alt": [
+        "Posso trocar por um tamanho M? (Mサイズに交換できますか？)",
+        "Queria pedir o reembolso, se faz favor. (返金をお願いしたいです)"
+      ]
+    },
+    {
+      "id": "pt-pt-shp-10",
+      "scene": "shopping",
+      "text": "Pode dar-me a fatura, se faz favor?",
+      "ja": "レシートをもらえますか？",
+      "textbook": "Poderia entregar-me o recibo da compra?",
+      "pronunciationTip": "ポドゥ ダルム ア ファトゥーラ、ス ファシュ ファヴォール？",
+      "nuance": "ポルトガルでは会計時に「Fatura com contribuinte?（納税者番号を入れますか？）」とよく聞かれる。旅行者は Não, obrigado.（不要です）でOK。",
+      "casual": 1,
+      "alt": [
+        "Pode dar-me o talão? (レシートをもらえますか？)",
+        "Preciso do recibo, se faz favor. (領収書が必要です)"
+      ]
+    },
+    {
+      "id": "pt-pt-sgt-01",
+      "scene": "sightseeing",
+      "text": "Dois bilhetes de adulto, se faz favor.",
+      "ja": "大人2枚お願いします",
+      "textbook": "Gostaria de comprar dois bilhetes de entrada para adultos.",
+      "pronunciationTip": "ドイシュ ビリェティシュ ドゥ アドゥルトゥ、ス ファシュ ファヴォール",
+      "nuance": "欧州では観光チケットも bilhete（ブラジルは ingresso）。子どもは criança、学生は estudante。",
+      "casual": 1,
+      "alt": [
+        "Um adulto e uma criança, se faz favor. (大人1人と子ども1人でお願いします)",
+        "Queria dois bilhetes. (チケットを2枚お願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-sgt-02",
+      "scene": "sightseeing",
+      "text": "Quanto tempo é a espera?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "Qual é o tempo médio de espera na fila?",
+      "pronunciationTip": "クアントゥ テンプ エ ア シュペーラ？",
+      "nuance": "ジェロニモス修道院やペーナ宮殿など人気スポットの行列で確認する定番表現。",
+      "casual": 1,
+      "alt": [
+        "A fila demora muito? (行列は長くかかりますか？)",
+        "Quanto tempo até entrarmos? (入るまでどれくらいかかりますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-sgt-03",
+      "scene": "sightseeing",
+      "text": "Posso comprar o bilhete online?",
+      "ja": "オンラインでチケットを予約できますか？",
+      "textbook": "É possível efetuar a reserva do bilhete pela internet?",
+      "pronunciationTip": "ポッス コンプラール ウ ビリェトゥ オンライン？",
+      "nuance": "シントラの宮殿など事前予約が推奨される観光地で役立つ一言。",
+      "casual": 1,
+      "alt": [
+        "É preciso reservar com antecedência? (事前予約が必要ですか？)",
+        "Os bilhetes vendem-se online? (チケットはオンラインで買えますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-sgt-04",
+      "scene": "sightseeing",
+      "text": "A que horas fecham?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Qual é a hora de encerramento?",
+      "pronunciationTip": "ア ク オーラシュ フェシャゥン？",
+      "nuance": "美術館やお店で閉店時間を確認する定番。最終入場は A que horas é a última entrada?。",
+      "casual": 1,
+      "alt": [
+        "Até que horas estão abertos? (何時まで開いていますか？)",
+        "Quando é a última entrada? (最終入場は何時ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-sgt-05",
+      "scene": "sightseeing",
+      "text": "Têm audioguia?",
+      "ja": "音声ガイドはありますか？",
+      "textbook": "Disponibilizam aparelhos de audioguia para visitantes?",
+      "pronunciationTip": "テイエイン アウディオギーア？",
+      "nuance": "博物館や宮殿で使える一言。日本語対応か聞くなら em japonês? を続けよう。",
+      "casual": 1,
+      "alt": [
+        "Têm audioguia em japonês? (日本語の音声ガイドはありますか？)",
+        "Há um mapa em inglês? (英語のマップはありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-sgt-06",
+      "scene": "sightseeing",
+      "text": "Posso tirar fotografias aqui?",
+      "ja": "ここで写真を撮ってもいいですか？",
+      "textbook": "É permitido fotografar neste espaço?",
+      "pronunciationTip": "ポッス ティラール フトゥグラフィーアシュ アキ？（tiはティ）",
+      "nuance": "教会や美術館で撮影可能か確認する丁寧な一言。フラッシュなしなら sem flash。",
+      "casual": 1,
+      "alt": [
+        "Pode-se tirar fotos sem flash? (フラッシュなしで写真を撮ってもいいですか？)",
+        "É permitido tirar fotos? (写真撮影は許可されていますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-sgt-07",
+      "scene": "sightseeing",
+      "text": "Onde fica a entrada?",
+      "ja": "入口はどこですか？",
+      "textbook": "Poderia indicar-me onde se situa a entrada principal?",
+      "pronunciationTip": "オンドゥ フィカ ア エントゥラーダ？",
+      "nuance": "広い施設や城塞で入口を探すときの一言。出口なら Onde fica a saída?。",
+      "casual": 1,
+      "alt": [
+        "Por onde se entra? (どこから入りますか？)",
+        "Onde fica a saída? (出口はどこですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-sgt-08",
+      "scene": "sightseeing",
+      "text": "Onde fica a casa de banho?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Poderia indicar-me onde ficam as instalações sanitárias?",
+      "pronunciationTip": "オンドゥ フィカ ア カーザ ドゥ バーニュ？",
+      "nuance": "欧州ポルトガル語を代表する超必須フレーズ！ポルトガルでは casa de banho（ブラジルは banheiro）。",
+      "casual": 1,
+      "alt": [
+        "Têm casa de banho? (トイレはありますか？)",
+        "Posso ir à casa de banho? (トイレを借りてもいいですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-sgt-09",
+      "scene": "sightseeing",
+      "text": "Posso sair e voltar a entrar?",
+      "ja": "再入場はできますか？",
+      "textbook": "O bilhete permite a reentrada no recinto?",
+      "pronunciationTip": "ポッス サイール イ ヴォルタール ア エントゥラール？",
+      "nuance": "美術館や動物園から一度外に出て戻りたいときにすぐ伝わる表現。",
+      "casual": 1,
+      "alt": [
+        "É permitida a reentrada? (再入場は認められていますか？)",
+        "Posso voltar mais tarde com este bilhete? (このチケットで後で戻れますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-sgt-10",
+      "scene": "sightseeing",
+      "text": "Pode tirar mais uma, se faz favor?",
+      "ja": "もう一枚撮ってもらえますか？",
+      "textbook": "Importar-se-ia de tirar mais uma fotografia?",
+      "pronunciationTip": "ポドゥ ティラール マイシュ ウマ、ス ファシュ ファヴォール？",
+      "nuance": "リスボンの展望台（miradouro）などで写真を撮ってもらったあと、もう一枚頼むときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Pode tirar só mais uma? (あと一枚だけ撮ってもらえますか？)",
+        "Pode tirar uma na vertical? (縦向きでもう一枚撮ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-med-01",
+      "scene": "medical",
+      "text": "Não me estou a sentir bem.",
+      "ja": "体調がよくありません",
+      "textbook": "Não me encontro em boas condições de saúde.",
+      "pronunciationTip": "ナゥン ム シュトウ ア センティール ベイン",
+      "nuance": "否定語 não があると代名詞 me が動詞の前に来る（Não me estou a sentir bem）のが欧州ポルトガル語の正確な語順。",
+      "casual": 1,
+      "alt": [
+        "Estou a sentir-me mal. (具合が悪いです)",
+        "Não estou nada bem. (全然調子がよくありません)"
+      ]
+    },
+    {
+      "id": "pt-pt-med-02",
+      "scene": "medical",
+      "text": "Estou com uma grande dor de cabeça.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "Tenho uma dor de cabeça muito intensa.",
+      "pronunciationTip": "シュトウ コン ウマ グラントゥ ドール ドゥ カベッサ",
+      "nuance": "欧州では「ひどい〜」に grande や forte を使う。喉の痛みなら dor de garganta。",
+      "casual": 2,
+      "alt": [
+        "Dói-me muito a cabeça. (頭がとても痛いです)",
+        "Estou com dor de garganta. (喉が痛いです)"
+      ]
+    },
+    {
+      "id": "pt-pt-med-03",
+      "scene": "medical",
+      "text": "Acho que estou com febre.",
+      "ja": "熱があるみたいです",
+      "textbook": "Penso que tenho a temperatura corporal elevada.",
+      "pronunciationTip": "アシュ ク シュトウ コン フェブル",
+      "nuance": "体温計がなくても「熱っぽいかも」と伝えられる定番表現。寒気は arrepios（アッヘピーウシュ）。",
+      "casual": 2,
+      "alt": [
+        "Tenho febre. (熱があります)",
+        "Estou com arrepios. (寒気がします)"
+      ]
+    },
+    {
+      "id": "pt-pt-med-04",
+      "scene": "medical",
+      "text": "Dói-me a barriga.",
+      "ja": "お腹が痛いです",
+      "textbook": "Estou com dores abdominais.",
+      "pronunciationTip": "ドイム ア バヒーガ（dói-meで「〜が私に痛む」）",
+      "nuance": "欧州ポルトガル語では「Dói-me + 部位」がとても自然でよく使われる。胃なら o estômago。",
+      "casual": 2,
+      "alt": [
+        "Estou com dor de barriga. (お腹が痛いです)",
+        "Estou mal disposto do estômago. (胃の調子が悪いです)"
+      ]
+    },
+    {
+      "id": "pt-pt-med-05",
+      "scene": "medical",
+      "text": "Estou enjoado.",
+      "ja": "吐き気がします",
+      "textbook": "Estou a sentir náuseas.",
+      "pronunciationTip": "シュトウ エンジュアードゥ（女性は enjoada：エンジュアーダ）",
+      "nuance": "乗り物酔いや食あたりで気持ち悪いときの定番。めまいなら Estou com tonturas.。",
+      "casual": 2,
+      "alt": [
+        "Estou com náuseas. (吐き気がします)",
+        "Estou com tonturas. (めまいがします)"
+      ]
+    },
+    {
+      "id": "pt-pt-med-06",
+      "scene": "medical",
+      "text": "Tem alguma coisa para a constipação?",
+      "ja": "風邪に効く薬はありますか？",
+      "textbook": "Pode recomendar-me um medicamento para a constipação?",
+      "pronunciationTip": "テイン アルグマ コイザ パラ ア コンシュティパサゥン？",
+      "nuance": "超重要注意！欧州ポルトガル語で constipação は「風邪」（英語の便秘ではない！）。ブラジルの resfriado に相当。",
+      "casual": 1,
+      "alt": [
+        "O que recomenda para a gripe? (インフルエンザ／ひどい風邪には何がおすすめですか？)",
+        "Preciso de um analgésico. (痛み止めが必要です)"
+      ]
+    },
+    {
+      "id": "pt-pt-med-07",
+      "scene": "medical",
+      "text": "De quantas em quantas horas devo tomar isto?",
+      "ja": "これはどのくらいの間隔で飲めばいいですか？",
+      "textbook": "Qual é a posologia deste medicamento?",
+      "pronunciationTip": "ドゥ クアンタシュ エン クアンタシュ オーラシュ デーヴ トゥマール イシュトゥ？",
+      "nuance": "薬局（farmácia）で服用間隔を確認する必須フレーズ。ポルトガルの薬剤師はとても親切に教えてくれる。",
+      "casual": 1,
+      "alt": [
+        "Quantos comprimidos por dia? (1日何錠ですか？)",
+        "Devo tomar às refeições? (食事と一緒に飲むべきですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-med-08",
+      "scene": "medical",
+      "text": "Preciso de ver um médico.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "Necessito de uma consulta médica.",
+      "pronunciationTip": "プルシーズ ドゥ ヴェール ウン メディク",
+      "nuance": "ホテルのフロントや周囲に助けを求め、クリニックや病院を案内してもらうときの明確な一言。",
+      "casual": 1,
+      "alt": [
+        "Há alguma clínica aqui perto? (近くにクリニックはありますか？)",
+        "Onde fica o hospital mais próximo? (一番近い病院はどこですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-med-09",
+      "scene": "medical",
+      "text": "Onde fica a farmácia mais próxima?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Poderia indicar-me a farmácia mais perto daqui?",
+      "pronunciationTip": "オンドゥ フィカ ア ファルマーシア マイシュ プロシマ？",
+      "nuance": "ポルトガルの薬局は緑の十字看板が目印。夜間当番薬局は farmácia de serviço と言う。",
+      "casual": 1,
+      "alt": [
+        "Há uma farmácia aqui perto? (この近くに薬局はありますか？)",
+        "Qual é a farmácia de serviço hoje? (今日の夜間当番薬局はどこですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-med-10",
+      "scene": "medical",
+      "text": "Tenho seguro de viagem.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "Estou coberto por um seguro de viagem internacional.",
+      "pronunciationTip": "テーニュ スグール ドゥ ヴィアージェイン",
+      "nuance": "病院の受付で保険証券を見せながら伝える重要フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Aqui estão os dados do meu seguro. (こちらが保険の情報です)",
+        "Preciso de uma fatura para o seguro. (保険用の領収書が必要です)"
+      ]
+    },
+    {
+      "id": "pt-pt-emg-01",
+      "scene": "emergency",
+      "text": "Socorro! Chamem a polícia!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Por favor, ajude-me e contacte a polícia imediatamente.",
+      "pronunciationTip": "スクッフ！シャメイン ア プリシア！（はっきり大きな声で）",
+      "nuance": "危険を感じたときの最優先フレーズ。ポルトガルの緊急通報番号はEU共通の112（警察・救急・消防すべて共通）。",
+      "casual": 2,
+      "alt": [
+        "Liguem para o 112! (112番に電話して！)",
+        "Ajude-me, se faz favor! (助けてください！)"
+      ]
+    },
+    {
+      "id": "pt-pt-emg-02",
+      "scene": "emergency",
+      "text": "Preciso de uma ambulância!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "É necessário chamar uma ambulância com urgência.",
+      "pronunciationTip": "プルシーズ ドゥ ウマ アンブランシア！",
+      "nuance": "急病や大ケガのときの緊急表現。112番は英語でも通じるので落ち着いて連絡しよう。",
+      "casual": 2,
+      "alt": [
+        "Chamem uma ambulância! (救急車を呼んで！)",
+        "Precisamos de um médico já! (すぐ医者が必要です！)"
+      ]
+    },
+    {
+      "id": "pt-pt-emg-03",
+      "scene": "emergency",
+      "text": "Roubaram-me a carteira.",
+      "ja": "財布を盗まれました",
+      "textbook": "Fui vítima de furto da minha carteira.",
+      "pronunciationTip": "ホウバラゥンム ア カルテイラ",
+      "nuance": "リスボンの28番トラムなどスリに遭ったとき警察（esquadra）で伝える一言。スマホは telemóvel。",
+      "casual": 1,
+      "alt": [
+        "Roubaram-me o telemóvel. (スマホを盗まれました)",
+        "Preciso de apresentar queixa na polícia. (警察に被害届を出したいです)"
+      ]
+    },
+    {
+      "id": "pt-pt-emg-04",
+      "scene": "emergency",
+      "text": "Perdi o meu passaporte.",
+      "ja": "パスポートをなくしました",
+      "textbook": "Extravei o meu passaporte.",
+      "pronunciationTip": "ペルディ ウ メウ パッサポルトゥ（diはディ、teはトゥ）",
+      "nuance": "紛失に気づいた瞬間にホテルや警察へ伝える緊急フレーズ。すぐ警察の証明書と大使館連絡へ。",
+      "casual": 1,
+      "alt": [
+        "Não encontro o meu passaporte. (パスポートが見つかりません)",
+        "O meu passaporte desapareceu. (パスポートがなくなりました)"
+      ]
+    },
+    {
+      "id": "pt-pt-emg-05",
+      "scene": "emergency",
+      "text": "Esqueci-me do telemóvel no comboio.",
+      "ja": "電車にスマホを忘れました",
+      "textbook": "Deixei o meu telemóvel esquecido no interior do comboio.",
+      "pronunciationTip": "シュケシーム ドゥ トゥルモヴェル ヌ コンボイウ",
+      "nuance": "欧州ポルトガル語の三大特徴が詰まった文：esquecer-se de（再帰）、telemóvel（スマホ）、comboio（電車）！",
+      "casual": 2,
+      "alt": [
+        "Esqueci-me da mala no táxi. (タクシーにバッグを忘れました)",
+        "Acho que deixei aqui o meu telemóvel. (ここにスマホを置き忘れたようです)"
+      ]
+    },
+    {
+      "id": "pt-pt-emg-06",
+      "scene": "emergency",
+      "text": "Onde ficam os perdidos e achados?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Onde se localiza o gabinete de perdidos e achados?",
+      "pronunciationTip": "オンドゥ フィーカゥン ウシュ ペルディードゥシュ イ アシャードゥシュ？",
+      "nuance": "ポルトガルでは「perdidos e achados」（ブラジルは語順が逆で achados e perdidos）。",
+      "casual": 1,
+      "alt": [
+        "Alguém entregou um telemóvel? (誰かスマホを届けましたか？)",
+        "Onde posso reportar um objeto perdido? (落とし物はどこに届け出ればいいですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-emg-07",
+      "scene": "emergency",
+      "text": "O meu cartão não está a dar.",
+      "ja": "カードが通りません",
+      "textbook": "O pagamento com o meu cartão foi recusado.",
+      "pronunciationTip": "ウ メウ カルタゥン ナゥン シュター ア ダール",
+      "nuance": "ポルトガルの小さなお店は国内専用決済（Multibanco）のみで海外Visa/Mastercardが使えないこともあるので要注意！",
+      "casual": 2,
+      "alt": [
+        "O cartão foi recusado. (カードが拒否されました)",
+        "Posso tentar com outro cartão? (別のカードで試してもいいですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-emg-08",
+      "scene": "emergency",
+      "text": "Fiquei sem bateria no telemóvel.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "A bateria do meu telemóvel esgotou-se.",
+      "pronunciationTip": "フィケイ セイン バトゥリーア ヌ トゥルモヴェル",
+      "nuance": "「Fiquei sem〜（〜がなくなった）」は欧州ポルトガル語で非常に自然な表現。",
+      "casual": 2,
+      "alt": [
+        "O meu telemóvel ficou sem bateria. (スマホの電池が切れました)",
+        "Há algum sítio onde possa carregar o telemóvel? (スマホを充電できる場所はありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-emg-09",
+      "scene": "emergency",
+      "text": "Posso usar o seu telefone?",
+      "ja": "電話を借りてもいいですか？",
+      "textbook": "Poderia emprestar-me o seu telefone para fazer uma chamada?",
+      "pronunciationTip": "ポッス ウザール ウ セウ トゥルフォーヌ？",
+      "nuance": "緊急時にホテルやお店で電話を借りる一言。緊急時は É uma emergência. を添えよう。",
+      "casual": 1,
+      "alt": [
+        "Posso fazer uma chamada rápida? (ちょっと電話をかけてもいいですか？)",
+        "É uma emergência, pode emprestar-me um telefone? (緊急なのですが電話を貸してもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-emg-10",
+      "scene": "emergency",
+      "text": "Preciso de contactar a Embaixada do Japão.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "Necessito de entrar em contacto com a Embaixada do Japão em Lisboa.",
+      "pronunciationTip": "プルシーズ ドゥ コンタクタール ア エンバイシャーダ ドゥ ジャパゥン",
+      "nuance": "リスボンの日本大使館へ連絡したいときの重要表現。欧州では contactar（cを発音）と綴る。",
+      "casual": 1,
+      "alt": [
+        "Onde fica a Embaixada do Japão? (日本大使館はどこですか？)",
+        "Pode ajudar-me a ligar para a Embaixada do Japão? (日本大使館に電話するのを手伝ってもらえますか？)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "チェックイン・入国審査・乗継・荷物トラブルまで空港で即役立つベトナム語"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "タクシー・Grab・バス・道案内をスムーズにこなす移動フレーズ"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、部屋の設備トラブル対応まで頼れる表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "席の案内・アレルギー伝達・パクチー抜きなど細かい注文をこなす表現"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "試着・サイズ確認・免税手続き・返品交換まで安心のショッピング表現"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "チケット購入・待ち時間・営業時間・写真撮影など観光地で使える定番"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・薬局での相談・受診と保険まで体調不良時のサバイバル表現"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・決済エラー・緊急通報など万が一のときに命を守るフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "vi-tr-01",
+      "scene": "airport",
+      "text": "Cho tôi làm thủ tục check-in ạ.",
+      "ja": "チェックインをお願いします",
+      "textbook": "Tôi muốn làm thủ tục lên máy bay.",
+      "pronunciationTip": "チョー トイ ラム トゥー トゥック チェックイン アー（語尾のạで丁寧に）",
+      "nuance": "ノイバイ空港やタンソンニャット空港のカウンターでパスポートを出しながら言う定番表現。",
+      "casual": 1,
+      "alt": [
+        "Tôi muốn check-in đi Tokyo ạ. (東京行きをチェックインしたいです)",
+        "Quầy check-in ở đâu ạ? (チェックインカウンターはどこですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-02",
+      "scene": "airport",
+      "text": "Cho tôi ghế gần cửa sổ được không ạ?",
+      "ja": "できれば窓側の席でお願いします",
+      "textbook": "Nếu có thể, xin cho tôi chỗ ngồi cạnh cửa sổ.",
+      "pronunciationTip": "チョー トイ ゲー ガン クア ソー ドゥオック ホン アー？",
+      "nuance": "座席の希望を丁寧に伝える定番。通路側なら ghế lối đi（ゲー ロイ ディー）に変えよう。",
+      "casual": 1,
+      "alt": [
+        "Tôi muốn ngồi gần cửa sổ ạ. (窓側に座りたいです)",
+        "Cho tôi ghế lối đi nhé. (通路側の席をお願いします)"
+      ]
+    },
+    {
+      "id": "vi-tr-03",
+      "scene": "airport",
+      "text": "Tôi đi du lịch ạ.",
+      "ja": "観光で来ました",
+      "textbook": "Mục đích chuyến đi của tôi là du lịch.",
+      "pronunciationTip": "トイ ディー ズー リック アー（南部はユー リック）",
+      "nuance": "入国審査で滞在目的を聞かれたときの即答フレーズ。出張なら Tôi đi công tác ạ. でOK。",
+      "casual": 1,
+      "alt": [
+        "Chỉ đi du lịch thôi ạ. (観光だけです)",
+        "Tôi đi công tác ạ. (出張で来ました)"
+      ]
+    },
+    {
+      "id": "vi-tr-04",
+      "scene": "airport",
+      "text": "Tôi ở lại năm ngày ạ.",
+      "ja": "5日間滞在します",
+      "textbook": "Tôi sẽ lưu trú tại Việt Nam trong năm ngày.",
+      "pronunciationTip": "トイ オー ライ ナム ガイ アー",
+      "nuance": "滞在日数を答える定番表現。3日なら ba ngày、1週間なら một tuần に差し替えて使える。",
+      "casual": 1,
+      "alt": [
+        "Khoảng một tuần ạ. (1週間ほどです)",
+        "Tôi ở đây năm ngày thôi. (5日間だけです)"
+      ]
+    },
+    {
+      "id": "vi-tr-05",
+      "scene": "airport",
+      "text": "Khu lấy hành lý ở đâu ạ?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Xin hỏi khu vực nhận hành lý ký gửi ở đâu?",
+      "pronunciationTip": "クー レイ ハイン リー オー ダウ アー？",
+      "nuance": "到着後に預け荷物のターンテーブルを探すときのシンプルな質問。lấy hành lý で「荷物を受け取る」。",
+      "casual": 1,
+      "alt": [
+        "Lấy hành lý ở chỗ nào ạ? (どこで荷物を受け取りますか？)",
+        "Băng chuyền hành lý ở đâu ạ? (ターンテーブルはどこですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-06",
+      "scene": "airport",
+      "text": "Chuyến bay của tôi ở cửa số mấy ạ?",
+      "ja": "私の便は何番ゲートですか？",
+      "textbook": "Xin hỏi chuyến bay này khởi hành tại cổng nào?",
+      "pronunciationTip": "チュイエン バイ クア トイ オー クア ソー メイ アー？",
+      "nuance": "搭乗券を見せながら空港スタッフにゲート番号を確認できる実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Cửa số 12 ở đâu ạ? (12番ゲートはどこですか？)",
+        "Lên máy bay ở cửa nào ạ? (どのゲートから搭乗しますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-07",
+      "scene": "airport",
+      "text": "Tôi có chuyến bay nối chuyến ạ.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "Tôi cần chuyển tiếp sang một chuyến bay khác.",
+      "pronunciationTip": "トイ コー チュイエン バイ ノイ チュイエン アー",
+      "nuance": "ハノイやホーチミン経由でダナンなどへ乗り継ぐとき、スタッフに案内をお願いする際の必須表現。",
+      "casual": 1,
+      "alt": [
+        "Khu nối chuyến ở đâu ạ? (乗り継ぎエリアはどこですか？)",
+        "Tôi sắp trễ chuyến nối chuyến! (乗り継ぎに遅れそうです！)"
+      ]
+    },
+    {
+      "id": "vi-tr-08",
+      "scene": "airport",
+      "text": "Chuyến bay của tôi bị hoãn rồi.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "Chuyến bay của tôi đã bị trì hoãn.",
+      "pronunciationTip": "チュイエン バイ クア トイ ビー ホアン ゾイ",
+      "nuance": "ホテルや送迎ドライバーに遅れる事情を伝える定番。欠航の場合は bị hủy（ビー フイ）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Máy bay bị delay rồi ạ. (飛行機が遅延しました・口語)",
+        "Chuyến bay bị hủy rồi. (便が欠航になりました)"
+      ]
+    },
+    {
+      "id": "vi-tr-09",
+      "scene": "airport",
+      "text": "Hành lý của tôi chưa ra ạ.",
+      "ja": "荷物が出てきませんでした",
+      "textbook": "Vali ký gửi của tôi không xuất hiện trên băng chuyền.",
+      "pronunciationTip": "ハイン リー クア トイ チュア ザー アー（南部はラー）",
+      "nuance": "ターンテーブルでスーツケースが見つからないとき、手荷物カウンターでそのまま伝えられる自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Tôi không thấy vali của mình. (自分のスーツケースが見当たりません)",
+        "Hành lý của tôi bị thất lạc rồi. (荷物が紛失したようです)"
+      ]
+    },
+    {
+      "id": "vi-tr-10",
+      "scene": "airport",
+      "text": "Ở đây có wifi miễn phí không ạ?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Sân bay này có cung cấp mạng wifi miễn phí không?",
+      "pronunciationTip": "オー デイ コー ワイファイ ミエン フィー ホン アー？",
+      "nuance": "到着直後に通信手段を確保したいときの一言。空港だけでなくカフェやレストランでもそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Wifi ở đây dùng thế nào ạ? (ここのWi-Fiはどう繋ぎますか？)",
+        "Có mật khẩu wifi không ạ? (Wi-Fiのパスワードはありますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-11",
+      "scene": "transit",
+      "text": "Cho tôi đến địa chỉ này ạ.",
+      "ja": "この住所までお願いします",
+      "textbook": "Xin vui lòng chở tôi tới địa chỉ này.",
+      "pronunciationTip": "チョー トイ デン ディア チー ナイ アー",
+      "nuance": "タクシーやバイクタクシーに乗ったら、スマホの地図やホテルの住所画面を見せながらこれだけ言えばOK。",
+      "casual": 1,
+      "alt": [
+        "Đi đến khách sạn này giúp tôi nhé. (このホテルまでお願いします)",
+        "Anh chở tôi đến đây nhé. (ここへ運んでください)"
+      ]
+    },
+    {
+      "id": "vi-tr-12",
+      "scene": "transit",
+      "text": "Cho tôi xuống ở đây được rồi ạ.",
+      "ja": "ここで降ろしてもらえますか？",
+      "textbook": "Xin dừng xe tại đây để tôi xuống.",
+      "pronunciationTip": "チョー トイ スオン オー デイ ドゥオック ゾイ アー",
+      "nuance": "タクシーやGrabで「ここで大丈夫です！」と降りる場所を指定するときのネイティブ定番表現。",
+      "casual": 1,
+      "alt": [
+        "Dừng ở đây giúp tôi nhé! (ここで停めてください！)",
+        "Tới đây là được rồi ạ. (ここまでで大丈夫です)"
+      ]
+    },
+    {
+      "id": "vi-tr-13",
+      "scene": "transit",
+      "text": "Xe buýt này có đi trung tâm không ạ?",
+      "ja": "このバスは中心街に行きますか？",
+      "textbook": "Tuyến xe buýt này có đi vào trung tâm thành phố không?",
+      "pronunciationTip": "セー ブイット ナイ コー ディー チュン タム ホン アー？",
+      "nuance": "空港バスや路線バスに乗る前の確認に必須。trung tâm を sân bay（空港）などに変えて応用できる。",
+      "casual": 1,
+      "alt": [
+        "Xe này có qua chợ Bến Thành không? (ベンタイン市場を通りますか？)",
+        "Tàu này có đi trung tâm không ạ? (この電車は中心街に行きますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-14",
+      "scene": "transit",
+      "text": "Tôi nên đi tuyến số mấy ạ?",
+      "ja": "どの路線に乗ればいいですか？",
+      "textbook": "Xin hỏi tôi phải đi tuyến xe số bao nhiêu?",
+      "pronunciationTip": "トイ ネン ディー トゥイエン ソー メイ アー？",
+      "nuance": "ハノイやホーチミンの路線バス・メトロで、どの番号に乗るべきか尋ねるときにそのまま通じる。",
+      "casual": 1,
+      "alt": [
+        "Đi xe buýt số mấy ạ? (何番のバスに乗りますか？)",
+        "Bến xe đi hướng nào ạ? (乗り場はどちらですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-15",
+      "scene": "transit",
+      "text": "Tôi phải đổi xe ở đâu ạ?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "Tôi cần chuyển tuyến tại trạm nào?",
+      "pronunciationTip": "トイ ファイ ドイ セー オー ダウ アー？",
+      "nuance": "バスや電車の乗り換え地点を確認するシンプルな一言。đổi tàu にすれば「電車の乗り換え」になる。",
+      "casual": 1,
+      "alt": [
+        "Chuyển tuyến ở trạm nào ạ? (どの駅で乗り換えますか？)",
+        "Có cần đổi xe không ạ? (乗り換える必要がありますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-16",
+      "scene": "transit",
+      "text": "Xuống ở trạm này đúng không ạ?",
+      "ja": "ここで降りて合っていますか？",
+      "textbook": "Đây có phải là điểm dừng tôi cần xuống không?",
+      "pronunciationTip": "スオン オー チャム ナイ ドゥン ホン アー？",
+      "nuance": "バスや電車を降りる直前に運転手や近くの乗客に確認できる安心表現。",
+      "casual": 1,
+      "alt": [
+        "Tới nơi chưa ạ? (もう着きましたか？)",
+        "Trạm tiếp theo phải không ạ? (次の停留所ですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-17",
+      "scene": "transit",
+      "text": "Từ đây đi bộ tới đó được không ạ?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Khoảng cách từ đây đến đó có thể đi bộ được không?",
+      "pronunciationTip": "トゥー デイ ディー ボー トイ ドー ドゥオック ホン アー？",
+      "nuance": "Grabを呼ぶか歩いて行くか迷ったときの便利な質問。đi bộ（ディー ボー）が「歩く」。",
+      "casual": 2,
+      "alt": [
+        "Đi bộ có xa không ạ? (歩くと遠いですか？)",
+        "Đi bộ mất khoảng bao lâu ạ? (歩いてどれくらいかかりますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-18",
+      "scene": "transit",
+      "text": "Chỉ đường giúp tôi hướng nào với ạ.",
+      "ja": "どちらの方向か教えてもらえますか？",
+      "textbook": "Xin vui lòng chỉ cho tôi phương hướng cần đi.",
+      "pronunciationTip": "チー ドゥオン ズップ トイ フオン ナオ ヴォイ アー",
+      "nuance": "スマホの地図で方向感覚を失ったとき、指さしで教えてもらえる頼もしい一言。",
+      "casual": 1,
+      "alt": [
+        "Đi hướng nào ạ? (どっちの方向ですか？)",
+        "Tôi đi hướng này đúng không ạ? (この方向で合っていますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-19",
+      "scene": "transit",
+      "text": "Bao lâu thì có một chuyến xe ạ?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "Tần suất chạy của tuyến xe buýt này là bao lâu?",
+      "pronunciationTip": "バオ ラウ ティー コー モット チュイエン セー アー？",
+      "nuance": "時刻表がないことも多いベトナムのバス停で、待ち時間の目安を聞くための実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Chuyến tiếp theo mấy giờ có ạ? (次の便は何時ですか？)",
+        "Phải chờ lâu không ạ? (長く待ちますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-20",
+      "scene": "transit",
+      "text": "Có cần mua vé trước không ạ?",
+      "ja": "先に切符を買う必要がありますか？",
+      "textbook": "Tôi có cần phải mua vé trước khi lên xe không?",
+      "pronunciationTip": "コー カン ムア ヴェー チュオック ホン アー？",
+      "nuance": "乗車前に窓口で買うのか、車内で車掌さんに現金払いするのか迷ったときに使える一言。",
+      "casual": 1,
+      "alt": [
+        "Mua vé ở đâu ạ? (どこで切符を買いますか？)",
+        "Trả tiền trên xe được không ạ? (車内で払えますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-21",
+      "scene": "hotel",
+      "text": "Tôi có đặt phòng trước rồi ạ.",
+      "ja": "予約しています",
+      "textbook": "Tôi đã đặt phòng trước tại khách sạn này.",
+      "pronunciationTip": "トイ コー ダット フォン チュオック ゾイ アー",
+      "nuance": "ホテルのフロントで最初に言う基本フレーズ。予約画面とパスポートを一緒に見せよう。",
+      "casual": 1,
+      "alt": [
+        "Tôi muốn nhận phòng ạ. (チェックインしたいです)",
+        "Tôi đặt phòng qua mạng rồi. (ネットで予約しました)"
+      ]
+    },
+    {
+      "id": "vi-tr-22",
+      "scene": "hotel",
+      "text": "Tôi gửi hành lý ở đây được không ạ?",
+      "ja": "ここに荷物を預けられますか？",
+      "textbook": "Tôi có thể ký gửi hành lý tại quầy lễ tân không?",
+      "pronunciationTip": "トイ グイ ハイン リー オー デイ ドゥオック ホン アー？",
+      "nuance": "チェックイン前やチェックアウト後に身軽に街歩きしたいとき、フロントで使える鉄板表現。",
+      "casual": 1,
+      "alt": [
+        "Giữ giúp tôi vali một chút nhé. (スーツケースを少し預かってもらえますか)",
+        "Ở đây có chỗ gửi hành lý không ạ? (荷物預かり所はありますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-23",
+      "scene": "hotel",
+      "text": "Mấy giờ trả phòng ạ?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "Giờ trả phòng của khách sạn là mấy giờ?",
+      "pronunciationTip": "メイ ゾー チャー フォン アー？（南部はヨー）",
+      "nuance": "チェックイン時に確認しておくと安心。朝食時間なら Mấy giờ ăn sáng ạ? に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Giờ check-out là mấy giờ ạ? (チェックアウトは何時ですか？)",
+        "Mấy giờ ăn sáng ạ? (朝食は何時ですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-24",
+      "scene": "hotel",
+      "text": "Mật khẩu wifi là gì ạ?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Xin cho tôi biết mật khẩu truy cập wifi.",
+      "pronunciationTip": "マット カウ ワイファイ ラー ジー アー？（南部はイー）",
+      "nuance": "ホテルのフロントやベトナムのカフェで毎日使う超頻出フレーズ。紙に書いてもらうのも◎。",
+      "casual": 2,
+      "alt": [
+        "Pass wifi là gì ạ? (Wi-Fiのパスは何ですか？・口語)",
+        "Viết giúp tôi mật khẩu wifi nhé. (Wi-Fiのパスワードを書いてください)"
+      ]
+    },
+    {
+      "id": "vi-tr-25",
+      "scene": "hotel",
+      "text": "Tôi trả phòng muộn một chút được không ạ?",
+      "ja": "レイトチェックアウトはできますか？",
+      "textbook": "Tôi có thể yêu cầu trả phòng trễ hơn không?",
+      "pronunciationTip": "トイ チャー フォン ムオン モット チュット ドゥオック ホン アー？",
+      "nuance": "深夜便で帰国する日など、チェックアウトを少し延ばしたいときにフロントで相談できる丁寧表現。",
+      "casual": 1,
+      "alt": [
+        "Có check-out muộn được không ạ? (レイトチェックアウトできますか？)",
+        "Tôi muốn ở thêm hai tiếng nữa. (あと2時間延長したいです)"
+      ]
+    },
+    {
+      "id": "vi-tr-26",
+      "scene": "hotel",
+      "text": "Thẻ phòng của tôi không mở được cửa.",
+      "ja": "カードキーが使えません",
+      "textbook": "Thẻ từ mở cửa phòng của tôi bị lỗi.",
+      "pronunciationTip": "テー フォン クア トイ ホン モー ドゥオック クア",
+      "nuance": "カードキーの磁気不良やインロック時に、フロントで部屋番号と一緒に伝えればすぐ対応してもらえる。",
+      "casual": 1,
+      "alt": [
+        "Thẻ từ bị lỗi rồi ạ. (カードキーがエラーです)",
+        "Tôi để quên chìa khóa trong phòng rồi. (部屋に鍵を忘れました)"
+      ]
+    },
+    {
+      "id": "vi-tr-27",
+      "scene": "hotel",
+      "text": "Phòng tôi không có nước nóng ạ.",
+      "ja": "部屋のお湯が出ません",
+      "textbook": "Hệ thống nước nóng trong phòng tôi không hoạt động.",
+      "pronunciationTip": "フォン トイ ホン コー ヌオック ノン アー",
+      "nuance": "ベトナムのホテルはお湯スイッチを別途ONにするタイプも多い。エアコン故障なら Điều hòa bị hỏng ạ.。",
+      "casual": 1,
+      "alt": [
+        "Nước nóng không chảy ạ. (お湯が流れません)",
+        "Điều hòa không mát ạ. (エアコンが冷えません)"
+      ]
+    },
+    {
+      "id": "vi-tr-28",
+      "scene": "hotel",
+      "text": "Cho tôi thêm khăn tắm được không ạ?",
+      "ja": "タオルを追加でもらえますか？",
+      "textbook": "Xin vui lòng mang thêm khăn tắm lên phòng giúp tôi.",
+      "pronunciationTip": "チョー トイ テム カン タム ドゥオック ホン アー？",
+      "nuance": "thêm 〜（追加の〜）は超万能。水なら thêm nước suối、枕なら thêm gối に差し替えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Cho tôi xin thêm hai cái khăn nhé. (タオルをもう2枚ください)",
+        "Cho tôi thêm chai nước nhé. (水をもう1本ください)"
+      ]
+    },
+    {
+      "id": "vi-tr-29",
+      "scene": "hotel",
+      "text": "Giá phòng có bao gồm bữa sáng không ạ?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "Tiền phòng này đã bao gồm suất ăn sáng chưa?",
+      "pronunciationTip": "ザー フォン コー バオ ゴム ブア サン ホン アー？",
+      "nuance": "チェックイン時に朝食の有無を確認する定番表現。bao gồm で「含む」。",
+      "casual": 1,
+      "alt": [
+        "Có kèm bữa sáng không ạ? (朝食付きですか？)",
+        "Ăn sáng ở tầng mấy ạ? (朝食は何階ですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-30",
+      "scene": "hotel",
+      "text": "Gọi giúp tôi một chiếc taxi được không ạ?",
+      "ja": "タクシーを呼んでもらえますか？",
+      "textbook": "Xin vui lòng đặt giúp tôi một xe taxi.",
+      "pronunciationTip": "ゴイ ズップ トイ モット チエック タクシー ドゥオック ホン アー？",
+      "nuance": "雨の日や早朝の空港移動などでフロントに手配をお願いするときの一言。空港行きなら đi sân bay を足そう。",
+      "casual": 1,
+      "alt": [
+        "Đặt giúp tôi taxi ra sân bay nhé. (空港行きのタクシーを呼んでください)",
+        "Gọi Grab giúp tôi được không? (Grabを呼んでもらえますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-31",
+      "scene": "dining",
+      "text": "Cho tôi bàn hai người ạ.",
+      "ja": "2名です",
+      "textbook": "Tôi muốn đặt một bàn dành cho hai người.",
+      "pronunciationTip": "チョー トイ バン ハイ グオイ アー",
+      "nuance": "レストランに入ってすぐ人数を伝える定番。1人なら một người、4人なら bốn người に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Nhóm tôi có hai người ạ. (2人組です)",
+        "Còn bàn cho hai người không ạ? (2人用の席は空いていますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-32",
+      "scene": "dining",
+      "text": "Có thực đơn tiếng Anh không ạ?",
+      "ja": "英語のメニューはありますか？",
+      "textbook": "Quán có thực đơn bằng tiếng Anh không?",
+      "pronunciationTip": "コー トゥック ドン ティエン アイン ホン アー？",
+      "nuance": "口語では thực đơn の代わりに menu（メニュー）もよく通じる。日本語なら tiếng Nhật。",
+      "casual": 1,
+      "alt": [
+        "Có menu tiếng Nhật không ạ? (日本語メニューはありますか？)",
+        "Có menu có hình ảnh không ạ? (写真付きのメニューはありますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-33",
+      "scene": "dining",
+      "text": "Tôi bị dị ứng với đậu phộng ạ.",
+      "ja": "ピーナッツアレルギーがあります",
+      "textbook": "Tôi có tiền sử dị ứng với các loại hạt.",
+      "pronunciationTip": "トイ ビー ジー ウン ヴォイ ダウ フォン アー",
+      "nuance": "ベトナム料理はピーナッツやエビがよく使われるので重要！エビは tôm、海鮮は hải sản、卵は trứng。",
+      "casual": 1,
+      "alt": [
+        "Món này có đậu phộng không ạ? (この料理にピーナッツは入っていますか？)",
+        "Tôi bị dị ứng hải sản ạ. (海鮮アレルギーがあります)"
+      ]
+    },
+    {
+      "id": "vi-tr-34",
+      "scene": "dining",
+      "text": "Không bỏ rau mùi nhé.",
+      "ja": "パクチー抜きでお願いします",
+      "textbook": "Xin đừng cho rau mùi vào món ăn này.",
+      "pronunciationTip": "ホン ボー ザウ ムイ ニェー（南部ではパクチーは ngò rí／ゴー リー）",
+      "nuance": "フォーやバインミー注文時の必須表現！玉ねぎ抜きなら Không hành、氷抜きなら Không đá でOK。",
+      "casual": 2,
+      "alt": [
+        "Không lấy ngò nha. (パクチー抜きで・南部口語)",
+        "Không bỏ hành nhé. (ネギ・玉ねぎ抜きで)"
+      ]
+    },
+    {
+      "id": "vi-tr-35",
+      "scene": "dining",
+      "text": "Để nước chấm riêng giúp tôi nhé.",
+      "ja": "ソースは別添えにしてもらえますか？",
+      "textbook": "Xin vui lòng để riêng nước sốt ra chén khác.",
+      "pronunciationTip": "デー ヌオック チャム ズィエン ズップ トイ ニェー",
+      "nuance": "辛いチリソースやヌクマム（魚醤）を別皿にしてほしいときにとても便利な表現。",
+      "casual": 2,
+      "alt": [
+        "Để tương ớt riêng nhé. (チリソースを別にしてね)",
+        "Cho tôi để riêng được không ạ? (別添えにできますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-36",
+      "scene": "dining",
+      "text": "Món này có cay không ạ?",
+      "ja": "この料理は辛いですか？",
+      "textbook": "Xin hỏi món ăn này vị có cay lắm không?",
+      "pronunciationTip": "モン ナイ コー カイ ホン アー？",
+      "nuance": "ブンボーフエなど辛い料理の確認に必須。辛くしないでほしいときは Làm không cay nhé. と伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Có cay lắm không ạ? (すごく辛いですか？)",
+        "Làm ít cay thôi nhé. (辛さ控えめにしてください)"
+      ]
+    },
+    {
+      "id": "vi-tr-37",
+      "scene": "dining",
+      "text": "Quán có món chay không ạ?",
+      "ja": "ベジタリアン向けの料理はありますか？",
+      "textbook": "Nhà hàng có phục vụ các món ăn chay không?",
+      "pronunciationTip": "クアン コー モン チャイ ホン アー？",
+      "nuance": "ベトナムは仏教文化で精進料理（đồ chay）がとても充実しているので、chay（チャイ）と言えばすぐ通じる！",
+      "casual": 1,
+      "alt": [
+        "Tôi ăn chay ạ. (私はベジタリアンです)",
+        "Có món nào không có thịt không ạ? (お肉が入っていない料理はありますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-38",
+      "scene": "dining",
+      "text": "Cho tôi thêm một ly nước nữa nhé.",
+      "ja": "飲み物をもう一杯もらえますか？",
+      "textbook": "Xin cho tôi gọi thêm một cốc nước nữa.",
+      "pronunciationTip": "チョー トイ テム モット リー ヌオック ヌア ニェー",
+      "nuance": "ベトナムの食堂はお茶（trà đá）のおかわりが無料または格安なことも多い。ビールなら thêm một chai bia。",
+      "casual": 2,
+      "alt": [
+        "Cho tôi thêm trà đá nhé. (冷たいお茶をおかわりください)",
+        "Thêm một phần nữa ạ. (もう一皿追加お願いします)"
+      ]
+    },
+    {
+      "id": "vi-tr-39",
+      "scene": "dining",
+      "text": "Gói mang về giúp tôi được không ạ?",
+      "ja": "持ち帰り用に包んでもらえますか？",
+      "textbook": "Xin vui lòng đóng gói phần ăn còn lại để tôi mang về.",
+      "pronunciationTip": "ゴイ マン ヴェー ズップ トイ ドゥオック ホン アー？",
+      "nuance": "食べきれない料理を持ち帰りたいときの自然な表現。mang về（マン ヴェー）＝テイクアウト。",
+      "casual": 2,
+      "alt": [
+        "Cho tôi hộp mang về nhé. (持ち帰り用の箱をください)",
+        "Cái này mang về ạ. (これは持ち帰りでお願いします)"
+      ]
+    },
+    {
+      "id": "vi-tr-40",
+      "scene": "dining",
+      "text": "Hình như hóa đơn bị tính nhầm ạ.",
+      "ja": "お会計に間違いがあるようです",
+      "textbook": "Xin lỗi, tôi thấy hóa đơn thanh toán có sự nhầm lẫn.",
+      "pronunciationTip": "ヒン ニュー ホア ドン ビー ティン ニャム アー",
+      "nuance": "Hình như（〜のようです）を頭に付けることで、角を立てずにレシートの確認をお願いできる大人の表現。",
+      "casual": 1,
+      "alt": [
+        "Kiểm tra lại hóa đơn giúp tôi nhé. (お会計をもう一度確認してください)",
+        "Món này tôi không gọi ạ. (この料理は頼んでいません)"
+      ]
+    },
+    {
+      "id": "vi-tr-41",
+      "scene": "shopping",
+      "text": "Tôi thử cái này được không ạ?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "Tôi có thể mặc thử sản phẩm này không?",
+      "pronunciationTip": "トイ トゥー カイ ナイ ドゥオック ホン アー？",
+      "nuance": "洋服・アオザイ・靴などを試したいときのド定番。靴なら đi thử（履いてみる）も使うが thử だけで通じる。",
+      "casual": 2,
+      "alt": [
+        "Cho tôi mặc thử cái này nhé. (これを試着させてください)",
+        "Tôi thử đôi giày này được không? (この靴を試し履きできますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-42",
+      "scene": "shopping",
+      "text": "Phòng thử đồ ở đâu ạ?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Xin hỏi phòng thay đồ nằm ở vị trí nào?",
+      "pronunciationTip": "フォン トゥー ドー オー ダウ アー？",
+      "nuance": "ショッピングモールやブティックで試着室の場所を尋ねる定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Thử đồ ở chỗ nào ạ? (どこで試着できますか？)",
+        "Ở đây có phòng thử đồ không ạ? (ここに試着室はありますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-43",
+      "scene": "shopping",
+      "text": "Có size nhỏ hơn không ạ?",
+      "ja": "もう少し小さいサイズはありますか？",
+      "textbook": "Cửa hàng có kích cỡ nhỏ hơn không?",
+      "pronunciationTip": "コー サイズ ニョー ホン ホン アー？（sizeは英語そのまま）",
+      "nuance": "ベトナムでも size（サイズ）はそのまま通じる！大きいサイズなら size lớn hơn（または to hơn）でOK。",
+      "casual": 1,
+      "alt": [
+        "Có size lớn hơn không ạ? (大きいサイズはありますか？)",
+        "Có màu khác không ạ? (他の色はありますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-44",
+      "scene": "shopping",
+      "text": "Cái này có giảm giá không ạ?",
+      "ja": "これはセール品（割引対象）ですか？",
+      "textbook": "Sản phẩm này hiện có đang được khuyến mãi không?",
+      "pronunciationTip": "カイ ナイ コー ザム ザー ホン アー？（南部はヤム ヤー）",
+      "nuance": "セール中か確認したり、市場で「安くなる？」と軽く聞いてみるときにも使える便利な一言。",
+      "casual": 1,
+      "alt": [
+        "Cái này đang sale phải không ạ? (これセール中ですか？)",
+        "Bớt chút được không ạ? (少し安くしてもらえますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-45",
+      "scene": "shopping",
+      "text": "Ở đây có hoàn thuế không ạ?",
+      "ja": "免税は対応していますか？",
+      "textbook": "Cửa hàng này có áp dụng hoàn thuế giá trị gia tăng không?",
+      "pronunciationTip": "オー デイ コー ホアン トゥエ ホン アー？",
+      "nuance": "百貨店やブランドショップでVAT還付（Tax Refund）に対応しているか確認する一言。パスポートを用意しよう。",
+      "casual": 1,
+      "alt": [
+        "Có làm thủ tục tax-free không ạ? (免税手続きはできますか？)",
+        "Tôi muốn xuất hóa đơn hoàn thuế. (免税用の書類を出してほしいです)"
+      ]
+    },
+    {
+      "id": "vi-tr-46",
+      "scene": "shopping",
+      "text": "Gói quà giúp tôi được không ạ?",
+      "ja": "ギフト用に包んでもらえますか？",
+      "textbook": "Xin vui lòng gói sản phẩm này thành quà tặng giúp tôi.",
+      "pronunciationTip": "ゴイ クワー ズップ トイ ドゥオック ホン アー？",
+      "nuance": "お土産やプレゼントを買うときの丁寧表現。gói quà で「プレゼント包装する」。",
+      "casual": 1,
+      "alt": [
+        "Đây là quà tặng, gói đẹp giúp tôi nhé. (プレゼントなので綺麗に包んでください)",
+        "Bỏ tem giá giúp tôi nhé. (値札を外してください)"
+      ]
+    },
+    {
+      "id": "vi-tr-47",
+      "scene": "shopping",
+      "text": "Cho tôi xin một cái túi nhé.",
+      "ja": "袋をもらえますか？",
+      "textbook": "Xin vui lòng cho tôi một túi đựng hàng.",
+      "pronunciationTip": "チョー トイ シン モット カイ トゥイ ニェー",
+      "nuance": "コンビニやスーパーで袋をお願いするときの一言。袋がいらないときは Không cần túi ạ.。",
+      "casual": 1,
+      "alt": [
+        "Cho tôi thêm một cái túi nữa ạ. (もう一枚袋をください)",
+        "Không cần túi đâu ạ. (袋はいりません)"
+      ]
+    },
+    {
+      "id": "vi-tr-48",
+      "scene": "shopping",
+      "text": "Không vừa thì có đổi trả được không ạ?",
+      "ja": "サイズが合わなければ返品・交換できますか？",
+      "textbook": "Nếu kích cỡ không phù hợp, tôi có thể đổi hoặc trả lại không?",
+      "pronunciationTip": "ホン ヴア ティー コー ドイ チャー ドゥオック ホン アー？",
+      "nuance": "お土産や洋服を買う前に確認しておくと安心な一言。đổi trả で「交換・返品」。",
+      "casual": 1,
+      "alt": [
+        "Đổi size sau được không ạ? (あとでサイズ交換できますか？)",
+        "Hàng giảm giá có đổi được không? (セール品は交換できますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-49",
+      "scene": "shopping",
+      "text": "Tôi muốn đổi cái này ạ.",
+      "ja": "これを交換したいです",
+      "textbook": "Tôi muốn đổi sản phẩm này sang sản phẩm khác.",
+      "pronunciationTip": "トイ ムオン ドイ カイ ナイ アー",
+      "nuance": "不良品やサイズ違いを交換したいとき、レシートと商品を見せながら使える表現。返金は hoàn tiền。",
+      "casual": 1,
+      "alt": [
+        "Cái này bị lỗi, đổi giúp tôi nhé. (不良品なので交換してください)",
+        "Tôi muốn trả hàng và hoàn tiền. (返品して返金してほしいです)"
+      ]
+    },
+    {
+      "id": "vi-tr-50",
+      "scene": "shopping",
+      "text": "Cho tôi xin hóa đơn nhé.",
+      "ja": "レシートをもらえますか？",
+      "textbook": "Xin vui lòng in hóa đơn cho tôi.",
+      "pronunciationTip": "チョー トイ シン ホア ドン ニェー",
+      "nuance": "hóa đơn（ホア ドン）はレシート・領収書どちらにも使える。免税や経費精算のために覚えておこう。",
+      "casual": 1,
+      "alt": [
+        "Cho tôi lấy biên lai nhé. (領収書をください)",
+        "In hóa đơn giúp tôi với. (レシートを印刷してください)"
+      ]
+    },
+    {
+      "id": "vi-tr-51",
+      "scene": "sightseeing",
+      "text": "Cho tôi hai vé người lớn ạ.",
+      "ja": "大人2枚お願いします",
+      "textbook": "Tôi muốn mua hai vé vào cửa dành cho người lớn.",
+      "pronunciationTip": "チョー トイ ハイ ヴェー グオイ ロン アー",
+      "nuance": "博物館・遺跡・テーマパークの窓口でパッと言える基本。子どもは trẻ em（チェー エム）。",
+      "casual": 1,
+      "alt": [
+        "Một vé người lớn và một vé trẻ em ạ. (大人1枚と子ども1枚)",
+        "Vé vào cửa bao nhiêu tiền ạ? (入場料はいくらですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-52",
+      "scene": "sightseeing",
+      "text": "Phải chờ khoảng bao lâu ạ?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "Thời gian xếp hàng chờ đợi khoảng bao lâu?",
+      "pronunciationTip": "ファイ チョー コアン バオ ラウ アー？",
+      "nuance": "人気観光スポットの行列やレストランの待ち時間をサッと聞ける実用表現。",
+      "casual": 1,
+      "alt": [
+        "Xếp hàng có lâu không ạ? (並ぶのは長いですか？)",
+        "Khoảng mấy phút nữa thì vào được ạ? (あと何分くらいで入れますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-53",
+      "scene": "sightseeing",
+      "text": "Có đặt vé online được không ạ?",
+      "ja": "オンラインでチケットを予約できますか？",
+      "textbook": "Tôi có thể mua vé trực tuyến trước không?",
+      "pronunciationTip": "コー ダット ヴェー オンライン ドゥオック ホン アー？",
+      "nuance": "当日券が混んでいるときや事前予約が必要か確認するときの定番表現。",
+      "casual": 1,
+      "alt": [
+        "Có cần đặt chỗ trước không ạ? (事前予約は必要ですか？)",
+        "Tôi đã mua vé online rồi. (オンラインでチケットを購入済みです)"
+      ]
+    },
+    {
+      "id": "vi-tr-54",
+      "scene": "sightseeing",
+      "text": "Ở đây mấy giờ đóng cửa ạ?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Xin hỏi giờ đóng cửa của địa điểm này là mấy giờ?",
+      "pronunciationTip": "オー デイ メイ ゾー ドン クア アー？",
+      "nuance": "観光施設や市場、お店で閉店時間を確認する定番。開店時間なら mở cửa（モー クア）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Mở cửa đến mấy giờ ạ? (何時まで開いていますか？)",
+        "Mấy giờ ngừng bán vé ạ? (チケット販売は何時までですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-55",
+      "scene": "sightseeing",
+      "text": "Có máy thuyết minh tiếng Nhật không ạ?",
+      "ja": "日本語の音声ガイドはありますか？",
+      "textbook": "Ở đây có thiết bị thuyết minh tự động bằng tiếng Nhật không?",
+      "pronunciationTip": "コー マイ トゥイエット ミン ティエン ニャット ホン アー？",
+      "nuance": "戦争証跡博物館やタンロン遺跡などで音声ガイドを借りたいときに大活躍する表現。",
+      "casual": 1,
+      "alt": [
+        "Có bản đồ tiếng Nhật không ạ? (日本語の地図はありますか？)",
+        "Có hướng dẫn viên tiếng Nhật không? (日本語ガイドはいますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-56",
+      "scene": "sightseeing",
+      "text": "Ở đây có được chụp ảnh không ạ?",
+      "ja": "ここで写真を撮ってもいいですか？",
+      "textbook": "Khu vực này có cho phép chụp hình không?",
+      "pronunciationTip": "オー デイ コー ドゥオック チュップ アイン ホン アー？（南部は chụp hình／チュップ ヒン）",
+      "nuance": "寺院や美術館、おしゃれなカフェで撮影OKか確認するマナー表現。フラッシュなしなら không bật flash。",
+      "casual": 1,
+      "alt": [
+        "Chụp hình ở đây được không ạ? (ここで写真撮っていいですか？・南部)",
+        "Không bật flash thì chụp được không? (フラッシュなしなら撮れますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-57",
+      "scene": "sightseeing",
+      "text": "Lối vào ở đâu ạ?",
+      "ja": "入口はどこですか？",
+      "textbook": "Xin hỏi cổng vào chính nằm ở phía nào?",
+      "pronunciationTip": "ロイ ヴァオ オー ダウ アー？",
+      "nuance": "広い施設や市場で入口を探す最短フレーズ。出口なら Lối ra ở đâu ạ?（ロイ ザー オー ダウ アー？）！",
+      "casual": 1,
+      "alt": [
+        "Lối ra ở đâu ạ? (出口はどこですか？)",
+        "Cổng mua vé ở đâu ạ? (チケット売場はどこですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-58",
+      "scene": "sightseeing",
+      "text": "Nhà vệ sinh ở đâu ạ?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Xin vui lòng chỉ giúp tôi khu vực nhà vệ sinh.",
+      "pronunciationTip": "ニャー ヴェー シン オー ダウ アー？",
+      "nuance": "ベトナム語でお手洗いを聞くときの最も丁寧で確実な表現。口語では Toilet ở đâu ạ? も通じる。",
+      "casual": 1,
+      "alt": [
+        "Toilet ở đâu ạ? (トイレはどこですか？)",
+        "Ở đây có nhà vệ sinh không ạ? (ここにトイレはありますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-59",
+      "scene": "sightseeing",
+      "text": "Ra ngoài rồi có vào lại được không ạ?",
+      "ja": "一度外に出て再入場できますか？",
+      "textbook": "Sau khi ra ngoài, tôi có được phép tái nhập cổng không?",
+      "pronunciationTip": "ザー ゴアイ ゾイ コー ヴァオ ライ ドゥオック ホン アー？",
+      "nuance": "美術館やテーマパークから一度ランチに出て戻りたいときに確認する実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Vé này có vào lại được không ạ? (このチケットで再入場できますか？)",
+        "Cần đóng dấu lên tay không ạ? (手にスタンプが必要ですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-60",
+      "scene": "sightseeing",
+      "text": "Chụp giúp tôi thêm một tấm nữa nhé.",
+      "ja": "もう一枚撮ってもらえますか？",
+      "textbook": "Phiền bạn chụp thêm cho tôi một bức ảnh nữa được không?",
+      "pronunciationTip": "チュップ ズップ トイ テム モット タム ヌア ニェー",
+      "nuance": "写真を撮ってもらったあと、縦向きでもう一枚や目をつぶってしまったときに笑顔で頼める一言。",
+      "casual": 2,
+      "alt": [
+        "Chụp thêm một kiểu dọc nữa nhé. (縦向きでもう一枚お願いします)",
+        "Chụp giúp tôi một tấm được không ạ? (1枚撮ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-61",
+      "scene": "medical",
+      "text": "Tôi thấy trong người không khỏe.",
+      "ja": "体調がよくありません",
+      "textbook": "Hiện tại sức khỏe của tôi không được tốt.",
+      "pronunciationTip": "トイ テイ チョン グオイ ホン コエ",
+      "nuance": "ホテル・病院・薬局・同行者など誰に対しても使える体調不良の第一声。ここから症状を詳しく伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Tôi bị mệt quá. (すごく具合が悪いです・だるいです)",
+        "Tôi không được khỏe lắm ạ. (あまり体調がよくないです)"
+      ]
+    },
+    {
+      "id": "vi-tr-62",
+      "scene": "medical",
+      "text": "Tôi bị đau đầu lắm.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "Tôi đang bị cơn đau đầu rất dữ dội.",
+      "pronunciationTip": "トイ ビー ダウ ダウ ラム",
+      "nuance": "「〜が痛い」は Tôi bị đau + 部位。喉なら đau họng（ダウ ホン）、歯なら đau răng（ダウ ザン）。",
+      "casual": 2,
+      "alt": [
+        "Đầu tôi đau như búa bổ. (頭が割れるように痛いです)",
+        "Tôi bị đau họng. (喉が痛いです)"
+      ]
+    },
+    {
+      "id": "vi-tr-63",
+      "scene": "medical",
+      "text": "Hình như tôi bị sốt rồi.",
+      "ja": "熱があるみたいです",
+      "textbook": "Tôi nghĩ rằng thân nhiệt của tôi đang tăng cao.",
+      "pronunciationTip": "ヒン ニュー トイ ビー ソット ゾイ",
+      "nuance": "体温計がなくても「熱っぽいかも」と伝えられる実用表現。寒気があるときは bị ớn lạnh を添えよう。",
+      "casual": 2,
+      "alt": [
+        "Tôi bị sốt cao. (高熱があります)",
+        "Người tôi nóng lắm. (体がすごく熱いです)"
+      ]
+    },
+    {
+      "id": "vi-tr-64",
+      "scene": "medical",
+      "text": "Tôi bị đau bụng quá.",
+      "ja": "お腹がすごく痛いです",
+      "textbook": "Tôi đang bị đau ở vùng bụng.",
+      "pronunciationTip": "トイ ビー ダウ ブン クワー",
+      "nuance": "旅先で水や屋台飯が合わなかったときの必須フレーズ。下痢は bị tiêu chảy（ビー ティエウ チャイ）。",
+      "casual": 2,
+      "alt": [
+        "Tôi bị tiêu chảy. (下痢をしています)",
+        "Bụng tôi khó chịu lắm. (お腹の調子がとても悪いです)"
+      ]
+    },
+    {
+      "id": "vi-tr-65",
+      "scene": "medical",
+      "text": "Tôi thấy buồn nôn.",
+      "ja": "吐き気がします",
+      "textbook": "Tôi có cảm giác buồn nôn.",
+      "pronunciationTip": "トイ テイ ブオン ノン",
+      "nuance": "乗り物酔いや食あたりで気持ち悪いときに病院や薬局で正確に伝わる表現。めまいは chóng mặt。",
+      "casual": 2,
+      "alt": [
+        "Tôi bị chóng mặt. (めまいがします)",
+        "Tôi bị say xe. (車酔いしました)"
+      ]
+    },
+    {
+      "id": "vi-tr-66",
+      "scene": "medical",
+      "text": "Có thuốc cảm không ạ?",
+      "ja": "風邪に効く薬はありますか？",
+      "textbook": "Nhà thuốc có bán thuốc điều trị cảm cúm không?",
+      "pronunciationTip": "コー トゥオック カム ホン アー？",
+      "nuance": "ベトナムの薬局（Nhà thuốc）は街中に多く、症状を伝えれば1回分ずつ出してくれます。痛み止めは thuốc giảm đau。",
+      "casual": 1,
+      "alt": [
+        "Cho tôi thuốc giảm đau nhé. (痛み止めをください)",
+        "Có thuốc đau bụng không ạ? (胃腸薬はありますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-67",
+      "scene": "medical",
+      "text": "Thuốc này uống như thế nào ạ?",
+      "ja": "この薬はどう飲めばいいですか？",
+      "textbook": "Xin hướng dẫn liều lượng và cách sử dụng loại thuốc này.",
+      "pronunciationTip": "トゥオック ナイ ウオン ニュー テー ナオ アー？",
+      "nuance": "現地の薬は成分が強いこともあるので、1日何回・食前か食後か必ず確認しよう。uống thuốc＝薬を飲む。",
+      "casual": 1,
+      "alt": [
+        "Một ngày uống mấy lần ạ? (1日何回飲みますか？)",
+        "Uống sau bữa ăn phải không ạ? (食後に飲むんですよね？)"
+      ]
+    },
+    {
+      "id": "vi-tr-68",
+      "scene": "medical",
+      "text": "Tôi cần đi khám bác sĩ ạ.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "Tôi cần đến cơ sở y tế để được bác sĩ thăm khám.",
+      "pronunciationTip": "トイ カン ディー カム バック シー アー",
+      "nuance": "ホテルのフロントや周囲の人に助けを求め、日本語対応病院やクリニックを案内してもらうときの一言。",
+      "casual": 1,
+      "alt": [
+        "Gần đây có bệnh viện nào không ạ? (近くに病院はありますか？)",
+        "Có bác sĩ nói tiếng Nhật không ạ? (日本語を話せる先生はいますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-69",
+      "scene": "medical",
+      "text": "Hiệu thuốc gần nhất ở đâu ạ?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Xin hỏi nhà thuốc gần khu vực này nhất ở đâu?",
+      "pronunciationTip": "ヒエウ トゥオック ガン ニャット オー ダウ アー？（南部は Nhà thuốc）",
+      "nuance": "薬や絆創膏を買いたいときの定番。北部は hiệu thuốc、南部は nhà thuốc がよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Gần đây có nhà thuốc không ạ? (近くに薬局はありますか？)",
+        "Có nhà thuốc mở 24 giờ không ạ? (24時間営業の薬局はありますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-70",
+      "scene": "medical",
+      "text": "Tôi có bảo hiểm du lịch ạ.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "Tôi đã mua bảo hiểm du lịch quốc tế.",
+      "pronunciationTip": "トイ コー バオ ヒエム ズー リック アー",
+      "nuance": "病院の受付でキャッシュレス診療や診断書発行を相談する際の必須表現。証券を見せながら伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Tôi cần hóa đơn để làm bảo hiểm. (保険請求用の領収書が必要です)",
+        "Bệnh viện có nhận bảo hiểm này không? (この保険は使えますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-71",
+      "scene": "emergency",
+      "text": "Cứu tôi với! Gọi công an giúp tôi!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Xin hãy giúp đỡ tôi và báo cho cảnh sát ngay lập tức!",
+      "pronunciationTip": "クウ トイ ヴォイ！ゴイ コン アン ズップ トイ！",
+      "nuance": "危険を感じたときやひったくり被害時に周囲へ叫ぶ最優先フレーズ。ベトナムの警察は113番。",
+      "casual": 2,
+      "alt": [
+        "Gọi 113 giúp tôi với! (113番に電話してください！)",
+        "Cứu với! (助けて！)"
+      ]
+    },
+    {
+      "id": "vi-tr-72",
+      "scene": "emergency",
+      "text": "Gọi xe cấp cứu giúp tôi với!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Xin hãy gọi xe cứu thương đến đây ngay lập tức.",
+      "pronunciationTip": "ゴイ セー カップ クウ ズップ トイ ヴォイ！",
+      "nuance": "急病や事故のときの緊急表現。ベトナムの救急車は115番。落ち着いて場所を伝えよう。",
+      "casual": 2,
+      "alt": [
+        "Gọi 115 ngay đi! (すぐ115番を呼んで！)",
+        "Có người bị thương rồi! (けが人がいます！)"
+      ]
+    },
+    {
+      "id": "vi-tr-73",
+      "scene": "emergency",
+      "text": "Tôi bị mất trộm ví rồi.",
+      "ja": "財布を盗まれました",
+      "textbook": "Ví tiền của tôi đã bị kẻ gian lấy cắp.",
+      "pronunciationTip": "トイ ビー マット チョム ヴィー ゾイ",
+      "nuance": "スリやひったくり被害を警察やホテルで伝える一言。スマホなら điện thoại、バッグなら túi xách。",
+      "casual": 1,
+      "alt": [
+        "Có người giật điện thoại của tôi! (スマホをひったくられました！)",
+        "Tôi cần giấy xác nhận mất cắp. (盗難証明書が必要です)"
+      ]
+    },
+    {
+      "id": "vi-tr-74",
+      "scene": "emergency",
+      "text": "Tôi bị mất hộ chiếu rồi.",
+      "ja": "パスポートをなくしました",
+      "textbook": "Tôi đã làm thất lạc hộ chiếu của mình.",
+      "pronunciationTip": "トイ ビー マット ホー チエウ ゾイ",
+      "nuance": "紛失に気づいた瞬間にホテル・空港・警察へ伝える重要フレーズ。hộ chiếu＝パスポート。",
+      "casual": 1,
+      "alt": [
+        "Tôi không tìm thấy hộ chiếu. (パスポートが見つかりません)",
+        "Hộ chiếu của tôi bị mất ở đâu đó. (どこかでパスポートをなくしました)"
+      ]
+    },
+    {
+      "id": "vi-tr-75",
+      "scene": "emergency",
+      "text": "Tôi để quên điện thoại trên xe taxi rồi.",
+      "ja": "タクシーにスマホを忘れました",
+      "textbook": "Tôi đã bỏ quên điện thoại di động trên xe taxi.",
+      "pronunciationTip": "トイ デー クエン ディエン トアイ チェン セー タクシー ゾイ",
+      "nuance": "để quên で「置き忘れる」。Grabならアプリ履歴から連絡できるが、ホテルに助けを求めるときにも使える。",
+      "casual": 2,
+      "alt": [
+        "Tôi bỏ quên túi ở quán cà phê. (カフェにバッグを忘れました)",
+        "Tôi làm rơi điện thoại ở đây. (ここでスマホを落としました)"
+      ]
+    },
+    {
+      "id": "vi-tr-76",
+      "scene": "emergency",
+      "text": "Quầy đồ thất lạc ở đâu ạ?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Xin hỏi phòng tiếp nhận đồ thất lạc nằm ở đâu?",
+      "pronunciationTip": "クアイ ドー タット ラック オー ダウ アー？",
+      "nuance": "空港や大型商業施設で落とし物を探すときの定番フレーズ。đồ thất lạc＝忘れ物・落とし物。",
+      "casual": 1,
+      "alt": [
+        "Có ai nhặt được điện thoại không ạ? (誰かスマホを拾っていませんか？)",
+        "Báo mất đồ ở đâu ạ? (落とし物の届け出はどこですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-77",
+      "scene": "emergency",
+      "text": "Thẻ của tôi không quẹt được ạ.",
+      "ja": "カードが通りません",
+      "textbook": "Thẻ tín dụng của tôi không thể thanh toán được.",
+      "pronunciationTip": "テー クア トイ ホン クエット ドゥオック アー",
+      "nuance": "通信エラーや海外利用ロックで決済できないときの自然な一言。quẹt thẻ＝カードを切る。",
+      "casual": 2,
+      "alt": [
+        "Để tôi thử thẻ khác nhé. (別のカードを試しますね)",
+        "Tôi trả bằng tiền mặt được không? (現金で払ってもいいですか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-78",
+      "scene": "emergency",
+      "text": "Điện thoại tôi hết pin rồi.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "Pin điện thoại của tôi đã cạn hoàn toàn.",
+      "pronunciationTip": "ディエン トアイ トイ ヘット ピン ゾイ",
+      "nuance": "hết pin（ヘット ピン）＝バッテリー切れ。ベトナムのカフェはコンセントが多いので充電可能か聞いてみよう。",
+      "casual": 2,
+      "alt": [
+        "Ở đây có chỗ sạc pin không ạ? (ここに充電できる場所はありますか？)",
+        "Cho tôi sạc nhờ điện thoại một chút nhé. (少し充電させてもらえますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-79",
+      "scene": "emergency",
+      "text": "Cho tôi mượn điện thoại gọi một chút được không ạ?",
+      "ja": "少し電話を借りてもいいですか？",
+      "textbook": "Tôi có thể mượn điện thoại của bạn để gọi một cuộc gọi không?",
+      "pronunciationTip": "チョー トイ ムオン ディエン トアイ ゴイ モット チュット ドゥオック ホン アー？",
+      "nuance": "スマホ紛失や充電切れのときにホテルやお店で連絡手段を借りる一言。緊急時は Việc khẩn cấp ạ. を添えて。",
+      "casual": 1,
+      "alt": [
+        "Việc khẩn cấp, cho tôi mượn điện thoại nhé! (緊急なので電話を貸してください！)",
+        "Gọi giúp tôi số này được không ạ? (この番号にかけてもらえますか？)"
+      ]
+    },
+    {
+      "id": "vi-tr-80",
+      "scene": "emergency",
+      "text": "Tôi cần liên hệ Đại sứ quán Nhật Bản.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "Tôi cần liên lạc gấp với Đại sứ quán Nhật Bản tại Việt Nam.",
+      "pronunciationTip": "トイ カン リエン ヘー ダイ スー クアン ニャット バン",
+      "nuance": "パスポート紛失など重大トラブル時にホテルや警察へ伝える重要表現。ホーチミンの総領事館は Tổng lãnh sự quán。",
+      "casual": 1,
+      "alt": [
+        "Đại sứ quán Nhật Bản ở đâu ạ? (日本大使館はどこですか？)",
+        "Giúp tôi gọi Tổng lãnh sự quán Nhật Bản nhé. (日本総領事館に電話するのを手伝ってください)"
+      ]
+    }
+  ]
+}

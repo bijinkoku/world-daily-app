@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "プラハ空港でのチェックイン・入国審査・乗継・荷物トラブルに役立つチェコ語"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "プラハのトラム・メトロ・バス・ČD鉄道・タクシー移動をスムーズにこなす表現"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、Wi-Fi確認、部屋のトラブル対応まで頼れる表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "ビアホール（ホスポダ）やレストランでの席案内・アレルギー伝達・注文＆お会計"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "ボヘミアングラスや洋服の試着・サイズ確認・免税手続き・返品交換の定番表現"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "プラハ城や美術館のチケット購入・待ち時間・営業時間・写真撮影で使える定番"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・Lékárna（薬局）での相談・受診と保険まで体調不良時の必須表現"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・カード決済エラー・112緊急通報など万が一のときに命を守るチェコ語"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "air-01",
+      "scene": "airport",
+      "text": "Chtěl bych se odbavit, prosím.",
+      "ja": "チェックインをお願いします",
+      "textbook": "Rád bych provedl odbavení na svůj let.",
+      "pronunciationTip": "フチェル ビフ セ オドバヴィット、プロシーム（女性は Chtěla bych：フチェラ ビフ）",
+      "nuance": "プラハ国際空港のカウンターでの第一声。チェコ語は話し手が男性なら Chtěl、女性なら Chtěla に変えるのが基本。",
+      "casual": 1,
+      "alt": [
+        "Můžu se tady odbavit? (ここでチェックインできますか？)",
+        "Dobrý den, jdu na odbavení. (こんにちは、チェックインに来ました)"
+      ]
+    },
+    {
+      "id": "air-02",
+      "scene": "airport",
+      "text": "Místo u okna, pokud možno.",
+      "ja": "できれば窓側の席でお願いします",
+      "textbook": "Preferoval bych sedadlo u okna, je-li to možné.",
+      "pronunciationTip": "ミースト ウ オクナ、ポクット モジュノ",
+      "nuance": "pokud možno（もし可能なら）を添える丁寧な希望表現。通路側は u uličky（ウ ウリチュキ）。",
+      "casual": 1,
+      "alt": [
+        "Můžu dostat místo u okna? (窓側の席をもらえますか？)",
+        "Místo u uličky, prosím. (通路側をお願いします)"
+      ]
+    },
+    {
+      "id": "air-03",
+      "scene": "airport",
+      "text": "Jsem tu na dovolené.",
+      "ja": "観光で来ました",
+      "textbook": "Účelem mé návštěvy je turistika.",
+      "pronunciationTip": "セム トゥ ナ ドヴォレネー（Jsemのjはほぼ発音せずセム）",
+      "nuance": "入国審査で滞在目的を聞かれたときの最も自然な即答。仕事なら pracovně（プラツォヴニェ）。",
+      "casual": 1,
+      "alt": [
+        "Jen jako turista. (観光だけです)",
+        "Jsem tady na dovolené. (休暇でここに来ています)"
+      ]
+    },
+    {
+      "id": "air-04",
+      "scene": "airport",
+      "text": "Zůstanu pět dní.",
+      "ja": "5日間滞在します",
+      "textbook": "Budu v této zemi pobývat pět dnů.",
+      "pronunciationTip": "ズースタヌ ピェット ドニー（ůは長めのウー）",
+      "nuance": "入国審査で滞在日数を答える定番。1週間なら týden（ティーデン）に入れ替えて使える。",
+      "casual": 1,
+      "alt": [
+        "Asi týden. (だいたい1週間です)",
+        "Na pět dní. (5日間です)"
+      ]
+    },
+    {
+      "id": "air-05",
+      "scene": "airport",
+      "text": "Kde je výdej zavazadel?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Kde si mohu vyzvednout svá odbavená zavazadla?",
+      "pronunciationTip": "グデ イェ ヴィーデイ ザヴァザデル？",
+      "nuance": "空港の案内表示（Výdej zavazadel）そのままの表現。到着後に場所を聞くときの鉄板。",
+      "casual": 1,
+      "alt": [
+        "Kde si vyzvednu kufr? (スーツケースはどこで受け取りますか？)",
+        "Kudy k zavazadlům? (手荷物へはどちらですか？)"
+      ]
+    },
+    {
+      "id": "air-06",
+      "scene": "airport",
+      "text": "Z jaké brány letí můj let?",
+      "ja": "私の便は何番ゲートですか？",
+      "textbook": "Z kterého odletového východu odlétá můj spoj?",
+      "pronunciationTip": "ズ ヤケー ブラーニ レチー ムイ レット？",
+      "nuance": "搭乗券を見せながらスタッフに確認できる一言。空港では brána（ゲート）のほか英語の gate も通じる。",
+      "casual": 1,
+      "alt": [
+        "Kde je gate dvanáct? (12番ゲートはどこですか？)",
+        "Jaká je moje brána? (私のゲートは何番ですか？)"
+      ]
+    },
+    {
+      "id": "air-07",
+      "scene": "airport",
+      "text": "Mám navazující let.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "Musím přestoupit na další letecký spoj.",
+      "pronunciationTip": "マーム ナヴァズイーツィー レット",
+      "nuance": "乗り継ぎ時間が短いとき、保安検査や入国審査で急いでいることを伝えるときに大活躍。",
+      "casual": 1,
+      "alt": [
+        "Přestupuju na další let. (次の便に乗り継ぎます)",
+        "Kudy na přestup? (乗り継ぎはどちらですか？)"
+      ]
+    },
+    {
+      "id": "air-08",
+      "scene": "airport",
+      "text": "Můj let má zpoždění.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "Odlet mého letadla byl opožděn.",
+      "pronunciationTip": "ムイ レット マー スポジュジェニー",
+      "nuance": "チェコ語でも「遅延を持っている（má zpoždění）」と言うのが定番。電車やバスの遅延にもそのまま使える！",
+      "casual": 1,
+      "alt": [
+        "Letadlo má zpoždění. (飛行機が遅れています)",
+        "Můj let byl zrušen. (欠航になりました)"
+      ]
+    },
+    {
+      "id": "air-09",
+      "scene": "airport",
+      "text": "Můj kufr nevyjel.",
+      "ja": "荷物が出てきませんでした",
+      "textbook": "Mé odbavené zavazadlo se neobjevilo na pásu.",
+      "pronunciationTip": "ムイ クフル ネヴィイェル",
+      "nuance": "ターンテーブル（pás）からスーツケースが出てこないときの自然な口語表現。カウンターでそのまま通じる。",
+      "casual": 1,
+      "alt": [
+        "Nemůžu najít svůj kufr. (スーツケースが見つかりません)",
+        "Ztratil se mi kufr. (スーツケースがなくなりました)"
+      ]
+    },
+    {
+      "id": "air-10",
+      "scene": "airport",
+      "text": "Je tady wifi zdarma?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Je na tomto letišti k dispozici bezplatné Wi-Fi připojení?",
+      "pronunciationTip": "イェ タディ ウィフィ ズダルマ？",
+      "nuance": "zdarma（無料）は観光でも買い物でも役立つ重要単語。空港でもカフェでもそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Máte wifi zdarma? (無料Wi-Fiはありますか？)",
+        "Jak se připojím k wifi? (Wi-Fiにはどう繋ぎますか？)"
+      ]
+    },
+    {
+      "id": "trn-01",
+      "scene": "transit",
+      "text": "Na tuhle adresu, prosím.",
+      "ja": "この住所までお願いします",
+      "textbook": "Odvezte mě prosím na tuto adresu.",
+      "pronunciationTip": "ナ トゥフレ アドレス、プロシーム",
+      "nuance": "タクシーに乗ってスマホの地図やホテルの住所を見せながら伝える最強の短い一言。",
+      "casual": 1,
+      "alt": [
+        "Můžete mě zavézt sem? (ここへ連れて行ってもらえますか？)",
+        "K tomuhle hotelu, prosím. (このホテルまでお願いします)"
+      ]
+    },
+    {
+      "id": "trn-02",
+      "scene": "transit",
+      "text": "Můžete mě vysadit tady?",
+      "ja": "ここで降ろしてもらえますか？",
+      "textbook": "Zastavte prosím zde, abych mohl vystoupit.",
+      "pronunciationTip": "ムーシェテ ムニェ ヴィサジット タディ？",
+      "nuance": "タクシーやBolt/Uberで降車場所を指定する自然な表現。vysadit は「車から降ろす」。",
+      "casual": 1,
+      "alt": [
+        "Tady je to super, díky. (ここでバッチリです、ありがとう)",
+        "Můžete zastavit tady. (ここで止めて大丈夫です)"
+      ]
+    },
+    {
+      "id": "trn-03",
+      "scene": "transit",
+      "text": "Jede tenhle vlak do centra?",
+      "ja": "この電車は中心街に行きますか？",
+      "textbook": "Směřuje tento vlak do centra města?",
+      "pronunciationTip": "イェデ テンフレ ヴラク ド ツェントラ？",
+      "nuance": "プラハのトラムなら tahle tramvaj、バスなら tenhle autobus に変えるだけで万能に使える。",
+      "casual": 1,
+      "alt": [
+        "Jede tahle tramvaj do centra? (このトラムは中心街に行きますか？)",
+        "Staví tenhle autobus na hlavním nádraží? (このバスは中央駅に止まりますか？)"
+      ]
+    },
+    {
+      "id": "trn-04",
+      "scene": "transit",
+      "text": "Jakou linkou mám jet?",
+      "ja": "どの路線に乗ればいいですか？",
+      "textbook": "Kterou linkou metra bych měl cestovat?",
+      "pronunciationTip": "ヤコウ リンコウ マーム イェット？",
+      "nuance": "プラハのメトロ（A・B・C線）やトラムの番号を聞くときにすぐ通じる定番表現。",
+      "casual": 1,
+      "alt": [
+        "Jakou tramvají mám jet? (どのトラムに乗ればいいですか？)",
+        "Z jakého nástupiště to jede? (何番ホームから出ますか？)"
+      ]
+    },
+    {
+      "id": "trn-05",
+      "scene": "transit",
+      "text": "Kde mám přestoupit?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "Na které stanici mám přestoupit na jiný spoj?",
+      "pronunciationTip": "グデ マーム プルジェストウピット？（řはルジュと発音）",
+      "nuance": "電車・メトロ・トラムすべてに使える乗り換え確認のシンプルな一言。",
+      "casual": 1,
+      "alt": [
+        "Musím přestupovat? (乗り換えは必要ですか？)",
+        "Kde přestoupím na metro? (どこでメトロに乗り換えますか？)"
+      ]
+    },
+    {
+      "id": "trn-06",
+      "scene": "transit",
+      "text": "Je tohle správná zastávka?",
+      "ja": "ここで合っていますか？",
+      "textbook": "Je toto ta správná zastávka k vystoupení?",
+      "pronunciationTip": "イェ トフレ スプラーヴナー ザスターフカ？",
+      "nuance": "トラムやバスの停留所（zastávka）で降りる直前に確認できる実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Mám tady vystoupit? (ここで降りるべきですか？)",
+        "Je ta příští zastávka moje? (次の停留所で合っていますか？)"
+      ]
+    },
+    {
+      "id": "trn-07",
+      "scene": "transit",
+      "text": "Dá se tam dojít pěšky?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Je toto místo v pěší dostupnosti odtud?",
+      "pronunciationTip": "ダー セ タム ドイート ピェシュキ？",
+      "nuance": "プラハ旧市街〜カレル橋周辺は歩きやすいので、トラムに乗るか歩くか迷ったときにとても便利。",
+      "casual": 2,
+      "alt": [
+        "Je to daleko pěšky? (歩いて遠いですか？)",
+        "Jak dlouho se tam jde pěšky? (歩いてどのくらいかかりますか？)"
+      ]
+    },
+    {
+      "id": "trn-08",
+      "scene": "transit",
+      "text": "Můžete mi ukázat směr?",
+      "ja": "どちらの方向か教えてもらえますか？",
+      "textbook": "Mohl byste mi prosím ukázat, kterým směrem mám jít?",
+      "pronunciationTip": "ムーシェテ ミ ウカーザット スムニェル？",
+      "nuance": "石畳の入り組んだ旧市街で方向がわからなくなったとき、指さしで教えてもらえる頼もしい一言。",
+      "casual": 1,
+      "alt": [
+        "Kudy se tam jde? (そちらへはどちらですか？)",
+        "Jdu správně? (この方向で合っていますか？)"
+      ]
+    },
+    {
+      "id": "trn-09",
+      "scene": "transit",
+      "text": "Jak často jezdí autobus?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "V jakých intervalech jezdí tento autobus?",
+      "pronunciationTip": "ヤク チャスト イェズジー アウトブス？",
+      "nuance": "郊外（チェスキー・クルムロフ行きなど）や空港バスで本数の目安を聞きたいときに便利。",
+      "casual": 1,
+      "alt": [
+        "Kdy jede další autobus? (次のバスはいつ来ますか？)",
+        "Za jak dlouho jede další vlak? (次の電車はあとどのくらいですか？)"
+      ]
+    },
+    {
+      "id": "trn-10",
+      "scene": "transit",
+      "text": "Musím si koupit lístek předem?",
+      "ja": "先に切符を買う必要がありますか？",
+      "textbook": "Je nutné zakoupit si jízdenku před nastoupením?",
+      "pronunciationTip": "ムシーム シ コウピット リーステク プルジェデム？",
+      "nuance": "プラハの公共交通は無賃乗車チェックが非常に厳しい！紙の切符は必ず乗車時に刻印（označit）するのも忘れずに。",
+      "casual": 1,
+      "alt": [
+        "Kde koupím lístek? (切符はどこで買えますか？)",
+        "Můžu zaplatit kartou v tramvaji? (トラムの中でカード払いできますか？)"
+      ]
+    },
+    {
+      "id": "htl-01",
+      "scene": "hotel",
+      "text": "Mám rezervaci.",
+      "ja": "予約しています",
+      "textbook": "Mám v tomto hotelu rezervovaný pokoj.",
+      "pronunciationTip": "マーム レゼルヴァツィ",
+      "nuance": "ホテルのフロントで最初に伝える基本フレーズ。続けて na jméno 〜（〜という名前で）を足せば完璧。",
+      "casual": 1,
+      "alt": [
+        "Chtěl bych se ubytovat. (チェックインしたいです・女性はChtěla)",
+        "Rezervoval jsem pokoj online. (オンラインで部屋を予約しました)"
+      ]
+    },
+    {
+      "id": "htl-02",
+      "scene": "hotel",
+      "text": "Můžu si tady nechat zavazadla?",
+      "ja": "ここに荷物を預けられますか？",
+      "textbook": "Mohu si u vás uschovat svá zavazadla do check-inu?",
+      "pronunciationTip": "ムーシュ シ タディ ネハット ザヴァザドラ？",
+      "nuance": "チェックイン前やチェックアウト後に身軽にプラハ散策したいときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Máte úschovnu zavazadel? (荷物預かり所はありますか？)",
+        "Můžu tu nechat kufr? (ここにスーツケースを置いていけますか？)"
+      ]
+    },
+    {
+      "id": "htl-03",
+      "scene": "hotel",
+      "text": "V kolik hodin je check-out?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "Do kolika hodin musím uvolnit pokoj?",
+      "pronunciationTip": "フ コリク ホジン イェ チェッカウト？",
+      "nuance": "チェックイン時に確認しておくと安心。朝食時間なら V kolik hodin je snídaně?（スニーダニェ）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Do kdy musíme vyklidit pokoj? (何時までに部屋を出る必要がありますか？)",
+        "V kolik hodin je snídaně? (朝食は何時ですか？)"
+      ]
+    },
+    {
+      "id": "htl-04",
+      "scene": "hotel",
+      "text": "Jaké je heslo na wifi?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Mohl byste mi sdělit heslo k bezdrátovému internetu?",
+      "pronunciationTip": "ヤケー イェ ヘスロ ナ ウィフィ？",
+      "nuance": "heslo（パスワード）はホテルでもカフェでもそのまま使える超実用単語。",
+      "casual": 1,
+      "alt": [
+        "Je na wifi heslo? (Wi-Fiにパスワードはありますか？)",
+        "Můžete mi to heslo napsat? (パスワードを書いてもらえますか？)"
+      ]
+    },
+    {
+      "id": "htl-05",
+      "scene": "hotel",
+      "text": "Je možný pozdní check-out?",
+      "ja": "レイトチェックアウトはできますか？",
+      "textbook": "Bylo by možné prodloužit čas odjezdu z pokoje?",
+      "pronunciationTip": "イェ モジュニー ポズドニー チェッカウト？",
+      "nuance": "夕方や夜のフライト前にゆっくり準備したいときにフロントで相談できる丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Můžu se odhlásit později? (遅めにチェックアウトできますか？)",
+        "Mohli bychom zůstat o hodinu déle? (あと1時間長くいられますか？)"
+      ]
+    },
+    {
+      "id": "htl-06",
+      "scene": "hotel",
+      "text": "Nefunguje mi karta od pokoje.",
+      "ja": "カードキーが使えません",
+      "textbook": "Klíčová karta od mého pokoje neotevírá dveře.",
+      "pronunciationTip": "ネフングイェ ミ カルタ オット ポコイェ",
+      "nuance": "Nefunguje 〜（〜が動かない・使えない）はホテルのトラブル対応で何でも使える最強フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Nemůžu se dostat do pokoje. (部屋に入れません)",
+        "Můžete mi kartu znovu načíst? (カードを再設定してもらえますか？)"
+      ]
+    },
+    {
+      "id": "htl-07",
+      "scene": "hotel",
+      "text": "Neteče teplá voda.",
+      "ja": "お湯が出ません",
+      "textbook": "Ze sprchy v mém pokoji neteče teplá voda.",
+      "pronunciationTip": "ネテチェ テプラー ヴォダ",
+      "nuance": "短くて確実に伝わる設備トラブル表現。エアコンなら Nefunguje klimatizace.、暖房なら Nefunguje topení.。",
+      "casual": 1,
+      "alt": [
+        "V pokoji není teplá voda. (部屋でお湯が出ません)",
+        "Nefunguje topení. (暖房が効きません)"
+      ]
+    },
+    {
+      "id": "htl-08",
+      "scene": "hotel",
+      "text": "Můžu dostat ještě ručníky?",
+      "ja": "タオルを追加でもらえますか？",
+      "textbook": "Mohl byste mi na pokoj přinést další ručníky?",
+      "pronunciationTip": "ムーシュ ドスタット イェシュチェ ルチニーキ？",
+      "nuance": "ještě（もう少し・追加で）はホテルでもレストランでも超頻出！枕なら ještě polštář、毛布なら ještě deku。",
+      "casual": 1,
+      "alt": [
+        "Můžete nám přinést čisté ručníky? (新しいタオルを持ってきてもらえますか？)",
+        "Můžu dostat ještě jeden polštář? (枕をもう一つもらえますか？)"
+      ]
+    },
+    {
+      "id": "htl-09",
+      "scene": "hotel",
+      "text": "Je v ceně snídaně?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "Je snídaně zahrnuta v ceně ubytování?",
+      "pronunciationTip": "イェ フ ツェニェ スニーダニェ？",
+      "nuance": "v ceně（料金の中に）はホテルだけでなくツアーやチケットの確認にも使える便利表現。",
+      "casual": 1,
+      "alt": [
+        "Je snídaně v ceně pokoje? (朝食は部屋代に含まれますか？)",
+        "Kde se podává snídaně? (朝食はどこで食べられますか？)"
+      ]
+    },
+    {
+      "id": "htl-10",
+      "scene": "hotel",
+      "text": "Můžete mi zavolat taxi?",
+      "ja": "タクシーを呼んでもらえますか？",
+      "textbook": "Byl byste tak laskav a objednal pro mě taxi?",
+      "pronunciationTip": "ムーシェテ ミ ザヴォラット タクシ？",
+      "nuance": "プラハの流しのタクシーはぼったくり注意なので、ホテルから呼んでもらうか配車アプリを使うのが安心！",
+      "casual": 1,
+      "alt": [
+        "Můžete objednat taxi na letiště? (空港行きのタクシーを手配してもらえますか？)",
+        "Potřebuju taxi na zítra ráno. (明日の朝タクシーが必要です)"
+      ]
+    },
+    {
+      "id": "din-01",
+      "scene": "dining",
+      "text": "Stůl pro dva, prosím.",
+      "ja": "2名です",
+      "textbook": "Chtěl bych stůl pro dvě osoby, prosím.",
+      "pronunciationTip": "ストゥール プロ ドヴァ、プロシーム",
+      "nuance": "ビアホール（ホスポダ）やレストランでの定番。1人なら pro jednoho、3人なら pro tři、4人なら pro čtyři。",
+      "casual": 1,
+      "alt": [
+        "Jsme dva. (2人です)",
+        "Máte volný stůl pro dva? (2人用の空席はありますか？)"
+      ]
+    },
+    {
+      "id": "din-02",
+      "scene": "dining",
+      "text": "Máte anglické menu?",
+      "ja": "英語のメニューはありますか？",
+      "textbook": "Máte prosím jídelní lístek v angličtině?",
+      "pronunciationTip": "マーテ アングリツケー メニュー？",
+      "nuance": "プラハ中心部は英語メニューが豊富。伝統的なホスポダで頼むときのスマートな一言。",
+      "casual": 1,
+      "alt": [
+        "Máte jídelní lístek v angličtině? (英語のメニュー表はありますか？)",
+        "Máte menu s obrázky? (写真付きのメニューはありますか？)"
+      ]
+    },
+    {
+      "id": "din-03",
+      "scene": "dining",
+      "text": "Mám alergii na ořechy.",
+      "ja": "ナッツアレルギーがあります",
+      "textbook": "Trpím alergií na ořechy.",
+      "pronunciationTip": "マーム アレルギー ナ オルジェヒ",
+      "nuance": "チェコのメニューにはEU基準のアレルゲン番号（1〜14）が併記されていることが多い。卵は vejce、乳製品は mléko、甲殻類は korýše。",
+      "casual": 1,
+      "alt": [
+        "Jsem alergický na ořechy. (ナッツアレルギーです・女性はalergická)",
+        "Jsou v tom ořechy? (これにナッツは入っていますか？)"
+      ]
+    },
+    {
+      "id": "din-04",
+      "scene": "dining",
+      "text": "Bez cibule, prosím.",
+      "ja": "玉ねぎ抜きでお願いします",
+      "textbook": "Připravte mi prosím toto jídlo bez cibule.",
+      "pronunciationTip": "ベス ツィブレ、プロシーム",
+      "nuance": "Bez 〜（〜抜きで）で苦手な食材を伝えられる。氷抜きは bez ledu、ニンニク抜きは bez česneku。",
+      "casual": 2,
+      "alt": [
+        "Šlo by to bez cibule? (玉ねぎ抜きにできますか？)",
+        "Prosím bez cibule. (玉ねぎなしでお願いします)"
+      ]
+    },
+    {
+      "id": "din-05",
+      "scene": "dining",
+      "text": "Můžete dát omáčku zvlášť?",
+      "ja": "別添えにしてもらえますか？",
+      "textbook": "Mohl byste omáčku servírovat odděleně?",
+      "pronunciationTip": "ムーシェテ ダート オマーチュク ズヴラーシュチ？",
+      "nuance": "zvlášť（別々に）はソースの別添えにも、お会計の別払い（Zvlášť, prosím.）にも使える超重要ワード！",
+      "casual": 1,
+      "alt": [
+        "Omáčku zvlášť, prosím. (ソースは別添えでお願いします)",
+        "Dresink zvlášť, prosím. (ドレッシングは別添えで)"
+      ]
+    },
+    {
+      "id": "din-06",
+      "scene": "dining",
+      "text": "Je tohle jídlo pálivé?",
+      "ja": "この料理は辛いですか？",
+      "textbook": "Má tento pokrm pikantní chuť?",
+      "pronunciationTip": "イェ トフレ イードロ パーリヴェー？",
+      "nuance": "チェコ料理自体はマイルドなものが多いが、グーラッシュや香辛料の確認に便利。控えめなら Ne moc pálivé, prosím.。",
+      "casual": 1,
+      "alt": [
+        "Jak moc je to pálivé? (どのくらい辛いですか？)",
+        "Je to ostré? (これは辛いですか？)"
+      ]
+    },
+    {
+      "id": "din-07",
+      "scene": "dining",
+      "text": "Máte něco vegetariánského?",
+      "ja": "ベジタリアン向けのメニューはありますか？",
+      "textbook": "Nabízíte nějaké bezmasé pokrmy?",
+      "pronunciationTip": "マーテ ニェツォ ヴェゲタリアーンスケーホ？",
+      "nuance": "お肉料理が有名なチェコだが、揚げチーズ（smažený sýr）などのベジ定番も多い。ヴィーガンは veganského。",
+      "casual": 1,
+      "alt": [
+        "Máte něco bez masa? (お肉なしの料理はありますか？)",
+        "Máte veganské jídlo? (ヴィーガン料理はありますか？)"
+      ]
+    },
+    {
+      "id": "din-08",
+      "scene": "dining",
+      "text": "Můžu si dát ještě jedno?",
+      "ja": "おかわりをもらえますか？",
+      "textbook": "Mohu si objednat ještě jeden nápoj?",
+      "pronunciationTip": "ムーシュ シ ダート イェシュチェ イェドノ？",
+      "nuance": "チェコのビアホールでは飲み干すと自動で次を聞かれることも！ビールもう一杯なら Ještě jedno pivo, prosím!。",
+      "casual": 2,
+      "alt": [
+        "Ještě jedno pivo, prosím. (ビールもう一杯お願いします)",
+        "Můžu dostat ještě vodu? (お水をもう少しもらえますか？)"
+      ]
+    },
+    {
+      "id": "din-09",
+      "scene": "dining",
+      "text": "Můžete mi to zabalit s sebou?",
+      "ja": "これを持ち帰り用の箱に入れてもらえますか？",
+      "textbook": "Mohl byste mi zbytek jídla zabalit s sebou?",
+      "pronunciationTip": "ムーシェテ ミ ト ザバリット ス セボウ？",
+      "nuance": "チェコ料理はボリューム満点なので大活躍！s sebou（持ち帰りで）はカフェのテイクアウトでも毎日使える。",
+      "casual": 1,
+      "alt": [
+        "Můžu dostat krabičku s sebou? (持ち帰り用の箱をもらえますか？)",
+        "Zabalte mi to prosím s sebou. (持ち帰り用に包んでください)"
+      ]
+    },
+    {
+      "id": "din-10",
+      "scene": "dining",
+      "text": "Myslím, že na účtu je chyba.",
+      "ja": "お会計に間違いがあるようです",
+      "textbook": "Na tomto účtu je patrně nesrovnalost.",
+      "pronunciationTip": "ミスリーム、ジェ ナ ウーチュトゥ イェ ヒバ",
+      "nuance": "観光地のレストランではレシート確認が大切。Myslím, že 〜（〜と思います）で角を立てずに伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Promiňte, můžete to zkontrolovat? (すみません、確認してもらえますか？)",
+        "Tohle jsme si neobjednali. (これは注文していません)"
+      ]
+    },
+    {
+      "id": "shp-01",
+      "scene": "shopping",
+      "text": "Můžu si to vyzkoušet?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "Mohu si tento kus oblečení vyzkoušet?",
+      "pronunciationTip": "ムーシュ シ ト ヴィスコウシェット？",
+      "nuance": "洋服屋や靴屋で使える定番。vyzkoušet（試す）は試着にも試し履きにも使える。",
+      "casual": 1,
+      "alt": [
+        "Smím si to zkusit? (試してみてもいいですか？)",
+        "Můžu si vyzkoušet tyhle boty? (この靴を試着してもいいですか？)"
+      ]
+    },
+    {
+      "id": "shp-02",
+      "scene": "shopping",
+      "text": "Kde jsou kabinky?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Kde se nacházejí zkušební kabinky?",
+      "pronunciationTip": "グデ ソウ カビンキ？（jsouのjはほぼ発音せずソウ）",
+      "nuance": "kabinky（試着室）は短くて覚えやすい！お店でパッと聞ける定番表現。",
+      "casual": 1,
+      "alt": [
+        "Kde si to můžu vyzkoušet? (どこで試着できますか？)",
+        "Máte zkušební kabinku? (試着室はありますか？)"
+      ]
+    },
+    {
+      "id": "shp-03",
+      "scene": "shopping",
+      "text": "Máte menší velikost?",
+      "ja": "もう少し小さいサイズはありますか？",
+      "textbook": "Máte tento výrobek v menší velikosti?",
+      "pronunciationTip": "マーテ メンシー ヴェリコスト？",
+      "nuance": "サイズ確認の鉄板表現。大きいサイズなら větší velikost（ヴェッチー ヴェリコスト）に変えよう。",
+      "casual": 1,
+      "alt": [
+        "Máte to ve velikosti S? (これのSサイズはありますか？)",
+        "Máte větší velikost? (もう少し大きいサイズはありますか？)"
+      ]
+    },
+    {
+      "id": "shp-04",
+      "scene": "shopping",
+      "text": "Je tohle ve slevě?",
+      "ja": "これはセール品ですか？",
+      "textbook": "Je tento produkt aktuálně zlevněný?",
+      "pronunciationTip": "イェ トフレ ヴェ スレヴィェ？",
+      "nuance": "お店のウィンドウに大きく貼られる「SLEVA」がセール・割引の意味！見つけたらこの一言で確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Je na to sleva? (これは割引対象ですか？)",
+        "Je tohle ve výprodeji? (これは売り尽くしセール品ですか？)"
+      ]
+    },
+    {
+      "id": "shp-05",
+      "scene": "shopping",
+      "text": "Nabízíte tax-free?",
+      "ja": "免税は対応していますか？",
+      "textbook": "Je zde možné nakoupit bez daně pro turisty?",
+      "pronunciationTip": "ナビージーテ タックスフリー？",
+      "nuance": "ボヘミアングラスやガーネット製品など高額な買い物をするときは、会計前にパスポートを用意して確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Můžu dostat formulář tax-free? (免税書類をもらえますか？)",
+        "Je tady možné tax-free? (ここで免税はできますか？)"
+      ]
+    },
+    {
+      "id": "shp-06",
+      "scene": "shopping",
+      "text": "Můžete to zabalit jako dárek?",
+      "ja": "ギフト用に包んでもらえますか？",
+      "textbook": "Mohl byste tento předmět dárkově zabalit?",
+      "pronunciationTip": "ムーシェテ ト ザバリット ヤコ ダーレク？",
+      "nuance": "チェコの可愛い文房具やマリオネット、ガラス製品をお土産に買うときに大活躍する一言。",
+      "casual": 1,
+      "alt": [
+        "Je to dárek, můžete to zabalit? (プレゼントなので包んでもらえますか？)",
+        "Můžete sundat cenovku? (値札を外してもらえますか？)"
+      ]
+    },
+    {
+      "id": "shp-07",
+      "scene": "shopping",
+      "text": "Můžu dostat tašku, prosím?",
+      "ja": "袋をもらえますか？",
+      "textbook": "Mohl bych prosím dostat nákupní tašku?",
+      "pronunciationTip": "ムーシュ ドスタット タシュク、プロシーム？",
+      "nuance": "スーパーや雑貨店では袋（taška）は有料が一般的。いらないときは Ne, díky, mám vlastní.（大丈夫、自分のを持っています）。",
+      "casual": 1,
+      "alt": [
+        "Jednu tašku, prosím. (袋を一つお願いします)",
+        "Bez tašky, díky. (袋はいりません、ありがとう)"
+      ]
+    },
+    {
+      "id": "shp-08",
+      "scene": "shopping",
+      "text": "Můžu to vrátit, když to nebude sedět?",
+      "ja": "サイズが合わなければ返品できますか？",
+      "textbook": "Jaké jsou vaše podmínky vrácení zboží při špatné velikosti?",
+      "pronunciationTip": "ムーシュ ト ヴラーチット、グディシュ ト ネブデ セジェット？",
+      "nuance": "お土産を買う前に返品ルールを確認する安心表現。sedět（座る）は服が「フィットする・合う」という意味でも使う。",
+      "casual": 1,
+      "alt": [
+        "Do kdy to můžu vrátit? (いつまで返品できますか？)",
+        "Dá se to vyměnit? (交換はできますか？)"
+      ]
+    },
+    {
+      "id": "shp-09",
+      "scene": "shopping",
+      "text": "Chtěl bych tohle vyměnit.",
+      "ja": "これを交換したいです",
+      "textbook": "Chtěl bych toto zboží vyměnit za jiné.",
+      "pronunciationTip": "フチェル ビフ トフレ ヴィムニェニット（女性は Chtěla bych）",
+      "nuance": "不良品やサイズ違いを交換したいときにレシート（účtenka）を見せながら伝える丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Můžu to vyměnit za velikost M? (これをMサイズに交換できますか？)",
+        "Chtěl bych vrátit peníze. (返金をお願いしたいです)"
+      ]
+    },
+    {
+      "id": "shp-10",
+      "scene": "shopping",
+      "text": "Můžu dostat účtenku?",
+      "ja": "レシートをもらえますか？",
+      "textbook": "Mohl bych prosím dostat doklad o zaplacení?",
+      "pronunciationTip": "ムーシュ ドスタット ウーチュテンク？",
+      "nuance": "免税手続きや返品のためにレシートが必要なときの定番。レジで「Účtenku?」と聞かれたら Ano, prosím.。",
+      "casual": 1,
+      "alt": [
+        "Účtenku, prosím. (レシートをお願いします)",
+        "Účtenku nepotřebuju, díky. (レシートは不要です、ありがとう)"
+      ]
+    },
+    {
+      "id": "sgt-01",
+      "scene": "sightseeing",
+      "text": "Dva lístky pro dospělé, prosím.",
+      "ja": "大人2枚お願いします",
+      "textbook": "Chtěl bych zakoupit dvě vstupenky pro dospělé.",
+      "pronunciationTip": "ドヴァ リーストキ プロ ドスピェレー、プロシーム",
+      "nuance": "プラハ城や天文時計、美術館の窓口で使える基本。子どもは pro děti、学生は pro studenty。",
+      "casual": 1,
+      "alt": [
+        "Dva dospělé, prosím. (大人2名お願いします)",
+        "Jeden dospělý a jedno dítě. (大人1名と子ども1名)"
+      ]
+    },
+    {
+      "id": "sgt-02",
+      "scene": "sightseeing",
+      "text": "Jak dlouhá je fronta?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "Jak dlouhá je přibližná čekací doba ve frontě?",
+      "pronunciationTip": "ヤク ドロウハー イェ フロンタ？",
+      "nuance": "fronta（行列）の長さを聞くシンプルな定番。待ち時間そのものを聞くなら Jak dlouho se čeká?。",
+      "casual": 1,
+      "alt": [
+        "Jak dlouho se čeká? (どのくらい待ちますか？)",
+        "Jak dlouhá je čekací doba? (待ち時間はどのくらいですか？)"
+      ]
+    },
+    {
+      "id": "sgt-03",
+      "scene": "sightseeing",
+      "text": "Dá se lístek koupit online?",
+      "ja": "オンラインでチケットを予約できますか？",
+      "textbook": "Je možné rezervovat vstupenku prostřednictvím internetu?",
+      "pronunciationTip": "ダー セ リーステク コウピット オンライン？",
+      "nuance": "Dá se 〜?（〜できますか？）はチェコ語で超便利な受け身表現。人気施設の予約確認に大活躍。",
+      "casual": 1,
+      "alt": [
+        "Je nutná rezervace předem? (事前予約が必要ですか？)",
+        "Máte ještě lístky na dnešek? (今日のチケットはまだありますか？)"
+      ]
+    },
+    {
+      "id": "sgt-04",
+      "scene": "sightseeing",
+      "text": "V kolik hodin zavíráte?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Do kolika hodin je toto místo otevřeno?",
+      "pronunciationTip": "フ コリク ホジン ザヴィーラーテ？",
+      "nuance": "観光施設やお店の閉店時間を確認する定番表現。最終入場は Kdy je poslední vstup?。",
+      "casual": 1,
+      "alt": [
+        "Do kdy máte otevřeno? (何時まで開いていますか？)",
+        "Kdy je poslední vstup? (最終入場は何時ですか？)"
+      ]
+    },
+    {
+      "id": "sgt-05",
+      "scene": "sightseeing",
+      "text": "Máte audioprůvodce?",
+      "ja": "音声ガイドはありますか？",
+      "textbook": "Půjčujete návštěvníkům audioprůvodce?",
+      "pronunciationTip": "マーテ アウディオプルーヴォツェ？",
+      "nuance": "プラハ城やミュシャ美術館などで大活躍。日本語があるか聞くなら v japonštině（フ ヤポンシュチニェ）を足そう。",
+      "casual": 1,
+      "alt": [
+        "Máte audioprůvodce v japonštině? (日本語の音声ガイドはありますか？)",
+        "Máte mapu v japonštině? (日本語の地図はありますか？)"
+      ]
+    },
+    {
+      "id": "sgt-06",
+      "scene": "sightseeing",
+      "text": "Můžu tady fotit?",
+      "ja": "ここで写真を撮ってもいいですか？",
+      "textbook": "Je v tomto prostoru povoleno fotografování?",
+      "pronunciationTip": "ムーシュ タディ フォチット？",
+      "nuance": "教会や宮殿、美術館で撮影OKか確認するマナー表現。フラッシュなしなら bez blesku（ベス ブレスク）。",
+      "casual": 1,
+      "alt": [
+        "Smí se tady fotit? (ここは撮影許可されていますか？)",
+        "Můžu fotit bez blesku? (フラッシュなしなら撮れますか？)"
+      ]
+    },
+    {
+      "id": "sgt-07",
+      "scene": "sightseeing",
+      "text": "Kde je vchod?",
+      "ja": "入口はどこですか？",
+      "textbook": "Mohl byste mi říct, kde je hlavní vchod?",
+      "pronunciationTip": "グデ イェ フホット？（vchodのvは無声音でフに近くなる）",
+      "nuance": "建物の入口を探す超シンプル表現。出口なら Kde je východ?（ヴィーホット）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Kudy ke vchodu? (入口はどちらですか？)",
+        "Kde je východ? (出口はどこですか？)"
+      ]
+    },
+    {
+      "id": "sgt-08",
+      "scene": "sightseeing",
+      "text": "Kde je záchod?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Mohl byste mi prosím sdělit, kde jsou toalety?",
+      "pronunciationTip": "グデ イェ ザーホット？",
+      "nuance": "日常で一番よく使われる聞き方。少し上品なレストランやホテルなら Kde jsou toalety?（トアレティ）がさらに丁寧。",
+      "casual": 2,
+      "alt": [
+        "Kde jsou toalety, prosím? (お手洗いはどこですか？・丁寧)",
+        "Můžu si odskočit na toaletu? (お手洗いをお借りできますか？)"
+      ]
+    },
+    {
+      "id": "sgt-09",
+      "scene": "sightseeing",
+      "text": "Můžu se pak vrátit dovnitř?",
+      "ja": "再入場はできますか？",
+      "textbook": "Umožňuje tato vstupenka opakovaný vstup?",
+      "pronunciationTip": "ムーシュ セ パク ヴラーチット ドヴニトルジュ？",
+      "nuance": "一度外に出てランチをして戻りたいときに使える自然な口語表現。",
+      "casual": 1,
+      "alt": [
+        "Platí tenhle lístek celý den? (このチケットは一日中有効ですか？)",
+        "Potřebuju razítko? (スタンプが必要ですか？)"
+      ]
+    },
+    {
+      "id": "sgt-10",
+      "scene": "sightseeing",
+      "text": "Můžete udělat ještě jednu?",
+      "ja": "もう一枚撮ってもらえますか？",
+      "textbook": "Byl byste tak hodný a pořídil ještě jednu fotografii?",
+      "pronunciationTip": "ムーシェテ ウジェラット イェシュチェ イェドヌ？",
+      "nuance": "カレル橋やプラハ城で撮ってもらったあと、もう一枚お願いするときの笑顔で言える一言。",
+      "casual": 2,
+      "alt": [
+        "Ještě jednu pro jistotu, prosím? (念のためもう一枚お願いします)",
+        "Můžete udělat jednu na výšku? (縦でも一枚撮ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "med-01",
+      "scene": "medical",
+      "text": "Není mi dobře.",
+      "ja": "体調がよくありません",
+      "textbook": "Necítím se po zdravotní stránce dobře.",
+      "pronunciationTip": "ネニー ミ ドブルジェ",
+      "nuance": "文字通り「私にとって良くない」＝体調不良の最も自然で短い第一声。病院・薬局・ホテルすべてで通じる。",
+      "casual": 1,
+      "alt": [
+        "Necítím se moc dobře. (あまり体調がよくありません)",
+        "Je mi špatně. (気分が悪いです・つらいです)"
+      ]
+    },
+    {
+      "id": "med-02",
+      "scene": "medical",
+      "text": "Hrozně mě bolí hlava.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "Mám silnou bolest hlavy.",
+      "pronunciationTip": "フロズニェ ムニェ ボリー フラヴァ",
+      "nuance": "「mě bolí + 部位」でどこが痛いか言える！喉が痛いなら Bolí mě v krku.、咳は Mám kašel.。",
+      "casual": 2,
+      "alt": [
+        "Bolí mě hlava. (頭が痛いです)",
+        "Bolí mě v krku. (喉が痛いです)"
+      ]
+    },
+    {
+      "id": "med-03",
+      "scene": "medical",
+      "text": "Myslím, že mám horečku.",
+      "ja": "熱があるみたいです",
+      "textbook": "Domnívám se, že mám zvýšenou tělesnou teplotu.",
+      "pronunciationTip": "ミスリーム、ジェ マーム ホレチュク",
+      "nuance": "horečka（高熱）または teplota（熱・体温）が病院や薬局でそのまま通じる。寒気なら Mám zimnici.。",
+      "casual": 2,
+      "alt": [
+        "Mám horečku. (熱があります)",
+        "Asi mám teplotu. (熱があるみたいです)"
+      ]
+    },
+    {
+      "id": "med-04",
+      "scene": "medical",
+      "text": "Bolí mě břicho.",
+      "ja": "お腹が痛いです",
+      "textbook": "Pociťuji bolesti v oblasti břicha.",
+      "pronunciationTip": "ボリー ムニェ ブルジホ",
+      "nuance": "旅先でお腹を壊したときの必須フレーズ。胃痛なら Bolí mě žaludek.、下痢なら Mám průjem.。",
+      "casual": 2,
+      "alt": [
+        "Bolí mě žaludek. (胃が痛いです)",
+        "Je mi těžko od žaludku. (胃がむかむかします)"
+      ]
+    },
+    {
+      "id": "med-05",
+      "scene": "medical",
+      "text": "Je mi na zvracení.",
+      "ja": "吐き気がします",
+      "textbook": "Mám pocit nevolnosti a nucení na zvracení.",
+      "pronunciationTip": "イェ ミ ナ ズヴラツェニー",
+      "nuance": "乗り物酔いや食あたりで吐き気があるときの定番表現。めまいなら Motá se mi hlava.（頭が回る）。",
+      "casual": 2,
+      "alt": [
+        "Mám pocit na zvracení. (吐き気を感じます)",
+        "Motá se mi hlava. (めまいがします)"
+      ]
+    },
+    {
+      "id": "med-06",
+      "scene": "medical",
+      "text": "Máte něco na nachlazení?",
+      "ja": "風邪に効く薬はありますか？",
+      "textbook": "Mohl byste mi doporučit nějaký lék proti nachlazení?",
+      "pronunciationTip": "マーテ ニェツォ ナ ナフラゼニー？",
+      "nuance": "薬局（Lékárna）での万能フレーズ。na 〜（〜に効く）に bolest hlavy（頭痛）などを入れ替えて使える。",
+      "casual": 1,
+      "alt": [
+        "Co doporučujete na nachlazení? (風邪に何がおすすめですか？)",
+        "Potřebuju něco proti bolesti. (痛み止めが必要です)"
+      ]
+    },
+    {
+      "id": "med-07",
+      "scene": "medical",
+      "text": "Jak často to mám brát?",
+      "ja": "これはどのくらいの間隔で飲めばいいですか？",
+      "textbook": "Jaké je doporučené dávkování tohoto léku?",
+      "pronunciationTip": "ヤク チャスト ト マーム ブラート？",
+      "nuance": "薬を飲むは brát（取る）。海外の薬は強いこともあるので、1日の回数や食前・食後を必ず確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Kolik tablet denně? (1日何錠ですか？)",
+        "Mám to brát po jídle? (食後に飲むべきですか？)"
+      ]
+    },
+    {
+      "id": "med-08",
+      "scene": "medical",
+      "text": "Potřebuju k lékaři.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "Potřebuji vyhledat lékařskou pomoc.",
+      "pronunciationTip": "ポトルジェブユ ク レーカルジ",
+      "nuance": "ホテルのフロントで病院や英語対応クリニックを紹介してもらうときの明確な一言。口語で doktor も通じる。",
+      "casual": 1,
+      "alt": [
+        "Je tu někde poblíž klinika? (この近くにクリニックはありますか？)",
+        "Můžete mi doporučit nemocnici? (病院を紹介してもらえますか？)"
+      ]
+    },
+    {
+      "id": "med-09",
+      "scene": "medical",
+      "text": "Kde je nejbližší lékárna?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Mohl byste mi poradit cestu k nejbližší lékárně?",
+      "pronunciationTip": "グデ イェ ネイブリッシー レーカールナ？",
+      "nuance": "緑の十字マークが目印の Lékárna（薬局）を探すときの定番。プラハには24時間営業（nonstop）の薬局もある。",
+      "casual": 1,
+      "alt": [
+        "Je tady poblíž lékárna? (この近くに薬局はありますか？)",
+        "Kde je nonstop lékárna? (24時間営業の薬局はどこですか？)"
+      ]
+    },
+    {
+      "id": "med-10",
+      "scene": "medical",
+      "text": "Mám cestovní pojištění.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "Jsem pojištěn v rámci zahraničního cestovního pojištění.",
+      "pronunciationTip": "マーム ツェストヴニー ポイシュチェニー",
+      "nuance": "病院の受付で必ず確認される一言。保険証書を見せながら伝え、保険請求用の領収書ももらおう。",
+      "casual": 1,
+      "alt": [
+        "Tady je moje pojištění. (こちらが私の保険です)",
+        "Potřebuju potvrzení pro pojišťovnu. (保険会社用の証明書が必要です)"
+      ]
+    },
+    {
+      "id": "emg-01",
+      "scene": "emergency",
+      "text": "Pomoc! Zavolejte policii!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Prosím o pomoc, přivolejte okamžitě policii!",
+      "pronunciationTip": "ポモツ！ザヴォレイテ ポリツィイ！",
+      "nuance": "危険を感じたときの最優先フレーズ。チェコの緊急番号はEU共通の 112（英語対応あり）、警察直通は 158。",
+      "casual": 2,
+      "alt": [
+        "Zavolejte 112! (112に電話して！)",
+        "Pomozte mi, prosím! (助けてください！)"
+      ]
+    },
+    {
+      "id": "emg-02",
+      "scene": "emergency",
+      "text": "Zavolejte sanitku!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Přivolejte prosím neprodleně zdravotnickou záchrannou službu!",
+      "pronunciationTip": "ザヴォレイテ サニトク！",
+      "nuance": "急病や大ケガのときにすぐ口に出せるよう覚えたい一言。救急直通は 155、EU共通の 112 でも繋がる。",
+      "casual": 2,
+      "alt": [
+        "Potřebujeme sanitku! (救急車が必要です！)",
+        "Potřebujeme hned lékaře! (すぐ医者が必要です！)"
+      ]
+    },
+    {
+      "id": "emg-03",
+      "scene": "emergency",
+      "text": "Ukradli mi peněženku.",
+      "ja": "財布を盗まれました",
+      "textbook": "Někdo mi odcizil peněženku.",
+      "pronunciationTip": "ウクラドリ ミ ペニェジェンク",
+      "nuance": "プラハの混雑したトラムや観光地ではスリに注意！バッグなら tašku、スマホなら telefon に差し替えよう。",
+      "casual": 1,
+      "alt": [
+        "Někdo mi ukradl peněženku. (誰かに財布を盗まれました)",
+        "Potřebuju policejní protokol. (盗難証明書が必要です)"
+      ]
+    },
+    {
+      "id": "emg-04",
+      "scene": "emergency",
+      "text": "Ztratil jsem pas.",
+      "ja": "パスポートをなくしました",
+      "textbook": "Ztratil jsem svůj cestovní pas.",
+      "pronunciationTip": "ストラチル セム パス（女性は Ztratila jsem pas：ストラチラ セム パス）",
+      "nuance": "紛失に気づいたらすぐ警察と在チェコ日本国大使館（プラハ・マラーストラナ地区）へ連絡しよう。",
+      "casual": 1,
+      "alt": [
+        "Nemůžu najít svůj pas. (パスポートが見つかりません)",
+        "Můj pas se ztratil. (パスポートがなくなりました)"
+      ]
+    },
+    {
+      "id": "emg-05",
+      "scene": "emergency",
+      "text": "Zapomněl jsem telefon ve vlaku.",
+      "ja": "電車にスマホを忘れました",
+      "textbook": "Omylem jsem nechal svůj mobilní telefon ve vlaku.",
+      "pronunciationTip": "ザポムニェル セム テレフォン ヴェ ヴラク（女性は Zapomněla jsem）",
+      "nuance": "置き忘れの定番表現。トラムなら v tramvaji、タクシーなら v taxíku、カフェなら v kavárně。",
+      "casual": 1,
+      "alt": [
+        "Nechal jsem tašku v taxíku. (タクシーにバッグを忘れました)",
+        "Asi mi tady vypadl telefon. (ここでスマホを落としたみたいです)"
+      ]
+    },
+    {
+      "id": "emg-06",
+      "scene": "emergency",
+      "text": "Kde jsou ztráty a nálezy?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Kde se nachází kancelář ztrát a nálezů?",
+      "pronunciationTip": "グデ ソウ ストラーティ ア ナーレジ？",
+      "nuance": "ztráty a nálezy（紛失物と拾得物＝遺失物取扱所）は駅や空港の看板でもそのまま使われている。",
+      "casual": 1,
+      "alt": [
+        "Nenašel tady někdo telefon? (誰かここでスマホを拾いませんでしたか？)",
+        "Kde můžu nahlásit ztrátu? (落とし物はどこで届け出ますか？)"
+      ]
+    },
+    {
+      "id": "emg-07",
+      "scene": "emergency",
+      "text": "Nefunguje mi karta.",
+      "ja": "カードが通りません",
+      "textbook": "Platba mou platební kartou byla zamítnuta.",
+      "pronunciationTip": "ネフングイェ ミ カルタ",
+      "nuance": "チェコの通貨はコルナ（CZK）。カード決済エラーのときに落ち着いて伝えられる短い一言。",
+      "casual": 2,
+      "alt": [
+        "Platba neprošla. (決済が通りませんでした)",
+        "Zkusím jinou kartu. (別のカードを試します)"
+      ]
+    },
+    {
+      "id": "emg-08",
+      "scene": "emergency",
+      "text": "Vybila se mi baterka.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "Baterie mého mobilního telefonu je zcela vybitá.",
+      "pronunciationTip": "ヴィビラ セ ミ バテルカ",
+      "nuance": "baterka（バッテリー）が切れた、とネイティブが日常で最もよく使う自然な言い方。",
+      "casual": 2,
+      "alt": [
+        "Vybil se mi telefon. (スマホの充電が切れました)",
+        "Můžu si tady nabít telefon? (ここでスマホを充電できますか？)"
+      ]
+    },
+    {
+      "id": "emg-09",
+      "scene": "emergency",
+      "text": "Můžu si půjčit váš telefon?",
+      "ja": "電話を借りてもいいですか？",
+      "textbook": "Směl bych si od vás vypůjčit telefon k jednomu hovoru?",
+      "pronunciationTip": "ムーシュ シ プイチット ヴァーシュ テレフォン？",
+      "nuance": "スマホを紛失・充電切れしたときにホテルやお店で借りる丁寧な一言。緊急時は Je to naléhavé. を添えて。",
+      "casual": 1,
+      "alt": [
+        "Můžu si od vás zavolat? (ちょっと電話をかけさせてもらえますか？)",
+        "Je to naléhavé, můžu si zavolat? (緊急なので電話を借りられますか？)"
+      ]
+    },
+    {
+      "id": "emg-10",
+      "scene": "emergency",
+      "text": "Potřebuju kontaktovat japonské velvyslanectví.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "Musím se spojit s Velvyslanectvím Japonska.",
+      "pronunciationTip": "ポトルジェブユ コンタクトヴァット ヤポンスケー ヴェルヴィスラネツトヴィー",
+      "nuance": "パスポート紛失など重大トラブル時の必須表現。在チェコ日本国大使館はプラハ城のふもと（マラーストラナ）にある。",
+      "casual": 1,
+      "alt": [
+        "Kde je japonské velvyslanectví? (日本大使館はどこですか？)",
+        "Můžete mi pomoct zavolat na japonské velvyslanectví? (日本大使館への電話を手伝ってもらえますか？)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "スキポール空港などでのチェックイン・入国審査・乗継・荷物トラブルに役立つオランダ語"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "NS鉄道・トラム・バス・OVpay・タクシー移動をスムーズにこなすフレーズ"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、Wi-Fi確認、部屋のトラブル対応まで頼れる表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "カフェやレストランでの席案内・アレルギー伝達・細かい注文＆お会計"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "試着・サイズ確認・免税手続き・返品交換まで安心のショッピングオランダ語"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "美術館や運河クルーズのチケット購入・待ち時間・営業時間・写真撮影の定番"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・Apotheek（薬局）での相談・受診と保険まで体調不良時の必須表現"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・カード決済エラー・112緊急通報など万が一のときに命を守るオランダ語"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "air-01",
+      "scene": "airport",
+      "text": "Ik wil graag inchecken, alstublieft.",
+      "ja": "チェックインをお願いします",
+      "textbook": "Ik zou graag willen inchecken.",
+      "pronunciationTip": "イク ヴィル フラーフ インチェッケン、アルストゥブリーフト（gは喉で軽く擦るハ行）",
+      "nuance": "スキポール空港のカウンターでパスポートを出しながら言う丁寧な第一声。graag（ぜひ）を添えると柔らかい響きになる。",
+      "casual": 1,
+      "alt": [
+        "Kan ik hier inchecken? (ここでチェックインできますか？)",
+        "Hallo, ik kom inchecken. (こんにちは、チェックインに来ました)"
+      ]
+    },
+    {
+      "id": "air-02",
+      "scene": "airport",
+      "text": "Graag een raamplaats, als het kan.",
+      "ja": "できれば窓側の席でお願いします",
+      "textbook": "Ik zou bij voorkeur een plaats bij het raam willen.",
+      "pronunciationTip": "フラーフ エン ラームプラーツ、アルス ヘット カン",
+      "nuance": "als het kan（もし可能なら）を添えるオランダ流のスマートな希望の伝え方。通路側は een gangpadplaats。",
+      "casual": 1,
+      "alt": [
+        "Mag ik een raamplaats? (窓側にしてもいいですか？)",
+        "Een gangpadplaats, alstublieft. (通路側をお願いします)"
+      ]
+    },
+    {
+      "id": "air-03",
+      "scene": "airport",
+      "text": "Ik ben hier op vakantie.",
+      "ja": "観光で来ました",
+      "textbook": "Het doel van mijn bezoek is toerisme.",
+      "pronunciationTip": "イク ベン ヒール オップ ヴァカンツィー",
+      "nuance": "入国審査で滞在目的を聞かれたときの最も自然な即答。仕事なら voor werk（仕事で）に差し替えられる。",
+      "casual": 1,
+      "alt": [
+        "Voor vakantie. (観光です)",
+        "Ik ben hier voor toerisme. (観光で来ています)"
+      ]
+    },
+    {
+      "id": "air-04",
+      "scene": "airport",
+      "text": "Ik blijf vijf dagen.",
+      "ja": "5日間滞在します",
+      "textbook": "Ik zal vijf dagen in dit land verblijven.",
+      "pronunciationTip": "イク ブライフ ファイフ ダーヘン（ijはアイと発音）",
+      "nuance": "入国審査で滞在日数を答える定番。1週間なら een week（エン ヴェーク）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Ongeveer een week. (だいたい1週間です)",
+        "Vijf nachten. (5泊です)"
+      ]
+    },
+    {
+      "id": "air-05",
+      "scene": "airport",
+      "text": "Waar is de bagageband?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Waar kan ik mijn ruimbagage ophalen?",
+      "pronunciationTip": "ヴァール イズ デ バハーシェバント？（bagageはフランス語由来でバハーシェ）",
+      "nuance": "空港のターンテーブル（手荷物受取所）を尋ねる実用フレーズ。看板の Bagagehal も目印になる。",
+      "casual": 1,
+      "alt": [
+        "Waar haal ik mijn koffer op? (スーツケースはどこで受け取りますか？)",
+        "Welke kant op voor de bagage? (手荷物はどちらの方向ですか？)"
+      ]
+    },
+    {
+      "id": "air-06",
+      "scene": "airport",
+      "text": "Bij welke gate vertrekt mijn vlucht?",
+      "ja": "私の便は何番ゲートですか？",
+      "textbook": "Vanaf welke gate vertrekt mijn vliegtuig?",
+      "pronunciationTip": "バイ ヴェルケ ゲイト フェルトレクト マイン フルフト？",
+      "nuance": "搭乗券を見せながらスタッフに確認できる一言。オランダの空港では gate をそのまま英語風に使う。",
+      "casual": 1,
+      "alt": [
+        "Waar is gate twaalf? (12番ゲートはどこですか？)",
+        "Welke gate is het? (何番ゲートですか？)"
+      ]
+    },
+    {
+      "id": "air-07",
+      "scene": "airport",
+      "text": "Ik heb een aansluitende vlucht.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "Ik moet overstappen op een andere vlucht.",
+      "pronunciationTip": "イク ヘップ エン アーンスラウテンデ フルフト（uiはアウとオイの中間）",
+      "nuance": "乗り継ぎ時間が迫っているとき、保安検査や入国審査で係員に事情を伝えるのに役立つ表現。",
+      "casual": 1,
+      "alt": [
+        "Ik moet overstappen. (乗り継ぎが必要です)",
+        "Waar moet ik heen voor overstappen? (乗り継ぎはどこへ行けばいいですか？)"
+      ]
+    },
+    {
+      "id": "air-08",
+      "scene": "airport",
+      "text": "Mijn vlucht heeft vertraging.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "Mijn vlucht is vertraagd vertrokken.",
+      "pronunciationTip": "マイン フルフト ヘーフト フェルトラーヒン",
+      "nuance": "オランダ語では「遅延を持っている（heeft vertraging）」と表現するのが定番。ホテルや送迎への連絡にも必須。",
+      "casual": 1,
+      "alt": [
+        "Mijn vlucht is vertraagd. (私の便は遅れています)",
+        "Mijn vlucht is geannuleerd. (欠航になりました)"
+      ]
+    },
+    {
+      "id": "air-09",
+      "scene": "airport",
+      "text": "Mijn koffer is niet aangekomen.",
+      "ja": "荷物が出てきませんでした",
+      "textbook": "Mijn ingecheckte bagage is niet op de band verschenen.",
+      "pronunciationTip": "マイン コッフェル イズ ニート アーンヘコーメン",
+      "nuance": "ロストバゲージの際、手荷物カウンターで真っ先に伝える一言。荷物タグ（bagagelabel）を見せながら言おう。",
+      "casual": 1,
+      "alt": [
+        "Ik kan mijn koffer niet vinden. (スーツケースが見つかりません)",
+        "Mijn bagage is kwijt. (荷物がなくなりました)"
+      ]
+    },
+    {
+      "id": "air-10",
+      "scene": "airport",
+      "text": "Is hier gratis wifi?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Beschikt deze luchthaven over gratis draadloos internet?",
+      "pronunciationTip": "イズ ヒール フラーティス ウィフィ？（wifiはウィフィ寄り）",
+      "nuance": "空港・カフェ・ホテルどこでも通じる最短フレーズ。スキポール空港は無料Wi-Fiが充実している。",
+      "casual": 1,
+      "alt": [
+        "Heeft u gratis wifi? (無料Wi-Fiはありますか？)",
+        "Hoe verbind ik met de wifi? (Wi-Fiにはどう繋ぎますか？)"
+      ]
+    },
+    {
+      "id": "trn-01",
+      "scene": "transit",
+      "text": "Naar dit adres, alstublieft.",
+      "ja": "この住所までお願いします",
+      "textbook": "Kunt u mij naar dit adres brengen, alstublieft?",
+      "pronunciationTip": "ナール ディット アドレス、アルストゥブリーフト",
+      "nuance": "タクシーに乗ったらスマホの地図やホテルの住所を見せながら伝える最短の丁寧表現。",
+      "casual": 1,
+      "alt": [
+        "Kunt u mij hierheen brengen? (ここへ連れて行ってもらえますか？)",
+        "Naar dit hotel, graag. (このホテルまでお願いします)"
+      ]
+    },
+    {
+      "id": "trn-02",
+      "scene": "transit",
+      "text": "Kunt u mij hier afzetten?",
+      "ja": "ここで降ろしてもらえますか？",
+      "textbook": "Zou u de auto hier kunnen stoppen zodat ik kan uitstappen?",
+      "pronunciationTip": "クント ウ マイ ヒール アフゼッテン？",
+      "nuance": "タクシーで降車地点を指定するネイティブ定番表現。afzetten は「車で降ろす」という意味。",
+      "casual": 1,
+      "alt": [
+        "Hier is prima, bedankt. (ここで大丈夫です、ありがとう)",
+        "U kunt hier stoppen. (ここで止めていただいて結構です)"
+      ]
+    },
+    {
+      "id": "trn-03",
+      "scene": "transit",
+      "text": "Gaat deze trein naar het centrum?",
+      "ja": "この電車は中心街に行きますか？",
+      "textbook": "Rijdt deze trein in de richting van het stadscentrum?",
+      "pronunciationTip": "ハート デーゼ トライン ナール ヘット セントルム？",
+      "nuance": "オランダ国鉄（NS）やトラムに乗る前の確認に必須。トラムなら deze tram、バスなら deze bus に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Stopt deze tram bij het Centraal Station? (このトラムは中央駅に止まりますか？)",
+        "Gaat deze bus naar het centrum? (このバスは中心街に行きますか？)"
+      ]
+    },
+    {
+      "id": "trn-04",
+      "scene": "transit",
+      "text": "Welke lijn moet ik nemen?",
+      "ja": "どの路線に乗ればいいですか？",
+      "textbook": "Van welke metrolijn moet ik gebruikmaken?",
+      "pronunciationTip": "ヴェルケ ライン ムート イク ネーメン？",
+      "nuance": "トラムやメトロの路線番号を確認するときの自然な表現。アムステルダムのトラム移動で大活躍。",
+      "casual": 1,
+      "alt": [
+        "Welke tram moet ik hebben? (どのトラムに乗ればいいですか？)",
+        "Van welk spoor vertrekt de trein? (何番ホームから出発しますか？)"
+      ]
+    },
+    {
+      "id": "trn-05",
+      "scene": "transit",
+      "text": "Waar moet ik overstappen?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "Op welk station dien ik over te stappen?",
+      "pronunciationTip": "ヴァール ムート イク オーフェルスタッペン？",
+      "nuance": "電車・メトロ・バスすべてに使える乗り換え質問の定番。overstappen は「乗り換える」。",
+      "casual": 1,
+      "alt": [
+        "Moet ik overstappen? (乗り換えは必要ですか？)",
+        "Waar stap ik over op de metro? (どこでメトロに乗り換えますか？)"
+      ]
+    },
+    {
+      "id": "trn-06",
+      "scene": "transit",
+      "text": "Is dit de juiste halte?",
+      "ja": "ここで合っていますか？",
+      "textbook": "Is dit de juiste bushalte om uit te stappen?",
+      "pronunciationTip": "イズ ディット デ ヤウステ ハルテ？",
+      "nuance": "トラムやバスの停留所（halte）で降りる直前に確認する一言。電車なら het juiste station。",
+      "casual": 1,
+      "alt": [
+        "Moet ik hier uitstappen? (ここで降りるべきですか？)",
+        "Is de volgende halte de mijne? (次が私の降りる停留所ですか？)"
+      ]
+    },
+    {
+      "id": "trn-07",
+      "scene": "transit",
+      "text": "Kan ik daarheen lopen?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Is het vanaf hier op loopafstand?",
+      "pronunciationTip": "カン イク ダールヘーン ローペン？",
+      "nuance": "オランダの街はコンパクトなので歩ける距離か聞く場面が多い。lopen は「歩く」の日常語。",
+      "casual": 2,
+      "alt": [
+        "Is het op loopafstand? (徒歩圏内ですか？)",
+        "Hoelang is het lopen? (歩いてどのくらいですか？)"
+      ]
+    },
+    {
+      "id": "trn-08",
+      "scene": "transit",
+      "text": "Kunt u mij de weg wijzen?",
+      "ja": "どちらの方向か教えてもらえますか？",
+      "textbook": "Zou u mij kunnen aangeven in welke richting ik moet lopen?",
+      "pronunciationTip": "クント ウ マイ デ ヴェフ ヴァイゼン？",
+      "nuance": "運河沿いは似た景色が多く迷いやすいので、地元の方に方向を聞くときの丁寧な定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Welke kant moet ik op? (どちらの方向に行けばいいですか？)",
+        "Loop ik zo goed? (この方向で合っていますか？)"
+      ]
+    },
+    {
+      "id": "trn-09",
+      "scene": "transit",
+      "text": "Hoe vaak rijdt de bus?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "Met welke frequentie rijdt deze buslijn?",
+      "pronunciationTip": "フー ヴァーク ライト デ バス？（oeはウー）",
+      "nuance": "郊外（ザーンセ・スカンスやキューケンホフ方面など）でバスの本数を確認したいときに便利。",
+      "casual": 1,
+      "alt": [
+        "Wanneer komt de volgende bus? (次のバスはいつ来ますか？)",
+        "Hoelang duurt het tot de volgende trein? (次の電車まであとどのくらいですか？)"
+      ]
+    },
+    {
+      "id": "trn-10",
+      "scene": "transit",
+      "text": "Moet ik eerst een kaartje kopen?",
+      "ja": "先に切符を買う必要がありますか？",
+      "textbook": "Dient men voorafgaand aan het instappen een vervoersbewijs te kopen?",
+      "pronunciationTip": "ムート イク エールスト エン カールチェ コーペン？（tjeはチェ）",
+      "nuance": "オランダはクレジットカードのタッチ決済（OVpay）でそのまま乗れる交通が多いが、念のため確認するときに使える。",
+      "casual": 1,
+      "alt": [
+        "Kan ik inchecken met mijn pinpas? (カードでそのままタッチ乗車できますか？)",
+        "Waar koop ik een kaartje? (切符はどこで買えますか？)"
+      ]
+    },
+    {
+      "id": "htl-01",
+      "scene": "hotel",
+      "text": "Ik heb een reservering.",
+      "ja": "予約しています",
+      "textbook": "Ik heb een kamer bij dit hotel gereserveerd.",
+      "pronunciationTip": "イク ヘップ エン レゼルヴェーリン",
+      "nuance": "ホテルのフロントに着いたらまず言う基本表現。続けて op naam van 〜（〜の名前で）と続けよう。",
+      "casual": 1,
+      "alt": [
+        "Ik kom inchecken. (チェックインに来ました)",
+        "Ik heb online geboekt. (オンラインで予約しました)"
+      ]
+    },
+    {
+      "id": "htl-02",
+      "scene": "hotel",
+      "text": "Mag ik mijn bagage hier laten staan?",
+      "ja": "ここに荷物を預けられますか？",
+      "textbook": "Zou ik mijn koffers hier tijdelijk mogen achterlaten?",
+      "pronunciationTip": "マフ イク マイン バハーシェ ヒール ラーテン スターン？",
+      "nuance": "チェックイン前やチェックアウト後に荷物を預けたいときの定番。laten staan は「置いたままにする」。",
+      "casual": 1,
+      "alt": [
+        "Heeft u een bagageruimte? (荷物預かり所はありますか？)",
+        "Kan ik mijn koffer hier even laten? (スーツケースを少し置いていけますか？)"
+      ]
+    },
+    {
+      "id": "htl-03",
+      "scene": "hotel",
+      "text": "Hoe laat is het uitchecken?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "Tot hoe laat mag ik op de kamer blijven?",
+      "pronunciationTip": "フー ラート イズ ヘット アウトチェッケン？",
+      "nuance": "チェックイン時に確認しておくと安心な一言。朝食時間なら Hoe laat is het ontbijt? に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Tot hoe laat kan ik uitchecken? (何時までチェックアウトできますか？)",
+        "Hoe laat is het ontbijt? (朝食は何時ですか？)"
+      ]
+    },
+    {
+      "id": "htl-04",
+      "scene": "hotel",
+      "text": "Wat is het wachtwoord van de wifi?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Kunt u mij het wachtwoord voor het draadloze netwerk geven?",
+      "pronunciationTip": "ヴァット イズ ヘット ヴァフトヴォールト ファン デ ウィフィ？",
+      "nuance": "wachtwoord は文字通り「合言葉＝パスワード」。ホテルでもカフェでもそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Is er een wifi-wachtwoord? (Wi-Fiのパスワードはありますか？)",
+        "Kunt u het wachtwoord opschrijven? (パスワードを書いてもらえますか？)"
+      ]
+    },
+    {
+      "id": "htl-05",
+      "scene": "hotel",
+      "text": "Is laat uitchecken mogelijk?",
+      "ja": "レイトチェックアウトはできますか？",
+      "textbook": "Is het mogelijk om de uitchecktijd te verlengen?",
+      "pronunciationTip": "イズ ラート アウトチェッケン モーヘルク？",
+      "nuance": "夜のフライト前などにチェックアウトを延ばせるか尋ねる丁寧表現。mogelijk は「可能な」。",
+      "casual": 1,
+      "alt": [
+        "Kan ik later uitchecken? (遅めにチェックアウトできますか？)",
+        "Zouden we een uurtje langer mogen blijven? (あと1時間長くいられますか？)"
+      ]
+    },
+    {
+      "id": "htl-06",
+      "scene": "hotel",
+      "text": "Mijn sleutelkaart werkt niet.",
+      "ja": "カードキーが使えません",
+      "textbook": "De toegangskaart van mijn kamer functioneert niet.",
+      "pronunciationTip": "マイン スルーテルカールト ヴェルクト ニート（euは口を丸めてウー）",
+      "nuance": "カードキーの磁気不良で開かないときの必須表現。フロントで部屋番号と一緒に伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Ik kom mijn kamer niet in. (部屋に入れません)",
+        "Kunt u mijn kaart opnieuw activeren? (カードを再有効化してもらえますか？)"
+      ]
+    },
+    {
+      "id": "htl-07",
+      "scene": "hotel",
+      "text": "Het warme water doet het niet.",
+      "ja": "お湯が出ません",
+      "textbook": "Er komt geen warm water uit de douche.",
+      "pronunciationTip": "ヘット ヴァルメ ヴァーテル ドゥート ヘット ニート",
+      "nuance": "〜 doet het niet（〜が動かない・使えない）は設備トラブルの万能フレーズ！エアコンなら De airco doet het niet.。",
+      "casual": 1,
+      "alt": [
+        "Er is geen warm water. (お湯がありません)",
+        "De airco doet het niet. (エアコンが効きません)"
+      ]
+    },
+    {
+      "id": "htl-08",
+      "scene": "hotel",
+      "text": "Mag ik wat extra handdoeken?",
+      "ja": "タオルを追加でもらえますか？",
+      "textbook": "Zou u extra handdoeken naar mijn kamer kunnen brengen?",
+      "pronunciationTip": "マフ イク ヴァット エクストラ ハントドゥーケン？",
+      "nuance": "extra 〜 で追加リクエストができる便利表現。枕なら een extra kussen、毛布なら een extra deken。",
+      "casual": 1,
+      "alt": [
+        "Kunt u nog twee handdoeken brengen? (タオルをもう2枚持ってきてもらえますか？)",
+        "Mag ik een extra kussen? (枕をもう一つもらえますか？)"
+      ]
+    },
+    {
+      "id": "htl-09",
+      "scene": "hotel",
+      "text": "Is het ontbijt inbegrepen?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "Is het ontbijt bij de kamerprijs inbegrepen?",
+      "pronunciationTip": "イズ ヘット オントバイト インベフレーペン？",
+      "nuance": "チェックイン時に朝食の有無を確認する定番。inbegrepen（含まれている）はツアー料金の確認にも使える。",
+      "casual": 1,
+      "alt": [
+        "Zit het ontbijt erbij? (朝食は付いてきますか？・口語)",
+        "Waar wordt het ontbijt geserveerd? (朝食はどこで食べられますか？)"
+      ]
+    },
+    {
+      "id": "htl-10",
+      "scene": "hotel",
+      "text": "Kunt u een taxi voor mij bellen?",
+      "ja": "タクシーを呼んでもらえますか？",
+      "textbook": "Zou u zo vriendelijk willen zijn een taxi voor mij te bestellen?",
+      "pronunciationTip": "クント ウ エン タクシー ヴォール マイ ベッレン？",
+      "nuance": "雨の日や空港へ向かう朝にフロントへ頼む定番フレーズ。naar Schiphol（スキポール空港まで）を足せば完璧。",
+      "casual": 1,
+      "alt": [
+        "Kunt u een taxi bestellen? (タクシーを手配してもらえますか？)",
+        "Ik wil graag een taxi voor morgenochtend. (明日の朝タクシーをお願いしたいです)"
+      ]
+    },
+    {
+      "id": "din-01",
+      "scene": "dining",
+      "text": "Een tafel voor twee, alstublieft.",
+      "ja": "2名です",
+      "textbook": "Ik zou graag een tafel voor twee personen willen reserveren.",
+      "pronunciationTip": "エン ターフェル ヴォール トヴェー、アルストゥブリーフト",
+      "nuance": "レストランに入ってすぐ人数を伝える定番。1人なら voor één、3人なら voor drie、4人なら voor vier。",
+      "casual": 1,
+      "alt": [
+        "We zijn met z'n tweeën. (2人です・自然な口語)",
+        "Heeft u een tafeltje voor twee? (2人用の席はありますか？)"
+      ]
+    },
+    {
+      "id": "din-02",
+      "scene": "dining",
+      "text": "Heeft u een Engelse menukaart?",
+      "ja": "英語のメニューはありますか？",
+      "textbook": "Beschikt u over een menukaart in het Engels?",
+      "pronunciationTip": "ヘーフト ウ エン エンゲルセ メニューカールト？",
+      "nuance": "オランダは英語が広く通じるが、地元の食堂などで英語メニューを頼むときの丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Mag ik de Engelse kaart? (英語のメニューをもらえますか？)",
+        "Heeft u een kaart met foto's? (写真付きのメニューはありますか？)"
+      ]
+    },
+    {
+      "id": "din-03",
+      "scene": "dining",
+      "text": "Ik ben allergisch voor noten.",
+      "ja": "ナッツアレルギーがあります",
+      "textbook": "Ik heb een allergie voor noten.",
+      "pronunciationTip": "イク ベン アレルヒス ヴォール ノーテン（schはスと発音）",
+      "nuance": "アレルギー伝達は命に関わる必須表現。甲殻類は schaaldieren、卵は ei、乳製品は zuivel、小麦は tarwe。",
+      "casual": 1,
+      "alt": [
+        "Ik heb een notenallergie. (ナッツアレルギーを持っています)",
+        "Zitten hier noten in? (これにナッツは入っていますか？)"
+      ]
+    },
+    {
+      "id": "din-04",
+      "scene": "dining",
+      "text": "Zonder ui, alstublieft.",
+      "ja": "玉ねぎ抜きでお願いします",
+      "textbook": "Kunt u dit gerecht zonder uien bereiden?",
+      "pronunciationTip": "ゾンデル アウ、アルストゥブリーフト",
+      "nuance": "zonder 〜（〜抜きで）を覚えれば何でも応用可能。氷抜きは zonder ijs、パクチー抜きは zonder koriander。",
+      "casual": 2,
+      "alt": [
+        "Mag het zonder ui? (玉ねぎ抜きにできますか？)",
+        "Geen ui, graag. (玉ねぎなしでお願いします)"
+      ]
+    },
+    {
+      "id": "din-05",
+      "scene": "dining",
+      "text": "Mag de saus apart?",
+      "ja": "別添えにしてもらえますか？",
+      "textbook": "Zou u de saus in een apart bakje kunnen serveren?",
+      "pronunciationTip": "マフ デ サウス アパルト？",
+      "nuance": "apart（別々に）はオランダのレストランで超使える便利ワード。ソースやドレッシングを別皿にしたいときに。",
+      "casual": 2,
+      "alt": [
+        "De dressing graag apart. (ドレッシングは別添えでお願いします)",
+        "Kunt u de saus ernaast doen? (ソースを横に添えてもらえますか？)"
+      ]
+    },
+    {
+      "id": "din-06",
+      "scene": "dining",
+      "text": "Is dit gerecht pittig?",
+      "ja": "この料理は辛いですか？",
+      "textbook": "Heeft dit gerecht een scherpe smaak?",
+      "pronunciationTip": "イズ ディット ヘレフト ピッティフ？",
+      "nuance": "オランダはインドネシア料理店（ライスターフェル等）も多いので、辛さ確認の pittig は大活躍する。",
+      "casual": 1,
+      "alt": [
+        "Hoe pittig is dit? (これはどのくらい辛いですか？)",
+        "Niet te pittig, alstublieft. (あまり辛くしないでください)"
+      ]
+    },
+    {
+      "id": "din-07",
+      "scene": "dining",
+      "text": "Heeft u iets vegetarisch?",
+      "ja": "ベジタリアン向けのメニューはありますか？",
+      "textbook": "Serveert u ook vegetarische gerechten?",
+      "pronunciationTip": "ヘーフト ウ イーツ フェヘターリス？",
+      "nuance": "オランダはベジタリアン・ヴィーガン先進国なのでどのお店でも快く案内してくれる。ヴィーガンは veganistisch。",
+      "casual": 1,
+      "alt": [
+        "Heeft u veganistische opties? (ヴィーガン向けの選択肢はありますか？)",
+        "Is er iets zonder vlees? (お肉なしのものはありますか？)"
+      ]
+    },
+    {
+      "id": "din-08",
+      "scene": "dining",
+      "text": "Mag ik nog een glas water?",
+      "ja": "おかわりをもらえますか？",
+      "textbook": "Zou ik nog een drankje mogen bestellen?",
+      "pronunciationTip": "マフ イク ノッフ エン フラス ヴァーテル？",
+      "nuance": "オランダは無料おかわり文化は少ないので、nog een 〜（もう一杯〜）と頼むのが自然。水道水は kraanwater。",
+      "casual": 1,
+      "alt": [
+        "Mag ik nog een koffie? (コーヒーをもう一杯もらえますか？)",
+        "Nog een keer hetzelfde, graag. (同じものをもう一つお願いします)"
+      ]
+    },
+    {
+      "id": "din-09",
+      "scene": "dining",
+      "text": "Mag ik dit meenemen?",
+      "ja": "これを持ち帰り用の箱に入れてもらえますか？",
+      "textbook": "Zou ik de restjes in een bakje mee naar huis mogen nemen?",
+      "pronunciationTip": "マフ イク ディット メーネーメン？",
+      "nuance": "食べきれない料理を持ち帰りたいときのシンプルな表現。最近はオランダでも doggybag が浸透している。",
+      "casual": 2,
+      "alt": [
+        "Heeft u een bakje om mee te nemen? (持ち帰り用の容器はありますか？)",
+        "Kunt u dit voor mij inpakken? (これを包んでもらえますか？)"
+      ]
+    },
+    {
+      "id": "din-10",
+      "scene": "dining",
+      "text": "Volgens mij klopt de rekening niet.",
+      "ja": "お会計に間違いがあるようです",
+      "textbook": "Er staat volgens mij een fout op deze rekening.",
+      "pronunciationTip": "フォルヘンス マイ クロップト デ レーケニン ニート",
+      "nuance": "Volgens mij（私の見たところ）を頭に置くと角が立たない。klopt niet（合っていない）はネイティブ超頻出表現。",
+      "casual": 1,
+      "alt": [
+        "Kunt u dit nog even nakijken? (これをもう一度確認してもらえますか？)",
+        "Dit hebben wij niet besteld. (これは注文していません)"
+      ]
+    },
+    {
+      "id": "shp-01",
+      "scene": "shopping",
+      "text": "Mag ik dit passen?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "Zou ik dit kledingstuk even mogen passen?",
+      "pronunciationTip": "マフ イク ディット パッセン？",
+      "nuance": "洋服屋や靴屋で毎日使える超シンプル表現。passen だけで「試着する」という意味になる。",
+      "casual": 1,
+      "alt": [
+        "Kan ik deze passen? (これらを試着できますか？・靴など)",
+        "Mag ik dit even aanproberen? (ちょっと着てみてもいいですか？)"
+      ]
+    },
+    {
+      "id": "shp-02",
+      "scene": "shopping",
+      "text": "Waar zijn de paskamers?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Waar bevinden zich de pashokjes in deze winkel?",
+      "pronunciationTip": "ヴァール ザイン デ パスカーメルス？",
+      "nuance": "paskamer（試着室）は複数形で聞くのが定番。少しカジュアルな pashokjes もよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Waar kan ik passen? (どこで試着できますか？)",
+        "Heeft u een paskamer? (試着室はありますか？)"
+      ]
+    },
+    {
+      "id": "shp-03",
+      "scene": "shopping",
+      "text": "Heeft u een maatje kleiner?",
+      "ja": "もう少し小さいサイズはありますか？",
+      "textbook": "Is dit artikel beschikbaar in een kleinere maat?",
+      "pronunciationTip": "ヘーフト ウ エン マートチェ クライネル？",
+      "nuance": "オランダ人は平均身長が高いので、服は小さめサイズを探すことが多い！大きいサイズは een maatje groter。",
+      "casual": 1,
+      "alt": [
+        "Heeft u deze in maat S? (これのSサイズはありますか？)",
+        "Heeft u een maatje groter? (もう少し大きいサイズはありますか？)"
+      ]
+    },
+    {
+      "id": "shp-04",
+      "scene": "shopping",
+      "text": "Is dit in de aanbieding?",
+      "ja": "これはセール品ですか？",
+      "textbook": "Geldt er momenteel een korting op dit product?",
+      "pronunciationTip": "イズ ディット イン デ アーンビーディン？",
+      "nuance": "aanbieding（特売・セール）はスーパーや雑貨店でもよく見かける超重要ワード。uitverkoop（バーゲン）も定番。",
+      "casual": 1,
+      "alt": [
+        "Zit hier korting op? (これは割引対象ですか？)",
+        "Is dit in de uitverkoop? (これはセール品ですか？)"
+      ]
+    },
+    {
+      "id": "shp-05",
+      "scene": "shopping",
+      "text": "Doet u aan taxfree winkelen?",
+      "ja": "免税は対応していますか？",
+      "textbook": "Kan ik hier belastingvrij winkelen als toerist?",
+      "pronunciationTip": "ドゥート ウ アーン タックスフリー ウィンケレン？",
+      "nuance": "オランダは一定額以上の購入でVAT（BTW）還付が受けられる。レジでパスポートを準備して確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Kan ik een taxfree formulier krijgen? (免税書類をもらえますか？)",
+        "Is taxfree hier mogelijk? (ここで免税はできますか？)"
+      ]
+    },
+    {
+      "id": "shp-06",
+      "scene": "shopping",
+      "text": "Kunt u dit als cadeau inpakken?",
+      "ja": "ギフト用に包んでもらえますか？",
+      "textbook": "Zou u dit artikel als geschenk voor mij willen inpakken?",
+      "pronunciationTip": "クント ウ ディット アルス カドー インパッケン？",
+      "nuance": "オランダの雑貨店やチーズ屋では丁寧に包んでくれることが多い。cadeau（プレゼント）はフランス語由来。",
+      "casual": 1,
+      "alt": [
+        "Het is een cadeau, kunt u het inpakken? (プレゼントなので包んでもらえますか？)",
+        "Mag het prijskaartje eraf? (値札を外してもらえますか？)"
+      ]
+    },
+    {
+      "id": "shp-07",
+      "scene": "shopping",
+      "text": "Mag ik een tasje, alstublieft?",
+      "ja": "袋をもらえますか？",
+      "textbook": "Zou ik een draagtas mogen krijgen?",
+      "pronunciationTip": "マフ イク エン タシェ、アルストゥブリーフト？",
+      "nuance": "オランダは環境意識が高くレジ袋（tasje）は有料が基本。不要なら Nee hoor, ik heb zelf een tas.（大丈夫、袋持ってます）。",
+      "casual": 1,
+      "alt": [
+        "Heeft u een tasje? (袋はありますか？)",
+        "Geen tasje, bedankt. (袋はいりません、ありがとう)"
+      ]
+    },
+    {
+      "id": "shp-08",
+      "scene": "shopping",
+      "text": "Mag ik dit terugbrengen als het niet past?",
+      "ja": "サイズが合わなければ返品できますか？",
+      "textbook": "Wat zijn uw retourvoorwaarden indien de maat niet goed is?",
+      "pronunciationTip": "マフ イク ディット テルッフブレンゲン アルス ヘット ニート パスト？",
+      "nuance": "お土産やサイズに迷う服を買う前に確認しておきたい一言。terugbrengen（持ち帰って返す＝返品する）。",
+      "casual": 1,
+      "alt": [
+        "Kan ik het retourneren? (返品できますか？)",
+        "Hoeveel dagen heb ik om te ruilen? (交換期限は何日ですか？)"
+      ]
+    },
+    {
+      "id": "shp-09",
+      "scene": "shopping",
+      "text": "Ik wil dit graag ruilen.",
+      "ja": "これを交換したいです",
+      "textbook": "Ik zou dit artikel graag willen omruilen voor een ander.",
+      "pronunciationTip": "イク ヴィル ディット フラーフ ラウレン",
+      "nuance": "サイズ違いや不良品を交換したいときに、レシート（bonnetje）と一緒に差し出しながら伝える一言。",
+      "casual": 1,
+      "alt": [
+        "Kan ik dit ruilen voor een M? (これをMサイズに交換できますか？)",
+        "Ik wil graag mijn geld terug. (返金をお願いしたいです)"
+      ]
+    },
+    {
+      "id": "shp-10",
+      "scene": "shopping",
+      "text": "Mag ik het bonnetje?",
+      "ja": "レシートをもらえますか？",
+      "textbook": "Zou ik de kassabon mogen ontvangen?",
+      "pronunciationTip": "マフ イク ヘット ボンネチェ？",
+      "nuance": "レジで「レシートいる？」（Bonnetje mee?）とよく聞かれる。必要なときは Ja, graag!、自分から頼むときはこれ！",
+      "casual": 1,
+      "alt": [
+        "Kunt u de bon uitprinten? (レシートを印刷してもらえますか？)",
+        "Geen bonnetje nodig, bedankt. (レシートは不要です、ありがとう)"
+      ]
+    },
+    {
+      "id": "sgt-01",
+      "scene": "sightseeing",
+      "text": "Twee kaartjes voor volwassenen, alstublieft.",
+      "ja": "大人2枚お願いします",
+      "textbook": "Ik wil graag twee toegangskaarten voor volwassenen kopen.",
+      "pronunciationTip": "トヴェー カールチェス ヴォール フォルヴァッセネン、アルストゥブリーフト",
+      "nuance": "アムステルダム国立美術館やゴッホ美術館、運河クルーズの窓口で使える基本表現。子どもは kinderen、学生は studenten。",
+      "casual": 1,
+      "alt": [
+        "Twee volwassenen, graag. (大人2名お願いします)",
+        "Eén volwassene en één kind. (大人1名と子ども1名)"
+      ]
+    },
+    {
+      "id": "sgt-02",
+      "scene": "sightseeing",
+      "text": "Hoe lang is de wachttijd?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "Hoelang moet ik ongeveer in de rij staan?",
+      "pronunciationTip": "フー ラン イズ デ ヴァフトタイト？",
+      "nuance": "人気美術館やカフェの行列で待ち時間を確認するスマートな表現。",
+      "casual": 1,
+      "alt": [
+        "Hoelang moeten we wachten? (どのくらい待つ必要がありますか？)",
+        "Is er een lange rij? (長い列ができていますか？)"
+      ]
+    },
+    {
+      "id": "sgt-03",
+      "scene": "sightseeing",
+      "text": "Kan ik online een kaartje boeken?",
+      "ja": "オンラインでチケットを予約できますか？",
+      "textbook": "Is het mogelijk om via internet een toegangsbewijs te reserveren?",
+      "pronunciationTip": "カン イク オンライン エン カールチェ ブーケン？",
+      "nuance": "アンネ・フランクの家やゴッホ美術館など、オランダの人気施設はオンライン事前予約必須が多いので超実用！",
+      "casual": 1,
+      "alt": [
+        "Moet ik vooraf reserveren? (事前予約が必要ですか？)",
+        "Zijn er nog kaartjes voor vandaag? (今日のチケットはまだありますか？)"
+      ]
+    },
+    {
+      "id": "sgt-04",
+      "scene": "sightseeing",
+      "text": "Hoe laat gaat u dicht?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Tot hoe laat is deze locatie geopend?",
+      "pronunciationTip": "フー ラート ハート ウ ディフト？",
+      "nuance": "オランダのお店は18時頃に閉まるところも多いので頻出！dichtgaan（閉まる）は日常会話で一番自然。",
+      "casual": 1,
+      "alt": [
+        "Tot hoe laat bent u open? (何時まで開いていますか？)",
+        "Hoe laat is de laatste toegang? (最終入場は何時ですか？)"
+      ]
+    },
+    {
+      "id": "sgt-05",
+      "scene": "sightseeing",
+      "text": "Is er een audiotour?",
+      "ja": "音声ガイドはありますか？",
+      "textbook": "Verhuurt u audiogidsen voor bezoekers?",
+      "pronunciationTip": "イズ エル エン オーディオトゥール？",
+      "nuance": "オランダの主要美術館は日本語の音声ガイド（in het Japans）が充実していることが多いのでぜひ聞いてみよう！",
+      "casual": 1,
+      "alt": [
+        "Heeft u een audiotour in het Japans? (日本語の音声ガイドはありますか？)",
+        "Is er een plattegrond in het Japans? (日本語の地図はありますか？)"
+      ]
+    },
+    {
+      "id": "sgt-06",
+      "scene": "sightseeing",
+      "text": "Mag ik hier foto's maken?",
+      "ja": "ここで写真を撮ってもいいですか？",
+      "textbook": "Is het toegestaan om op deze plek te fotograferen?",
+      "pronunciationTip": "マフ イク ヒール フォトス マーケン？",
+      "nuance": "美術館や教会で撮影可否を確認するマナー表現。フラッシュなしなら zonder flits を添えよう。",
+      "casual": 1,
+      "alt": [
+        "Is fotograferen toegestaan? (写真撮影は許可されていますか？)",
+        "Mag ik foto's maken zonder flits? (フラッシュなしなら撮れますか？)"
+      ]
+    },
+    {
+      "id": "sgt-07",
+      "scene": "sightseeing",
+      "text": "Waar is de ingang?",
+      "ja": "入口はどこですか？",
+      "textbook": "Kunt u mij vertellen waar de hoofdingang zich bevindt?",
+      "pronunciationTip": "ヴァール イズ デ インハン？",
+      "nuance": "広い美術館や駅で入口を探す一言。出口なら Waar is de uitgang?（アウトハン）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Welke kant op is de ingang? (入口はどちらですか？)",
+        "Waar is de uitgang? (出口はどこですか？)"
+      ]
+    },
+    {
+      "id": "sgt-08",
+      "scene": "sightseeing",
+      "text": "Waar is het toilet?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Kunt u mij vertellen waar de toiletten zich bevinden?",
+      "pronunciationTip": "ヴァール イズ ヘット トワレット？",
+      "nuance": "一番丁寧でどこでも通じるトイレの聞き方。カジュアルな場では de wc（デ ヴェーセー）もよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Waar is de wc? (トイレはどこですか？)",
+        "Mag ik even gebruikmaken van het toilet? (お手洗いをお借りしてもいいですか？)"
+      ]
+    },
+    {
+      "id": "sgt-09",
+      "scene": "sightseeing",
+      "text": "Mag ik later weer naar binnen?",
+      "ja": "再入場はできますか？",
+      "textbook": "Is hertoegang met dit ticket toegestaan?",
+      "pronunciationTip": "マフ イク ラーテル ヴェール ナール ビンネン？",
+      "nuance": "一度外に出てから戻りたいときに使える自然な口語表現。naar binnen は「中へ」。",
+      "casual": 1,
+      "alt": [
+        "Blijft mijn kaartje de hele dag geldig? (このチケットは一日中有効ですか？)",
+        "Heb ik een stempel nodig? (スタンプが必要ですか？)"
+      ]
+    },
+    {
+      "id": "sgt-10",
+      "scene": "sightseeing",
+      "text": "Kunt u er nog eentje maken?",
+      "ja": "もう一枚撮ってもらえますか？",
+      "textbook": "Zou u nog een extra foto van ons kunnen maken?",
+      "pronunciationTip": "クント ウ エル ノッフ エーンチェ マーケン？",
+      "nuance": "運河や風車の前で撮ってもらったあと、もう一枚お願いするときの愛嬌ある表現。eentje（一つ・一枚）が可愛い響き。",
+      "casual": 2,
+      "alt": [
+        "Nog één foto, alstublieft? (もう一枚お願いできますか？)",
+        "Kunt u er ook één verticaal maken? (縦でも一枚撮ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "med-01",
+      "scene": "medical",
+      "text": "Ik voel me niet lekker.",
+      "ja": "体調がよくありません",
+      "textbook": "Ik voel mij lichamelijk niet in orde.",
+      "pronunciationTip": "イク ヴール メ ニート レッケル",
+      "nuance": "オランダ語の lekker は体調にも使う！niet lekker で「気分が悪い・体調が悪い」の最も自然な第一声。",
+      "casual": 1,
+      "alt": [
+        "Ik voel me niet zo goed. (あまり調子がよくありません)",
+        "Ik ben ziek. (病気です・体調を崩しました)"
+      ]
+    },
+    {
+      "id": "med-02",
+      "scene": "medical",
+      "text": "Ik heb erge hoofdpijn.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "Ik heb last van zware hoofdpijn.",
+      "pronunciationTip": "イク ヘップ エルヘ ホーフトパイン",
+      "nuance": "erge（ひどい）を付けるとつらさが伝わる。喉の痛みは keelpijn（ケールパイン）、咳は hoest。",
+      "casual": 2,
+      "alt": [
+        "Ik heb hoofdpijn. (頭が痛いです)",
+        "Ik heb keelpijn. (喉が痛いです)"
+      ]
+    },
+    {
+      "id": "med-03",
+      "scene": "medical",
+      "text": "Ik denk dat ik koorts heb.",
+      "ja": "熱があるみたいです",
+      "textbook": "Ik vermoed dat ik een verhoogde lichaamstemperatuur heb.",
+      "pronunciationTip": "イク デンク ダット イク コールツ ヘップ",
+      "nuance": "koorts（発熱）は病院や薬局でそのまま通じる重要単語。寒気があるときは Ik heb het koud. を添えよう。",
+      "casual": 2,
+      "alt": [
+        "Ik heb koorts. (熱があります)",
+        "Ik voel me koortsig. (熱っぽいです)"
+      ]
+    },
+    {
+      "id": "med-04",
+      "scene": "medical",
+      "text": "Ik heb buikpijn.",
+      "ja": "お腹が痛いです",
+      "textbook": "Ik heb last van pijn in mijn buik.",
+      "pronunciationTip": "イク ヘップ バウクパイン（uiはアウとオイの中間）",
+      "nuance": "「部位＋pijn」で痛みを表現できる。胃痛は maagpijn、腰痛は rugpijn、歯痛は kiespijn。",
+      "casual": 2,
+      "alt": [
+        "Mijn buik doet pijn. (お腹が痛みます)",
+        "Ik heb last van mijn maag. (胃の調子が悪いです)"
+      ]
+    },
+    {
+      "id": "med-05",
+      "scene": "medical",
+      "text": "Ik ben misselijk.",
+      "ja": "吐き気がします",
+      "textbook": "Ik heb last van misselijkheid.",
+      "pronunciationTip": "イク ベン ミッセレク",
+      "nuance": "乗り物酔いや食あたりで気持ち悪いときの定番表現。めまいがするときは Ik ben duizelig.（ダウゼレフ）。",
+      "casual": 2,
+      "alt": [
+        "Ik voel me misselijk. (吐き気を感じます)",
+        "Ik ben duizelig. (めまいがします)"
+      ]
+    },
+    {
+      "id": "med-06",
+      "scene": "medical",
+      "text": "Heeft u iets tegen verkoudheid?",
+      "ja": "風邪に効く薬はありますか？",
+      "textbook": "Kunt u mij een geneesmiddel tegen verkoudheid aanbevelen?",
+      "pronunciationTip": "ヘーフト ウ イーツ テーヘン フェルカウトハイト？",
+      "nuance": "ドラッグストア（Etos / Kruidvat）や薬局（Apotheek）での万能表現。tegen 〜（〜に効く）で頭痛・アレルギー等もOK。",
+      "casual": 1,
+      "alt": [
+        "Wat raadt u aan bij verkoudheid? (風邪のとき何がおすすめですか？)",
+        "Ik zoek pijnstillers. (痛み止めを探しています)"
+      ]
+    },
+    {
+      "id": "med-07",
+      "scene": "medical",
+      "text": "Hoe vaak moet ik dit innemen?",
+      "ja": "これはどのくらいの間隔で飲めばいいですか？",
+      "textbook": "Wat is de aanbevolen dosering voor dit medicijn?",
+      "pronunciationTip": "フー ヴァーク ムート イク ディット インネーメン？",
+      "nuance": "薬を服用するは innemen。海外の市販薬（パラセタモール等）は用量確認が大切なので必ず聞こう。",
+      "casual": 1,
+      "alt": [
+        "Hoeveel tabletten per dag? (1日何錠ですか？)",
+        "Moet ik dit bij het eten innemen? (食後に飲むべきですか？)"
+      ]
+    },
+    {
+      "id": "med-08",
+      "scene": "medical",
+      "text": "Ik moet naar een dokter.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "Ik heb medische hulp van een arts nodig.",
+      "pronunciationTip": "イク ムート ナール エン ドクテル",
+      "nuance": "ホテルのフロントで病院を紹介してもらうときの明確な一言。オランダではまず家庭医（huisarts）にかかる仕組みが一般的。",
+      "casual": 1,
+      "alt": [
+        "Is er een huisarts in de buurt? (近くにクリニックはありますか？)",
+        "Kunt u een ziekenhuis aanraden? (病院を紹介してもらえますか？)"
+      ]
+    },
+    {
+      "id": "med-09",
+      "scene": "medical",
+      "text": "Waar is de dichtstbijzijnde apotheek?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Kunt u mij de weg wijzen naar de dichtstbijzijnde apotheek?",
+      "pronunciationTip": "ヴァール イズ デ ディフツトバイザインデ アポテーク？",
+      "nuance": "処方薬や相談は apotheek（薬局）、絆創膏や市販薬は drogist（ドラッグストア）で探すと見つけやすい。",
+      "casual": 1,
+      "alt": [
+        "Is hier een apotheek in de buurt? (この近くに薬局はありますか？)",
+        "Waar is een drogist? (ドラッグストアはどこですか？)"
+      ]
+    },
+    {
+      "id": "med-10",
+      "scene": "medical",
+      "text": "Ik heb een reisverzekering.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "Ik ben verzekerd via een buitenlandse reisverzekering.",
+      "pronunciationTip": "イク ヘップ エン ライスフェルゼーケリン",
+      "nuance": "病院の受付で保険証や証券を見せながら伝える一言。保険請求用の領収書（factuur）も忘れずにもらおう。",
+      "casual": 1,
+      "alt": [
+        "Hier zijn mijn verzekeringsgegevens. (こちらが保険の情報です)",
+        "Ik heb een bon nodig voor mijn verzekering. (保険用に領収書が必要です)"
+      ]
+    },
+    {
+      "id": "emg-01",
+      "scene": "emergency",
+      "text": "Help! Bel de politie!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Helpt u mij alstublieft en waarschuw direct de politie!",
+      "pronunciationTip": "ヘルプ！ベル デ ポリーツィー！",
+      "nuance": "緊急時に周囲へ助けを求める最優先フレーズ。オランダを含むEU全域の緊急通報番号（警察・救急・消防）は 112！",
+      "casual": 2,
+      "alt": [
+        "Bel 112! (112に電話して！)",
+        "Help mij alstublieft! (助けてください！)"
+      ]
+    },
+    {
+      "id": "emg-02",
+      "scene": "emergency",
+      "text": "Bel een ambulance!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Wilt u alstublieft met spoed een ambulance bellen?",
+      "pronunciationTip": "ベル エン アンビュランセ！",
+      "nuance": "急病や大ケガのときにすぐ叫べるよう覚えておきたい一言。オランダの救急も 112 で繋がる。",
+      "casual": 2,
+      "alt": [
+        "Ik heb een ambulance nodig! (救急車が必要です！)",
+        "We hebben meteen een dokter nodig! (すぐ医者が必要です！)"
+      ]
+    },
+    {
+      "id": "emg-03",
+      "scene": "emergency",
+      "text": "Mijn portemonnee is gestolen.",
+      "ja": "財布を盗まれました",
+      "textbook": "Iemand heeft mijn portemonnee ontvreemd.",
+      "pronunciationTip": "マイン ポルテモネー イズ ヘストーレン",
+      "nuance": "スリ被害に遭ったとき警察やホテルで伝える定番。バッグなら Mijn tas、スマホなら Mijn telefoon に変えよう。",
+      "casual": 1,
+      "alt": [
+        "Iemand heeft mijn portemonnee gestolen. (誰かに財布を盗まれました)",
+        "Ik wil aangifte doen. (盗難届を出したいです)"
+      ]
+    },
+    {
+      "id": "emg-04",
+      "scene": "emergency",
+      "text": "Ik ben mijn paspoort kwijt.",
+      "ja": "パスポートをなくしました",
+      "textbook": "Ik heb mijn paspoort verloren.",
+      "pronunciationTip": "イク ベン マイン パスポールト クヴァイト",
+      "nuance": "〜 kwijt zijn（〜をなくした）はオランダ語の最重要紛失表現。気づいたらすぐ警察と日本大使館（ハーグ）へ連絡を。",
+      "casual": 1,
+      "alt": [
+        "Ik heb mijn paspoort verloren. (パスポートを紛失しました)",
+        "Ik kan mijn paspoort niet vinden. (パスポートが見つかりません)"
+      ]
+    },
+    {
+      "id": "emg-05",
+      "scene": "emergency",
+      "text": "Ik heb mijn telefoon in de trein laten liggen.",
+      "ja": "電車にスマホを忘れました",
+      "textbook": "Ik ben mijn mobiele telefoon per ongeluk in de trein vergeten.",
+      "pronunciationTip": "イク ヘップ マイン テレフォーン イン デ トライン ラーテン リッヘン",
+      "nuance": "置き忘れは laten liggen（置いたままにする）が自然。タクシーなら in de taxi、トラムなら in de tram。",
+      "casual": 1,
+      "alt": [
+        "Ik ben mijn tas in de taxi vergeten. (タクシーにバッグを忘れました)",
+        "Ik denk dat ik mijn telefoon hier heb laten vallen. (ここでスマホを落としたと思います)"
+      ]
+    },
+    {
+      "id": "emg-06",
+      "scene": "emergency",
+      "text": "Waar is gevonden voorwerpen?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Waar bevindt zich het loket voor gevonden voorwerpen?",
+      "pronunciationTip": "ヴァール イズ ヘフォンデン ヴォールヴェルペン？",
+      "nuance": "gevonden voorwerpen（拾得物＝遺失物取扱所）は駅や空港の案内表示でもそのまま使われている。",
+      "casual": 1,
+      "alt": [
+        "Heeft iemand een telefoon gevonden? (誰かスマホを拾いませんでしたか？)",
+        "Waar kan ik iets verloren melden? (落とし物はどこで届け出ますか？)"
+      ]
+    },
+    {
+      "id": "emg-07",
+      "scene": "emergency",
+      "text": "Mijn kaart werkt niet.",
+      "ja": "カードが通りません",
+      "textbook": "De betaling met mijn bankpas wordt geweigerd.",
+      "pronunciationTip": "マイン カールト ヴェルクト ニート",
+      "nuance": "オランダは完全キャッシュレスの店（Alleen pinnen）が多いので、カードが通らないときの対応フレーズは超重要。",
+      "casual": 2,
+      "alt": [
+        "Mijn betaling lukt niet. (決済がうまくいきません)",
+        "Ik probeer een andere kaart. (別のカードを試します)"
+      ]
+    },
+    {
+      "id": "emg-08",
+      "scene": "emergency",
+      "text": "Mijn telefoon is leeg.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "De batterij van mijn mobiele telefoon is volledig leeg.",
+      "pronunciationTip": "マイン テレフォーン イズ レーフ",
+      "nuance": "leeg（空っぽ）でバッテリー切れを表すのがネイティブ流。電子チケットや地図が見られない緊急時に使おう。",
+      "casual": 2,
+      "alt": [
+        "Mijn batterij is leeg. (バッテリーが空です)",
+        "Kan ik hier mijn telefoon opladen? (ここでスマホを充電できますか？)"
+      ]
+    },
+    {
+      "id": "emg-09",
+      "scene": "emergency",
+      "text": "Mag ik uw telefoon even gebruiken?",
+      "ja": "電話を借りてもいいですか？",
+      "textbook": "Zou ik uw telefoon mogen lenen om een telefoontje te plegen?",
+      "pronunciationTip": "マフ イク ウー テレフォーン エーフェン ヘブラウケン？",
+      "nuance": "even（ちょっと）を入れるとオランダ語らしく柔らかいお願いになる。緊急なら Het is dringend.（緊急です）を添えよう。",
+      "casual": 1,
+      "alt": [
+        "Kan ik even bellen? (ちょっと電話してもいいですか？)",
+        "Het is een noodgeval, mag ik bellen? (緊急事態なので電話を借りられますか？)"
+      ]
+    },
+    {
+      "id": "emg-10",
+      "scene": "emergency",
+      "text": "Ik moet contact opnemen met de Japanse ambassade.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "Ik dien mij in verbinding te stellen met de Ambassade van Japan.",
+      "pronunciationTip": "イク ムート コンタクト オップネーメン メット デ ヤパンセ アンバサーデ",
+      "nuance": "パスポート紛失など重大トラブル時の必須表現。在オランダ日本国大使館はデン・ハーグ（Den Haag）にある。",
+      "casual": 1,
+      "alt": [
+        "Waar is de Japanse ambassade? (日本大使館はどこですか？)",
+        "Kunt u mij helpen de Japanse ambassade te bellen? (日本大使館への電話を手伝ってもらえますか？)"
+      ]
+    }
+  ]
+}

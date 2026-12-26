@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "ドイツのカフェ・ベーカリー注文",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "Hafermilch変更・zum Mitnehmen（持ち帰り）・ケーキとコーヒーなどドイツカフェの定番"
+    },
+    {
+      "id": "restaurant",
+      "title": "レストラン・ガストハウス注文",
+      "icon": "🍽️",
+      "color": "#d97706",
+      "desc": "テラス席・本日の料理（Tagesgericht）・お水の指定（Still / Medium）など外食の定番"
+    },
+    {
+      "id": "diner",
+      "title": "ベーカリー・ブランチ・ドイツ定番料理",
+      "icon": "🥨",
+      "color": "#ea580c",
+      "desc": "プレッツェル・ソーセージ・シュニッツェル・焼き加減指定など日常の食卓フレーズ"
+    },
+    {
+      "id": "street",
+      "title": "マルクト・インビス・屋台グルメ",
+      "icon": "🌭",
+      "color": "#dc2626",
+      "desc": "カリーヴルスト・ケバブ全部のせ・マルクト試食・現金払い確認など活きた屋台表現"
+    },
+    {
+      "id": "bar",
+      "title": "ビアガーデン・パブ・地ビール",
+      "icon": "🍺",
+      "color": "#7c3aed",
+      "desc": "樽生ビール（vom Fass）・ラドラー・おかわり・乾杯（Prost!）までドイツのビール文化を満喫"
+    },
+    {
+      "id": "dietary",
+      "title": "食の好み・アレルギー・カスタム",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "グルテンフリー・乳糖不耐症・パクチー抜き・ヴィーガン確認など安心カスタム表現"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・リアルな味の感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "Super lecker! やサクサク食感、口の中でとろけるなどドイツ流の美味しさ表現"
+    },
+    {
+      "id": "checkout",
+      "title": "お会計・持ち帰り・ごちそうさま",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "Zahlen bitte・別会計（getrennt）・チップのスマートな伝え方（Stimmt so!）まで完璧に"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "de-fcafe-01",
+      "scene": "cafe",
+      "text": "Geht das auch mit Hafermilch?",
+      "ja": "これ、オーツミルクに変更できますか？",
+      "textbook": "Könnten Sie das bitte mit Hafermilch zubereiten?",
+      "pronunciationTip": "ゲート ダス アオフ ミット ハーファーミルヒ？",
+      "nuance": "ベルリンやミュンヘンのカフェで定番のカスタム表現！Geht das 〜?（〜できますか？）はドイツ語の超万能フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Einen Cappuccino mit Hafermilch, bitte.",
+        "Haben Sie Pflanzenmilch? (植物性ミルクありますか？)"
+      ]
+    },
+    {
+      "id": "de-fcafe-02",
+      "scene": "cafe",
+      "text": "Einen Filterkaffee, schwarz bitte.",
+      "ja": "ブラックのドリップコーヒーを1つください。",
+      "textbook": "Ich hätte gern eine Tasse schwarzen Filterkaffee.",
+      "pronunciationTip": "アイネン フィルターカフェ、シュヴァルツ ビッテ",
+      "nuance": "ドイツでブラックコーヒーは schwarz（黒）。ミルクたっぷり派なら Milchkaffee（カフェオレ）を頼もう。",
+      "casual": 1,
+      "alt": [
+        "Einen schwarzen Kaffee, bitte.",
+        "Einen Milchkaffee, bitte. (カフェオレ)"
+      ]
+    },
+    {
+      "id": "de-fcafe-03",
+      "scene": "cafe",
+      "text": "Haben Sie den auch koffeinfrei?",
+      "ja": "デカフェ（カフェインレス）もありますか？",
+      "textbook": "Bieten Sie diesen Kaffee auch entkoffeiniert an?",
+      "pronunciationTip": "ハーベン ズィー デン アオフ コフェインフライ？",
+      "nuance": "午後や夜にカフェインを控えたいときの定番。koffeinfrei は覚えやすくて発音もしやすい！",
+      "casual": 1,
+      "alt": [
+        "Einen koffeinfreien Latte, bitte.",
+        "Entkoffeiniert, bitte."
+      ]
+    },
+    {
+      "id": "de-fcafe-04",
+      "scene": "cafe",
+      "text": "Nicht zu süß, bitte.",
+      "ja": "甘さ控えめでお願いします。",
+      "textbook": "Bitte machen Sie es nicht allzu süß.",
+      "pronunciationTip": "ニヒト ツー ズュース、ビッテ（üは口をすぼめて「ユ」）",
+      "nuance": "シロップ入りラテや自家製レモネード、ホットチョコレートを甘すぎず作ってほしいときの一言。",
+      "casual": 1,
+      "alt": [
+        "Mit wenig Zucker, bitte.",
+        "Ohne Zucker, bitte. (無糖で)"
+      ]
+    },
+    {
+      "id": "de-fcafe-05",
+      "scene": "cafe",
+      "text": "Mit wenig Eis, bitte.",
+      "ja": "氷少なめでお願いします。",
+      "textbook": "Könnten Sie bitte weniger Eiswürfel hineintun?",
+      "pronunciationTip": "ミット ヴェーニヒ アイス、ビッテ",
+      "nuance": "夏のカフェでアイスドリンクを頼むときの自然な指定。なおドイツで Eiskaffee と言うとバニラアイス乗せコーヒーが出てくるので注意！",
+      "casual": 1,
+      "alt": [
+        "Ohne Eis, bitte. (氷なしで)",
+        "Einen Iced Latte mit wenig Eis, bitte."
+      ]
+    },
+    {
+      "id": "de-fcafe-06",
+      "scene": "cafe",
+      "text": "Zum Mitnehmen, bitte.",
+      "ja": "お持ち帰りでお願いします。",
+      "textbook": "Ich möchte es gerne zum Mitnehmen haben.",
+      "pronunciationTip": "ツム ミットネーメン、ビッテ",
+      "nuance": "ドイツのカフェやパン屋で毎日聞かれる「Zum Hiertrinken / Hieressen oder zum Mitnehmen?（店内か持ち帰りか）」への定番回答！",
+      "casual": 1,
+      "alt": [
+        "Zum Hiertrinken, bitte. (店内で飲みます)",
+        "Zum Hieressen, bitte. (店内で食べます)"
+      ]
+    },
+    {
+      "id": "de-fcafe-07",
+      "scene": "cafe",
+      "text": "Können Sie das kurz aufwärmen?",
+      "ja": "これ、少し温めてもらえますか？",
+      "textbook": "Würden Sie das bitte kurz erwärmen?",
+      "pronunciationTip": "ケネン ズィー ダス クルツ アオフヴェルメン？",
+      "nuance": "キッシュやパン屋のチーズパン、アップルシュトゥルーデルを温め直してもらいたいときの丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Geht das kurz warm?",
+        "Bitte einmal warm machen."
+      ]
+    },
+    {
+      "id": "de-fcafe-08",
+      "scene": "cafe",
+      "text": "Was für Kuchen haben Sie heute?",
+      "ja": "今日のケーキは何がありますか？",
+      "textbook": "Welche Kuchensorten bieten Sie heute an?",
+      "pronunciationTip": "ヴァス フュア クーヘン ハーベン ズィー ホイテ？",
+      "nuance": "ドイツの午後の至福の習慣「Kaffee und Kuchen（コーヒーとケーキ）」！チーズケーキ（Käsekuchen）やリンゴケーキが絶品。",
+      "casual": 1,
+      "alt": [
+        "Ein Stück Apfelstrudel, bitte. (アップルシュトゥルーデル1切れ)",
+        "Haben Sie saisonale Getränke? (季節限定ドリンクは？)"
+      ]
+    },
+    {
+      "id": "de-fcafe-09",
+      "scene": "cafe",
+      "text": "Ich hätte gern einen doppelten Espresso.",
+      "ja": "ダブルエスプレッソをください。",
+      "textbook": "Ich möchte gerne einen doppelten Espresso bestellen.",
+      "pronunciationTip": "イヒ ヘッテ ゲルン アイネン ドッペルテン エスプレッソ",
+      "nuance": "Ich hätte gern 〜（〜をいただきたいのですが）はドイツのカフェ・パン屋・レストランどこでも使える最強の丁寧注文フレーズ！",
+      "casual": 1,
+      "alt": [
+        "Einen doppelten Espresso, bitte.",
+        "Einmal Cappuccino, bitte."
+      ]
+    },
+    {
+      "id": "de-fcafe-10",
+      "scene": "cafe",
+      "text": "Haben Sie einen Deckel dafür?",
+      "ja": "これのフタはありますか？",
+      "textbook": "Könnte ich bitte einen Deckel für den Becher bekommen?",
+      "pronunciationTip": "ハーベン ズィー アイネン デッケル ダフュア？",
+      "nuance": "テイクアウトカップのフタは Deckel。ドイツではリユースカップ制度（Pfandbecher）のデポジット制カフェも多い！",
+      "casual": 1,
+      "alt": [
+        "Mit Pfandbecher, bitte. (デポジット式リユースカップで)",
+        "Ein Glas Wasser dazu, bitte. (お水も1杯)"
+      ]
+    },
+    {
+      "id": "de-frest-01",
+      "scene": "restaurant",
+      "text": "Können wir draußen sitzen?",
+      "ja": "外の席（テラス・ビアガーデン）に座ってもいいですか？",
+      "textbook": "Haben Sie noch einen freien Tisch im Außenbereich?",
+      "pronunciationTip": "ケネン ヴィア ドラオセン ズィッツェン？",
+      "nuance": "ドイツ人は太陽が出るとすぐ外席（draußen）やビアガーデンへ繰り出す！天気のいい日はまずこれを聞いてみよう。",
+      "casual": 1,
+      "alt": [
+        "Ist draußen noch ein Tisch frei?",
+        "Wir würden gern im Biergarten sitzen."
+      ]
+    },
+    {
+      "id": "de-frest-02",
+      "scene": "restaurant",
+      "text": "Was ist das Tagesgericht heute?",
+      "ja": "本日の日替わり料理は何ですか？",
+      "textbook": "Welches Gericht bieten Sie heute als Tagesempfehlung an?",
+      "pronunciationTip": "ヴァス イスト ダス ターゲスゲリヒト ホイテ？",
+      "nuance": "ガストハウス（伝統ドイツ料理店）で黒板に書かれた日替わり（Tagesgericht）や旬の白アスパラ（Spargel）料理を聞く定番句。",
+      "casual": 1,
+      "alt": [
+        "Haben Sie heute etwas Besonderes?",
+        "Was gibt es heute als Mittagsmenü? (今日のランチメニューは？)"
+      ]
+    },
+    {
+      "id": "de-frest-03",
+      "scene": "restaurant",
+      "text": "Was können Sie hier empfehlen?",
+      "ja": "こちらのおすすめは何ですか？",
+      "textbook": "Welches Gericht würden Sie mir besonders empfehlen?",
+      "pronunciationTip": "ヴァス ケネン ズィー ヒア エンプフェーレン？",
+      "nuance": "郷土料理が豊富なドイツでは、ミュンヘンなら豚すね肉（Schweinshaxe）、ベルリンならアイスバインなど名物を聞くのが一番！",
+      "casual": 1,
+      "alt": [
+        "Was ist die Spezialität des Hauses?",
+        "Was wird hier am meisten bestellt?"
+      ]
+    },
+    {
+      "id": "de-frest-04",
+      "scene": "restaurant",
+      "text": "Wir möchten das gerne teilen.",
+      "ja": "これはみんなでシェアしたいです。",
+      "textbook": "Wir würden dieses Gericht gerne miteinander teilen.",
+      "pronunciationTip": "ヴィア メヒテン ダス ゲルネ タイレン",
+      "nuance": "ドイツ料理は一皿がとにかく大きい！前菜や巨大なシュニッツェルを分け合うときは素直に teilen（シェアする）と伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Das ist zum Teilen.",
+        "Wir teilen uns eine Vorspeise."
+      ]
+    },
+    {
+      "id": "de-frest-05",
+      "scene": "restaurant",
+      "text": "Könnten wir noch zwei kleine Teller haben?",
+      "ja": "取り皿を2枚もらえますか？",
+      "textbook": "Wäre es möglich, zwei zusätzliche kleine Teller zu bekommen?",
+      "pronunciationTip": "ケンテン ヴィア ノッホ ツヴァイ クライネ テラー ハーベン？",
+      "nuance": "シェアするときに取り皿をお願いする丁寧なドイツ語表現。すぐ快く持ってきてくれる。",
+      "casual": 1,
+      "alt": [
+        "Hätten Sie noch einen leeren Teller?",
+        "Zwei Teller zum Teilen, bitte."
+      ]
+    },
+    {
+      "id": "de-frest-06",
+      "scene": "restaurant",
+      "text": "Sind die Portionen sehr groß?",
+      "ja": "一皿の量はかなり大きいですか？",
+      "textbook": "Fallen die Portionen hier eher großzügig aus?",
+      "pronunciationTip": "ズィント ディー ポルツィオーネン ゼア グロース？",
+      "nuance": "ドイツのガストハウスは驚くほど大盛りなことも多い。頼みすぎを防ぐための超実践的な一言。",
+      "casual": 1,
+      "alt": [
+        "Reicht das für zwei Personen?",
+        "Gibt es auch eine kleine Portion? (小さめサイズはありますか？)"
+      ]
+    },
+    {
+      "id": "de-frest-07",
+      "scene": "restaurant",
+      "text": "Wir fangen erst mal mit den Getränken an.",
+      "ja": "まず飲み物からお願いします。",
+      "textbook": "Wir möchten zunächst nur unsere Getränke bestellen.",
+      "pronunciationTip": "ヴィア ファンゲン エアスト マール ミット デン ゲトレンケン アン",
+      "nuance": "ドイツのレストランでは着席するとまず飲み物を聞かれるのがルール！ゆっくり料理を選ぶ前にビールや水を先に頼もう。",
+      "casual": 1,
+      "alt": [
+        "Erst mal eine Vorspeise, bitte. (まず前菜から)",
+        "Wir starten mit zwei Bier."
+      ]
+    },
+    {
+      "id": "de-frest-08",
+      "scene": "restaurant",
+      "text": "Ich nehme dasselbe, bitte.",
+      "ja": "私も同じものにします。",
+      "textbook": "Ich möchte gerne genau dasselbe Gericht bestellen.",
+      "pronunciationTip": "イヒ ネーメ ダスゼルベ、ビッテ",
+      "nuance": "同行者や隣のテーブルの料理と同じものを頼むときのスマートな一言。Ich nehme 〜 はドイツ外食の超定番注文表現。",
+      "casual": 1,
+      "alt": [
+        "Für mich das Gleiche, bitte!",
+        "Was ist das für ein Gericht da drüben? (あちらの料理は何ですか？)"
+      ]
+    },
+    {
+      "id": "de-frest-09",
+      "scene": "restaurant",
+      "text": "Wir brauchen noch zwei Minuten, bitte.",
+      "ja": "もう少しだけ考える時間をもらえますか？",
+      "textbook": "Könnten Sie uns bitte noch einen kleinen Moment Zeit geben?",
+      "pronunciationTip": "ヴィア ブラオヘン ノッホ ツヴァイ ミヌーテン、ビッテ",
+      "nuance": "注文を取りに来たスタッフに「まだ決めきれていない」と自然に伝える定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Wir sind noch nicht ganz so weit.",
+        "Einen kurzen Moment noch, bitte."
+      ]
+    },
+    {
+      "id": "de-frest-10",
+      "scene": "restaurant",
+      "text": "Ein stilles Wasser, bitte.",
+      "ja": "ガスなしのお水を1つお願いします。",
+      "textbook": "Ich hätte gerne eine Flasche stilles Mineralwasser.",
+      "pronunciationTip": "アイン シュティレス ヴァッサー、ビッテ",
+      "nuance": "ドイツで単に Wasser と頼むと強炭酸水（Sprudel / mit Kohlensäure）が出る！ガスなしは still、微炭酸は medium、水道水は Leitungswasser。",
+      "casual": 1,
+      "alt": [
+        "Ein Wasser medium, bitte. (微炭酸水)",
+        "Haben Sie Leitungswasser? (水道水はありますか？)"
+      ]
+    },
+    {
+      "id": "de-fdin-01",
+      "scene": "diner",
+      "text": "Medium gebraten, bitte.",
+      "ja": "ミディアムで焼いてください。",
+      "textbook": "Ich möchte das Steak bitte medium gebraten haben.",
+      "pronunciationTip": "メーディウム ゲブラーテン、ビッテ",
+      "nuance": "ステーキの焼き加減を聞かれたときの定番。レアは englisch / blutig、よく焼きは durch（ドゥルヒ）と言う。",
+      "casual": 1,
+      "alt": [
+        "Englisch, bitte. (レア)",
+        "Durch, bitte. (ウェルダン)"
+      ]
+    },
+    {
+      "id": "de-fdin-02",
+      "scene": "diner",
+      "text": "Ein Spiegelei, bitte.",
+      "ja": "目玉焼きでお願いします。",
+      "textbook": "Ich hätte gerne ein Spiegelei zum Frühstück.",
+      "pronunciationTip": "アイン シュピーゲルアイ、ビッテ",
+      "nuance": "ドイツのホテルやカフェの充実した朝食（Frühstück）で卵を頼む定番！スクランブルエッグは Rührei、ゆで卵は gekochtes Ei。",
+      "casual": 1,
+      "alt": [
+        "Rührei mit Speck, bitte. (ベーコン入りスクランブル)",
+        "Ein weich gekochtes Ei. (半熟ゆで卵)"
+      ]
+    },
+    {
+      "id": "de-fdin-03",
+      "scene": "diner",
+      "text": "Kann ich statt Pommes einen Salat haben?",
+      "ja": "ポテトの代わりにサラダにできますか？",
+      "textbook": "Wäre es möglich, statt Pommes frites einen Beilagensalat zu bekommen?",
+      "pronunciationTip": "カン イヒ シュタット ポメス アイネン ザラート ハーベン？",
+      "nuance": "ドイツではフライドポテトを Pommes（ポメス）と略す！付け合わせ（Beilage）を変更したいときの自然な言い方。",
+      "casual": 1,
+      "alt": [
+        "Ohne Pommes, lieber Kartoffelsalat. (ジャーマンポテトサラダに変更)",
+        "Kann man die Beilage tauschen?"
+      ]
+    },
+    {
+      "id": "de-fdin-04",
+      "scene": "diner",
+      "text": "Könnte ich noch ein paar Servietten haben?",
+      "ja": "紙ナプキンをもう少しもらえますか？",
+      "textbook": "Wären Sie so freundlich, mir noch einige Servietten zu bringen?",
+      "pronunciationTip": "ケンテ イヒ ノッホ アイン パー ゼルヴィエッテン ハーベン？",
+      "nuance": "ケバブやカリーヴルスト、ジューシーなバーガーを食べるときに大活躍する一言。",
+      "casual": 1,
+      "alt": [
+        "Haben Sie noch Servietten?",
+        "Noch eine Serviette, bitte."
+      ]
+    },
+    {
+      "id": "de-fdin-05",
+      "scene": "diner",
+      "text": "Eine Portion Pommes rot-weiß, bitte.",
+      "ja": "ポテトをケチャップ＆マヨがけで1つください。",
+      "textbook": "Ich hätte gerne eine Portion Pommes mit Ketchup und Mayonnaise.",
+      "pronunciationTip": "アイネ ポルツィオン ポメス ロート ヴァイス、ビッテ",
+      "nuance": "ドイツの定番トリビア！ポテトにケチャップ（赤 rot）とマヨネーズ（白 weiß）の両方をかけるのを Pommes rot-weiß（または Schranke＝踏切）と呼ぶ！",
+      "casual": 2,
+      "alt": [
+        "Mit Senf, bitte. (マスタード付きで)",
+        "Noch etwas Brot dazu, bitte. (パンを追加で)"
+      ]
+    },
+    {
+      "id": "de-fdin-06",
+      "scene": "diner",
+      "text": "Gibt es hier den ganzen Tag Frühstück?",
+      "ja": "朝食メニューは一日中頼めますか？",
+      "textbook": "Wird das Frühstücksmenü hier ganztägig angeboten?",
+      "pronunciationTip": "ギプト エス ヒア デン ガンツェン ターク フリューシュトゥック？",
+      "nuance": "ベルリンなど都市部のカフェでは夕方まで豪華な朝食プレート（パン・チーズ・ハム・ジャム・卵）が楽しめる店が多い！",
+      "casual": 1,
+      "alt": [
+        "Bis wann gibt es Frühstück?",
+        "Ist die Küche noch offen? (キッチンまだ開いてますか？)"
+      ]
+    },
+    {
+      "id": "de-fdin-07",
+      "scene": "diner",
+      "text": "Eine Butterbrezel, bitte.",
+      "ja": "バタープレッツェルを1つください。",
+      "textbook": "Ich hätte gerne eine frische Butterbrezel.",
+      "pronunciationTip": "アイネ ブッターブレーツェル、ビッテ",
+      "nuance": "ドイツのパン屋（Bäckerei）の絶対的国民食！香ばしいプレッツェルに冷たいバターを挟んだ Butterbrezel は朝のお供に最高。",
+      "casual": 1,
+      "alt": [
+        "Zwei Brezeln, bitte. (プレッツェル2つ)",
+        "Ein Käsebrötchen, bitte. (チーズの丸パンサンド)"
+      ]
+    },
+    {
+      "id": "de-fdin-08",
+      "scene": "diner",
+      "text": "Einmal Wiener Schnitzel, bitte.",
+      "ja": "ウィーナー・シュニッツェル（仔牛のカツレツ）を1つください。",
+      "textbook": "Ich möchte gerne einmal das Wiener Schnitzel bestellen.",
+      "pronunciationTip": "アインマール ヴィーナー シュニッツェル、ビッテ",
+      "nuance": "Einmal 〜, bitte.（〜を1つお願いします）はドイツの飲食店で一番テンポよく使える王道注文フレーズ！",
+      "casual": 1,
+      "alt": [
+        "Einmal Bratwurst mit Sauerkraut. (焼きソーセージ＆ザワークラウト)",
+        "Mit Preiselbeeren, bitte. (コケモモジャム添えで)"
+      ]
+    },
+    {
+      "id": "de-fdin-09",
+      "scene": "diner",
+      "text": "Eine Apfelschorle, bitte.",
+      "ja": "アプフェルショーレ（リンゴジュースの炭酸割り）を1つ。",
+      "textbook": "Ich hätte gerne eine große Apfelschorle.",
+      "pronunciationTip": "アイネ アプフェルショーレ、ビッテ",
+      "nuance": "ドイツの国民的ソフトドリンク！甘すぎず爽やかで、こってりしたドイツ料理やランチに最高に合う。ぜひ一度試してみて！",
+      "casual": 1,
+      "alt": [
+        "Eine große Apfelschorle, bitte. (大サイズで)",
+        "Eine Johannisbeerschorle, bitte. (カシス炭酸割り)"
+      ]
+    },
+    {
+      "id": "de-fdin-10",
+      "scene": "diner",
+      "text": "Schön knusprig, bitte.",
+      "ja": "カリカリに焼いてください。",
+      "textbook": "Bitte braten Sie es schön knusprig.",
+      "pronunciationTip": "シェーン クヌスプリヒ、ビッテ",
+      "nuance": "knusprig（サクサク・カリカリ）はドイツの食会話でよく出る語。ベーコンやローストポークの皮、ポテトを香ばしく仕上げてほしいときに。",
+      "casual": 1,
+      "alt": [
+        "Extra knusprig, bitte.",
+        "Schön kross gebraten! (こんがりカリッと焼いた！)"
+      ]
+    },
+    {
+      "id": "de-fstr-01",
+      "scene": "street",
+      "text": "Darf ich mal probieren?",
+      "ja": "少し試食してもいいですか？",
+      "textbook": "Dürfte ich bitte ein kleines Stück probieren?",
+      "pronunciationTip": "ダルフ イヒ マール プロビーレン？",
+      "nuance": "週市（Wochenmarkt）のチーズ屋やソーセージ屋、ジェラート屋で味見をお願いするときの自然で感じのいい一言。",
+      "casual": 1,
+      "alt": [
+        "Kann ich das mal kosten?",
+        "Eine Kugel Pistazie, bitte. (ジェラート・ピスタチオ1スクープ)"
+      ]
+    },
+    {
+      "id": "de-fstr-02",
+      "scene": "street",
+      "text": "Nicht zu scharf, bitte.",
+      "ja": "あまり辛くしないでください。",
+      "textbook": "Bitte machen Sie es nicht zu scharf.",
+      "pronunciationTip": "ニヒト ツー シャルフ、ビッテ",
+      "nuance": "カリーヴルストやベルリン名物ドネルケバブ（Döner）屋台でチリパウダーを控えめにしてほしいときの必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Ohne scharf, bitte. (辛味なしで)",
+        "Nur ein bisschen scharf. (ほんの少しだけ辛く)"
+      ]
+    },
+    {
+      "id": "de-fstr-03",
+      "scene": "street",
+      "text": "Gerne richtig scharf!",
+      "ja": "しっかり激辛にしてください！",
+      "textbook": "Sie können es gerne sehr scharf zubereiten.",
+      "pronunciationTip": "ゲルネ リヒティヒ シャルフ！",
+      "nuance": "辛いもの好きがカリーヴルストの激辛ソースやケバブのチリをたっぷりかけてもらうときの元気な一言。",
+      "casual": 2,
+      "alt": [
+        "Mit extra scharfer Soße!",
+        "Schön scharf, bitte!"
+      ]
+    },
+    {
+      "id": "de-fstr-04",
+      "scene": "street",
+      "text": "Was ist da drin?",
+      "ja": "これ、中身は何が入っていますか？",
+      "textbook": "Welche Zutaten sind darin enthalten?",
+      "pronunciationTip": "ヴァス イスト ダー ドリン？",
+      "nuance": "マルクトやインビス（軽食スタンド）で見たことのない惣菜やパンを指さしながら中身を確認するときの超実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Was ist das für Fleisch? (何のお肉ですか？)",
+        "Woraus ist das gemacht?"
+      ]
+    },
+    {
+      "id": "de-fstr-05",
+      "scene": "street",
+      "text": "Ist das frisch gemacht?",
+      "ja": "これ、作りたてですか？",
+      "textbook": "Wurde das gerade frisch zubereitet?",
+      "pronunciationTip": "イスト ダス フリッシュ ゲマハト？",
+      "nuance": "屋台の焼きソーセージや揚げパン（Berliner / Krapfen）、プレッツェルが焼きたて・出来立てか確認するときの一言。",
+      "casual": 1,
+      "alt": [
+        "Kommen die gerade aus dem Ofen? (オーブンから出たばかりですか？)",
+        "Ist das hausgemacht? (自家製ですか？)"
+      ]
+    },
+    {
+      "id": "de-fstr-06",
+      "scene": "street",
+      "text": "Einmal Currywurst mit Brötchen, bitte.",
+      "ja": "カリーヴルストをパン付きで1つください。",
+      "textbook": "Ich hätte gerne eine Currywurst mit einem Brötchen dazu.",
+      "pronunciationTip": "アインマール カリーヴルスト ミット ブレートヒェン、ビッテ",
+      "nuance": "ベルリン名物の最強B級グルメ！焼きソーセージに特製トマトソースとカレー粉がかかった逸品。ポテト付きなら mit Pommes。",
+      "casual": 1,
+      "alt": [
+        "Zwei davon, bitte. (あれを2つください)",
+        "Eine Bratwurst im Brötchen mit Senf. (マスタード入りホットドッグ)"
+      ]
+    },
+    {
+      "id": "de-fstr-07",
+      "scene": "street",
+      "text": "Einmal Döner mit allem, bitte!",
+      "ja": "ドネルケバブ、全部のせで1つください！",
+      "textbook": "Ich hätte gerne einen Döner Kebab mit allen Zutaten.",
+      "pronunciationTip": "アインマール デーナー ミット アレム、ビッテ！",
+      "nuance": "今やドイツの国民的ストリートフード「Döner」！「Mit allem?（全部のせでいい？）」と聞かれるので、玉ねぎ抜きなら ohne Zwiebeln。",
+      "casual": 2,
+      "alt": [
+        "Mit Kräutersoße und Knoblauch! (ハーブ＆ガーリックソースで！)",
+        "Mit allem, aber ohne Zwiebeln. (玉ねぎ以外全部のせ)"
+      ]
+    },
+    {
+      "id": "de-fstr-08",
+      "scene": "street",
+      "text": "Geht Kartenzahlung oder nur bar?",
+      "ja": "カード払いはできますか、それとも現金のみですか？",
+      "textbook": "Kann ich hier mit Karte bezahlen oder akzeptieren Sie nur Bargeld?",
+      "pronunciationTip": "ゲート カルテンツァールング オーダー ヌア バー？",
+      "nuance": "ドイツは欧州の中でも現金主義（Nur Barzahlung）の屋台やパン屋が意外と多い！並ぶ前に確認しておくと安心。",
+      "casual": 1,
+      "alt": [
+        "Kann ich mit Karte zahlen?",
+        "Nur bar, oder? (現金のみですよね？)"
+      ]
+    },
+    {
+      "id": "de-fstr-09",
+      "scene": "street",
+      "text": "Entschuldigung, stehen Sie hier an?",
+      "ja": "すみません、ここに並んでいますか？",
+      "textbook": "Entschuldigen Sie, stellen Sie sich hier in die Schlange?",
+      "pronunciationTip": "エントシュルディグング、シュテーエン ズィー ヒア アン？",
+      "nuance": "人気のケバブ屋やクリスマスマーケットの屋台の前で、列の最後尾を丁寧に確認するフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Ist hier das Ende der Schlange?",
+        "Wo bestellt man hier? (注文はどこですか？)"
+      ]
+    },
+    {
+      "id": "de-fstr-10",
+      "scene": "street",
+      "text": "Oh, das riecht ja mega gut hier!",
+      "ja": "わあ、ここめちゃくちゃいい匂いがしますね！",
+      "textbook": "Hier duftet es wirklich ganz hervorragend.",
+      "pronunciationTip": "オー、ダス リーヒト ヤー メーガ グート ヒア！",
+      "nuance": "焼きソーセージやクリスマスマーケットの焼きアーモンド（gebrannte Mandeln）の前で笑顔で言えるフレンドリーな一言。",
+      "casual": 2,
+      "alt": [
+        "Das riecht so lecker!",
+        "Das sieht richtig gut aus! (すごく美味しそう！)"
+      ]
+    },
+    {
+      "id": "de-fbar-01",
+      "scene": "bar",
+      "text": "Was haben Sie vom Fass?",
+      "ja": "樽生ビールは何がありますか？",
+      "textbook": "Welche Biersorten bieten Sie frisch vom Fass an?",
+      "pronunciationTip": "ヴァス ハーベン ズィー フォン ファス？",
+      "nuance": "ビール大国ドイツの必須フレーズ！vom Fass が「樽生」。ミュンヘンなら Helles や Weißbier、ケルンなら Kölsch、北ドイツなら Pils が定番。",
+      "casual": 1,
+      "alt": [
+        "Ein Helles vom Fass, bitte. (バイエルン定番ラガー生)",
+        "Ein Weißbier, bitte. (白ビール・ヴァイツェン)"
+      ]
+    },
+    {
+      "id": "de-fbar-02",
+      "scene": "bar",
+      "text": "Ein Radler, bitte.",
+      "ja": "ラドラー（ビールのレモネード割り）を1杯ください。",
+      "textbook": "Ich hätte gerne ein erfrischendes Radler.",
+      "pronunciationTip": "アイン ラードラー、ビッテ",
+      "nuance": "ビアガーデンの昼飲みに最高！ビール＋レモンソーダでアルコール低め＆超爽やか。北ドイツでは Alsterwasser とも呼ぶ。",
+      "casual": 1,
+      "alt": [
+        "Ein kleines Pils, bitte. (小さめのピルスナー)",
+        "Etwas Leichtes und Frisches. (軽くて爽やかな一杯)"
+      ]
+    },
+    {
+      "id": "de-fbar-03",
+      "scene": "bar",
+      "text": "Ein Glas trockenen Weißwein, bitte.",
+      "ja": "辛口の白ワインをグラスで1杯ください。",
+      "textbook": "Ich hätte gerne ein Glas trockenen Weißwein.",
+      "pronunciationTip": "アイン グラース トロッケネン ヴァイスヴァイン、ビッテ",
+      "nuance": "実はドイツはリースリング（Riesling）など白ワインの名産地！辛口は trocken、中辛口は halbtrocken、炭酸割りなら Weinschorle！",
+      "casual": 1,
+      "alt": [
+        "Einen Riesling trocken, bitte.",
+        "Eine Weißweinschorle, bitte. (白ワインの炭酸水割り)"
+      ]
+    },
+    {
+      "id": "de-fbar-04",
+      "scene": "bar",
+      "text": "Pur, ohne Eis, bitte.",
+      "ja": "ストレート（氷なし）でお願いします。",
+      "textbook": "Bitte servieren Sie es pur und ohne Eiswürfel.",
+      "pronunciationTip": "プーア、オーネ アイス、ビッテ",
+      "nuance": "食後のシュナップス（Schnaps＝蒸留酒）やウイスキーをそのまま楽しむときのシンプルな指定。",
+      "casual": 1,
+      "alt": [
+        "Einfach pur, danke.",
+        "Einen Obstler, bitte. (フルーツの食後酒)"
+      ]
+    },
+    {
+      "id": "de-fbar-05",
+      "scene": "bar",
+      "text": "Auf Eis, bitte.",
+      "ja": "ロック（氷入り）でお願いします。",
+      "textbook": "Bitte servieren Sie mein Getränk auf Eiswürfeln.",
+      "pronunciationTip": "アオフ アイス、ビッテ",
+      "nuance": "バーでウイスキーやリキュールを氷入りで頼むときの定番表現。mit Eis でもしっかり通じる。",
+      "casual": 1,
+      "alt": [
+        "Mit Eis, bitte.",
+        "Mit einer Scheibe Zitrone. (レモンスライス付きで)"
+      ]
+    },
+    {
+      "id": "de-fbar-06",
+      "scene": "bar",
+      "text": "Noch eins, bitte!",
+      "ja": "同じものをもう一杯お願いします！",
+      "textbook": "Könnte ich bitte noch ein weiteres Glas davon bekommen?",
+      "pronunciationTip": "ノッホ アインス、ビッテ！",
+      "nuance": "ビアホールやパブでグラスが空いたときにさらっとおかわりを頼む短くてネイティブな一言。",
+      "casual": 2,
+      "alt": [
+        "Dasselbe noch mal, bitte!",
+        "Noch eine Runde, bitte! (全員分もう1ラウンド！)"
+      ]
+    },
+    {
+      "id": "de-fbar-07",
+      "scene": "bar",
+      "text": "Können wir einen Deckel machen?",
+      "ja": "ツケ（まとめて会計）にできますか？",
+      "textbook": "Könnten wir die Getränke auf einen Deckel schreiben lassen?",
+      "pronunciationTip": "ケネン ヴィア アイネン デッケル マッヘン？",
+      "nuance": "ドイツの伝統的なパブ（Kneipe）ではコースター（Bierdeckel）に正の字のように線を引いて飲んだ杯数を記録し、最後にまとめて精算する！",
+      "casual": 2,
+      "alt": [
+        "Wir zahlen am Ende zusammen.",
+        "Schreiben Sie es bitte auf den Deckel."
+      ]
+    },
+    {
+      "id": "de-fbar-08",
+      "scene": "bar",
+      "text": "Haben Sie alkoholfreies Bier?",
+      "ja": "ノンアルコールビールはありますか？",
+      "textbook": "Führen Sie auch alkoholfreie Biersorten?",
+      "pronunciationTip": "ハーベン ズィー アルコホールフライエス ビア？",
+      "nuance": "ドイツのノンアルビール（特に白ビールの alkoholfreies Weißbier）は驚くほど美味しく、スポーツ後にも飲まれる超定番！",
+      "casual": 1,
+      "alt": [
+        "Ein alkoholfreies Weißbier, bitte.",
+        "Haben Sie alkoholfreie Cocktails?"
+      ]
+    },
+    {
+      "id": "de-fbar-09",
+      "scene": "bar",
+      "text": "Die Runde geht auf mich!",
+      "ja": "この一杯は私のおごりね！",
+      "textbook": "Ich übernehme die Kosten für diese Runde.",
+      "pronunciationTip": "ディー ルンデ ゲート アオフ ミヒ！",
+      "nuance": "geht auf mich は「私のおごり」。ビアガーデンで仲間と楽しく飲んでいるときにさらっと言えるとかっこいい！",
+      "casual": 2,
+      "alt": [
+        "Das geht heute auf mich.",
+        "Die nächste Runde zahle ich!"
+      ]
+    },
+    {
+      "id": "de-fbar-10",
+      "scene": "bar",
+      "text": "Prost! Auf einen tollen Abend!",
+      "ja": "乾杯！最高の夜に！",
+      "textbook": "Zum Wohl! Lasst uns auf diesen wunderbaren Abend anstoßen.",
+      "pronunciationTip": "プロースト！ アオフ アイネン トレン アーベント！",
+      "nuance": "ドイツの乾杯は元気よく Prost!（ワインや上品な場では Zum Wohl!）。グラスを合わせるとき相手の目をしっかり見るのがドイツの鉄則！",
+      "casual": 2,
+      "alt": [
+        "Zum Wohl! (乾杯！・ワインに多い)",
+        "Prost zusammen! (みんな乾杯！)"
+      ]
+    },
+    {
+      "id": "de-fdiet-01",
+      "scene": "dietary",
+      "text": "Ist das glutenfrei?",
+      "ja": "これはグルテンフリーですか？",
+      "textbook": "Ist dieses Gericht frei von Gluten?",
+      "pronunciationTip": "イスト ダス グルーテンフライ？",
+      "nuance": "ドイツのメニュー表はアレルゲン番号（A〜Nなど）が丁寧に記載されていることが多い。迷ったら直接こう確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Haben Sie glutenfreies Brot?",
+        "Ich vertrage kein Gluten."
+      ]
+    },
+    {
+      "id": "de-fdiet-02",
+      "scene": "dietary",
+      "text": "Sind da Milchprodukte drin?",
+      "ja": "これに乳製品は入っていますか？",
+      "textbook": "Enthält dieses Gericht Milch oder Milchprodukte?",
+      "pronunciationTip": "ズィント ダー ミルヒプロドゥクテ ドリン？",
+      "nuance": "クリームソース（Rahmsoße）やバターを使うドイツ料理も多いので、乳製品を避けたいときにサッと聞ける表現。",
+      "casual": 1,
+      "alt": [
+        "Ist da Sahne oder Käse drin? (生クリームかチーズ入ってますか？)",
+        "Ist das laktosefrei?"
+      ]
+    },
+    {
+      "id": "de-fdiet-03",
+      "scene": "dietary",
+      "text": "Ohne Koriander, bitte.",
+      "ja": "パクチー抜きでお願いします。",
+      "textbook": "Bitte bereiten Sie das Gericht ohne Koriander zu.",
+      "pronunciationTip": "オーネ コリアンダー、ビッテ",
+      "nuance": "Ohne 〜 は「〜抜きで」の万能表現。玉ねぎ抜きなら ohne Zwiebeln、ピクルス抜きなら ohne Gurken。",
+      "casual": 1,
+      "alt": [
+        "Ohne Zwiebeln, bitte. (玉ねぎ抜きで)",
+        "Geht das ohne Koriander?"
+      ]
+    },
+    {
+      "id": "de-fdiet-04",
+      "scene": "dietary",
+      "text": "Das Dressing bitte extra.",
+      "ja": "ドレッシングは別添えでお願いします。",
+      "textbook": "Könnten Sie das Dressing bitte separat servieren?",
+      "pronunciationTip": "ダス ドレッシング ビッテ エクストラ",
+      "nuance": "ドイツ語では「別添えで」を extra（エクストラ）や separat（ゼパラート）と言うのがスマート！ソースにもそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Die Soße bitte extra.",
+        "Nur ganz wenig Dressing, bitte."
+      ]
+    },
+    {
+      "id": "de-fdiet-05",
+      "scene": "dietary",
+      "text": "Ich bin laktoseintolerant.",
+      "ja": "乳糖不耐症なんです。",
+      "textbook": "Ich leide unter einer Laktoseintoleranz.",
+      "pronunciationTip": "イヒ ビン ラクトーゼ イントレラント",
+      "nuance": "ドイツのカフェやレストランは乳糖不耐症への理解が非常に高く、無乳糖ミルクや植物性ミルクをすぐ案内してくれる。",
+      "casual": 1,
+      "alt": [
+        "Ich vertrage keine Laktose.",
+        "Haben Sie laktosefreie Milch?"
+      ]
+    },
+    {
+      "id": "de-fdiet-06",
+      "scene": "dietary",
+      "text": "Geht das auch in vegan?",
+      "ja": "これをヴィーガン対応にできますか？",
+      "textbook": "Lässt sich dieses Gericht auch vegan zubereiten?",
+      "pronunciationTip": "ゲート ダス アオフ イン ヴェガーン？",
+      "nuance": "ドイツ（特にベルリン）は欧州屈指のヴィーガン先進国！伝統料理のヴィーガン版（ヴィーガン・カリーヴルストなど）も大人気。",
+      "casual": 1,
+      "alt": [
+        "Haben Sie vegane Optionen?",
+        "Ich ernähre mich vegetarisch. (ベジタリアンです)"
+      ]
+    },
+    {
+      "id": "de-fdiet-07",
+      "scene": "dietary",
+      "text": "Ich bin allergisch gegen Schalentiere.",
+      "ja": "甲殻類・貝類のアレルギーがあります。",
+      "textbook": "Ich habe eine Allergie gegen Krusten- und Schalentiere.",
+      "pronunciationTip": "イヒ ビン アレルギッシュ ゲーゲン シャーレンティーレ",
+      "nuance": "アレルギーは allergisch gegen 〜 で明確に伝える。エビなら Garnelen、魚なら Fisch に入れ替えて使える。",
+      "casual": 1,
+      "alt": [
+        "Ich darf keine Meeresfrüchte essen.",
+        "Ist da Fisch oder Garnele drin?"
+      ]
+    },
+    {
+      "id": "de-fdiet-08",
+      "scene": "dietary",
+      "text": "Ohne zugesetzten Zucker, bitte.",
+      "ja": "砂糖は加えないでください。",
+      "textbook": "Ich möchte es gerne ohne zusätzlichen Zucker.",
+      "pronunciationTip": "オーネ ツーゲゼッツテン ツッカー、ビッテ",
+      "nuance": "フレッシュジュースやアイスティーを無糖で楽しみたいときのすっきりした頼み方。",
+      "casual": 1,
+      "alt": [
+        "Ungesüßt, bitte. (無糖で)",
+        "Ohne Sirup, bitte."
+      ]
+    },
+    {
+      "id": "de-fdiet-09",
+      "scene": "dietary",
+      "text": "Sind da Nüsse oder Erdnüsse drin?",
+      "ja": "ナッツやピーナッツは入っていますか？",
+      "textbook": "Enthält dieses Gericht Schalenfrüchte oder Erdnüsse?",
+      "pronunciationTip": "ズィント ダー ニュッセ オーダー エアトニュッセ ドリン？",
+      "nuance": "ドイツの焼き菓子やパンにはヘーゼルナッツやくるみがよく入っている。ナッツアレルギーがある人は必ず確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Ich habe eine Nussallergie.",
+        "Wird das in Erdnussöl frittiert?"
+      ]
+    },
+    {
+      "id": "de-fdiet-10",
+      "scene": "dietary",
+      "text": "Geht das ohne Schweinefleisch?",
+      "ja": "豚肉なしにできますか？",
+      "textbook": "Ist es möglich, das Gericht ohne Schweinefleisch zu bestellen?",
+      "pronunciationTip": "ゲート ダス オーネ シュヴァイネフライシュ？",
+      "nuance": "豚肉料理が多いドイツで豚肉を避けたいときの必須表現。ソーセージも牛肉（Rind）や鶏肉（Hähnchen）版が選べる店が多い。",
+      "casual": 1,
+      "alt": [
+        "Kann man Schwein durch Hähnchen ersetzen?",
+        "Ich esse kein Schweinefleisch."
+      ]
+    },
+    {
+      "id": "de-ftast-01",
+      "scene": "taste",
+      "text": "Das zergeht auf der Zunge!",
+      "ja": "口の中でとろける！",
+      "textbook": "Es ist so zart, dass es buchstäblich auf der Zunge zergeht.",
+      "pronunciationTip": "ダス ツェアゲート アオフ デア ツンゲ！",
+      "nuance": "直訳すると「舌の上で溶ける」。ほろほろの煮込み料理（ザウアーブラーテン）や濃厚ケーキを食べたときの王道リアクション！",
+      "casual": 2,
+      "alt": [
+        "So butterzart! (バターみたいに柔らかい！)",
+        "Unglaublich zart!"
+      ]
+    },
+    {
+      "id": "de-ftast-02",
+      "scene": "taste",
+      "text": "Genau richtig süß.",
+      "ja": "ちょうどいい甘さだね。",
+      "textbook": "Die Süße ist genau richtig ausbalanciert.",
+      "pronunciationTip": "ゲナオ リヒティヒ ズュース",
+      "nuance": "ドイツのケーキやアップルシュトゥルーデルが甘すぎず絶妙だったときにぴったりの褒め言葉。",
+      "casual": 1,
+      "alt": [
+        "Nicht zu süß, perfekt!",
+        "Super ausgewogen! (バランス最高！)"
+      ]
+    },
+    {
+      "id": "de-ftast-03",
+      "scene": "taste",
+      "text": "Boah, ist das mega lecker!",
+      "ja": "うわっ、これめちゃくちゃ美味しい！",
+      "textbook": "Dieses Gericht schmeckt ganz ausgezeichnet.",
+      "pronunciationTip": "ボア、イスト ダス メーガ レッカー！",
+      "nuance": "ドイツ語で「美味しい」の絶対的定番が lecker（レッカー）。mega や super を付けるとネイティブのリアルな感動が伝わる！",
+      "casual": 3,
+      "alt": [
+        "Super lecker! (超おいしい！)",
+        "Der Hammer! (最高すぎる！ヤバい！)"
+      ]
+    },
+    {
+      "id": "de-ftast-04",
+      "scene": "taste",
+      "text": "Außen schön knusprig, innen saftig!",
+      "ja": "外はサクサク、中はジューシー！",
+      "textbook": "Es ist außen herrlich knusprig und innen wunderbar saftig.",
+      "pronunciationTip": "アオセン シェーン クヌスプリヒ、イネン ザフティヒ！",
+      "nuance": "揚げたてのシュニッツェルやバイエルン名物のローストポーク（Schweinshaxe）を食べたときの完璧な食レポフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Richtig schön knusprig!",
+        "Total saftig!"
+      ]
+    },
+    {
+      "id": "de-ftast-05",
+      "scene": "taste",
+      "text": "Das könnte ich jeden Tag essen!",
+      "ja": "これ毎日でも食べられるわ！",
+      "textbook": "Es schmeckt so gut, dass ich es täglich essen könnte.",
+      "pronunciationTip": "ダス ケンテ イヒ イェーデン ターク エッセン！",
+      "nuance": "焼きたてのプレッツェルや絶品ケバブに出会ったとき、心から口をつく素直な褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Davon bekomme ich nie genug!",
+        "Ich könnte sofort noch eins essen."
+      ]
+    },
+    {
+      "id": "de-ftast-06",
+      "scene": "taste",
+      "text": "Ganz schön deftig, aber richtig gut!",
+      "ja": "かなりガッツリ濃厚だけど、すごく美味しい！",
+      "textbook": "Das Gericht ist recht gehaltvoll, aber sehr schmackhaft.",
+      "pronunciationTip": "ガンツ シェーン デフティヒ、アーバー リヒティヒ グート！",
+      "nuance": "deftig はドイツ料理を語る上で欠かせない単語！「ガッツリ・こってり・食べ応え満点」というポジティブなニュアンス。",
+      "casual": 2,
+      "alt": [
+        "Ein bisschen mächtig für mich. (私にはちょっと重ためかも)",
+        "Sehr herzhaft! (しっかり旨味がある！)"
+      ]
+    },
+    {
+      "id": "de-ftast-07",
+      "scene": "taste",
+      "text": "Schön würzig, genau mein Geschmack!",
+      "ja": "スパイスが効いてて、まさに好みの味！",
+      "textbook": "Die Würzung ist hervorragend und trifft genau meinen Geschmack.",
+      "pronunciationTip": "シェーン ヴュルツィヒ、ゲナオ マイン ゲシュマック！",
+      "nuance": "würzig は「スパイスやハーブ、旨味がしっかり効いている」というドイツ語の素敵な食レポ語。ソーセージやカリーヴルストに最適。",
+      "casual": 2,
+      "alt": [
+        "Hat eine angenehme Schärfe! (程よい辛さがあるね！)",
+        "Super gewürzt! (味付け抜群！)"
+      ]
+    },
+    {
+      "id": "de-ftast-08",
+      "scene": "taste",
+      "text": "Das schmeckt so richtig frisch!",
+      "ja": "すっごくフレッシュな味！",
+      "textbook": "Man schmeckt sofort, wie frisch die Zutaten sind.",
+      "pronunciationTip": "ダス シュメクト ゾー リヒティヒ フリッシュ！",
+      "nuance": "旬の白アスパラガスやサラダ、市場のフルーツを食べて素材の鮮度に感動したときの素直なリアクション。",
+      "casual": 1,
+      "alt": [
+        "Total leicht und frisch!",
+        "Man schmeckt die Frische."
+      ]
+    },
+    {
+      "id": "de-ftast-09",
+      "scene": "taste",
+      "text": "Ich bin total süchtig danach!",
+      "ja": "これ完全にハマっちゃった（病みつき）！",
+      "textbook": "Ich bin völlig begeistert und süchtig nach diesem Geschmack.",
+      "pronunciationTip": "イヒ ビン トタール ズュヒティヒ ダナーハ！",
+      "nuance": "süchtig danach で「それに病みつき」。一度食べたら止まらないハリボーやバタープレッツェル、バウムクーヘンに！",
+      "casual": 2,
+      "alt": [
+        "Das macht richtig süchtig!",
+        "Ich kann gar nicht mehr aufhören!"
+      ]
+    },
+    {
+      "id": "de-ftast-10",
+      "scene": "taste",
+      "text": "Das beste Essen der ganzen Reise!",
+      "ja": "今回の旅で一番おいしい食事だよ！",
+      "textbook": "Das war mit Abstand die beste Mahlzeit unserer gesamten Reise.",
+      "pronunciationTip": "ダス ベステ エッセン デア ガンツェン ライゼ！",
+      "nuance": "大当たりのガストハウスやレストランに出会ったときの最高の褒め言葉。店員さんに伝えるとすごく喜んでくれる。",
+      "casual": 1,
+      "alt": [
+        "Das hat sich total gelohnt! (来た甲斐があった！)",
+        "Einfach ein Traum! (まさに夢のような美味しさ！)"
+      ]
+    },
+    {
+      "id": "de-fchk-01",
+      "scene": "checkout",
+      "text": "Zahlen, bitte!",
+      "ja": "お会計をお願いします！",
+      "textbook": "Wir würden jetzt gerne bezahlen, bitte.",
+      "pronunciationTip": "ツァーレン、ビッテ！",
+      "nuance": "ドイツのレストラン会計の絶対定番！席で会計するのが基本なので、店員さんと目を合わせて明るく声をかけよう。",
+      "casual": 1,
+      "alt": [
+        "Wir möchten gerne zahlen.",
+        "Die Rechnung, bitte. (お勘定お願いします)"
+      ]
+    },
+    {
+      "id": "de-fchk-02",
+      "scene": "checkout",
+      "text": "Getrennt, bitte.",
+      "ja": "別々にお会計してください。",
+      "textbook": "Wir würden unsere Rechnungen gerne getrennt begleichen.",
+      "pronunciationTip": "ゲトレント、ビッテ",
+      "nuance": "ドイツのお会計で必ず聞かれる「Zusammen oder getrennt?（ご一緒ですか、別々ですか？）」への定番回答！ドイツは別会計文化が超進んでいる。",
+      "casual": 1,
+      "alt": [
+        "Zusammen, bitte. (まとめてお願いします)",
+        "Jeder zahlt für sich."
+      ]
+    },
+    {
+      "id": "de-fchk-03",
+      "scene": "checkout",
+      "text": "Machen Sie zwanzig, bitte.",
+      "ja": "（チップ込みで）20ユーロにしてください。",
+      "textbook": "Runden Sie den Betrag bitte auf zwanzig Euro auf.",
+      "pronunciationTip": "マッヘン ズィー ツヴァンツィヒ、ビッテ",
+      "nuance": "ドイツ流の超スマートなチップの払い方！例えば18.20ユーロの会計なら、払う瞬間に「20にして（または Stimmt so!＝お釣りはいりません）」と合計額を口頭で伝えるのがマナー（相場は5〜10%）。",
+      "casual": 1,
+      "alt": [
+        "Stimmt so! (お釣りは取っておいてください！)",
+        "Aufrunden auf dreißig, bitte. (30ユーロに切り上げて)"
+      ]
+    },
+    {
+      "id": "de-fchk-04",
+      "scene": "checkout",
+      "text": "Könnten Sie mir den Rest einpacken?",
+      "ja": "食べ残しを持ち帰り用に包んでもらえますか？",
+      "textbook": "Wären Sie so nett, die Reste zum Mitnehmen einzupacken?",
+      "pronunciationTip": "ケンテン ズィー ミア デン レスト アインパッケン？",
+      "nuance": "ドイツ料理はボリューム満点なので、食べ残しを包んでもらう（einpacken）のはごく普通のこと。遠慮せず頼んでOK！",
+      "casual": 1,
+      "alt": [
+        "Darf ich den Rest mitnehmen?",
+        "Zum Einpacken, bitte."
+      ]
+    },
+    {
+      "id": "de-fchk-05",
+      "scene": "checkout",
+      "text": "Kann ich mit Karte zahlen?",
+      "ja": "カードで払えますか？",
+      "textbook": "Ist eine Bezahlung mit Kredit- oder EC-Karte möglich?",
+      "pronunciationTip": "カン イヒ ミット カルテ ツァーレン？",
+      "nuance": "ドイツではカード払いでもチップ込みの合計額を先に店員さんへ伝えてから端末にタッチするのがスマート。",
+      "casual": 1,
+      "alt": [
+        "Geht auch Apple Pay?",
+        "Mit Karte, bitte."
+      ]
+    },
+    {
+      "id": "de-fchk-06",
+      "scene": "checkout",
+      "text": "Es hat sehr gut geschmeckt, vielen Dank!",
+      "ja": "とても美味しかったです、ありがとうございました！",
+      "textbook": "Das Essen hat uns hervorragend geschmeckt, herzlichen Dank.",
+      "pronunciationTip": "エス ハット ゼア グート ゲシュメクト、フィーレン ダンク！",
+      "nuance": "「ごちそうさまでした」に一番近いドイツ語の温かい感謝表現。店員さんから「Hat es geschmeckt?（美味しかったですか？）」と聞かれたときの返しにも完璧。",
+      "casual": 1,
+      "alt": [
+        "Alles war super lecker, danke!",
+        "Hat wunderbar geschmeckt!"
+      ]
+    },
+    {
+      "id": "de-fchk-07",
+      "scene": "checkout",
+      "text": "Großes Kompliment an die Küche!",
+      "ja": "キッチン（シェフ）に最高だったと伝えてください！",
+      "textbook": "Bitte richten Sie der Küche unser großes Kompliment aus.",
+      "pronunciationTip": "グローセス コンプリメント アン ディー キュッヒェ！",
+      "nuance": "ドイツでは「シェフ」より「キッチン全体（die Küche）」を褒めるのが自然で粋な言い回し！",
+      "casual": 1,
+      "alt": [
+        "Ein großes Lob an den Koch!",
+        "Die Küche war spitze! (キッチン最高でした！)"
+      ]
+    },
+    {
+      "id": "de-fchk-08",
+      "scene": "checkout",
+      "text": "Wir kommen auf jeden Fall wieder!",
+      "ja": "また絶対来ますね！",
+      "textbook": "Wir werden ganz bestimmt bald wieder vorbeikommen.",
+      "pronunciationTip": "ヴィア コメン アオフ イェーデン ファル ヴィーダー！",
+      "nuance": "auf jeden Fall は「絶対に・必ず」。お気に入りのカフェやビアホールを出るときにかける嬉しい一言。",
+      "casual": 1,
+      "alt": [
+        "Bis zum nächsten Mal! (また次回！)",
+        "Wir kommen gern wieder!"
+      ]
+    },
+    {
+      "id": "de-fchk-09",
+      "scene": "checkout",
+      "text": "Für Nachtisch ist immer noch Platz!",
+      "ja": "デザートはいつでも別腹だよ！",
+      "textbook": "Für ein kleines Dessert findet sich immer noch etwas Platz.",
+      "pronunciationTip": "フュア ナーハティッシュ イスト イマー ノッホ プラッツ！",
+      "nuance": "Nachtisch（デザート）を前に「別腹」を伝えるドイツ語の定番ジョーク。アップルシュトゥルーデルやカイザーシュマーレンを前にぜひ！",
+      "casual": 2,
+      "alt": [
+        "Einen kleinen Nachtisch schaffen wir noch!",
+        "Wollen wir noch die Dessertkarte sehen?"
+      ]
+    },
+    {
+      "id": "de-fchk-10",
+      "scene": "checkout",
+      "text": "Vielen Dank für den tollen Service, schönen Abend noch!",
+      "ja": "素敵なサービスをありがとう、良い夜を！",
+      "textbook": "Herzlichen Dank für die freundliche Bedienung, einen schönen Abend noch.",
+      "pronunciationTip": "フィーレン ダンク フュア デン トレン サーヴィス、シェーネン アーベント ノッホ！",
+      "nuance": "帰り際に schönen Tag noch!（良い一日を！）や schönen Abend noch!（良い夜を！）と挨拶して店を出るのがドイツ流の気持ちいいマナー。",
+      "casual": 1,
+      "alt": [
+        "Danke für alles, schönen Tag noch!",
+        "Tschüss, bis bald! (じゃあね、またね！)"
+      ]
+    }
+  ]
+}

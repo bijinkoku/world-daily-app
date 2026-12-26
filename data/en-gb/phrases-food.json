@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "カフェ・アフタヌーンティー",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "ロンドンのカフェ注文から紅茶・スコーン・ティールームまでUK流の定番"
+    },
+    {
+      "id": "restaurant",
+      "title": "レストラン・ガストロパブ",
+      "icon": "🍽️",
+      "color": "#d97706",
+      "desc": "サンデーローストやスターター・メイン・プディングの相談まで上品に頼む表現"
+    },
+    {
+      "id": "diner",
+      "title": "フルイングリッシュ・朝食カフェ",
+      "icon": "🍳",
+      "color": "#ea580c",
+      "desc": "フライアップや卵の焼き方・ブラウンソースなど英国の朝ごはん注文フレーズ"
+    },
+    {
+      "id": "street",
+      "title": "フィッシュ＆チップス・市場",
+      "icon": "🐟",
+      "color": "#dc2626",
+      "desc": "バラマーケットやチッピーで塩ビネガー指定やテイクアウトを楽しむローカル英語"
+    },
+    {
+      "id": "bar",
+      "title": "パブ・エール・パイント注文",
+      "icon": "🍺",
+      "color": "#7c3aed",
+      "desc": "パイント・リアルエール・ラウンドの奢り合い・ラストオーダーまで英国パブの作法"
+    },
+    {
+      "id": "dietary",
+      "title": "食の好み・アレルギー・カスタム",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "コリアンダー抜き・グルテンフリー・ビーガン対応など安心して伝えるUK表現"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・UK流の美味しい感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "Lovely・Proper nice・Moreishなどイギリス人らしいリアルな褒め言葉"
+    },
+    {
+      "id": "checkout",
+      "title": "会計・サービス料・持ち帰り",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "Billのお願い・サービス料確認・タッチ決済・Cheersまでスマートな締めくくり"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "uk-fcafe-01",
+      "scene": "cafe",
+      "text": "Could I have a flat white with oat milk, please?",
+      "ja": "オーツミルクのフラットホワイトをいただけますか？",
+      "textbook": "I would like to order a flat white made with oat milk.",
+      "pronunciationTip": "クダイ ハヴァ フラット ホワイト ウィズ オート ミルク、プリーズ？",
+      "nuance": "イギリスではアメリカ流のCan I getよりCould I have...?が上品で自然。オーツミルクはロンドンのカフェで超定番。",
+      "casual": 1,
+      "alt": [
+        "Can I get an oat flat white, please?",
+        "A flat white with oat, please."
+      ]
+    },
+    {
+      "id": "uk-fcafe-02",
+      "scene": "cafe",
+      "text": "Just a pot of English Breakfast tea, please.",
+      "ja": "イングリッシュ・ブレックファストティーをポットでお願いします。",
+      "textbook": "I would like one pot of English Breakfast tea.",
+      "pronunciationTip": "ジャスタ ポットヴ イングリッシュ ブレックファスト ティー、プリーズ",
+      "nuance": "英国のティールームではカップではなくポットで頼むのが基本。ミルクは別添えで付いてくることが多い。",
+      "casual": 1,
+      "alt": [
+        "A pot of tea for one, please.",
+        "Just a normal builder's tea, please. (濃いめのミルクティー)"
+      ]
+    },
+    {
+      "id": "uk-fcafe-03",
+      "scene": "cafe",
+      "text": "To have in, please.",
+      "ja": "店内でいただきます。",
+      "textbook": "I will eat and drink inside the cafe.",
+      "pronunciationTip": "トゥ ハヴィン、プリーズ（have inをつなげてハヴィン）",
+      "nuance": "イギリスのカフェでは「Having in or taking away?」と聞かれる。米語のFor hereではなくTo have in / Eat inが定番。",
+      "casual": 1,
+      "alt": [
+        "Eat in, please.",
+        "I'll have it here, thanks."
+      ]
+    },
+    {
+      "id": "uk-fcafe-04",
+      "scene": "cafe",
+      "text": "To take away, please.",
+      "ja": "持ち帰りでお願いします。",
+      "textbook": "I would like to take this food with me.",
+      "pronunciationTip": "トゥ テイカウェイ、プリーズ（take awayをつなげてテイカウェイ）",
+      "nuance": "米語のTo goはイギリスではあまり使わず、Take away（テイクアウト）と言うのがUK流。",
+      "casual": 1,
+      "alt": [
+        "Takeaway, please.",
+        "To go, please. (通じるが米語寄り)"
+      ]
+    },
+    {
+      "id": "uk-fcafe-05",
+      "scene": "cafe",
+      "text": "Could we have a cream tea for two?",
+      "ja": "2人分のクリームティーをお願いできますか？",
+      "textbook": "May we order scones with clotted cream, jam, and tea for two people?",
+      "pronunciationTip": "クッドウィー ハヴァ クリーム ティー フォー トゥー？",
+      "nuance": "クリームティーは紅茶＋スコーン＋クロテッドクリーム＆ジャムの英国定番セット。アフタヌーンティーより気軽に楽しめる。",
+      "casual": 1,
+      "alt": [
+        "Two cream teas, please.",
+        "Do you do afternoon tea?"
+      ]
+    },
+    {
+      "id": "uk-fcafe-06",
+      "scene": "cafe",
+      "text": "Just a splash of milk, please.",
+      "ja": "ミルクはほんの少しだけお願いします。",
+      "textbook": "Please add only a small amount of milk.",
+      "pronunciationTip": "ジャスタ スプラッシュ オブ ミルク、プリーズ",
+      "nuance": "紅茶やアメリカーノにミルクを少し垂らしてほしいときのイギリスらしい自然な表現。",
+      "casual": 1,
+      "alt": [
+        "With a dash of milk, please.",
+        "Milk on the side, please."
+      ]
+    },
+    {
+      "id": "uk-fcafe-07",
+      "scene": "cafe",
+      "text": "Could you warm this scone up, please?",
+      "ja": "このスコーンを温めてもらえますか？",
+      "textbook": "Would you please heat up this scone for me?",
+      "pronunciationTip": "クッジュ ウォーム ディス スコン アップ、プリーズ？（英国ではスコウンよりスコン寄りも多い）",
+      "nuance": "スコーンやペストリーを温めてほしいときの一言。英国南部では「スコン」と短く発音する人が多い。",
+      "casual": 1,
+      "alt": [
+        "Could I have this warmed up?",
+        "Can you pop this in the oven for a sec?"
+      ]
+    },
+    {
+      "id": "uk-fcafe-08",
+      "scene": "cafe",
+      "text": "Do you have decaf Earl Grey?",
+      "ja": "デカフェのアールグレイはありますか？",
+      "textbook": "Do you serve decaffeinated Earl Grey tea?",
+      "pronunciationTip": "ドゥユー ハヴ ディーキャフ アール グレイ？",
+      "nuance": "英国ではカフェインレス紅茶（decaf tea）の種類も豊富。夕方以降のティールームで重宝する。",
+      "casual": 1,
+      "alt": [
+        "Have you got any decaf tea?",
+        "What herbal teas do you have?"
+      ]
+    },
+    {
+      "id": "uk-fcafe-09",
+      "scene": "cafe",
+      "text": "I'm dying for a proper cuppa.",
+      "ja": "ちゃんとした紅茶が飲みたくてたまらないよ。",
+      "textbook": "I really want to drink a good cup of tea.",
+      "pronunciationTip": "アイム ダイイング フォー ア プロパー カッパ",
+      "nuance": "cuppa＝a cup of teaの英国超定番スラング。properを付けると「本格的な・ちゃんとした」というUKニュアンスが出る。",
+      "casual": 3,
+      "alt": [
+        "Fancy a cuppa? (紅茶飲まない？)",
+        "I could really do with a brew. (北部寄り)"
+      ]
+    },
+    {
+      "id": "uk-fcafe-10",
+      "scene": "cafe",
+      "text": "Could I get a top-up of hot water, please?",
+      "ja": "お湯を足してもらえますか？",
+      "textbook": "Could you please refill my teapot with hot water?",
+      "pronunciationTip": "クダイ ゲタ トップアップ オブ ホット ウォーター、プリーズ？",
+      "nuance": "ティーポットのお湯を差し湯してほしいときの定番。top-upは飲み物の継ぎ足し全般に使える英国表現。",
+      "casual": 1,
+      "alt": [
+        "Could we have some more hot water for the pot?",
+        "Any chance of a hot water top-up?"
+      ]
+    },
+    {
+      "id": "uk-frest-01",
+      "scene": "restaurant",
+      "text": "Hi, we've got a booking for two under Sato.",
+      "ja": "こんにちは、サトウの名前で2名予約しています。",
+      "textbook": "Hello, we have a reservation for two people under the name Sato.",
+      "pronunciationTip": "ハイ、ウィーヴ ゴッタ ブッキング フォー トゥー アンダー サトウ",
+      "nuance": "イギリスではreservationよりbookingを使うことが多い。have got（ウィーヴ ゴット）もUKらしい自然な形。",
+      "casual": 1,
+      "alt": [
+        "We have a table booked for seven.",
+        "I booked a table under Sato."
+      ]
+    },
+    {
+      "id": "uk-frest-02",
+      "scene": "restaurant",
+      "text": "Have you got a table for two, by any chance?",
+      "ja": "もし空いていれば、2人席はありますか？",
+      "textbook": "Do you happen to have an available table for two?",
+      "pronunciationTip": "ハヴュー ゴッタ テーブル フォー トゥー、バイ エニー チャンス？",
+      "nuance": "予約なしで入るとき、文末にby any chance?を添えるとイギリスらしい控えめで上品な聞き方になる。",
+      "casual": 1,
+      "alt": [
+        "Do you have any space for two?",
+        "Are you able to fit two in?"
+      ]
+    },
+    {
+      "id": "uk-frest-03",
+      "scene": "restaurant",
+      "text": "Could we have some tap water for the table, please?",
+      "ja": "テーブルに水道水（無料のお水）をいただけますか？",
+      "textbook": "Could you bring us free tap water for our table?",
+      "pronunciationTip": "クッドウィー ハヴ サム タップ ウォーター フォー ザ テーブル、プリーズ？",
+      "nuance": "英国レストランでは「Still or sparkling?」と有料ボトル水を聞かれることが多い。無料の水が欲しければtap waterと明確に伝える。",
+      "casual": 1,
+      "alt": [
+        "Just tap water is fine, thanks.",
+        "A jug of tap water, please."
+      ]
+    },
+    {
+      "id": "uk-frest-04",
+      "scene": "restaurant",
+      "text": "Are you still doing the Sunday roast?",
+      "ja": "サンデーローストはまだありますか？",
+      "textbook": "Is the Sunday roast still available to order?",
+      "pronunciationTip": "アーユー スティル ドゥーイング ザ サンデー ロースト？",
+      "nuance": "日曜日のパブやレストランの目玉料理「サンデーロースト」。夕方には売り切れることもあるので確認すると安心。",
+      "casual": 2,
+      "alt": [
+        "Have you still got the roast beef?",
+        "What's on the Sunday roast today?"
+      ]
+    },
+    {
+      "id": "uk-frest-05",
+      "scene": "restaurant",
+      "text": "Could we share a couple of starters to begin with?",
+      "ja": "まずは前菜を2品ほどシェアしてもいいですか？",
+      "textbook": "May we share two appetizers first?",
+      "pronunciationTip": "クッドウィー シェア ア カップル オブ スターターズ トゥ ビギン ウィズ？",
+      "nuance": "米語のappetizerに対し、イギリスでは前菜をstarterと呼ぶ。コースではなく軽くシェアしたいときの自然な頼み方。",
+      "casual": 1,
+      "alt": [
+        "We'll just share a few starters.",
+        "Can we get some nibbles to start?"
+      ]
+    },
+    {
+      "id": "uk-frest-06",
+      "scene": "restaurant",
+      "text": "What would you recommend for mains?",
+      "ja": "メイン料理のおすすめはどれですか？",
+      "textbook": "Which main course dish do you recommend?",
+      "pronunciationTip": "ワット ウッジュ レコメンド フォー メインズ？",
+      "nuance": "イギリスではメインディッシュをmains（複数形）と言うのが定番。米語のentréeは英国では前菜を指すことがあるので注意。",
+      "casual": 1,
+      "alt": [
+        "What's popular on the menu?",
+        "Have you got any specials on today?"
+      ]
+    },
+    {
+      "id": "uk-frest-07",
+      "scene": "restaurant",
+      "text": "Could I have extra gravy on the side, please?",
+      "ja": "グレービーソースを別添えで多めにもらえますか？",
+      "textbook": "May I have additional gravy served separately?",
+      "pronunciationTip": "クダイ ハヴ エクストラ グレーヴィー オン ザ サイド、プリーズ？",
+      "nuance": "ロースト料理やパイに欠かせないグレービーソース。on the sideを添えると別容器で持ってきてくれる。",
+      "casual": 1,
+      "alt": [
+        "Could we get a bit more gravy?",
+        "Extra Yorkshire pudding, please! (ヨークシャープディング追加)"
+      ]
+    },
+    {
+      "id": "uk-frest-08",
+      "scene": "restaurant",
+      "text": "We're still having a look, could you give us a couple more minutes?",
+      "ja": "まだ見ているので、あと2〜3分もらえますか？",
+      "textbook": "We have not decided yet. Please come back in a few minutes.",
+      "pronunciationTip": "ウィア スティル ハヴィング ア ルック、クッジュ ギヴァス ア カップル モア ミニッツ？",
+      "nuance": "注文を聞かれたときにまだ決まっていない場合の丁寧なイギリス流の返し。",
+      "casual": 1,
+      "alt": [
+        "Could we have a few more minutes, please?",
+        "Still deciding, sorry!"
+      ]
+    },
+    {
+      "id": "uk-frest-09",
+      "scene": "restaurant",
+      "text": "Could we see the pudding menu, please?",
+      "ja": "デザートメニューを見せてもらえますか？",
+      "textbook": "May we look at the dessert menu, please?",
+      "pronunciationTip": "クッドウィー シー ザ プディング メニュー、プリーズ？",
+      "nuance": "イギリスでは食後のデザート全般をpudding（プディング）と呼ぶ。スティッキートフィープディングなどが名物。",
+      "casual": 1,
+      "alt": [
+        "Could we have a look at the desserts?",
+        "Have you got sticky toffee pudding?"
+      ]
+    },
+    {
+      "id": "uk-frest-10",
+      "scene": "restaurant",
+      "text": "Is it alright if we sit in the beer garden?",
+      "ja": "ビアガーデン（中庭のテラス席）に座ってもいいですか？",
+      "textbook": "Would it be acceptable if we sit at an outdoor table?",
+      "pronunciationTip": "イジット オールライト イフ ウィー シット イン ザ ビア ガーデン？",
+      "nuance": "晴れた日のイギリスではパブやレストランの中庭（beer garden）が大人気。alrightを使うのがUKらしい。",
+      "casual": 2,
+      "alt": [
+        "Can we grab a table outside?",
+        "Are the outdoor tables open?"
+      ]
+    },
+    {
+      "id": "uk-fdiner-01",
+      "scene": "diner",
+      "text": "Could I have the Full English, please?",
+      "ja": "フルイングリッシュ・ブレックファストをお願いします。",
+      "textbook": "I would like to order the traditional Full English breakfast.",
+      "pronunciationTip": "クダイ ハヴ ザ フル イングリッシュ、プリーズ？",
+      "nuance": "ベーコン・ソーセージ・卵・ベイクドビーンズ・焼きトマト・マッシュルーム・トーストが揃う英国の王道朝食。",
+      "casual": 1,
+      "alt": [
+        "I'll go for the fry-up, please.",
+        "Do you do a veggie Full English? (ベジタリアン版)"
+      ]
+    },
+    {
+      "id": "uk-fdiner-02",
+      "scene": "diner",
+      "text": "Poached eggs, please — nice and runny.",
+      "ja": "ポーチドエッグで、黄身はとろっと半熟にしてください。",
+      "textbook": "I would like poached eggs with soft, runny yolks.",
+      "pronunciationTip": "ポーチド エッグズ、プリーズ — ナイス アンド ラニー",
+      "nuance": "卵の調理法を聞かれたときの定番。runnyは黄身がとろとろの状態を指す美味しそうな表現。",
+      "casual": 2,
+      "alt": [
+        "Scrambled eggs, please.",
+        "Fried egg, sunny side up, please."
+      ]
+    },
+    {
+      "id": "uk-fdiner-03",
+      "scene": "diner",
+      "text": "Could I swap the black pudding for extra mushrooms?",
+      "ja": "ブラックプディングをマッシュルーム増量に変えられますか？",
+      "textbook": "Could you replace the black pudding with additional mushrooms?",
+      "pronunciationTip": "クダイ スワップ ザ ブラック プディング フォー エクストラ マッシュルームズ？",
+      "nuance": "フルイングリッシュの定番ブラックプディング（豚血ソーセージ）が苦手なときに、別の具材と交換（swap）してもらう定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "No black pudding, please — could I have a hash brown instead?",
+        "Can I hold the baked beans?"
+      ]
+    },
+    {
+      "id": "uk-fdiner-04",
+      "scene": "diner",
+      "text": "Have you got any brown sauce?",
+      "ja": "ブラウンソースはありますか？",
+      "textbook": "Do you have HP brown sauce available?",
+      "pronunciationTip": "ハヴュー ゴット エニー ブラウン ソース？",
+      "nuance": "イギリスの朝食やベーコンサンドに欠かせないフルーティーでスパイシーなHPソース。ケチャップ派かブラウンソース派かで盛り上がる。",
+      "casual": 2,
+      "alt": [
+        "Could I grab some HP sauce?",
+        "Red sauce or brown sauce? (店員に聞かれる定番)"
+      ]
+    },
+    {
+      "id": "uk-fdiner-05",
+      "scene": "diner",
+      "text": "Just a bacon butty and a mug of tea, please.",
+      "ja": "ベーコンサンドとマグカップの紅茶をお願いします。",
+      "textbook": "I would like a bacon sandwich and a mug of tea.",
+      "pronunciationTip": "ジャスタ ベーコン バティー アンド ア マグ オブ ティー、プリーズ",
+      "nuance": "butty（バティー）は英国のカジュアルなカフェ（caff）でよく使われるサンドイッチの愛称。朝の小腹満たしの王道。",
+      "casual": 2,
+      "alt": [
+        "A bacon bap, please.",
+        "A sausage roll, please."
+      ]
+    },
+    {
+      "id": "uk-fdiner-06",
+      "scene": "diner",
+      "text": "Can I get a jacket potato with cheese and beans?",
+      "ja": "チーズとベイクドビーンズ乗せのジャケットポテトをください。",
+      "textbook": "May I order a baked potato topped with cheddar cheese and baked beans?",
+      "pronunciationTip": "キャナイ ゲタ ジャケット ポテト ウィズ チーズ アンド ビーンズ？",
+      "nuance": "皮付きのままホクホクに焼いたじゃがいも＝jacket potatoは英国ランチの国民食。ツナマヨやチリコンカンも人気。",
+      "casual": 1,
+      "alt": [
+        "A jacket spud with tuna mayo, please.",
+        "What fillings do you do for jacket potatoes?"
+      ]
+    },
+    {
+      "id": "uk-fdiner-07",
+      "scene": "diner",
+      "text": "Could I have a side of chips instead of mash?",
+      "ja": "マッシュポテトの代わりにチップス（フライドポテト）にできますか？",
+      "textbook": "Could you substitute french fries for the mashed potatoes?",
+      "pronunciationTip": "クダイ ハヴァ サイド オブ チップス インステッド オブ マッシュ？",
+      "nuance": "イギリスでフライドポテトはchips（ポテチはcrisps！）。マッシュポテトは短くmashと言う。",
+      "casual": 1,
+      "alt": [
+        "Could I swap the mash for chips?",
+        "Skinny fries or chunky chips? (細切りか太切りか)"
+      ]
+    },
+    {
+      "id": "uk-fdiner-08",
+      "scene": "diner",
+      "text": "How would you like your burger done? — Medium, please.",
+      "ja": "バーガーの焼き加減は？ — ミディアムでお願いします。",
+      "textbook": "I would like my burger cooked medium, please.",
+      "pronunciationTip": "ハウ ウッジュ ライク ユア バーガー ダン？ — ミディアム、プリーズ",
+      "nuance": "ガストロパブのグルメバーガーでよく聞かれるやり取り。ピンクを残すならmedium、しっかり焼くならwell done。",
+      "casual": 1,
+      "alt": [
+        "Medium-rare, please.",
+        "Well done, please."
+      ]
+    },
+    {
+      "id": "uk-fdiner-09",
+      "scene": "diner",
+      "text": "Do you serve breakfast all day?",
+      "ja": "朝食メニューは終日頼めますか？",
+      "textbook": "Is the breakfast menu available throughout the entire day?",
+      "pronunciationTip": "ドゥユー サーヴ ブレックファスト オール デイ？",
+      "nuance": "ロンドンのカフェやパブでは昼過ぎまで朝食が頼めることも多い。ブランチ時間帯に便利な確認フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Are you still serving breakfast?",
+        "What time does breakfast finish?"
+      ]
+    },
+    {
+      "id": "uk-fdiner-10",
+      "scene": "diner",
+      "text": "Could I get some sourdough toast with that?",
+      "ja": "それにサワードウのトーストも付けてもらえますか？",
+      "textbook": "Could you add a side of sourdough toast to my order?",
+      "pronunciationTip": "クダイ ゲット サム サワードウ トースト ウィズ ザット？",
+      "nuance": "英国のブランチカフェではパンの種類を聞かれることが多い。sourdough（サワードウ）はロンドンで大人気。",
+      "casual": 1,
+      "alt": [
+        "Brown or white toast? — Brown, please.",
+        "Extra butter, please."
+      ]
+    },
+    {
+      "id": "uk-fstreet-01",
+      "scene": "street",
+      "text": "Regular cod and chips, please.",
+      "ja": "レギュラーサイズのタラのフィッシュ＆チップスをください。",
+      "textbook": "I would like one regular portion of cod with french fries.",
+      "pronunciationTip": "レギュラー コッド アンド チップス、プリーズ",
+      "nuance": "チッピー（フィッシュ＆チップス店）での王道注文。魚はcod（タラ）かhaddock（コダラ）を選ぶのが基本。",
+      "casual": 1,
+      "alt": [
+        "Large haddock and chips, please.",
+        "Just a portion of chips, please. (ポテトだけ)"
+      ]
+    },
+    {
+      "id": "uk-fstreet-02",
+      "scene": "street",
+      "text": "Loads of salt and vinegar, please!",
+      "ja": "塩とビネガーをたっぷりお願いします！",
+      "textbook": "Please put plenty of salt and malt vinegar on it.",
+      "pronunciationTip": "ロウズ オブ ソルト アンド ヴィネガー、プリーズ！",
+      "nuance": "フィッシュ＆チップスを買うと必ず「Salt and vinegar?」と聞かれる。loads of〜は「たっぷり」を表す超UK的な言い回し。",
+      "casual": 2,
+      "alt": [
+        "Yes please, both!",
+        "Just a little bit of salt, no vinegar."
+      ]
+    },
+    {
+      "id": "uk-fstreet-03",
+      "scene": "street",
+      "text": "Could I add a pot of mushy peas and curry sauce?",
+      "ja": "マッシーピーとカレーソースも1つずつ付けられますか？",
+      "textbook": "May I also order mushy peas and chip-shop curry sauce?",
+      "pronunciationTip": "クダイ アド ア ポット オブ マッシー ピーズ アンド カリー ソース？",
+      "nuance": "フィッシュ＆チップスの名脇役、マッシーピー（潰したグリーンピース）とチッピー名物の甘いカレーソース。",
+      "casual": 1,
+      "alt": [
+        "With tartar sauce, please.",
+        "A side of mushy peas, please."
+      ]
+    },
+    {
+      "id": "uk-fstreet-04",
+      "scene": "street",
+      "text": "Are these freshly made?",
+      "ja": "これ、できたてですか？",
+      "textbook": "Were these prepared just now?",
+      "pronunciationTip": "アー ディーズ フレッシュリー メイド？",
+      "nuance": "バラマーケット（Borough Market）やストリートフードの屋台で、揚げたて・焼きたてか聞くときの自然な一言。",
+      "casual": 1,
+      "alt": [
+        "Is this fresh out of the oven?",
+        "How long is the wait for a fresh batch?"
+      ]
+    },
+    {
+      "id": "uk-fstreet-05",
+      "scene": "street",
+      "text": "Could I have a quick taste of that cheese?",
+      "ja": "そのチーズ、ちょっと味見させてもらえますか？",
+      "textbook": "May I sample a small piece of that cheese?",
+      "pronunciationTip": "クダイ ハヴァ クイック テイスト オブ ザット チーズ？",
+      "nuance": "ロンドンの食品市場ではチーズやオリーブの試食が大歓迎される。a quick tasteが気さくで好印象。",
+      "casual": 1,
+      "alt": [
+        "Mind if I try a bit?",
+        "Can I try the mature cheddar?"
+      ]
+    },
+    {
+      "id": "uk-fstreet-06",
+      "scene": "street",
+      "text": "One traditional Cornish pasty, please.",
+      "ja": "定番のコーニッシュ・パスティを1つください。",
+      "textbook": "I would like one traditional Cornish meat and vegetable pastry.",
+      "pronunciationTip": "ワン トラディショナル コーニッシュ パスティ、プリーズ",
+      "nuance": "牛肉やじゃがいもを包んで焼いた英国名物の熱々パイ。駅構内やマーケットの食べ歩きに最高。",
+      "casual": 1,
+      "alt": [
+        "Have you got any steak and ale pies?",
+        "Is it still piping hot? (アツアツですか？)"
+      ]
+    },
+    {
+      "id": "uk-fstreet-07",
+      "scene": "street",
+      "text": "Is this queue for the pie stall?",
+      "ja": "この列はパイの屋台の並びですか？",
+      "textbook": "Is this line for the meat pie stand?",
+      "pronunciationTip": "イズ ディス キュー フォー ザ パイ ストール？",
+      "nuance": "イギリスでは行列をlineではなくqueue（キュー）、屋台をstallと言う。マーケットで並び先を確認する必須表現。",
+      "casual": 1,
+      "alt": [
+        "Are you in the queue?",
+        "Where's the back of the queue?"
+      ]
+    },
+    {
+      "id": "uk-fstreet-08",
+      "scene": "street",
+      "text": "Could you wrap it up for takeaway?",
+      "ja": "持ち帰り用に包んでもらえますか？",
+      "textbook": "Could you please package this for me to take away?",
+      "pronunciationTip": "クッジュ ラッピタップ フォー テイカウェイ？（wrap it upをつなげる）",
+      "nuance": "紙袋やボックスに包んで持ち帰りたいときの自然なフレーズ。市場のお惣菜やベーカリーで大活躍。",
+      "casual": 1,
+      "alt": [
+        "Just open, please — I'm eating it now. (すぐ食べるので開けたままで)",
+        "Could I get a carrier bag? (レジ袋)"
+      ]
+    },
+    {
+      "id": "uk-fstreet-09",
+      "scene": "street",
+      "text": "How spicy is the jerk chicken?",
+      "ja": "このジャークチキンはどのくらい辛いですか？",
+      "textbook": "What is the level of spiciness of the jerk chicken?",
+      "pronunciationTip": "ハウ スパイシー イズ ザ ジャーク チキン？",
+      "nuance": "ロンドンのブリックレーンやブリクストンなど、多国籍ストリートフードの辛さを確認する定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Is it mild or quite hot?",
+        "Easy on the chilli sauce, please. (チリソース控えめで)"
+      ]
+    },
+    {
+      "id": "uk-fstreet-10",
+      "scene": "street",
+      "text": "Could I get a couple of napkins, please?",
+      "ja": "ナプキンを2〜3枚もらえますか？",
+      "textbook": "May I have a few paper napkins, please?",
+      "pronunciationTip": "クダイ ゲタ カップル オブ ナプキンズ、プリーズ？",
+      "nuance": "食べ歩きで手が汚れたときにすぐ使える一言。フォークが欲しければwooden forkと言えばOK。",
+      "casual": 1,
+      "alt": [
+        "Have you got any tissues or napkins?",
+        "Could I grab a little wooden fork?"
+      ]
+    },
+    {
+      "id": "uk-fbar-01",
+      "scene": "bar",
+      "text": "A pint of Guinness and a half of cider, please.",
+      "ja": "ギネスをパイントで1杯、サイダーをハーフで1杯ください。",
+      "textbook": "I would like one pint of Guinness and half a pint of cider.",
+      "pronunciationTip": "ア パイント オブ ギネス アンド ア ハーフ オブ サイダー、プリーズ",
+      "nuance": "英国パブではカウンターで注文してその場で払うのが基本。1パイントは約568ml、少なめならa halfで通じる。ciderはりんごのお酒。",
+      "casual": 1,
+      "alt": [
+        "Two pints of lager, please.",
+        "Just a half pint for me, please."
+      ]
+    },
+    {
+      "id": "uk-fbar-02",
+      "scene": "bar",
+      "text": "What real ales have you got on tap?",
+      "ja": "生で飲めるリアルエールは何がありますか？",
+      "textbook": "Which cask-conditioned ales are currently available on draft?",
+      "pronunciationTip": "ワット リアル エイルズ ハヴュー ゴット オン タップ？",
+      "nuance": "英国パブの醍醐味であるハンドポンプ式のリアルエール（cask ale）。バーテンダーにおすすめを聞くきっかけに最高。",
+      "casual": 2,
+      "alt": [
+        "What's good on the hand pumps today?",
+        "Could I try a little taster of that IPA?"
+      ]
+    },
+    {
+      "id": "uk-fbar-03",
+      "scene": "bar",
+      "text": "Could I have a quick taster before I decide?",
+      "ja": "決める前に少し試飲させてもらえますか？",
+      "textbook": "May I sample a small amount of the beer before ordering?",
+      "pronunciationTip": "クダイ ハヴァ クイック テイスター ビフォー アイ ディサイド？",
+      "nuance": "イギリスのパブではタップのビールを少量グラスで試飲（taster）させてくれるのが普通。気軽に頼んでOK。",
+      "casual": 1,
+      "alt": [
+        "Can I try a splash of the bitter?",
+        "Is that one quite hoppy?"
+      ]
+    },
+    {
+      "id": "uk-fbar-04",
+      "scene": "bar",
+      "text": "It's my round — what are you having?",
+      "ja": "次は私のおごりだよ、何飲む？",
+      "textbook": "It is my turn to buy drinks for everyone. What would you like?",
+      "pronunciationTip": "イッツ マイ ラウンド — ワタユー ハヴィング？",
+      "nuance": "英国パブ名物の「ラウンド制」（仲間で順番に全員分のドリンクを買いに行く文化）。これを知っていると現地の人と一気に仲良くなれる。",
+      "casual": 2,
+      "alt": [
+        "Same again? (同じものでいい？)",
+        "Let me get the next round."
+      ]
+    },
+    {
+      "id": "uk-fbar-05",
+      "scene": "bar",
+      "text": "Same again, please, mate.",
+      "ja": "同じものをもう1杯お願いします。",
+      "textbook": "I would like to order the same drink again, please.",
+      "pronunciationTip": "セイム アゲイン、プリーズ、メイト",
+      "nuance": "パブのカウンターでおかわりを頼むときの超自然なフレーズ。mateを付けると親しみやすい雰囲気になる。",
+      "casual": 2,
+      "alt": [
+        "Another pint of the same, please.",
+        "I'll have another one of these."
+      ]
+    },
+    {
+      "id": "uk-fbar-06",
+      "scene": "bar",
+      "text": "Could I get a G&T with plenty of ice and lime?",
+      "ja": "ジントニックを氷とライムたっぷりでお願いします。",
+      "textbook": "May I have a gin and tonic with lots of ice and lime?",
+      "pronunciationTip": "クダイ ゲタ ジーアンドティー ウィズ プレンティー オブ アイス アンド ライム？",
+      "nuance": "イギリスでジントニックはG&T（ジー・アンド・ティー）と呼ぶのが定番。シングルかダブルかも聞かれることが多い。",
+      "casual": 2,
+      "alt": [
+        "Make it a double, please. (ダブルで)",
+        "Single gin and slimline tonic, please. (低カロリーのトニック)"
+      ]
+    },
+    {
+      "id": "uk-fbar-07",
+      "scene": "bar",
+      "text": "Do you have any salt and vinegar crisps?",
+      "ja": "ソルト＆ビネガー味のポテチはありますか？",
+      "textbook": "Do you sell salt and vinegar potato chips?",
+      "pronunciationTip": "ドゥユー ハヴ エニー ソルト アンド ヴィネガー クリスプス？",
+      "nuance": "パブのおつまみの定番は袋入りのポテチ（crisps）やナッツ。カウンター後ろに並んでいるのを指差して頼む。",
+      "casual": 1,
+      "alt": [
+        "A packet of salted peanuts, please.",
+        "Have you got any pork scratchings? (豚皮揚げのおつまみ)"
+      ]
+    },
+    {
+      "id": "uk-fbar-08",
+      "scene": "bar",
+      "text": "What alcohol-free beers have you got?",
+      "ja": "ノンアルコールビールは何がありますか？",
+      "textbook": "Which non-alcoholic beers do you have available?",
+      "pronunciationTip": "ワット アルコールフリー ビアーズ ハヴュー ゴット？",
+      "nuance": "近年のイギリスではGuinness 0.0をはじめノンアル（alcohol-free / zero percent）が非常に充実している。",
+      "casual": 1,
+      "alt": [
+        "Have you got Guinness Zero?",
+        "Just a lime and soda, please. (パブ定番のノンアル)"
+      ]
+    },
+    {
+      "id": "uk-fbar-09",
+      "scene": "bar",
+      "text": "Are we still in time for last orders?",
+      "ja": "ラストオーダーにまだ間に合いますか？",
+      "textbook": "Is it still possible to place a final drink order before closing?",
+      "pronunciationTip": "アーウィー スティル イン タイム フォー ラスト オーダーズ？",
+      "nuance": "英国パブでは閉店前にベルが鳴って「Last orders at the bar!（ラストオーダーです）」と合図がある。",
+      "casual": 2,
+      "alt": [
+        "When is last orders?",
+        "Can we squeeze one more pint in?"
+      ]
+    },
+    {
+      "id": "uk-fbar-10",
+      "scene": "bar",
+      "text": "Cheers! Have a lovely evening!",
+      "ja": "乾杯！素敵な夜を！",
+      "textbook": "To your health! I hope you have a wonderful evening.",
+      "pronunciationTip": "チアーズ！ ハヴァ ラヴリー イーヴニング！",
+      "nuance": "乾杯の定番Cheers!。イギリスでは乾杯だけでなく「ありがとう」「じゃあね」の意味でも1日中飛び交う魔法の言葉。",
+      "casual": 2,
+      "alt": [
+        "Bottoms up! (飲み干そう！)",
+        "Cheers, mate! (ありがとう／乾杯！)"
+      ]
+    },
+    {
+      "id": "uk-fdiet-01",
+      "scene": "dietary",
+      "text": "I'm allergic to nuts — could you check if this is safe?",
+      "ja": "ナッツアレルギーなのですが、これは大丈夫か確認してもらえますか？",
+      "textbook": "I have a nut allergy. Could you verify whether this dish contains nuts?",
+      "pronunciationTip": "アイム アラージック トゥ ナッツ — クッジュ チェック イフ ディス イズ セイフ？",
+      "nuance": "イギリスの飲食店はアレルギー表示義務が非常に厳格で、最初に聞かれることも多い。遠慮なく伝えてOK。",
+      "casual": 1,
+      "alt": [
+        "Have you got an allergen menu?",
+        "Does this contain any peanuts or tree nuts?"
+      ]
+    },
+    {
+      "id": "uk-fdiet-02",
+      "scene": "dietary",
+      "text": "Do you have any gluten-free options?",
+      "ja": "グルテンフリーのメニューはありますか？",
+      "textbook": "Are there any dishes suitable for a gluten-free diet?",
+      "pronunciationTip": "ドゥユー ハヴ エニー グルテンフリー オプションズ？",
+      "nuance": "英国のカフェやパブはGF（Gluten-Free）対応がとても進んでおり、グルテンフリーのフィッシュ＆チップスを出す店もある。",
+      "casual": 1,
+      "alt": [
+        "Can this be made gluten-free?",
+        "I'm coeliac, what would you recommend? (セリアック病の場合)"
+      ]
+    },
+    {
+      "id": "uk-fdiet-03",
+      "scene": "dietary",
+      "text": "Could I have that without coriander, please?",
+      "ja": "パクチー抜きにしてもらえますか？",
+      "textbook": "Please prepare that dish without fresh coriander.",
+      "pronunciationTip": "クダイ ハヴ ザット ウィザウト コリアンダー、プリーズ？",
+      "nuance": "超重要！アメリカではcilantroだが、イギリスではパクチーをcoriander（コリアンダー）と呼ぶ。",
+      "casual": 1,
+      "alt": [
+        "No coriander on mine, please.",
+        "I'm not keen on coriander, sorry."
+      ]
+    },
+    {
+      "id": "uk-fdiet-04",
+      "scene": "dietary",
+      "text": "Is this dish suitable for vegetarians?",
+      "ja": "この料理はベジタリアン対応ですか？",
+      "textbook": "Can vegetarians eat this dish?",
+      "pronunciationTip": "イズ ディス ディッシュ スータブル フォー ヴェジタリアンズ？",
+      "nuance": "イギリスは欧州屈指のベジタリアン・ビーガン大国。メニューに(V)や(VG)のマークが付いていることが多い。",
+      "casual": 1,
+      "alt": [
+        "Is this veggie?",
+        "Have you got a separate vegan menu?"
+      ]
+    },
+    {
+      "id": "uk-fdiet-05",
+      "scene": "dietary",
+      "text": "Does this have any dairy in it?",
+      "ja": "これには乳製品が入っていますか？",
+      "textbook": "Are there any dairy ingredients in this dish?",
+      "pronunciationTip": "ダズ ディス ハヴ エニー デアリー イニット？",
+      "nuance": "牛乳やバター・生クリームを避けたいときのシンプルな聞き方。乳糖不耐症ならlactose intolerantと伝える。",
+      "casual": 1,
+      "alt": [
+        "Is it dairy-free?",
+        "Could you do it without butter or cream?"
+      ]
+    },
+    {
+      "id": "uk-fdiet-06",
+      "scene": "dietary",
+      "text": "I don't eat pork — is there any bacon in the sauce?",
+      "ja": "豚肉を食べないのですが、ソースにベーコンは入っていますか？",
+      "textbook": "I avoid pork. Does this sauce contain bacon or pork products?",
+      "pronunciationTip": "アイ ドント イート ポーク — イズ ゼア エニー ベーコン イン ザ ソース？",
+      "nuance": "スープやパスタソースに隠れたベーコンやラードを確認したいときの丁寧な聞き方。",
+      "casual": 1,
+      "alt": [
+        "Is this halal? (ハラール対応ですか？)",
+        "Does the gravy use meat stock?"
+      ]
+    },
+    {
+      "id": "uk-fdiet-07",
+      "scene": "dietary",
+      "text": "Could I have the dressing on the side, please?",
+      "ja": "ドレッシングは別添えにしてもらえますか？",
+      "textbook": "Please serve the salad dressing in a separate container.",
+      "pronunciationTip": "クダイ ハヴ ザ ドレッシング オン ザ サイド、プリーズ？",
+      "nuance": "サラダのドレッシングやソースを自分で調整したいときの定番リクエスト。",
+      "casual": 1,
+      "alt": [
+        "No mayo, please.",
+        "Just olive oil and vinegar on the side."
+      ]
+    },
+    {
+      "id": "uk-fdiet-08",
+      "scene": "dietary",
+      "text": "I'm not great with really spicy food — how hot is this?",
+      "ja": "激辛はあまり得意じゃないのですが、これはどのくらい辛いですか？",
+      "textbook": "I do not tolerate very spicy food well. How spicy is this dish?",
+      "pronunciationTip": "アイム ノット グレイト ウィズ リアリー スパイシー フード — ハウ ホット イズ ディス？",
+      "nuance": "ロンドンのインドカレー店（カレーハウス）は本場並みに辛いことも多いので、辛さを確認するときに大活躍。",
+      "casual": 2,
+      "alt": [
+        "Could you make it mild, please?",
+        "Is korma the mildest one?"
+      ]
+    },
+    {
+      "id": "uk-fdiet-09",
+      "scene": "dietary",
+      "text": "Could I get a smaller portion, if possible?",
+      "ja": "もし可能なら、少なめのサイズにできますか？",
+      "textbook": "Would it be possible to order a smaller serving size?",
+      "pronunciationTip": "クダイ ゲタ スモーラー ポーション、イフ ポッシブル？",
+      "nuance": "パブの料理はボリューム満点なことが多い。if possibleを添えるとイギリスらしい柔らかな頼み方になる。",
+      "casual": 1,
+      "alt": [
+        "Do you do a half portion?",
+        "Is the starter size big enough for a light lunch?"
+      ]
+    },
+    {
+      "id": "uk-fdiet-10",
+      "scene": "dietary",
+      "text": "No alcohol in the dessert, right?",
+      "ja": "このデザートにはお酒は入っていませんよね？",
+      "textbook": "This dessert does not contain any alcohol, correct?",
+      "pronunciationTip": "ノウ アルコール イン ザ デザート、ライト？",
+      "nuance": "英国のトライフルやクリスマスプディング、ティラミスなど洋酒入りデザートを確認するときの一言。",
+      "casual": 2,
+      "alt": [
+        "Does this pudding have brandy or rum in it?",
+        "Is the sauce cooked with wine?"
+      ]
+    },
+    {
+      "id": "uk-ftaste-01",
+      "scene": "taste",
+      "text": "Oh, that's absolutely lovely!",
+      "ja": "わあ、これ最高に美味しい！",
+      "textbook": "This food tastes very delicious.",
+      "pronunciationTip": "オウ、ザッツ アブソルートリー ラヴリー！",
+      "nuance": "イギリス人が本当に美味しいものを食べたときの王道リアクション。absolutely lovelyは上品かつ心からの褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "That's gorgeous!",
+        "Proper nice, this! (すごく美味しい！)"
+      ]
+    },
+    {
+      "id": "uk-ftaste-02",
+      "scene": "taste",
+      "text": "These chips are spot on — crispy outside, fluffy inside.",
+      "ja": "このチップス完璧！外はカリッと中はホクホクだね。",
+      "textbook": "These fries are cooked perfectly, crisp on the outside and soft inside.",
+      "pronunciationTip": "ディーズ チップス アー スポット オン — クリスピー アウトサイド、フラッフィー インサイド",
+      "nuance": "spot onは「ドンピシャ・完璧」を意味するイギリス超頻出フレーズ。料理の焼き加減や味付けを褒めるときに抜群。",
+      "casual": 2,
+      "alt": [
+        "They're cooked to perfection.",
+        "Proper chunky chips!"
+      ]
+    },
+    {
+      "id": "uk-ftaste-03",
+      "scene": "taste",
+      "text": "This scone is dangerously moreish.",
+      "ja": "このスコーン、止まらないくらい病みつきになるね。",
+      "textbook": "This scone is so tasty that I want to keep eating more.",
+      "pronunciationTip": "ディス スコン イズ デンジャラスリー モーリッシュ",
+      "nuance": "moreish（モーリッシュ）は「もっと食べたくなる・後を引く」というイギリス特有の超おしゃれなグルメ表現！",
+      "casual": 2,
+      "alt": [
+        "I can't stop eating these!",
+        "So moreish!"
+      ]
+    },
+    {
+      "id": "uk-ftaste-04",
+      "scene": "taste",
+      "text": "The beef just melts in your mouth.",
+      "ja": "このビーフ、口の中でとろけるよ。",
+      "textbook": "The beef is extremely tender and soft.",
+      "pronunciationTip": "ザ ビーフ ジャスト メルツ イン ユア マウス",
+      "nuance": "サンデーローストやビーフシチューの柔らかさを絶賛する定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "So tender!",
+        "It's falling apart with a fork. (フォークでほろほろ崩れる)"
+      ]
+    },
+    {
+      "id": "uk-ftaste-05",
+      "scene": "taste",
+      "text": "It's rich, but not too sweet — just right.",
+      "ja": "濃厚だけど甘すぎなくて、ちょうどいいね。",
+      "textbook": "The flavor is rich without being overly sweet.",
+      "pronunciationTip": "イッツ リッチ、バット ノット トゥー スウィート — ジャスト ライト",
+      "nuance": "プディングやケーキを褒めるときの日本人の感覚にもぴったりの表現。甘すぎないのを褒めるときに大活躍。",
+      "casual": 2,
+      "alt": [
+        "Not sickly sweet at all. (くどい甘さじゃない)",
+        "Nicely balanced."
+      ]
+    },
+    {
+      "id": "uk-ftaste-06",
+      "scene": "taste",
+      "text": "That's a proper comfort food right there.",
+      "ja": "これぞまさに心がほっとする家庭の味だね。",
+      "textbook": "This is genuinely comforting, hearty food.",
+      "pronunciationTip": "ザッツ ア プロパー コンフォート フード ライト ゼア",
+      "nuance": "雨の日にパイ＆マッシュやシチューを食べたときにぴったりの英国らしい感想。",
+      "casual": 2,
+      "alt": [
+        "That really hits the spot.",
+        "Nothing beats a warm pie on a rainy day."
+      ]
+    },
+    {
+      "id": "uk-ftaste-07",
+      "scene": "taste",
+      "text": "This ale is cracking — really smooth.",
+      "ja": "このエール最高だね、すごく飲みやすい。",
+      "textbook": "This ale is excellent and very smooth to drink.",
+      "pronunciationTip": "ディス エイル イズ クラッキング — リアリー スムーズ",
+      "nuance": "crackingは「最高・極上」を意味するイギリス流の気さくな褒め言葉。ビールにも料理にも使える。",
+      "casual": 3,
+      "alt": [
+        "Brilliant pint, this!",
+        "Goes down a treat! (スッと喉を通る美味しさ！)"
+      ]
+    },
+    {
+      "id": "uk-ftaste-08",
+      "scene": "taste",
+      "text": "Not bad at all! Actually, it's lush.",
+      "ja": "全然悪くないどころか、めちゃくちゃ美味しいよ！",
+      "textbook": "It is actually very delicious.",
+      "pronunciationTip": "ノット バッド アット オール！ アクチュアリー、イッツ ラッシュ",
+      "nuance": "イギリス人は控えめな表現（Not bad＝すごくいい）を好む。lushはウェールズや英西部発祥で若者にも人気の「最高に美味しい」。",
+      "casual": 3,
+      "alt": [
+        "Decent, that! (かなりイケるね！)",
+        "Way better than I expected."
+      ]
+    },
+    {
+      "id": "uk-ftaste-09",
+      "scene": "taste",
+      "text": "I'm completely stuffed — I couldn't eat another bite.",
+      "ja": "もう完全に満腹！一口も入らないよ。",
+      "textbook": "I am completely full and cannot eat anything more.",
+      "pronunciationTip": "アイム コンプリートリー スタッフド — アイ クドゥント イート アナザー バイト",
+      "nuance": "お腹いっぱいを表す自然な表現。stuffedはfullより「パンパンに食べた！」という満足感が出る。",
+      "casual": 2,
+      "alt": [
+        "I'm absolutely full to the brim.",
+        "Always got room for pudding, though! (デザートは別腹だけどね！)"
+      ]
+    },
+    {
+      "id": "uk-ftaste-10",
+      "scene": "taste",
+      "text": "Everything was gorgeous, thank you so much.",
+      "ja": "どれも本当に美味しかったです、ありがとうございました。",
+      "textbook": "All of the dishes were delicious. Thank you very much.",
+      "pronunciationTip": "エヴリシング ワズ ゴージャス、サンキュー ソウ マッチ",
+      "nuance": "店員さんに「How was everything?」と聞かれたときのイギリス流の温かい返し。",
+      "casual": 1,
+      "alt": [
+        "Lovely meal, thanks!",
+        "Everything was spot on."
+      ]
+    },
+    {
+      "id": "uk-fcheck-01",
+      "scene": "checkout",
+      "text": "Could we have the bill when you get a chance, please?",
+      "ja": "お時間のあるときに、お会計をお願いできますか？",
+      "textbook": "May we have the check whenever it is convenient for you?",
+      "pronunciationTip": "クッドウィー ハヴ ザ ビル ウェン ユー ゲタ チャンス、プリーズ？",
+      "nuance": "イギリスではcheckではなくbillを使う。when you get a chanceを添えると急かさない上品な英国マナーに。",
+      "casual": 1,
+      "alt": [
+        "The bill, please.",
+        "Could we settle up, please?"
+      ]
+    },
+    {
+      "id": "uk-fcheck-02",
+      "scene": "checkout",
+      "text": "Is service included on the bill?",
+      "ja": "お会計にサービス料は含まれていますか？",
+      "textbook": "Has a service charge already been added to the total?",
+      "pronunciationTip": "イズ サーヴィス インクルーデッド オン ザ ビル？",
+      "nuance": "ロンドンのレストランでは12.5%前後の任意サービス料（optional service charge）が最初から伝票に入っていることが多いので必ず確認！",
+      "casual": 1,
+      "alt": [
+        "Is the service charge already on here?",
+        "Does the tip go to the staff?"
+      ]
+    },
+    {
+      "id": "uk-fcheck-03",
+      "scene": "checkout",
+      "text": "Could we split the bill down the middle?",
+      "ja": "お会計をちょうど半分に割ってもらえますか？",
+      "textbook": "Could you please divide the bill evenly between us?",
+      "pronunciationTip": "クッドウィー スプリット ザ ビル ダウン ザ ミドル？",
+      "nuance": "割り勘をお願いする自然な言い回し。カード端末で半額ずつ決済してもらうのが英国の定番。",
+      "casual": 1,
+      "alt": [
+        "Can we split it two ways?",
+        "We'll pay separately, if that's alright."
+      ]
+    },
+    {
+      "id": "uk-fcheck-04",
+      "scene": "checkout",
+      "text": "Can I pay by contactless?",
+      "ja": "タッチ決済で払えますか？",
+      "textbook": "Do you accept contactless card or mobile payment?",
+      "pronunciationTip": "キャナイ ペイ バイ コンタクトレス？",
+      "nuance": "イギリスは超キャッシュレス社会。Apple Payやカードのタッチ決済はcontactlessで一発で通じる。",
+      "casual": 1,
+      "alt": [
+        "By card, please.",
+        "Do you take Apple Pay?"
+      ]
+    },
+    {
+      "id": "uk-fcheck-05",
+      "scene": "checkout",
+      "text": "Could I get a box to take the rest home, please?",
+      "ja": "残りを持ち帰る用の箱をもらえますか？",
+      "textbook": "May I have a container to take the leftover food home?",
+      "pronunciationTip": "クダイ ゲタ ボックス トゥ テイク ザ レスト ホーム、プリーズ？",
+      "nuance": "食べきれなかった料理を持ち帰りたいとき。英国でも最近はカジュアルなお店なら快く対応してくれる。",
+      "casual": 1,
+      "alt": [
+        "Could you box this up for me?",
+        "Do you do takeaway boxes?"
+      ]
+    },
+    {
+      "id": "uk-fcheck-06",
+      "scene": "checkout",
+      "text": "Keep the change, cheers!",
+      "ja": "お釣りは取っておいてください、ありがとう！",
+      "textbook": "You may keep the remaining change as a tip. Thank you.",
+      "pronunciationTip": "キープ ザ チェンジ、チアーズ！",
+      "nuance": "現金で払うときにお釣りをそのままチップにするスマートな表現。",
+      "casual": 2,
+      "alt": [
+        "That's all fine, thanks.",
+        "Please keep the rest."
+      ]
+    },
+    {
+      "id": "uk-fcheck-07",
+      "scene": "checkout",
+      "text": "Do we pay at the table or up at the till?",
+      "ja": "お会計はテーブルですか、それともレジ（カウンター）ですか？",
+      "textbook": "Should we pay at our table or at the cash register?",
+      "pronunciationTip": "ドゥウィー ペイ アット ザ テーブル オー アップ アット ザ ティル？",
+      "nuance": "イギリスではレジのことをtill（ティル）と呼ぶ。カフェやパブで会計場所を確認するリアルなフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Should I pay at the bar?",
+        "Can I pay at the counter?"
+      ]
+    },
+    {
+      "id": "uk-fcheck-08",
+      "scene": "checkout",
+      "text": "No receipt needed, thanks.",
+      "ja": "レシートは結構です、ありがとう。",
+      "textbook": "I do not need a receipt, thank you.",
+      "pronunciationTip": "ノウ リシート ニーデッド、サンクス",
+      "nuance": "会計時に「Would you like your receipt?」と聞かれたときの軽快な返し。",
+      "casual": 1,
+      "alt": [
+        "I'm alright without the receipt, cheers.",
+        "Could I grab a VAT receipt, please? (領収書)"
+      ]
+    },
+    {
+      "id": "uk-fcheck-09",
+      "scene": "checkout",
+      "text": "Sorry, I think there's a small mix-up on the bill.",
+      "ja": "すみません、お会計に少し間違いがあるみたいです。",
+      "textbook": "Excuse me, I believe there is a small error on our bill.",
+      "pronunciationTip": "ソーリー、アイ シンク ゼアズ ア スモール ミックスアップ オン ザ ビル",
+      "nuance": "イギリス流に角を立てず伝票ミスを伝える表現。mix-up（手違い）を使うととても柔らかい。",
+      "casual": 1,
+      "alt": [
+        "We didn't actually order this wine.",
+        "Could you double-check the total, please?"
+      ]
+    },
+    {
+      "id": "uk-fcheck-10",
+      "scene": "checkout",
+      "text": "Cheers for everything — we'll definitely be back!",
+      "ja": "何から何までありがとう、また絶対来ますね！",
+      "textbook": "Thank you for the wonderful service. We will certainly return.",
+      "pronunciationTip": "チアーズ フォー エヴリシング — ウィル デフィニットリー ビー バック！",
+      "nuance": "お店を出るときの笑顔の挨拶。Cheers for〜はイギリスで定番の温かいお礼。",
+      "casual": 2,
+      "alt": [
+        "Thanks so much, take care!",
+        "Lovely food, see you next time!"
+      ]
+    }
+  ]
+}

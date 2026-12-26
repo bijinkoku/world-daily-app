@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "バリカフェ・コピ注文",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "名物エス・コピ・ススやバリコーヒー、甘さ調整・オーツミルク変更までバリ島＆ジャカルタのカフェ表現"
+    },
+    {
+      "id": "restaurant",
+      "title": "レストラン入店・メニュー相談",
+      "icon": "🍽️",
+      "color": "#d97706",
+      "desc": "席の希望・おすすめ料理・シェア相談・ご飯のおかわりまでレストランで役立つ定番インドネシア語"
+    },
+    {
+      "id": "diner",
+      "title": "ワルン食堂・ナシゴレン・ナシチャンプル",
+      "icon": "🍛",
+      "color": "#ea580c",
+      "desc": "ワルンの指差しおかず選び・ナシゴレンの目玉焼き追加・ミーゴレンなどローカル食堂のリアル注文"
+    },
+    {
+      "id": "street",
+      "title": "屋台・サンバル辛さ調整・市場",
+      "icon": "🌶️",
+      "color": "#dc2626",
+      "desc": "サンバルの辛さ調整・サテ注文・ブンクス（持ち帰り）・フレッシュココナッツなど街角の活きた表現"
+    },
+    {
+      "id": "bar",
+      "title": "ビーチクラブ・バー・ビンタンビール",
+      "icon": "🍺",
+      "color": "#7c3aed",
+      "desc": "冷えたビンタンビール・サンセットカクテル・乾杯・おかわりまでバリ島の夜を楽しむフレーズ"
+    },
+    {
+      "id": "dietary",
+      "title": "食の好み・ハラール・アレルギー",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "ピーナッツソースやエビペースト確認・ハラール・ベジタリアン・化学調味料抜きなどの安心表現"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・リアルな味の感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "エナックバンゲットの先へ！旨味（グリー）・マンタップ・病みつきなど現地人が喜ぶ味の表現"
+    },
+    {
+      "id": "checkout",
+      "title": "会計・持ち帰り・ごちそうさま",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "ミンタ・ビル（お会計）・QRIS/カード確認・残り持ち帰り・感謝の挨拶までスマートな締めくくり"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "id-fcafe-01",
+      "scene": "cafe",
+      "text": "Es kopi susu gula aren satu, ya.",
+      "ja": "ヤシ砂糖のアイスミルクコーヒーを1つお願いします。",
+      "textbook": "Saya pesan satu es kopi susu gula aren.",
+      "pronunciationTip": "エス コピ スス グラ アレン サトゥ ヤ",
+      "nuance": "インドネシア全土で大ブームの国民的カフェドリンク！コクのあるヤシ砂糖（gula aren）とエスプレッソが絶品。",
+      "casual": 2,
+      "alt": [
+        "Kopi Bali panas satu, ya. (ホットのバリコーヒーを1つ)",
+        "Americano dingin satu, tolong. (アイスアメリカーノを1つ)"
+      ]
+    },
+    {
+      "id": "id-fcafe-02",
+      "scene": "cafe",
+      "text": "Kurang manis, ya.",
+      "ja": "甘さ控えめでお願いします。",
+      "textbook": "Tolong dibuat kurang manis.",
+      "pronunciationTip": "クラン マニス ヤ（kurang＝少なめ、manis＝甘い）",
+      "nuance": "インドネシアのアイスティー（es teh）やラテはデフォルトでかなり甘いので、毎回添えたい必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Tanpa gula, ya. (無糖・砂糖なしでお願いします)",
+        "Es teh tawar satu. (無糖のアイスティーを1つ)"
+      ]
+    },
+    {
+      "id": "id-fcafe-03",
+      "scene": "cafe",
+      "text": "Bisa ganti pakai susu oat?",
+      "ja": "オーツミルクに変更できますか？",
+      "textbook": "Apakah bisa diganti dengan susu oat?",
+      "pronunciationTip": "ビサ ガンティ パカイ スス オート？",
+      "nuance": "チャングーやウブドのおしゃれなバリカフェでそのまま使えるカスタム注文。豆乳なら susu kedelai。",
+      "casual": 1,
+      "alt": [
+        "Ada susu almond? (アーモンドミルクはありますか？)",
+        "Pakai susu kedelai, ya. (豆乳でお願いします)"
+      ]
+    },
+    {
+      "id": "id-fcafe-04",
+      "scene": "cafe",
+      "text": "Esnya sedikit aja, ya.",
+      "ja": "氷は少なめだけでお願いします。",
+      "textbook": "Tolong es batunya sedikit saja.",
+      "pronunciationTip": "エスニャ スディキット アジャ ヤ（aja は saja の口語）",
+      "nuance": "氷なしにしたいときは Tanpa es, ya.（タンパ エス ヤ）でOK。",
+      "casual": 2,
+      "alt": [
+        "Tanpa es, ya. (氷なしでお願いします)",
+        "Esnya dipisah bisa? (氷を別添えにできますか？)"
+      ]
+    },
+    {
+      "id": "id-fcafe-05",
+      "scene": "cafe",
+      "text": "Minum di sini, ya.",
+      "ja": "店内でいただきます。",
+      "textbook": "Saya akan minum di sini.",
+      "pronunciationTip": "ミヌム ディ シニ ヤ（食事なら Makan di sini マカン ディ シニ）",
+      "nuance": "レジで「店内ですか、持ち帰りですか？（Makan di sini atau dibungkus?）」と聞かれたときの自然な返し。",
+      "casual": 1,
+      "alt": [
+        "Dibungkus aja, ya. (持ち帰りでお願いします)",
+        "Take away, ya. (テイクアウトで)"
+      ]
+    },
+    {
+      "id": "id-fcafe-06",
+      "scene": "cafe",
+      "text": "Bisa tolong dipanasin sebentar?",
+      "ja": "これ、少し温めてもらえますか？",
+      "textbook": "Bisakah tolong dipanaskan sebentar?",
+      "pronunciationTip": "ビサ トロン ディパナシン スブンタル？（-in は日常会話の自然な語尾）",
+      "nuance": "カフェのクロワッサンやバナナケーキを温めてほしいときにネイティブが使う柔らかい表現。",
+      "casual": 2,
+      "alt": [
+        "Tolong dihangatkan, ya. (温めてください・やや丁寧)",
+        "Bisa dipanggang sebentar? (軽くトーストしてもらえますか？)"
+      ]
+    },
+    {
+      "id": "id-fcafe-07",
+      "scene": "cafe",
+      "text": "Menu favorit di sini apa?",
+      "ja": "ここでの人気メニューは何ですか？",
+      "textbook": "Menu apa yang paling direkomendasikan di sini?",
+      "pronunciationTip": "メヌ ファヴォリット ディ シニ アパ？",
+      "nuance": "アサイーボウルやスムージーボウル、ローカル豆のドリップなど魅力的なカフェメニューから選ぶときに便利。",
+      "casual": 1,
+      "alt": [
+        "Yang paling enak yang mana? (一番美味しいのはどれですか？)",
+        "Ada rekomendasi kopi? (おすすめのコーヒーはありますか？)"
+      ]
+    },
+    {
+      "id": "id-fcafe-08",
+      "scene": "cafe",
+      "text": "Password wifi-nya apa, ya?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Boleh saya tahu kata sandi wifi di sini?",
+      "pronunciationTip": "パスワード ワイファイニャ アパ ヤ？",
+      "nuance": "バリ島のノマドカフェで毎日使うフレーズ。電源コンセントは colokan（チョロカン）。",
+      "casual": 1,
+      "alt": [
+        "Di sini ada wifi? (ここにWi-Fiはありますか？)",
+        "Ada colokan listrik di dekat sini? (この近くにコンセントはありますか？)"
+      ]
+    },
+    {
+      "id": "id-fcafe-09",
+      "scene": "cafe",
+      "text": "Bisa decaf?",
+      "ja": "デカフェにできますか？",
+      "textbook": "Apakah tersedia kopi tanpa kafein?",
+      "pronunciationTip": "ビサ ディーキャフ？",
+      "nuance": "夕方以降にカフェインを控えたいときのシンプルな一言。バリのおしゃれカフェならすぐ通じる。",
+      "casual": 1,
+      "alt": [
+        "Ada kopi tanpa kafein? (カフェインレスのコーヒーはありますか？)",
+        "Saya mau teh jahe hangat. (温かいジンジャーティーをください)"
+      ]
+    },
+    {
+      "id": "id-fcafe-10",
+      "scene": "cafe",
+      "text": "Minta air putih satu gelas, ya.",
+      "ja": "お水を1杯いただけますか？",
+      "textbook": "Boleh saya minta satu gelas air putih?",
+      "pronunciationTip": "ミンタ アイル プティ サトゥ グラス ヤ（air putih＝お水）",
+      "nuance": "インドネシアでは水道水は飲めないため、ミネラルウォーター（air mineral）が出てくる。",
+      "casual": 1,
+      "alt": [
+        "Air mineral dingin satu. (冷たいミネラルウォーターを1本)",
+        "Air putih nggak pakai es, ya. (氷なしのお水で)"
+      ]
+    },
+    {
+      "id": "id-frest-01",
+      "scene": "restaurant",
+      "text": "Meja untuk dua orang, ya.",
+      "ja": "2人用のテーブルをお願いします。",
+      "textbook": "Saya ingin memesan meja untuk dua orang.",
+      "pronunciationTip": "メジャ ウントゥック ドゥア オラン ヤ（1人＝satu orang、3人＝tiga orang）",
+      "nuance": "レストランに入ってすぐ人数を伝える定番表現。",
+      "casual": 1,
+      "alt": [
+        "Untuk dua orang, masih ada meja? (2人ですが、席は空いていますか？)",
+        "Harus tunggu lama? (結構待ちますか？)"
+      ]
+    },
+    {
+      "id": "id-frest-02",
+      "scene": "restaurant",
+      "text": "Boleh duduk di luar?",
+      "ja": "外の席に座ってもいいですか？",
+      "textbook": "Apakah kami boleh duduk di area luar?",
+      "pronunciationTip": "ボレー ドゥドゥック ディ ルアル？（中は di dalam ディ ダラム）",
+      "nuance": "ウブドのライステラスが見える席やエアコン席（ruang AC）を選びたいときに使える。",
+      "casual": 1,
+      "alt": [
+        "Ada tempat di dalam yang ber-AC? (エアコンのある室内席はありますか？)",
+        "Boleh duduk di sebelah sana? (あちらの席に座ってもいいですか？)"
+      ]
+    },
+    {
+      "id": "id-frest-03",
+      "scene": "restaurant",
+      "text": "Menu spesial di sini apa, ya?",
+      "ja": "このお店のスペシャルメニューは何ですか？",
+      "textbook": "Apa hidangan khas di restoran ini?",
+      "pronunciationTip": "メヌ スペシアル ディ シニ アパ ヤ？",
+      "nuance": "バリ島ならバビグリンやアヤムベトゥトゥ、ジャワならルンダンなど地域の絶品料理を聞くのにぴったり。",
+      "casual": 1,
+      "alt": [
+        "Makanan khas Bali apa yang enak? (美味しいバリ名物はどれですか？)",
+        "Ada rekomendasi untuk makan malam? (ディナーのおすすめはありますか？)"
+      ]
+    },
+    {
+      "id": "id-frest-04",
+      "scene": "restaurant",
+      "text": "Porsinya besar nggak?",
+      "ja": "1人前の量は大きいですか？",
+      "textbook": "Apakah porsinya cukup besar?",
+      "pronunciationTip": "ポルシニャ ブサル ンガッ？（nggak は tidak の口語）",
+      "nuance": "シェア前提の料理か1人前かを確認したいときに超自然な表現。",
+      "casual": 2,
+      "alt": [
+        "Ini cukup untuk berdua? (これ2人で足りますか？)",
+        "Kita mau sharing aja. (みんなでシェアして食べます)"
+      ]
+    },
+    {
+      "id": "id-frest-05",
+      "scene": "restaurant",
+      "text": "Tambah nasi putih satu porsi, ya.",
+      "ja": "白いご飯を1人前追加してください。",
+      "textbook": "Tolong tambahkan satu porsi nasi putih.",
+      "pronunciationTip": "タンバ ナシ プティ サトゥ ポルシ ヤ",
+      "nuance": "インドネシア料理のおかずはご飯と相性抜群！赤米なら nasi merah（ナシ メラ）。",
+      "casual": 1,
+      "alt": [
+        "Nasinya setengah aja, ya. (ご飯は半分だけでお願いします)",
+        "Tambah kerupuk satu, ya. (えびせん・クルプックを1つ追加で)"
+      ]
+    },
+    {
+      "id": "id-frest-06",
+      "scene": "restaurant",
+      "text": "Boleh minta piring kecil?",
+      "ja": "取り皿をもらえますか？",
+      "textbook": "Bolehkah saya meminta piring kecil tambahan?",
+      "pronunciationTip": "ボレー ミンタ ピリン クチル？",
+      "nuance": "料理をシェアするときに大活躍。スプーンとフォークなら sendok dan garpu（センドック ダン ガルプ）。",
+      "casual": 1,
+      "alt": [
+        "Minta sendok sama garpu, ya. (スプーンとフォークをください)",
+        "Minta tisu dong. (ティッシュもらえますか？)"
+      ]
+    },
+    {
+      "id": "id-frest-07",
+      "scene": "restaurant",
+      "text": "Ini isinya apa aja?",
+      "ja": "これには何が入っていますか？",
+      "textbook": "Apa saja bahan yang ada di dalam hidangan ini?",
+      "pronunciationTip": "イニ イシニャ アパ アジャ？",
+      "nuance": "メニュー名がインドネシア語だけで中身がイメージできないときに気軽に聞ける万能表現。",
+      "casual": 2,
+      "alt": [
+        "Ini pakai daging apa? (これは何のお肉を使っていますか？)",
+        "Ini pedas banget nggak? (これすごく辛いですか？)"
+      ]
+    },
+    {
+      "id": "id-frest-08",
+      "scene": "restaurant",
+      "text": "Sebentar ya, masih lihat-lihat menu.",
+      "ja": "ちょっと待ってください、まだメニューを見ています。",
+      "textbook": "Mohon tunggu sebentar, kami masih melihat menu.",
+      "pronunciationTip": "スブンタル ヤ、マシ リハッリハッ メヌ",
+      "nuance": "注文を取りに来た店員さんに、笑顔で「もう少し悩ませてね」と伝える柔らかい一言。",
+      "casual": 2,
+      "alt": [
+        "Nanti saya panggil kalau sudah siap. (決まったら呼びますね)",
+        "Mas / Mbak, mau pesan! (すみません、注文お願いします！)"
+      ]
+    },
+    {
+      "id": "id-frest-09",
+      "scene": "restaurant",
+      "text": "Minta menu yang ada gambarnya, boleh?",
+      "ja": "写真付きのメニューをいただいてもいいですか？",
+      "textbook": "Apakah ada buku menu yang bergambar?",
+      "pronunciationTip": "ミンタ メヌ ヤン アダ ガンバルニャ、ボレー？",
+      "nuance": "ローカルレストランで料理の見た目を確認したいときに便利。",
+      "casual": 1,
+      "alt": [
+        "Ada menu bahasa Inggris? (英語のメニューはありますか？)",
+        "Ada menu bahasa Jepang? (日本語のメニューはありますか？)"
+      ]
+    },
+    {
+      "id": "id-frest-10",
+      "scene": "restaurant",
+      "text": "Permisi, pesanan saya belum datang.",
+      "ja": "すみません、注文した料理がまだ来ていません。",
+      "textbook": "Permisi, makanan yang saya pesan belum diantar.",
+      "pronunciationTip": "プルミシ、プサナン サヤ ブルム ダタン",
+      "nuance": "ゆったりペースのバリ島のレストランなどで、優しく進み具合を確認したいときに役立つ。",
+      "casual": 1,
+      "alt": [
+        "Masih lama nggak, ya? (まだ少しかかりますか？)",
+        "Yang ini udah dipesan tadi. (これさっき注文しました)"
+      ]
+    },
+    {
+      "id": "id-fdiner-01",
+      "scene": "diner",
+      "text": "Nasi goreng ayam satu, pakai telur mata sapi.",
+      "ja": "鶏肉ナシゴレンを1つ、目玉焼きのせでお願いします。",
+      "textbook": "Saya pesan satu nasi goreng ayam dengan telur mata sapi.",
+      "pronunciationTip": "ナシ ゴレン アヤム サトゥ、パカイ トゥルル マタ サピ",
+      "nuance": "インドネシア食堂の絶対王道！telur mata sapi（直訳：牛の目の卵＝目玉焼き）を混ぜて食べると最高。",
+      "casual": 1,
+      "alt": [
+        "Nasi goreng seafood satu, ya. (シーフードナシゴレンを1つ)",
+        "Telurnya setengah matang, ya. (目玉焼きは半熟でお願いします)"
+      ]
+    },
+    {
+      "id": "id-fdiner-02",
+      "scene": "diner",
+      "text": "Saya mau nasi campur, pakai ini sama ini.",
+      "ja": "ナシチャンプルをください、これとこれを乗せて。",
+      "textbook": "Saya ingin memesan nasi campur dengan lauk ini dan ini.",
+      "pronunciationTip": "サヤ マウ ナシ チャンプル、パカイ イニ サマ イニ",
+      "nuance": "ワルン（大衆食堂）の醍醐味！ガラスケースに並ぶおかずを指さしながら自分だけの1皿を作る最高の体験。",
+      "casual": 2,
+      "alt": [
+        "Mau ayam suwir sama tempe orek. (裂き鶏と甘辛テンペを乗せて)",
+        "Pakai sayur ini juga, ya. (この野菜のおかずも乗せてください)"
+      ]
+    },
+    {
+      "id": "id-fdiner-03",
+      "scene": "diner",
+      "text": "Mie goreng satu, jangan terlalu pedas ya.",
+      "ja": "ミーゴレンを1つ、辛すぎないようにしてください。",
+      "textbook": "Saya pesan satu mie goreng, tolong jangan terlalu pedas.",
+      "pronunciationTip": "ミー ゴレン サトゥ、ジャンガン トゥルラル プダス ヤ",
+      "nuance": "甘辛いケチャップマニスが香るインドネシア焼きそば。ワルンでもレストランでも外れない定番。",
+      "casual": 1,
+      "alt": [
+        "Mie kuah satu, ya. (汁あり麺を1つ)",
+        "Soto ayam satu mangkok. (鶏肉スープのソトアヤムを1杯)"
+      ]
+    },
+    {
+      "id": "id-fdiner-04",
+      "scene": "diner",
+      "text": "Sambalnya dipisah aja, ya.",
+      "ja": "サンバル（辛味ソース）は別添えでお願いします。",
+      "textbook": "Tolong sambalnya dipisahkan saja.",
+      "pronunciationTip": "サンバルニャ ディピサ アジャ ヤ（pisah＝分ける）",
+      "nuance": "バリ名物の生サンバル（sambal matah）は絶品だけど激辛なことも！別添えにして少しずつ試すのがプロ流。",
+      "casual": 2,
+      "alt": [
+        "Pakai sambal matah sedikit aja. (サンバルマタを少しだけで)",
+        "Minta sambal lagi, ya. (サンバルおかわりください)"
+      ]
+    },
+    {
+      "id": "id-fdiner-05",
+      "scene": "diner",
+      "text": "Gado-gado satu, bumbunya nggak pedas ya.",
+      "ja": "ガドガドを1つ、ソースは辛くないのでお願いします。",
+      "textbook": "Saya pesan satu gado-gado dengan bumbu tidak pedas.",
+      "pronunciationTip": "ガドガド サトゥ、ブンブニャ ンガッ プダス ヤ",
+      "nuance": "温野菜やテンペ、ゆで卵に濃厚なピーナッツソースをかけた名物サラダ。ヘルシーで満足感たっぷり。",
+      "casual": 2,
+      "alt": [
+        "Bumbu kacangnya dipisah bisa? (ピーナッツソース別添えにできますか？)",
+        "Tanpa lontong, ya. (ちまきご飯抜きで)"
+      ]
+    },
+    {
+      "id": "id-fdiner-06",
+      "scene": "diner",
+      "text": "Babi guling spesial satu porsi!",
+      "ja": "バビグリン・スペシャルを1人前！",
+      "textbook": "Saya pesan satu porsi babi guling spesial.",
+      "pronunciationTip": "バビ グリン スペシアル サトゥ ポルシ！",
+      "nuance": "バリ島名物の豚の丸焼き定食！パリパリの皮（kulit）とスパイス香る豚肉、ラワールが1皿に詰まった逸品。",
+      "casual": 1,
+      "alt": [
+        "Tambah kulit babi yang renyah! (パリパリの豚皮を追加で！)",
+        "Tanpa jeroan, ya. (内臓系は抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "id-fdiner-07",
+      "scene": "diner",
+      "text": "Ada kecap manis?",
+      "ja": "ケチャップマニス（甘い醤油）はありますか？",
+      "textbook": "Apakah ada kecap manis di sini?",
+      "pronunciationTip": "アダ ケチャップ マニス？",
+      "nuance": "インドネシアの食卓に欠かせないトロッと甘い醤油。ナシゴレンやソトアヤムに少し足すとコクが増す。",
+      "casual": 1,
+      "alt": [
+        "Minta jeruk nipis dong. (ライムをもらえますか？)",
+        "Ada saus sambal? (チリソースはありますか？)"
+      ]
+    },
+    {
+      "id": "id-fdiner-08",
+      "scene": "diner",
+      "text": "Ayam bakarnya paha atau dada?",
+      "ja": "焼き鳥（アヤムバカール）はモモ肉ですか、ムネ肉ですか？",
+      "textbook": "Untuk ayam bakarnya, apakah bagian paha atau dada?",
+      "pronunciationTip": "アヤム バカルニャ パハ アタウ ダダ？（paha＝モモ、dada＝ムネ）",
+      "nuance": "ローカル食堂でジューシーなモモ肉（paha）を指定できると一気に通っぽい！",
+      "casual": 1,
+      "alt": [
+        "Saya mau bagian paha, ya. (モモ肉の方でお願いします)",
+        "Ayam gorengnya satu. (揚げ鶏を1つください)"
+      ]
+    },
+    {
+      "id": "id-fdiner-09",
+      "scene": "diner",
+      "text": "Jus alpukat satu, pakai cokelat ya.",
+      "ja": "アボカドジュースを1つ、チョコソースかけでお願いします。",
+      "textbook": "Saya pesan satu jus alpukat dengan susu cokelat.",
+      "pronunciationTip": "ジュス アルプカット サトゥ、パカイ チョクラット ヤ",
+      "nuance": "インドネシアの食堂やカフェの定番！濃厚アボカドにチョコソースを垂らす驚きの美味しさ。",
+      "casual": 1,
+      "alt": [
+        "Jus mangga tanpa gula satu. (砂糖なしのマンゴージュースを1つ)",
+        "Es jeruk satu, ya. (生搾りオレンジジュースを1つ)"
+      ]
+    },
+    {
+      "id": "id-fdiner-10",
+      "scene": "diner",
+      "text": "Tempat cuci tangannya di mana, ya?",
+      "ja": "手を洗う場所はどこですか？",
+      "textbook": "Di manakah letak tempat cuci tangan?",
+      "pronunciationTip": "トゥンパット チュチ タンガンニャ ディ マナ ヤ？",
+      "nuance": "ワルンでは右手で直接食べることも多く、店内に専用の手洗い場（wastafel）があるのがインドネシア流。",
+      "casual": 1,
+      "alt": [
+        "Toiletnya di sebelah mana? (トイレはどちらですか？)",
+        "Boleh minta kobokan? (フィンガーボウルをもらえますか？)"
+      ]
+    },
+    {
+      "id": "id-fstreet-01",
+      "scene": "street",
+      "text": "Tidak pedas sama sekali, ya.",
+      "ja": "全く辛くしないでください。",
+      "textbook": "Tolong dibuat tidak pedas sama sekali.",
+      "pronunciationTip": "ティダッ プダス サマ スカリ ヤ（口語では Nggak pedas sama sekali）",
+      "nuance": "インドネシアのサンバルは強烈なので、辛いのが苦手な人は「全く（sama sekali）」を付けてしっかり伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Nggak usah pakai cabe, ya. (唐辛子は入れなくていいです)",
+        "Sedikit pedas aja, ya. (ピリ辛くらいでお願いします)"
+      ]
+    },
+    {
+      "id": "id-fstreet-02",
+      "scene": "street",
+      "text": "Sate ayam sepuluh tusuk, ya!",
+      "ja": "サテアヤム（鶏串焼き）を10本ください！",
+      "textbook": "Saya pesan sepuluh tusuk sate ayam.",
+      "pronunciationTip": "サテ アヤム スプル トゥスック ヤ（tusuk＝串の数え方）",
+      "nuance": "炭火で香ばしく焼いた鶏串に濃厚ピーナッツソース！バリ名物のつくね串なら sate lilit（サテ リリット）。",
+      "casual": 1,
+      "alt": [
+        "Sate lilit lima tusuk, ya. (バリ名物サテリリットを5本)",
+        "Pakai lontong satu. (ちまきご飯も1つ付けて)"
+      ]
+    },
+    {
+      "id": "id-fstreet-03",
+      "scene": "street",
+      "text": "Ini harganya berapa?",
+      "ja": "これ、いくらですか？",
+      "textbook": "Berapa harga makanan ini?",
+      "pronunciationTip": "イニ ハルガニャ ブラパ？",
+      "nuance": "屋台（カキリマ）や市場で値段を聞く基本フレーズ。すごく短く「Berapa?（いくら？）」でも通じる。",
+      "casual": 1,
+      "alt": [
+        "Satu porsi berapa? (1人前いくらですか？)",
+        "Totalnya jadi berapa? (全部でいくらになりますか？)"
+      ]
+    },
+    {
+      "id": "id-fstreet-04",
+      "scene": "street",
+      "text": "Bungkus, ya!",
+      "ja": "持ち帰りで包んでください！",
+      "textbook": "Tolong dibungkus untuk dibawa pulang.",
+      "pronunciationTip": "ブンクス ヤ！（インドネシアで超便利な1語テイクアウト表現）",
+      "nuance": "屋台でもワルンでも「Bungkus!（ブンクス！）」のひと言で、ワックスペーパーに手際よく包んでくれる。",
+      "casual": 2,
+      "alt": [
+        "Dibungkus dua porsi, ya. (2人前を持ち帰りで)",
+        "Kuahnya dipisah, ya. (スープは別袋にしてください)"
+      ]
+    },
+    {
+      "id": "id-fstreet-05",
+      "scene": "street",
+      "text": "Boleh coba sedikit?",
+      "ja": "少し試食してもいいですか？",
+      "textbook": "Apakah saya boleh mencicipi sedikit?",
+      "pronunciationTip": "ボレー チョバ スディキット？",
+      "nuance": "市場のフルーツ屋やローカルお菓子（jajan pasar）の屋台で気軽に味見をお願いできる一言。",
+      "casual": 1,
+      "alt": [
+        "Ini manis nggak? (これ甘いですか？)",
+        "Ini namanya apa? (これは何という名前ですか？)"
+      ]
+    },
+    {
+      "id": "id-fstreet-06",
+      "scene": "street",
+      "text": "Es kelapa muda satu, ya!",
+      "ja": "フレッシュココナッツを1つください！",
+      "textbook": "Saya pesan satu es kelapa muda.",
+      "pronunciationTip": "エス クラパ ムダ サトゥ ヤ",
+      "nuance": "暑い日の水分補給に最強！丸ごとココナッツにストローを刺して飲む爽やかさは格別。シロップ抜きなら tanpa sirup。",
+      "casual": 1,
+      "alt": [
+        "Kelapa muda murni, tanpa gula ya. (砂糖なし純粋なココナッツで)",
+        "Daging kelapanya dikerok, ya. (中の果肉も削ってください)"
+      ]
+    },
+    {
+      "id": "id-fstreet-07",
+      "scene": "street",
+      "text": "Martabak manis cokelat keju satu!",
+      "ja": "チョコ＆チーズの甘いマルタバを1つ！",
+      "textbook": "Saya pesan satu martabak manis isi cokelat dan keju.",
+      "pronunciationTip": "マルタバ マニス チョクラット ケジュ サトゥ！",
+      "nuance": "夜の屋台スイーツの王者！分厚いパンケーキ生地にバター・チョコ・チーズ・練乳を挟んだ背徳の美味さ。",
+      "casual": 1,
+      "alt": [
+        "Setengah porsi aja bisa? (ハーフサイズにできますか？)",
+        "Susunya sedikit aja, ya. (練乳は少なめでお願いします)"
+      ]
+    },
+    {
+      "id": "id-fstreet-08",
+      "scene": "street",
+      "text": "Bakso satu mangkok, pakai mie kuning.",
+      "ja": "バクソ（肉団子スープ）を1杯、黄色い麺入りで。",
+      "textbook": "Saya pesan satu mangkuk bakso dengan mie kuning.",
+      "pronunciationTip": "バクソ サトゥ マンコック、パカイ ミー クニン",
+      "nuance": "インドネシアの屋台で定番の肉団子スープ。春雨なら bihun（ビフン）、両方混ぜるなら campur（チャンプル）。",
+      "casual": 1,
+      "alt": [
+        "Tanpa mie, bakso aja. (麺なしで肉団子だけで)",
+        "Pakai bawang goreng banyak, ya. (フライドオニオン多めで！)"
+      ]
+    },
+    {
+      "id": "id-fstreet-09",
+      "scene": "street",
+      "text": "Yang baru matang, ya!",
+      "ja": "できたての熱々でお願いします！",
+      "textbook": "Tolong berikan yang baru saja matang.",
+      "pronunciationTip": "ヤン バル マタン ヤ！",
+      "nuance": "揚げバナナ（pisang goreng）や揚げ豆腐（tahu isi）など屋台の揚げ物（gorengan）を買うときに最高の一言。",
+      "casual": 2,
+      "alt": [
+        "Pisang gorengnya tiga, ya. (揚げバナナを3つください)",
+        "Masih panas? (まだ熱々ですか？)"
+      ]
+    },
+    {
+      "id": "id-fstreet-10",
+      "scene": "street",
+      "text": "Tolong dikupas dan dipotong, ya.",
+      "ja": "皮をむいてカットしてもらえますか？",
+      "textbook": "Bisakah tolong dikupas dan dipotong-potong?",
+      "pronunciationTip": "トロン ディクパス ダン ディポトン ヤ",
+      "nuance": "市場でマンゴーやパパイヤ、スネークフルーツ（salak）を買ったときにその場で食べやすくしてもらえる。",
+      "casual": 1,
+      "alt": [
+        "Beli setengah kilo aja. (500グラムだけください)",
+        "Pilih yang manis, ya! (甘いやつを選んでくださいね！)"
+      ]
+    },
+    {
+      "id": "id-fbar-01",
+      "scene": "bar",
+      "text": "Bir Bintang dingin satu botol besar, ya!",
+      "ja": "キンキンに冷えたビンタンビールの大瓶を1本！",
+      "textbook": "Saya pesan satu botol besar bir Bintang yang dingin.",
+      "pronunciationTip": "ビル ビンタン ディンギン サトゥ ボトル ブサル ヤ！",
+      "nuance": "バリ島といえばビンタンビール！レモン味の軽いビンタンラドラーなら Bintang Radler。",
+      "casual": 1,
+      "alt": [
+        "Bintang botol kecil dua, ya. (ビンタン小瓶を2本)",
+        "Ada bir draft? (生ビールはありますか？)"
+      ]
+    },
+    {
+      "id": "id-fbar-02",
+      "scene": "bar",
+      "text": "Bersulang!",
+      "ja": "乾杯！",
+      "textbook": "Mari kita bersulang!",
+      "pronunciationTip": "ブルスラン！（バリのバーでは英語の Cheers! もよく使われる）",
+      "nuance": "インドネシア語の正式な乾杯フレーズ。ビーチクラブのサンセットでグラスを合わせるときに素敵。",
+      "casual": 2,
+      "alt": [
+        "Cheers! (乾杯！・バリのバー定番)",
+        "Selamat menikmati! (楽しんで！召し上がれ！)"
+      ]
+    },
+    {
+      "id": "id-fbar-03",
+      "scene": "bar",
+      "text": "Ada koktail yang pakai arak Bali?",
+      "ja": "バリのアラック（蒸留酒）を使ったカクテルはありますか？",
+      "textbook": "Apakah ada koktail yang menggunakan arak Bali?",
+      "pronunciationTip": "アダ コクタイル ヤン パカイ アラック バリ？",
+      "nuance": "バリ島の伝統蒸留酒「アラック」にライムやハチミツを合わせたカクテル（Arak Attack等）は必飲！",
+      "casual": 1,
+      "alt": [
+        "Minta koktail yang segar, ya. (爽やかなカクテルをお願いします)",
+        "Ada mocktail? (ノンアルコールカクテルはありますか？)"
+      ]
+    },
+    {
+      "id": "id-fbar-04",
+      "scene": "bar",
+      "text": "Ada happy hour hari ini?",
+      "ja": "今日はハッピーアワーをやっていますか？",
+      "textbook": "Apakah hari ini ada promo happy hour?",
+      "pronunciationTip": "アダ ハッピーアワー ハリ イニ？",
+      "nuance": "スミニャックやチャングーのビーチバーは夕方17〜19時頃に2杯で1杯分のプロモをやっていることが多い！",
+      "casual": 1,
+      "alt": [
+        "Promo minumannya sampai jam berapa? (ドリンク割引は何時までですか？)",
+        "Beli satu gratis satu? (1杯買うと1杯無料ですか？)"
+      ]
+    },
+    {
+      "id": "id-fbar-05",
+      "scene": "bar",
+      "text": "Boleh tambah satu lagi yang sama?",
+      "ja": "同じものをもう1杯おかわりできますか？",
+      "textbook": "Boleh saya pesan satu gelas lagi yang sama?",
+      "pronunciationTip": "ボレー タンバ サトゥ ラギ ヤン サマ？",
+      "nuance": "バーでもワルンでもスマートに使えるおかわり表現。",
+      "casual": 1,
+      "alt": [
+        "Satu botol lagi, ya! (もう1本お願いします！)",
+        "Minta gelas dingin, ya. (冷やしたグラスをください)"
+      ]
+    },
+    {
+      "id": "id-fbar-06",
+      "scene": "bar",
+      "text": "Ada camilan yang cocok sama bir?",
+      "ja": "ビールに合うおつまみはありますか？",
+      "textbook": "Apakah ada makanan ringan yang cocok dengan bir?",
+      "pronunciationTip": "アダ チャミラン ヤン チョチョック サマ ビル？（camilan＝おつまみ・軽食）",
+      "nuance": "ピーナッツ（kacang）や揚げテンペ（tempe goreng）、カラマリなど、ビールが進む一皿を聞ける。",
+      "casual": 1,
+      "alt": [
+        "Kentang goreng satu porsi, ya. (フライドポテトを1皿)",
+        "Kacang goreng satu. (揚げピーナッツを1皿)"
+      ]
+    },
+    {
+      "id": "id-fbar-07",
+      "scene": "bar",
+      "text": "Saya nggak minum alkohol.",
+      "ja": "私はお酒を飲まないんです。",
+      "textbook": "Saya tidak mengonsumsi minuman beralkohol.",
+      "pronunciationTip": "サヤ ンガッ ミヌム アルコホル",
+      "nuance": "イスラム教徒が多いインドネシアではノンアルコール派もごく普通。フレッシュジュースやモクテルが充実している。",
+      "casual": 1,
+      "alt": [
+        "Minta minuman non-alkohol, ya. (ノンアルコールドリンクをお願いします)",
+        "Bintang Zero ada? (ノンアルコールのビンタンゼロはありますか？)"
+      ]
+    },
+    {
+      "id": "id-fbar-08",
+      "scene": "bar",
+      "text": "Bayarnya nanti aja sekalian, ya.",
+      "ja": "お会計は後でまとめてお願いします。",
+      "textbook": "Pembayarannya nanti saja sekalian di akhir.",
+      "pronunciationTip": "バヤルニャ ナンティ アジャ スカリアン ヤ",
+      "nuance": "ビーチクラブやバーでタブを開いておきたいときの自然な表現。",
+      "casual": 2,
+      "alt": [
+        "Buka tab dulu, ya. (タブを開けておいてください)",
+        "Saya bayar sekarang aja. (今すぐ払います)"
+      ]
+    },
+    {
+      "id": "id-fbar-09",
+      "scene": "bar",
+      "text": "Ada minimum spend di sini?",
+      "ja": "ここはミニマムスペンド（最低注文金額）がありますか？",
+      "textbook": "Apakah ada batas minimum pemesanan di sini?",
+      "pronunciationTip": "アダ ミニマム スペンド ディ シニ？",
+      "nuance": "バリのビーチクラブのデイベッド席などは最低利用金額が設定されていることが多いので事前確認がスマート！",
+      "casual": 1,
+      "alt": [
+        "Daybed ini berapa minimum spend-nya? (このデイベッドの最低利用額はいくらですか？)",
+        "Kalau duduk di bar gratis? (バー席なら最低額なしですか？)"
+      ]
+    },
+    {
+      "id": "id-fbar-10",
+      "scene": "bar",
+      "text": "Last order jam berapa, ya?",
+      "ja": "ラストオーダーは何時ですか？",
+      "textbook": "Pemesanan terakhir pukul berapa?",
+      "pronunciationTip": "ラストオーダー ジャム ブラパ ヤ？",
+      "nuance": "バーやレストランで閉店時間をスマートに確認する一言。",
+      "casual": 1,
+      "alt": [
+        "Tutup jam berapa? (何時に閉まりますか？)",
+        "Dapurnya masih buka? (キッチンはまだ開いていますか？)"
+      ]
+    },
+    {
+      "id": "id-fdiet-01",
+      "scene": "dietary",
+      "text": "Saya alergi kacang.",
+      "ja": "私はナッツ（ピーナッツ）アレルギーです。",
+      "textbook": "Saya memiliki alergi terhadap kacang.",
+      "pronunciationTip": "サヤ アレルギ カチャン（kacang＝豆・ピーナッツ）",
+      "nuance": "インドネシア料理はサテやガドガドにピーナッツソースが多用されるので、アレルギーがある人は最優先で伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Tanpa bumbu kacang, ya. (ピーナッツソース抜きでお願いします)",
+        "Ini ada kacangnya nggak? (これにナッツは入っていますか？)"
+      ]
+    },
+    {
+      "id": "id-fdiet-02",
+      "scene": "dietary",
+      "text": "Saya alergi udang dan seafood.",
+      "ja": "エビとシーフードのアレルギーがあります。",
+      "textbook": "Saya alergi terhadap udang dan makanan laut.",
+      "pronunciationTip": "サヤ アレルギ ウダン ダン シーフード",
+      "nuance": "ナシゴレンやサンバルには発酵エビペースト（terasi）が隠し味に入ることが多いので要確認！",
+      "casual": 1,
+      "alt": [
+        "Tanpa terasi, ya. (エビペースト・トラシ抜きでお願いします)",
+        "Ini pakai udang nggak? (これにエビは使っていますか？)"
+      ]
+    },
+    {
+      "id": "id-fdiet-03",
+      "scene": "dietary",
+      "text": "Ini halal nggak?",
+      "ja": "これはハラールですか？",
+      "textbook": "Apakah makanan ini halal?",
+      "pronunciationTip": "イニ ハラル ンガッ？",
+      "nuance": "ヒンドゥー教徒が多いバリ島では豚肉料理も多いので、イスラム圏の同行者がいるときに必須の確認フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Tidak mengandung babi, ya? (豚肉は含まれていませんよね？)",
+        "Saya tidak makan daging babi. (私は豚肉を食べません)"
+      ]
+    },
+    {
+      "id": "id-fdiet-04",
+      "scene": "dietary",
+      "text": "Saya vegetarian, ada menu tanpa daging?",
+      "ja": "ベジタリアンなのですが、お肉なしのメニューはありますか？",
+      "textbook": "Saya seorang vegetarian, apakah ada menu tanpa daging?",
+      "pronunciationTip": "サヤ ヴェジタリアン、アダ メヌ タンパ ダギン？",
+      "nuance": "バリ島（特にウブド）は世界有数のベジタリアン＆ヴィーガン天国！テンペや豆腐料理が絶品。",
+      "casual": 1,
+      "alt": [
+        "Ada menu vegan? (ヴィーガンメニューはありますか？)",
+        "Dagingnya bisa diganti tahu atau tempe? (お肉を豆腐かテンペに変えられますか？)"
+      ]
+    },
+    {
+      "id": "id-fdiet-05",
+      "scene": "dietary",
+      "text": "Tanpa micin, ya.",
+      "ja": "化学調味料（MSG）なしでお願いします。",
+      "textbook": "Tolong dimasak tanpa penyedap rasa (MSG).",
+      "pronunciationTip": "タンパ ミチン ヤ（micin＝味の素・MSGの通称）",
+      "nuance": "ワルンや屋台で化学調味料を控えたいときにインドネシア人がそのまま使う超実用ワード。",
+      "casual": 2,
+      "alt": [
+        "Nggak usah pakai MSG, ya. (MSGは入れなくて大丈夫です)",
+        "Jangan terlalu asin, ya. (塩辛すぎないようにしてください)"
+      ]
+    },
+    {
+      "id": "id-fdiet-06",
+      "scene": "dietary",
+      "text": "Tanpa daun ketumbar, ya.",
+      "ja": "パクチーは抜きでお願いします。",
+      "textbook": "Tolong tanpa daun ketumbar.",
+      "pronunciationTip": "タンパ ダウン クトゥンバル ヤ",
+      "nuance": "パクチーが苦手なときのひとこと。ネギ抜きなら Tanpa daun bawang（タンパ ダウン バワン）。",
+      "casual": 1,
+      "alt": [
+        "Tanpa bawang merah, ya. (赤玉ねぎ抜きで)",
+        "Tanpa daun bawang, ya. (ネギ抜きで)"
+      ]
+    },
+    {
+      "id": "id-fdiet-07",
+      "scene": "dietary",
+      "text": "Ada pilihan gluten-free?",
+      "ja": "グルテンフリーの選択肢はありますか？",
+      "textbook": "Apakah tersedia pilihan makanan bebas gluten?",
+      "pronunciationTip": "アダ ピリハン グルテンフリー？",
+      "nuance": "バリ島のカフェやレストランではメニューにGF表記があることも多く、店員さんもよく理解している。",
+      "casual": 1,
+      "alt": [
+        "Ini pakai tepung terigu nggak? (これに小麦粉は使っていますか？)",
+        "Saya alergi gluten. (グルテンアレルギーです)"
+      ]
+    },
+    {
+      "id": "id-fdiet-08",
+      "scene": "dietary",
+      "text": "Ini pakai susu atau mentega nggak?",
+      "ja": "これに牛乳やバターは使っていますか？",
+      "textbook": "Apakah hidangan ini mengandung susu atau mentega?",
+      "pronunciationTip": "イニ パカイ スス アタウ ムンテガ ンガッ？",
+      "nuance": "乳製品アレルギーやヴィーガンの人が確認するときに役立つフレーズ。ココナッツミルク（santan）とは区別される。",
+      "casual": 1,
+      "alt": [
+        "Saya alergi produk susu. (乳製品アレルギーです)",
+        "Pakai santan boleh. (ココナッツミルクなら大丈夫です)"
+      ]
+    },
+    {
+      "id": "id-fdiet-09",
+      "scene": "dietary",
+      "text": "Saya nggak makan jeroan.",
+      "ja": "モツ（内臓系）は食べられないんです。",
+      "textbook": "Saya tidak makan bagian jeroan.",
+      "pronunciationTip": "サヤ ンガッ マカン ジュロアン",
+      "nuance": "ソトやバビグリンにはレバーやモツが入ることがあるので、苦手な人は先に伝えると安心。",
+      "casual": 2,
+      "alt": [
+        "Daging aja, tanpa jeroan. (お肉だけで、内臓は抜きで)",
+        "Tanpa kulit ayam, ya. (鶏皮抜きで)"
+      ]
+    },
+    {
+      "id": "id-fdiet-10",
+      "scene": "dietary",
+      "text": "Sausnya dipisah aja, boleh?",
+      "ja": "ソースは別添えにしてもらえますか？",
+      "textbook": "Bolehkah sausnya disajikan terpisah?",
+      "pronunciationTip": "サウスニャ ディピサ アジャ、ボレー？",
+      "nuance": "辛いタレや甘いソースを自分で調整したいときの便利なカスタム表現。",
+      "casual": 1,
+      "alt": [
+        "Jangan disiram sausnya, ya. (ソースはかけないでください)",
+        "Sausnya sedikit aja. (ソース少なめで)"
+      ]
+    },
+    {
+      "id": "id-ftaste-01",
+      "scene": "taste",
+      "text": "Enak banget!",
+      "ja": "めっちゃ美味しい！",
+      "textbook": "Makanan ini sangat lezat!",
+      "pronunciationTip": "エナック バンゲット！（banget＝すごく・超）",
+      "nuance": "インドネシアで一番通じて一番喜ばれる絶賛フレーズ！ワルンのおばちゃんに言うと最高の笑顔が返ってくる。",
+      "casual": 2,
+      "alt": [
+        "Enak sekali! (とても美味しいです・丁寧)",
+        "Gila, ini enak banget! (ヤバい、これ超うまい！)"
+      ]
+    },
+    {
+      "id": "id-ftaste-02",
+      "scene": "taste",
+      "text": "Mantap jiwa!",
+      "ja": "最高すぎる！たまらない！",
+      "textbook": "Luar biasa enak!",
+      "pronunciationTip": "マンタップ ジーワ！（Mantap単体でも「最高！」）",
+      "nuance": "期待をはるかに超える美味しさに出会ったときのテンション高めなネイティブ表現。",
+      "casual": 3,
+      "alt": [
+        "Mantap banget! (めっちゃ最高！)",
+        "Juara banget rasanya! (チャンピオン級の美味さ！)"
+      ]
+    },
+    {
+      "id": "id-ftaste-03",
+      "scene": "taste",
+      "text": "Gurih banget!",
+      "ja": "旨味がすごくてコクがある！",
+      "textbook": "Rasanya sangat gurih dan nikmat.",
+      "pronunciationTip": "グリー バンゲット！（gurih＝旨味がある・香ばしい）",
+      "nuance": "ココナッツミルクやスパイス、出汁が効いたインドネシア料理を褒めるときの最重要グルメ単語！",
+      "casual": 2,
+      "alt": [
+        "Bumbunya meresap banget! (スパイスがしっかり染み込んでる！)",
+        "Rasanya kaya rempah! (スパイスの風味が豊か！)"
+      ]
+    },
+    {
+      "id": "id-ftaste-04",
+      "scene": "taste",
+      "text": "Pedasnya pas banget!",
+      "ja": "ちょうどいい辛さ！",
+      "textbook": "Tingkat kepedasannya sangat pas.",
+      "pronunciationTip": "プダスニャ パス バンゲット！（pas＝ぴったり・ちょうどいい）",
+      "nuance": "サンバルやナシゴレンが絶妙な旨辛だったときにぴったり。甘さなら Manisnya pas banget!。",
+      "casual": 2,
+      "alt": [
+        "Manisnya pas, nggak bikin eneg. (甘さがちょうどよくてくどくない)",
+        "Rasanya pas banget di lidah! (口にぴったり合う味！)"
+      ]
+    },
+    {
+      "id": "id-ftaste-05",
+      "scene": "taste",
+      "text": "Renyah banget, kriuk-kriuk!",
+      "ja": "サックサクでカリッカリ！",
+      "textbook": "Teksturnya sangat renyah.",
+      "pronunciationTip": "ルニャ バンゲット、クリウック クリウック！",
+      "nuance": "バビグリンのパリパリの皮や、揚げテンペ、クルプック（えびせん）を食べたときの楽しい擬音表現。",
+      "casual": 3,
+      "alt": [
+        "Kulitnya garing banget! (皮がパリッパリ！)",
+        "Luarnya garing, dalamnya lembut! (外はカリッと中はふわっと！)"
+      ]
+    },
+    {
+      "id": "id-ftaste-06",
+      "scene": "taste",
+      "text": "Dagingnya empuk banget!",
+      "ja": "お肉がすごく柔らかい！",
+      "textbook": "Dagingnya sangat empuk dan lembut.",
+      "pronunciationTip": "ダギンニャ ンプック バンゲット！（empuk＝柔らかい）",
+      "nuance": "じっくり煮込んだ牛肉のルンダン（rendang）やサテを食べたときに使える自然な感想。",
+      "casual": 2,
+      "alt": [
+        "Lumer di mulut! (口の中でとろける！)",
+        "Juicy banget! (すごくジューシー！)"
+      ]
+    },
+    {
+      "id": "id-ftaste-07",
+      "scene": "taste",
+      "text": "Wangi banget aromanya!",
+      "ja": "すっごくいい香り！",
+      "textbook": "Aroma masakan ini sangat harum.",
+      "pronunciationTip": "ワンギ バンゲット アロマニャ！",
+      "nuance": "炭火焼きのサテや、バナナの葉で包んだペペス、淹れたてのバリコーヒーの香りに思わず出る一言。",
+      "casual": 2,
+      "alt": [
+        "Harum banget bau rempahnya! (スパイスの香りがたまらない！)",
+        "Wangi kopinya enak banget. (コーヒーの香りがすごくいい)"
+      ]
+    },
+    {
+      "id": "id-ftaste-08",
+      "scene": "taste",
+      "text": "Segar banget!",
+      "ja": "すごく爽やか！（新鮮！）",
+      "textbook": "Rasanya sangat segar.",
+      "pronunciationTip": "スガル バンゲット！",
+      "nuance": "ライムを絞ったソトアヤム、フレッシュココナッツ、獲れたてジンバランのシーフードにも使える万能語。",
+      "casual": 2,
+      "alt": [
+        "Ikannya segar banget! (お魚がすごく新鮮！)",
+        "Adem banget di tenggorokan! (喉ごしが爽やかで気持ちいい！)"
+      ]
+    },
+    {
+      "id": "id-ftaste-09",
+      "scene": "taste",
+      "text": "Bikin nagih banget!",
+      "ja": "めっちゃ病みつきになる！",
+      "textbook": "Rasanya membuat ketagihan.",
+      "pronunciationTip": "ビキン ナギ バンゲット！（nagih＝病みつきになる・クセになる）",
+      "nuance": "サンバルマタやナシゴレンなど、食べ始めたら止まらない美味しさを表すネイティブ定番フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Nggak bisa berhenti makan! (食べる手が止まらない！)",
+        "Pasti balik lagi ke sini! (絶対またここに来る！)"
+      ]
+    },
+    {
+      "id": "id-ftaste-10",
+      "scene": "taste",
+      "text": "Kenyang banget! Semua makanannya enak.",
+      "ja": "お腹いっぱいです！どの料理も全部美味しかった。",
+      "textbook": "Saya sudah sangat kenyang, semua makanannya sangat lezat.",
+      "pronunciationTip": "クニャン バンゲット！スムア マカナンニャ エナック",
+      "nuance": "食後の大満足を伝える温かい表現。",
+      "casual": 2,
+      "alt": [
+        "Perutku penuh banget! (お腹パンパン！)",
+        "Puas banget makan di sini! (ここで食べて大満足！)"
+      ]
+    },
+    {
+      "id": "id-fcheck-01",
+      "scene": "checkout",
+      "text": "Mas / Mbak, minta bill-nya ya!",
+      "ja": "すみません、お会計お願いします！",
+      "textbook": "Permisi, boleh saya minta tagihannya?",
+      "pronunciationTip": "マス / ンバッ、ミンタ ビルニャ ヤ！（男性店員はMas、女性はMbak、バリではBli/Mbokも）",
+      "nuance": "インドネシアのカフェやレストランで一番よく使われるお会計フレーズ。ローカル食堂なら Minta bon（ミンタ ボン）も。",
+      "casual": 1,
+      "alt": [
+        "Minta bon, ya! (お会計お願いします・ワルン定番)",
+        "Mau bayar, ya. (お会計したいです)"
+      ]
+    },
+    {
+      "id": "id-fcheck-02",
+      "scene": "checkout",
+      "text": "Bisa bayar pakai kartu?",
+      "ja": "クレジットカードで払えますか？",
+      "textbook": "Apakah bisa membayar dengan kartu kredit?",
+      "pronunciationTip": "ビサ バヤル パカイ カルトゥ？",
+      "nuance": "今のインドネシアはQRコード決済「QRIS（クリス）」も大普及しているが、旅行者はカードか現金（tunai）の確認が便利。",
+      "casual": 1,
+      "alt": [
+        "Bisa pakai QRIS? (QRISで払えますか？)",
+        "Saya bayar tunai aja. (現金で払います)"
+      ]
+    },
+    {
+      "id": "id-fcheck-03",
+      "scene": "checkout",
+      "text": "Bisa pisah bill?",
+      "ja": "別会計にできますか？",
+      "textbook": "Apakah tagihannya bisa dipisah?",
+      "pronunciationTip": "ビサ ピサ ビル？",
+      "nuance": "友達と食事して別々で払いたいときの一言。割り勘するなら patungan（パトゥンガン）。",
+      "casual": 1,
+      "alt": [
+        "Digabung aja bill-nya. (お会計はまとめてお願いします)",
+        "Kita patungan aja, ya. (割り勘にしようね)"
+      ]
+    },
+    {
+      "id": "id-fcheck-04",
+      "scene": "checkout",
+      "text": "Sisanya boleh dibungkus?",
+      "ja": "残った分を持ち帰り用に包んでもらえますか？",
+      "textbook": "Apakah sisa makanannya boleh dibungkus untuk dibawa pulang?",
+      "pronunciationTip": "シサニャ ボレー ディブンクス？",
+      "nuance": "食べきれなかった料理を快くパックに詰めてくれる。",
+      "casual": 1,
+      "alt": [
+        "Tolong bungkusin ini, ya. (これ包んでいただけますか？)",
+        "Boleh minta kotak buat bawa pulang? (持ち帰り用の箱をもらえますか？)"
+      ]
+    },
+    {
+      "id": "id-fcheck-05",
+      "scene": "checkout",
+      "text": "Sudah termasuk pajak dan servis?",
+      "ja": "税金とサービス料は含まれていますか？",
+      "textbook": "Apakah harga ini sudah termasuk pajak dan biaya layanan?",
+      "pronunciationTip": "スダ トゥルマスック パジャック ダン セルヴィス？",
+      "nuance": "バリ島やジャカルタのレストランはメニュー価格に＋税10%＋サービス料5〜10%が加算されることが多いので確認に便利。",
+      "casual": 1,
+      "alt": [
+        "Kembaliannya ambil aja, ya. (お釣りはチップとしてどうぞ)",
+        "Ini untuk tip, ya. (これチップです)"
+      ]
+    },
+    {
+      "id": "id-fcheck-06",
+      "scene": "checkout",
+      "text": "Maaf, boleh dicek lagi bill-nya?",
+      "ja": "すみません、伝票をもう一度確認してもらえますか？",
+      "textbook": "Maaf, apakah tagihannya bisa diperiksa kembali?",
+      "pronunciationTip": "マアフ、ボレー ディチェック ラギ ビルニャ？",
+      "nuance": "注文内容や合計金額に疑問があるとき、穏やかに再確認をお願いできる丁寧な表現。",
+      "casual": 1,
+      "alt": [
+        "Kayaknya yang ini saya nggak pesan. (これ、たぶん注文していないみたいです)",
+        "Totalnya benar segini? (合計これで合っていますか？)"
+      ]
+    },
+    {
+      "id": "id-fcheck-07",
+      "scene": "checkout",
+      "text": "Boleh minta struknya?",
+      "ja": "レシートをいただけますか？",
+      "textbook": "Boleh saya minta struk pembayarannya?",
+      "pronunciationTip": "ボレー ミンタ ストルックニャ？（struk＝レシート）",
+      "nuance": "レシートが必要なときにさっと言える一言。",
+      "casual": 1,
+      "alt": [
+        "Nggak usah pakai struk, nggak apa-apa. (レシートは不要ですよ)",
+        "Ada uang kembalian? (お釣りはありますか？)"
+      ]
+    },
+    {
+      "id": "id-fcheck-08",
+      "scene": "checkout",
+      "text": "Kali ini aku yang traktir, ya!",
+      "ja": "今回は僕のおごりだよ！",
+      "textbook": "Kali ini biar saya yang mentraktir.",
+      "pronunciationTip": "カリ イニ アク ヤン トラクティル ヤ！（traktir＝おごる）",
+      "nuance": "インドネシアの友達にご馳走するときの定番表現。おごってもらったら Makasih traktirannya!（ごちそうさま！）。",
+      "casual": 2,
+      "alt": [
+        "Biar saya aja yang bayar! (ここは私が払うよ！)",
+        "Terima kasih traktirannya! (ごちそうさまでした！)"
+      ]
+    },
+    {
+      "id": "id-fcheck-09",
+      "scene": "checkout",
+      "text": "Terima kasih banyak, makanannya enak banget!",
+      "ja": "ありがとうございました！料理すごく美味しかったです！",
+      "textbook": "Terima kasih banyak, makanannya sangat lezat.",
+      "pronunciationTip": "トゥリマ カシ バニャック、マカナンニャ エナック バンゲット！",
+      "nuance": "バリ島ならバリ語で「Suksma!（スクスマ＝ありがとう）」を添えるとさらに喜ばれる！",
+      "casual": 1,
+      "alt": [
+        "Makasih ya, enak banget! (ありがとう、めっちゃ美味しかった！)",
+        "Suksma, enak banget! (バリ流：ありがとう、すごく美味しかった！)"
+      ]
+    },
+    {
+      "id": "id-fcheck-10",
+      "scene": "checkout",
+      "text": "Lain kali pasti mampir lagi, ya!",
+      "ja": "また今度必ず寄りますね！",
+      "textbook": "Lain kali saya pasti akan berkunjung lagi.",
+      "pronunciationTip": "ライン カリ パスティ マンピル ラギ ヤ！（mampir＝立ち寄る）",
+      "nuance": "お気に入りのワルンやカフェを出るときに笑顔で交わす温かい挨拶。",
+      "casual": 2,
+      "alt": [
+        "Sampai jumpa lagi! (またお会いしましょう！)",
+        "Mari, permisi! (それでは失礼します！)"
+      ]
+    }
+  ]
+}

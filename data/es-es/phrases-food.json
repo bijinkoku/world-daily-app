@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "スペインのカフェ・コーヒー注文",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "café con lecheやcortado、オーツミルク変更までスペインのバル・カフェでスマートに頼める表現"
+    },
+    {
+      "id": "restaurant",
+      "title": "レストラン・タパス注文",
+      "icon": "🥘",
+      "color": "#d97706",
+      "desc": "テラス席・本日の定食（menú del día）・シェア用のraciónなどスペイン外食の定番"
+    },
+    {
+      "id": "diner",
+      "title": "バルの軽食・ボカディージョ・ランチ",
+      "icon": "🥪",
+      "color": "#ea580c",
+      "desc": "肉の焼き加減・トルティージャ・パンコントマテなどスペイン流の日常ランチ注文"
+    },
+    {
+      "id": "street",
+      "title": "市場（メルカド）・チュロス・食べ歩き",
+      "icon": "🍤",
+      "color": "#dc2626",
+      "desc": "市場での試食・揚げたてチュロス・持ち帰り注文など活気あるスペイン市場の表現"
+    },
+    {
+      "id": "bar",
+      "title": "バル・生ビール（caña）・ワイン",
+      "icon": "🍺",
+      "color": "#7c3aed",
+      "desc": "cañaやclara、ティント・デ・ベラーノ、もう一杯のおかわりまでスペインのバル文化を満喫"
+    },
+    {
+      "id": "dietary",
+      "title": "食の好み・アレルギー・カスタム",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "グルテンフリー・乳糖不耐症・パクチー抜き・甲殻類確認など安心して楽しむ表現"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・リアルな味の感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "¡Qué rico! や ¡Está buenísimo! などスペイン本土のリアルな美味しさ表現"
+    },
+    {
+      "id": "checkout",
+      "title": "お会計・持ち帰り・ごちそうさま",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "La cuentaのお願い・別会計・食べ残しの持ち帰り・お店の人への感謝までスマートな締めくくり"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "es-fcafe-01",
+      "scene": "cafe",
+      "text": "¿Me lo puedes poner con leche de avena?",
+      "ja": "これ、オーツミルクに変更できますか？",
+      "textbook": "¿Sería posible prepararlo con leche de avena?",
+      "pronunciationTip": "メ ロ プエデス ポネール コン レチェ デ アベナ？",
+      "nuance": "スペインのカフェでは注文に poner（〜を出す）を使うのが超ネイティブ流。豆乳なら leche de soja。",
+      "casual": 1,
+      "alt": [
+        "Con leche de avena, por favor.",
+        "¿Tenéis leche vegetal? (植物性ミルクありますか？)"
+      ]
+    },
+    {
+      "id": "es-fcafe-02",
+      "scene": "cafe",
+      "text": "Un café con leche, por favor.",
+      "ja": "カフェコンレチェ（カフェオレ）を1つください。",
+      "textbook": "Quisiera pedir un café con leche, por favor.",
+      "pronunciationTip": "ウン カフェ コン レチェ、ポル ファボール",
+      "nuance": "スペインの朝カフェの絶対的王道！エスプレッソなら café solo、少しだけミルクを入れるなら cortado が定番。",
+      "casual": 1,
+      "alt": [
+        "Un cortado, por favor. (エスプレッソ＋少量のミルク)",
+        "Un café solo, por favor. (ブラック・エスプレッソ)"
+      ]
+    },
+    {
+      "id": "es-fcafe-03",
+      "scene": "cafe",
+      "text": "¿Puede ser descafeinado de máquina?",
+      "ja": "マシンで淹れるデカフェにできますか？",
+      "textbook": "¿Podría preparármelo descafeinado de cafetera?",
+      "pronunciationTip": "プエデ セール デスカフェイナド デ マキナ？",
+      "nuance": "スペインではデカフェを頼むと「de máquina（マシン抽出）か de sobre（インスタント袋）か」よく聞かれる。通な一言！",
+      "casual": 1,
+      "alt": [
+        "Un descafeinado con leche, por favor.",
+        "De máquina, por favor."
+      ]
+    },
+    {
+      "id": "es-fcafe-04",
+      "scene": "cafe",
+      "text": "Sin azúcar, por favor.",
+      "ja": "砂糖なしでお願いします。",
+      "textbook": "Prefiero que no lleve azúcar, por favor.",
+      "pronunciationTip": "シン アスカル、ポル ファボール（スペイン本土のzは舌を軽く挟む「ス」）",
+      "nuance": "アイスティーや絞りたてオレンジジュース（zumo de naranja）、カフェドリンクを甘くしたくないときに。",
+      "casual": 1,
+      "alt": [
+        "Poco dulce, por favor. (甘さ控えめで)",
+        "Con sacarina, por favor. (甘味料で)"
+      ]
+    },
+    {
+      "id": "es-fcafe-05",
+      "scene": "cafe",
+      "text": "Un café con hielo, por favor.",
+      "ja": "アイスコーヒー（氷入りグラス付き）をください。",
+      "textbook": "Quisiera un café servido con un vaso de hielo.",
+      "pronunciationTip": "ウン カフェ コン イエロ、ポル ファボール（hは発音しない）",
+      "nuance": "スペイン流アイスコーヒーは、熱いコーヒーと氷入りグラスが別々に出て自分で注ぐスタイル！氷少なめは con poco hielo。",
+      "casual": 1,
+      "alt": [
+        "Con poco hielo, por favor. (氷少なめで)",
+        "Sin hielo, por favor. (氷なしで)"
+      ]
+    },
+    {
+      "id": "es-fcafe-06",
+      "scene": "cafe",
+      "text": "Para tomar aquí, por favor.",
+      "ja": "店内でいただきます。",
+      "textbook": "Lo voy a consumir dentro del establecimiento.",
+      "pronunciationTip": "パラ トマール アキ、ポル ファボール",
+      "nuance": "レジで「¿Para tomar aquí o para llevar?（店内ですか、持ち帰りですか？）」と聞かれたときの定番の返し。",
+      "casual": 1,
+      "alt": [
+        "Aquí mismo, gracias.",
+        "Para llevar, por favor. (お持ち帰りで)"
+      ]
+    },
+    {
+      "id": "es-fcafe-07",
+      "scene": "cafe",
+      "text": "¿Me lo puedes calentar un poco?",
+      "ja": "少し温めてもらえますか？",
+      "textbook": "¿Sería tan amable de calentarlo un poco?",
+      "pronunciationTip": "メ ロ プエデス カレンタール ウン ポコ？",
+      "nuance": "クロワッサンやトルティージャ（スペイン風オムレツ）、エンパナーダを温め直してほしいときの自然な一言。",
+      "casual": 1,
+      "alt": [
+        "¿Me lo calientas, porfa?",
+        "Tostado, por favor. (トーストで)"
+      ]
+    },
+    {
+      "id": "es-fcafe-08",
+      "scene": "cafe",
+      "text": "¿Tenéis alguna bebida de temporada?",
+      "ja": "季節限定のドリンクはありますか？",
+      "textbook": "¿Disponen de alguna bebida especial de temporada?",
+      "pronunciationTip": "テネイス アルグナ ベビダ デ テンポラダ？（スペイン本土特有のvosotros活用）",
+      "nuance": "スペイン本土ではお店のスタッフに対して複数形 vosotros（tenéis）を使うのが圧倒的に自然。",
+      "casual": 1,
+      "alt": [
+        "¿Qué tenéis de especial hoy?",
+        "¿Tenéis zumo natural? (生搾りジュースはありますか？)"
+      ]
+    },
+    {
+      "id": "es-fcafe-09",
+      "scene": "cafe",
+      "text": "Ponme un café con leche y una tostada.",
+      "ja": "カフェコンレチェとトーストを1つずつください。",
+      "textbook": "Quisiera pedir un café con leche y una tostada.",
+      "pronunciationTip": "ポンメ ウン カフェ コン レチェ イ ウナ トスタダ",
+      "nuance": "Ponme 〜（〜をちょうだい）はスペインのバルやカフェで毎日飛び交う超定番の注文表現。語尾に por favor を足してもOK。",
+      "casual": 2,
+      "alt": [
+        "Una tostada con tomate y aceite, por favor. (トマト＆オリーブオイル)",
+        "Un doble expreso, por favor."
+      ]
+    },
+    {
+      "id": "es-fcafe-10",
+      "scene": "cafe",
+      "text": "¿Me pones un vasito de agua, por favor?",
+      "ja": "お水を少しもらえますか？",
+      "textbook": "¿Podría traerme un vaso pequeño de agua, por favor?",
+      "pronunciationTip": "メ ポネス ウン バシト デ アグア、ポル ファボール？",
+      "nuance": "vaso に縮小辞 -ito を付けた vasito で「ちょっと一杯」の優しいニュアンスになる。エスプレッソのお供にぴったり。",
+      "casual": 1,
+      "alt": [
+        "Un poco de agua, por favor.",
+        "¿Tienes tapa para el vaso? (持ち帰り用のフタ)"
+      ]
+    },
+    {
+      "id": "es-frest-01",
+      "scene": "restaurant",
+      "text": "¿Tenéis mesa libre en la terraza?",
+      "ja": "テラス席は空いていますか？",
+      "textbook": "¿Hay alguna mesa disponible en la terraza exterior?",
+      "pronunciationTip": "テネイス メサ リブレ エン ラ テラサ？（zは軽く舌を挟む音）",
+      "nuance": "スペインでは天気の良い日のテラス席（terraza）が大人気。なおテラス席は室内より少し割増料金になる店も多い。",
+      "casual": 1,
+      "alt": [
+        "¿Nos podemos sentar fuera?",
+        "Una mesa para dos en la terraza, por favor."
+      ]
+    },
+    {
+      "id": "es-frest-02",
+      "scene": "restaurant",
+      "text": "¿Qué tenéis hoy de menú del día?",
+      "ja": "本日の日替わり定食は何ですか？",
+      "textbook": "¿Cuáles son los platos incluidos en el menú del día de hoy?",
+      "pronunciationTip": "ケ テネイス オイ デ メヌ デル ディア？",
+      "nuance": "スペイン平日ランチの最強コスパ「menú del día」（前菜＋メイン＋飲み物＋デザートorコーヒー）。必ずチェックしよう！",
+      "casual": 1,
+      "alt": [
+        "¿Tenéis platos fuera de carta? (メニュー外のおすすめは？)",
+        "¿Cuál es la sugerencia de hoy?"
+      ]
+    },
+    {
+      "id": "es-frest-03",
+      "scene": "restaurant",
+      "text": "¿Cuál es la especialidad de la casa?",
+      "ja": "このお店の看板料理は何ですか？",
+      "textbook": "¿Qué plato es la especialidad más destacada del restaurante?",
+      "pronunciationTip": "クアル エス ラ エスペシアリダッド デ ラ カサ？",
+      "nuance": "初めて入ったバルやレストランで絶対に外したくないときの王道フレーズ。パエリアや名物タパスを聞き出せる。",
+      "casual": 1,
+      "alt": [
+        "¿Qué nos recomiendas?",
+        "¿Qué es lo que más se pide aquí?"
+      ]
+    },
+    {
+      "id": "es-frest-04",
+      "scene": "restaurant",
+      "text": "Vamos a pedir varias raciones para compartir.",
+      "ja": "シェア用に大皿タパスをいくつか頼みます。",
+      "textbook": "Deseamos pedir diversos platos para compartir entre todos.",
+      "pronunciationTip": "バモス ア ペディール バリアス ラシオネス パラ コンパルティール",
+      "nuance": "スペインのバルでは1人前の小皿が tapa、シェア用の大皿が ración（半分は media ración）。みんなで分け合うのが醍醐味！",
+      "casual": 1,
+      "alt": [
+        "Todo al centro para compartir.",
+        "Queremos picar un poco de todo. (いろいろつまみたい)"
+      ]
+    },
+    {
+      "id": "es-frest-05",
+      "scene": "restaurant",
+      "text": "¿Nos traes unos platitos para compartir?",
+      "ja": "取り皿を何枚か持ってきてもらえますか？",
+      "textbook": "¿Podría traernos unos platos pequeños adicionales?",
+      "pronunciationTip": "ノス トラエス ウノス プラティトス パラ コンパルティール？",
+      "nuance": "シェア文化のスペインでは取り皿をお願いするのは日常茶飯事。platitos（小皿）と可愛く言うのが自然。",
+      "casual": 1,
+      "alt": [
+        "¿Nos pones dos platos vacíos?",
+        "Un par de platos pequeños, por favor."
+      ]
+    },
+    {
+      "id": "es-frest-06",
+      "scene": "restaurant",
+      "text": "¿Las raciones son muy grandes?",
+      "ja": "一皿（ラシオン）の量はかなり大きいですか？",
+      "textbook": "¿El tamaño de las raciones es abundante?",
+      "pronunciationTip": "ラス ラシオネス ソン ムイ グランデス？",
+      "nuance": "頼みすぎを防ぐための重要チェック。少食なときや種類を多く頼みたいときは media ración（ハーフサイズ）ができるか聞こう。",
+      "casual": 1,
+      "alt": [
+        "¿Se puede pedir media ración?",
+        "¿Con esto llega para dos? (これで2人分足りますか？)"
+      ]
+    },
+    {
+      "id": "es-frest-07",
+      "scene": "restaurant",
+      "text": "Para empezar, queremos unas croquetas.",
+      "ja": "まず最初に、コロッケをお願いします。",
+      "textbook": "Como entrante, nos gustaría pedir unas croquetas.",
+      "pronunciationTip": "パラ エンペサール、ケレモス ウナス クロケタス",
+      "nuance": "スペインのバルの鉄板前菜といえば生ハムのクリームコロッケ（croquetas de jamón）！Para empezar でスマートに始めよう。",
+      "casual": 1,
+      "alt": [
+        "De primero, vamos a compartir unas tapas.",
+        "Para picar, ponnos unas aceitunas. (つまみにオリーブを)"
+      ]
+    },
+    {
+      "id": "es-frest-08",
+      "scene": "restaurant",
+      "text": "Ponme lo mismo que a ellos.",
+      "ja": "あちらの方と同じものをください。",
+      "textbook": "Quisiera pedir el mismo plato que están comiendo en aquella mesa.",
+      "pronunciationTip": "ポンメ ロ ミスモ ケ ア エジョス",
+      "nuance": "隣のテーブルのパエリアやタパスがおいしそうだったときの、スペインらしく気さくな注文表現。",
+      "casual": 2,
+      "alt": [
+        "¿Qué es ese plato de allí?",
+        "Para mí lo mismo, por favor."
+      ]
+    },
+    {
+      "id": "es-frest-09",
+      "scene": "restaurant",
+      "text": "¿Nos das un par de minutitos más?",
+      "ja": "もう少しだけ考える時間をもらえますか？",
+      "textbook": "¿Podría concedernos unos minutos adicionales para decidir?",
+      "pronunciationTip": "ノス ダス ウン パール デ ミヌティトス マス？",
+      "nuance": "minutos を minutitos にすると「ほんのちょっとだけ」と親しみやすく柔らかい響きになる。",
+      "casual": 1,
+      "alt": [
+        "Todavía no hemos decidido, perdona.",
+        "Un segundito más, por favor."
+      ]
+    },
+    {
+      "id": "es-frest-10",
+      "scene": "restaurant",
+      "text": "¿Nos pones una jarra de agua del grifo?",
+      "ja": "無料の水道水をピッチャーでもらえますか？",
+      "textbook": "¿Podría traernos una jarra de agua potable del grifo?",
+      "pronunciationTip": "ノス ポネス ウナ ハラ デ アグア デル グリフォ？",
+      "nuance": "スペインでは法律で飲食店は無料の水道水（agua del grifo）を提供する義務がある。マドリードの水道水は特に美味しいことで有名！",
+      "casual": 1,
+      "alt": [
+        "Un vaso de agua del grifo, por favor.",
+        "Agua con gas, por favor. (炭酸水)"
+      ]
+    },
+    {
+      "id": "es-fdin-01",
+      "scene": "diner",
+      "text": "Al punto, por favor.",
+      "ja": "ミディアムでお願いします。",
+      "textbook": "Deseo que la carne esté hecha al punto.",
+      "pronunciationTip": "アル プント、ポル ファボール",
+      "nuance": "ステーキなどの焼き加減を聞かれたときの定番。レアは poco hecho、よく焼きは muy hecho。メキシコでは término medio と言うので違いに注意！",
+      "casual": 1,
+      "alt": [
+        "Poco hecho, por favor. (レア)",
+        "Muy hecho, por favor. (ウェルダン)"
+      ]
+    },
+    {
+      "id": "es-fdin-02",
+      "scene": "diner",
+      "text": "Un pincho de tortilla, por favor.",
+      "ja": "トルティージャ（スペイン風オムレツ）を1切れください。",
+      "textbook": "Quisiera una porción de tortilla de patatas, por favor.",
+      "pronunciationTip": "ウン ピンチョ デ トルティージャ、ポル ファボール",
+      "nuance": "スペインのバルの朝・昼の国民食！玉ねぎ入り（con cebolla）か無し（sin cebolla）かはスペイン人同士で永遠に議論されるテーマ。",
+      "casual": 1,
+      "alt": [
+        "¿La tortilla lleva cebolla?",
+        "Un pincho de tortilla poco hecha. (とろとろ半熟のトルティージャ)"
+      ]
+    },
+    {
+      "id": "es-fdin-03",
+      "scene": "diner",
+      "text": "¿Puedo cambiar las patatas por ensalada?",
+      "ja": "ポテトをサラダに変更できますか？",
+      "textbook": "¿Sería posible sustituir las patatas fritas por una ensalada?",
+      "pronunciationTip": "プエド カンビアール ラス パタタス ポル エンサラダ？",
+      "nuance": "スペイン本土ではじゃがいも・ポテトは patatas（メキシコなど中南米では papas）。地域差が出る重要単語！",
+      "casual": 1,
+      "alt": [
+        "Sin patatas fritas, mejor con ensalada.",
+        "¿Se puede cambiar la guarnición? (付け合わせを変えられますか？)"
+      ]
+    },
+    {
+      "id": "es-fdin-04",
+      "scene": "diner",
+      "text": "¿Me das unas servilletas más?",
+      "ja": "紙ナプキンをもう少しもらえますか？",
+      "textbook": "¿Podría proporcionarme algunas servilletas adicionales?",
+      "pronunciationTip": "メ ダス ウナス セルビジェタス マス？",
+      "nuance": "生ハムのボカディージョやアヒージョを食べるときに必須。伝統的なバルではテーブルに紙ナプキン入れが置いてあることも多い。",
+      "casual": 1,
+      "alt": [
+        "¿Tenéis más servilletas?",
+        "¿Tienes toallitas húmedas? (ウェットティッシュ)"
+      ]
+    },
+    {
+      "id": "es-fdin-05",
+      "scene": "diner",
+      "text": "Ponnos unas patatas bravas también.",
+      "ja": "パタタス・ブラバス（ピリ辛ソースのポテト）も追加して。",
+      "textbook": "Añada también una ración de patatas bravas, por favor.",
+      "pronunciationTip": "ポンノス ウナス パタタス ブラバス タンビエン",
+      "nuance": "スペインのバルでビールのお供といえば patatas bravas！揚げたてポテトにスパイシーなソースがかかった定番サイド。",
+      "casual": 2,
+      "alt": [
+        "Un poco más de pan, por favor. (パンを追加で)",
+        "Una ración de pan con tomate. (パン・コン・トマテ)"
+      ]
+    },
+    {
+      "id": "es-fdin-06",
+      "scene": "diner",
+      "text": "¿A qué hora cierra la cocina?",
+      "ja": "キッチンは何時に閉まりますか？",
+      "textbook": "¿Hasta qué hora permanece abierta la cocina?",
+      "pronunciationTip": "ア ケ オラ シエラ ラ コシナ？",
+      "nuance": "スペインの食事時間は独特（昼は14時〜16時、夜は20時半〜23時頃）。中休み（シエスタ時間帯）があるので確認しておくと安心！",
+      "casual": 1,
+      "alt": [
+        "¿Todavía está abierta la cocina?",
+        "¿Servís desayunos todo el día?"
+      ]
+    },
+    {
+      "id": "es-fdin-07",
+      "scene": "diner",
+      "text": "Un bocadillo de jamón ibérico, por favor.",
+      "ja": "イベリコ生ハムのバゲットサンドを1つください。",
+      "textbook": "Quisiera un bocadillo relleno de jamón ibérico.",
+      "pronunciationTip": "ウン ボカディージョ デ ハモン イベリコ、ポル ファボール",
+      "nuance": "スペインの日常ランチの王様 bocadillo（バゲットサンド）。マドリード名物なら bocadillo de calamares（イカリングサンド）！",
+      "casual": 1,
+      "alt": [
+        "Solo el bocadillo, gracias. (単品で)",
+        "Con tomate rallado, por favor. (すりおろしトマト入りで)"
+      ]
+    },
+    {
+      "id": "es-fdin-08",
+      "scene": "diner",
+      "text": "¿La paella es para mínimo dos personas?",
+      "ja": "パエリアは2人前からですか？",
+      "textbook": "¿El pedido mínimo de paella es para dos comensales?",
+      "pronunciationTip": "ラ パエジャ エス パラ ミニモ ドス ペルソナス？",
+      "nuance": "本場スペインのちゃんとしたレストランではパエリアは2人前以上からの注文が基本。事前に確認するとスマート。",
+      "casual": 1,
+      "alt": [
+        "¿Cuánto tarda la paella? (パエリアはどれくらいかかりますか？)",
+        "Queremos paella de marisco. (魚介のパエリア)"
+      ]
+    },
+    {
+      "id": "es-fdin-09",
+      "scene": "diner",
+      "text": "Un zumo de naranja recién exprimido.",
+      "ja": "絞りたてのオレンジジュースを1つ。",
+      "textbook": "Quisiera un zumo de naranja natural recién exprimido.",
+      "pronunciationTip": "ウン スモ デ ナランハ レシエン エクスプリミド",
+      "nuance": "スペイン本土ではジュースは zumo（中南米では jugo）。朝のバルで目の前のマシンで絞ってくれるオレンジジュースは絶品！",
+      "casual": 1,
+      "alt": [
+        "¿El zumo es natural?",
+        "Un desayuno completo, por favor."
+      ]
+    },
+    {
+      "id": "es-fdin-10",
+      "scene": "diner",
+      "text": "Bien crujiente, por favor.",
+      "ja": "カリカリに仕上げてください。",
+      "textbook": "Por favor, prepárelo bien crujiente.",
+      "pronunciationTip": "ビエン クルヒエンテ、ポル ファボール",
+      "nuance": "トーストや揚げ物、パエリアのおこげ（socarrat）など、香ばしくカリッと仕上げてほしいときに使える一言。",
+      "casual": 1,
+      "alt": [
+        "El pan bien tostado, por favor.",
+        "Bien hecho por fuera."
+      ]
+    },
+    {
+      "id": "es-fstr-01",
+      "scene": "street",
+      "text": "¿Puedo probar un poquito?",
+      "ja": "少し試食してもいいですか？",
+      "textbook": "¿Me permitiría probar una pequeña muestra?",
+      "pronunciationTip": "プエド プロバール ウン ポキト？",
+      "nuance": "マドリードのサン・ミゲル市場やバルセロナのボケリア市場でチーズや生ハムを味見したいときの気軽な表現。",
+      "casual": 1,
+      "alt": [
+        "¿Se puede probar?",
+        "¿Me dejas probar este queso?"
+      ]
+    },
+    {
+      "id": "es-fstr-02",
+      "scene": "street",
+      "text": "Que no pique mucho, por favor.",
+      "ja": "あまり辛くしないでください。",
+      "textbook": "Por favor, asegúrese de que no esté muy picante.",
+      "pronunciationTip": "ケ ノ ピケ ムチョ、ポル ファボール",
+      "nuance": "パタタス・ブラバスのソースや市場の多国籍フードで辛さを控えめにしたいときの一言。スペイン料理自体は辛くないものが多い。",
+      "casual": 1,
+      "alt": [
+        "Sin picante, por favor.",
+        "Solo un toque picante."
+      ]
+    },
+    {
+      "id": "es-fstr-03",
+      "scene": "street",
+      "text": "¡Ponle bien de picante!",
+      "ja": "辛いのをたっぷりかけて！",
+      "textbook": "Por favor, añada una buena cantidad de salsa picante.",
+      "pronunciationTip": "ポンレ ビエン デ ピカンテ！",
+      "nuance": "しっかり辛味を効かせたいときの陽気な表現。スペインでは bien de 〜 で「たっぷりの〜」という口語表現になる。",
+      "casual": 2,
+      "alt": [
+        "Me gusta bien picante.",
+        "Con salsa brava extra, por favor."
+      ]
+    },
+    {
+      "id": "es-fstr-04",
+      "scene": "street",
+      "text": "¿Qué lleva esto por dentro?",
+      "ja": "これ、中身は何が入っていますか？",
+      "textbook": "¿Qué ingredientes contiene en su interior?",
+      "pronunciationTip": "ケ ジェバ エスト ポル デントロ？",
+      "nuance": "市場のエンパナーダやコロッケ、ピンチョスを指さしながら具材を聞くときの超実用フレーズ。llevar は「（材料が）入っている」。",
+      "casual": 1,
+      "alt": [
+        "¿De qué es esta empanada?",
+        "¿Qué carne lleva?"
+      ]
+    },
+    {
+      "id": "es-fstr-05",
+      "scene": "street",
+      "text": "¿Están recién hechos?",
+      "ja": "これ、出来立て（揚げたて）ですか？",
+      "textbook": "¿Acaban de ser preparados hace un momento?",
+      "pronunciationTip": "エスタン レシエン エチョス？（hechosのhは発音しない）",
+      "nuance": "チュロス屋（churrería）やコロッケ屋で揚げたてアツアツを狙いたいときの必須確認フレーズ。",
+      "casual": 1,
+      "alt": [
+        "¿Acaban de salir?",
+        "¿Son caseros? (自家製ですか？)"
+      ]
+    },
+    {
+      "id": "es-fstr-06",
+      "scene": "street",
+      "text": "Ponme dos de esos, por favor.",
+      "ja": "あれを2つください。",
+      "textbook": "Quisiera comprar dos unidades de aquellos.",
+      "pronunciationTip": "ポンメ ドス デ エソス、ポル ファボール",
+      "nuance": "市場のカウンターやピンチョスバーでショーケースを指さしながらテンポよく頼める定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Me llevo dos de estos.",
+        "Dame un cucurucho de jamón. (生ハムの食べ歩きカップを1つ)"
+      ]
+    },
+    {
+      "id": "es-fstr-07",
+      "scene": "street",
+      "text": "Un chocolate con churros, por favor.",
+      "ja": "ホットチョコレートとチュロスを1つください。",
+      "textbook": "Quisiera pedir una taza de chocolate caliente con churros.",
+      "pronunciationTip": "ウン チョコラテ コン チュロス、ポル ファボール",
+      "nuance": "スペインの朝や夜食の定番！とろみのある濃厚ホットチョコに揚げたてチュロスを浸して食べる至福の味。太めなら porras。",
+      "casual": 1,
+      "alt": [
+        "Media docena de churros, por favor. (チュロス6本)",
+        "Con porras en vez de churros. (太めのポラスで)"
+      ]
+    },
+    {
+      "id": "es-fstr-08",
+      "scene": "street",
+      "text": "¿Aceptáis tarjeta o solo efectivo?",
+      "ja": "カードは使えますか、それとも現金のみですか？",
+      "textbook": "¿Es posible pagar con tarjeta o únicamente en efectivo?",
+      "pronunciationTip": "アセプタイス タルヘタ オ ソロ エフェクティボ？",
+      "nuance": "スペインの市場や屋台はカード対応が進んでいるが、少額の屋台や露店では現金のみの場合もあるので確認しておこう。",
+      "casual": 1,
+      "alt": [
+        "¿Se puede pagar con tarjeta?",
+        "¿Solo efectivo?"
+      ]
+    },
+    {
+      "id": "es-fstr-09",
+      "scene": "street",
+      "text": "Perdona, ¿quién es el último?",
+      "ja": "すみません、最後尾はどなたですか？",
+      "textbook": "Disculpe, ¿podría indicarme quién es la última persona en la fila?",
+      "pronunciationTip": "ペルドナ、キエン エス エル ウルティモ？",
+      "nuance": "スペインの市場やパン屋には綺麗な一列がないことも多い！「最後尾は誰？」と聞いて前の人を覚えるのがスペイン流の並び方！",
+      "casual": 1,
+      "alt": [
+        "¿La cola empieza aquí?",
+        "Voy detrás de usted. (あなたの後ろに並びます)"
+      ]
+    },
+    {
+      "id": "es-fstr-10",
+      "scene": "street",
+      "text": "¡Qué bien huele por aquí!",
+      "ja": "この辺、めちゃくちゃいい匂いがしますね！",
+      "textbook": "Hay un aroma verdaderamente agradable por esta zona.",
+      "pronunciationTip": "ケ ビエン ウエレ ポル アキ！（hueleは「ウエレ」）",
+      "nuance": "揚げたてチュロスや焼き栗、ガーリックたっぷりのアヒージョの香りに誘われて思わず出る陽気な一言。",
+      "casual": 2,
+      "alt": [
+        "¡Huele de maravilla!",
+        "¡Qué pinta tiene todo! (どれもすごく美味しそう！)"
+      ]
+    },
+    {
+      "id": "es-fbar-01",
+      "scene": "bar",
+      "text": "Una caña, por favor.",
+      "ja": "生ビール（グラス小）を1杯ください。",
+      "textbook": "Quisiera un vaso pequeño de cerveza de barril.",
+      "pronunciationTip": "ウナ カニャ、ポル ファボール（ñは「ニャ」）",
+      "nuance": "スペイン本土のバルを象徴する最強ワード！約200mlのキンキンに冷えた生ビール。大きめは un doble または una jarra。",
+      "casual": 1,
+      "alt": [
+        "Un doble, por favor. (生ビール中)",
+        "¿Qué cervezas tenéis de barril? (樽生は何がありますか？)"
+      ]
+    },
+    {
+      "id": "es-fbar-02",
+      "scene": "bar",
+      "text": "Ponme una clara con limón.",
+      "ja": "クララ（ビールのレモンソーダ割り）を1杯ください。",
+      "textbook": "Quisiera pedir una cerveza mezclada con refresco de limón.",
+      "pronunciationTip": "ポンメ ウナ クララ コン リモン",
+      "nuance": "暑いスペインの昼飲みで老若男女に愛される爽やかなビアカクテル。サイダー割りなら clara con gaseosa。",
+      "casual": 2,
+      "alt": [
+        "Un tinto de verano, por favor. (赤ワインのレモンソーダ割り)",
+        "Algo fresquito y suave. (冷たくて軽めの何か)"
+      ]
+    },
+    {
+      "id": "es-fbar-03",
+      "scene": "bar",
+      "text": "Una copa de Rioja, por favor.",
+      "ja": "リオハの赤ワインをグラスで1杯ください。",
+      "textbook": "Me gustaría tomar una copa de vino tinto de la Rioja.",
+      "pronunciationTip": "ウナ コパ デ リオハ、ポル ファボール",
+      "nuance": "スペインのバルでは産地名（Rioja, Ribera del Duero、白なら Rueda, Albariño）でグラスワインを頼むのが定番！",
+      "casual": 1,
+      "alt": [
+        "Un vino blanco seco, por favor.",
+        "¿Qué vino de la casa tenéis? (ハウスワインは？)"
+      ]
+    },
+    {
+      "id": "es-fbar-04",
+      "scene": "bar",
+      "text": "Solo, sin hielo, por favor.",
+      "ja": "ストレート（氷なし）でお願いします。",
+      "textbook": "Lo prefiero solo y sin cubitos de hielo.",
+      "pronunciationTip": "ソロ、シン イエロ、ポル ファボール",
+      "nuance": "スペインのバーでウイスキーやシェリー酒、食後酒（chupito / orujo）を氷なしで頼むときのシンプルな一言。",
+      "casual": 1,
+      "alt": [
+        "Sin hielo, gracias.",
+        "Un chupito de hierbas. (ハーブの食後酒ショット)"
+      ]
+    },
+    {
+      "id": "es-fbar-05",
+      "scene": "bar",
+      "text": "Con hielo y una rodaja de limón.",
+      "ja": "ロックで、レモンスライスを添えてください。",
+      "textbook": "Con cubitos de hielo y una rodaja de limón, por favor.",
+      "pronunciationTip": "コン イエロ イ ウナ ロダハ デ リモン",
+      "nuance": "スペイン名物のベルモット（vermut）やジントニックを頼むときに大活躍。バルの昼飲みなら vermut de grifo が最高！",
+      "casual": 1,
+      "alt": [
+        "Un vermut con hielo y aceituna. (ベルモットを氷とオリーブで)",
+        "Con mucho hielo, por favor."
+      ]
+    },
+    {
+      "id": "es-fbar-06",
+      "scene": "bar",
+      "text": "¡Otra ronda igual, por favor!",
+      "ja": "同じものをもう1ラウンドお願いします！",
+      "textbook": "Quisiéramos pedir otra ronda de las mismas bebidas.",
+      "pronunciationTip": "オトラ ロンダ イグアル、ポル ファボール！",
+      "nuance": "バルで盛り上がって全員のおかわりを頼むときの定番。自分の分だけなら Ponme otra igual.（同じのをもう一杯）。",
+      "casual": 2,
+      "alt": [
+        "Ponme otra caña, por favor.",
+        "Lo mismo otra vez, gracias."
+      ]
+    },
+    {
+      "id": "es-fbar-07",
+      "scene": "bar",
+      "text": "¿Lo dejamos abierto para pagar al final?",
+      "ja": "最後にまとめて精算してもいいですか？",
+      "textbook": "¿Podemos mantener la cuenta abierta y pagar al marcharnos?",
+      "pronunciationTip": "ロ デハモス アビエルト パラ パガール アル フィナル？",
+      "nuance": "スペインのバルでは飲み食いした分を最後にお会計することも、1杯ごとに払うこともある。最初に確認しておくと安心。",
+      "casual": 1,
+      "alt": [
+        "¿Pagamos ahora o al final?",
+        "Apúntamelo en la cuenta. (ツケておいて)"
+      ]
+    },
+    {
+      "id": "es-fbar-08",
+      "scene": "bar",
+      "text": "Una cerveza sin alcohol, por favor.",
+      "ja": "ノンアルコールビールを1杯ください。",
+      "textbook": "Quisiera una cerveza sin contenido alcohólico.",
+      "pronunciationTip": "ウナ セルベサ シン アルコル、ポル ファボール",
+      "nuance": "スペインは世界屈指のノンアルビール大国！バルで気軽に「Una sin（ノンアル1つ）」と言うだけで通じるほど浸透している。",
+      "casual": 1,
+      "alt": [
+        "Una cero cero, por favor. (0.0%ビール)",
+        "¿Tenéis cócteles sin alcohol?"
+      ]
+    },
+    {
+      "id": "es-fbar-09",
+      "scene": "bar",
+      "text": "Esta ronda invito yo.",
+      "ja": "この1杯は私のおごりだよ。",
+      "textbook": "En esta ocasión me encargo yo de pagar las bebidas.",
+      "pronunciationTip": "エスタ ロンダ インビト ジョ",
+      "nuance": "バルホッピング（ir de tapas）の文化では1軒ごとに交代でおごり合うことも多い。invitar は「おごる」。",
+      "casual": 2,
+      "alt": [
+        "Pago yo esta vez.",
+        "La siguiente corre de mi cuenta. (次は私のおごり)"
+      ]
+    },
+    {
+      "id": "es-fbar-10",
+      "scene": "bar",
+      "text": "¡Salud! ¡Por una noche genial!",
+      "ja": "乾杯！最高の夜に！",
+      "textbook": "¡Salud! Brindemos por esta estupenda velada.",
+      "pronunciationTip": "サルード！ ポル ウナ ノチェ ヘニアル！",
+      "nuance": "スペインの乾杯は ¡Salud!（健康に！）。¡Chinchín! も使う。グラスを軽く合わせて笑顔で乾杯しよう。",
+      "casual": 2,
+      "alt": [
+        "¡Salud y pesetas! (健康とお金に！)",
+        "¡Por nosotros! (私たちに乾杯！)"
+      ]
+    },
+    {
+      "id": "es-fdiet-01",
+      "scene": "dietary",
+      "text": "¿Esto es sin gluten?",
+      "ja": "これはグルテンフリーですか？",
+      "textbook": "¿Este plato está libre de gluten?",
+      "pronunciationTip": "エスト エス シン グルテン？",
+      "nuance": "スペインはグルテンフリー（sin gluten）対応が非常に進んでおり、アレルゲン表も整備されている。安心して確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Soy celíaco / celíaca. (セリアック病・グルテン不耐です)",
+        "¿Tenéis pan sin gluten?"
+      ]
+    },
+    {
+      "id": "es-fdiet-02",
+      "scene": "dietary",
+      "text": "¿Lleva lácteos este plato?",
+      "ja": "この料理に乳製品は入っていますか？",
+      "textbook": "¿Contiene productos lácteos este plato?",
+      "pronunciationTip": "ジェバ ラクテオス エステ プラト？",
+      "nuance": "牛乳・チーズ・生クリームなど乳製品全般は lácteos。コロッケやソースに乳製品が入っているか聞くときに便利。",
+      "casual": 1,
+      "alt": [
+        "¿Lleva leche o queso?",
+        "¿Es sin lactosa? (ラクトースフリーですか？)"
+      ]
+    },
+    {
+      "id": "es-fdiet-03",
+      "scene": "dietary",
+      "text": "Sin cilantro, por favor.",
+      "ja": "パクチー抜きでお願いします。",
+      "textbook": "Por favor, prepárelo sin cilantro.",
+      "pronunciationTip": "シン シラントロ、ポル ファボール",
+      "nuance": "Sin 〜 は「〜抜きで」の万能フレーズ。にんにく抜きなら sin ajo、玉ねぎ抜きなら sin cebolla。",
+      "casual": 1,
+      "alt": [
+        "Sin cebolla, por favor.",
+        "¿Se puede quitar el cilantro?"
+      ]
+    },
+    {
+      "id": "es-fdiet-04",
+      "scene": "dietary",
+      "text": "La salsa aparte, por favor.",
+      "ja": "ソースは別添えでお願いします。",
+      "textbook": "Por favor, sirva la salsa en un recipiente aparte.",
+      "pronunciationTip": "ラ サルサ アパルテ、ポル ファボール",
+      "nuance": "アリオリソースやブラバスソース、サラダのドレッシングを自分でかけたいときにスマートに使える一言。",
+      "casual": 1,
+      "alt": [
+        "Con poca salsa, por favor.",
+        "Sin aliño, por favor. (ドレッシングなしで)"
+      ]
+    },
+    {
+      "id": "es-fdiet-05",
+      "scene": "dietary",
+      "text": "Soy intolerante a la lactosa.",
+      "ja": "乳糖不耐症なんです。",
+      "textbook": "Padezco intolerancia a la lactosa.",
+      "pronunciationTip": "ソイ イントレランテ ア ラ ラクトサ",
+      "nuance": "スペインのカフェには無乳糖ミルク（leche sin lactosa）がほぼ必ず置いてあるので、これを伝えればすぐ対応してくれる！",
+      "casual": 1,
+      "alt": [
+        "¿Tenéis leche sin lactosa?",
+        "No puedo tomar lácteos."
+      ]
+    },
+    {
+      "id": "es-fdiet-06",
+      "scene": "dietary",
+      "text": "¿Tenéis opciones veganas?",
+      "ja": "ヴィーガン対応のメニューはありますか？",
+      "textbook": "¿Ofrecen alternativas veganas en la carta?",
+      "pronunciationTip": "テネイス オプシオネス ベガナス？",
+      "nuance": "マドリードやバルセロナではヴィーガン・ベジタリアン向けのタパスも豊富。伝統料理は生ハム出汁に注意なので確認が大切。",
+      "casual": 1,
+      "alt": [
+        "¿Tenéis platos vegetarianos?",
+        "¿Se puede hacer vegano?"
+      ]
+    },
+    {
+      "id": "es-fdiet-07",
+      "scene": "dietary",
+      "text": "Soy alérgico al marisco.",
+      "ja": "甲殻類・魚介類のアレルギーがあります。",
+      "textbook": "Tengo alergia a los mariscos y crustáceos.",
+      "pronunciationTip": "ソイ アレルヒコ アル マリスコ（女性は alérgica アレルヒカ）",
+      "nuance": "スペイン料理は魚介出汁（caldo de pescado / marisco）を使うことが多いので、アレルギーがある場合は必ず明確に伝えよう。",
+      "casual": 1,
+      "alt": [
+        "No puedo comer marisco.",
+        "¿El caldo lleva gamba? (出汁にエビは入っていますか？)"
+      ]
+    },
+    {
+      "id": "es-fdiet-08",
+      "scene": "dietary",
+      "text": "Sin azúcar añadido, por favor.",
+      "ja": "砂糖は加えないでください。",
+      "textbook": "Lo prefiero sin ningún azúcar añadido.",
+      "pronunciationTip": "シン アスカル アニャディド、ポル ファボール",
+      "nuance": "スムージーやオルチャータ（バレンシア名物の甘い植物性ドリンク）などで無糖版を頼みたいときに便利。",
+      "casual": 1,
+      "alt": [
+        "Natural, sin azúcar.",
+        "¿Tenéis horchata sin azúcar?"
+      ]
+    },
+    {
+      "id": "es-fdiet-09",
+      "scene": "dietary",
+      "text": "¿Lleva frutos secos o cacahuetes?",
+      "ja": "ナッツやピーナッツは入っていますか？",
+      "textbook": "¿Este plato contiene frutos secos o cacahuetes?",
+      "pronunciationTip": "ジェバ フルートス セコス オ カカウエテス？",
+      "nuance": "スペイン本土ではピーナッツは cacahuetes（メキシコでは cacahuates）。ロメスコソースなどアーモンド入り料理の確認に必須。",
+      "casual": 1,
+      "alt": [
+        "Tengo alergia a los frutos secos.",
+        "¿Está frito en aceite de oliva? (オリーブオイルで揚げていますか？)"
+      ]
+    },
+    {
+      "id": "es-fdiet-10",
+      "scene": "dietary",
+      "text": "¿Se puede cambiar el cerdo por pollo?",
+      "ja": "豚肉を鶏肉に変えてもらえますか？",
+      "textbook": "¿Sería posible sustituir la carne de cerdo por pollo?",
+      "pronunciationTip": "セ プエデ カンビアール エル セルド ポル ポジョ？",
+      "nuance": "生ハム（jamón）やチョリソーなど豚肉文化のスペインで、豚肉を避けたいときに丁寧に相談できる表現。",
+      "casual": 1,
+      "alt": [
+        "Sin jamón, por favor. (生ハム抜きで)",
+        "No como cerdo."
+      ]
+    },
+    {
+      "id": "es-ftast-01",
+      "scene": "taste",
+      "text": "¡Se deshace en la boca!",
+      "ja": "口の中でとろける！",
+      "textbook": "Es tan tierno que se funde inmediatamente en la boca.",
+      "pronunciationTip": "セ デサセ エン ラ ボカ！",
+      "nuance": "極上のイベリコ生ハムや牛頬肉の赤ワイン煮込み、バスクチーズケーキを食べたときの王道リアクション。",
+      "casual": 2,
+      "alt": [
+        "¡Está súper tierno! (めちゃくちゃ柔らかい！)",
+        "¡Qué maravilla!"
+      ]
+    },
+    {
+      "id": "es-ftast-02",
+      "scene": "taste",
+      "text": "Está en su punto de dulzor.",
+      "ja": "ちょうどいい甘さだね。",
+      "textbook": "Tiene el nivel perfecto de dulzura.",
+      "pronunciationTip": "エスタ エン ス プント デ ドゥルソール",
+      "nuance": "en su punto は「ちょうど絶妙な加減」というスペイン語の万能グルメ表現。焼き加減にも塩加減にも使える。",
+      "casual": 1,
+      "alt": [
+        "No empalaga nada. (甘ったるくなくて最高)",
+        "Está en su punto. (絶妙な加減！)"
+      ]
+    },
+    {
+      "id": "es-ftast-03",
+      "scene": "taste",
+      "text": "¡Está de muerte!",
+      "ja": "これ、死ぬほどおいしい！",
+      "textbook": "Este plato está extraordinariamente delicioso.",
+      "pronunciationTip": "エスタ デ ムエルテ！",
+      "nuance": "スペイン本土で「ヤバいくらいうまい！」を伝える超定番ネイティブ表現。¡Está buenísimo! と合わせて覚えよう。",
+      "casual": 3,
+      "alt": [
+        "¡Está buenísimo! (めちゃくちゃ美味しい！)",
+        "¡Qué rico está esto! (これすっごく美味しい！)"
+      ]
+    },
+    {
+      "id": "es-ftast-04",
+      "scene": "taste",
+      "text": "¡Crujiente por fuera y jugoso por dentro!",
+      "ja": "外はサクサク、中はジューシー！",
+      "textbook": "Tiene una textura crujiente en el exterior y jugosa en el interior.",
+      "pronunciationTip": "クルヒエンテ ポル フエラ イ フゴソ ポル デントロ！",
+      "nuance": "揚げたてのコロッケ、チュロス、イカのフライ（calamares）を食べたときの完璧な食レポフレーズ。",
+      "casual": 2,
+      "alt": [
+        "¡Qué crujiente está!",
+        "Súper cremoso por dentro. (中はとろっとクリーミー)"
+      ]
+    },
+    {
+      "id": "es-ftast-05",
+      "scene": "taste",
+      "text": "Podría comer esto todos los días.",
+      "ja": "これ毎日でも食べられるわ。",
+      "textbook": "Este plato es tan sabroso que lo comería a diario.",
+      "pronunciationTip": "ポドリア コメール エスト トドス ロス ディアス",
+      "nuance": "絶品のパン・コン・トマテやトルティージャに出会ったとき、心からの賞賛として自然に口から出る一言。",
+      "casual": 2,
+      "alt": [
+        "No me canso de comer esto.",
+        "Repetiría sin dudarlo. (迷わずおかわりする！)"
+      ]
+    },
+    {
+      "id": "es-ftast-06",
+      "scene": "taste",
+      "text": "Me llena bastante, pero está buenísimo.",
+      "ja": "結構どっしり来るけど、めちゃくちゃ美味しい！",
+      "textbook": "Resulta un plato contundente, aunque está delicioso.",
+      "pronunciationTip": "メ ジェナ バスタンテ、ペロ エスタ ブエニシモ",
+      "nuance": "ボリューム満点の煮込み料理や濃厚チーズ料理を食べたとき、ポジティブに重厚さを伝える自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Es un poco fuerte para mí. (私にはちょっと濃厚・強めかも)",
+        "Muy contundente, ¡qué rico!"
+      ]
+    },
+    {
+      "id": "es-ftast-07",
+      "scene": "taste",
+      "text": "¡Tiene un toque picante genial!",
+      "ja": "ピリッといい感じに辛さが効いてるね！",
+      "textbook": "Posee un agradable toque de picante.",
+      "pronunciationTip": "ティエネ ウン トケ ピカンテ ヘニアル！",
+      "nuance": "un toque de 〜 で「〜のちょっとしたアクセント」。パタタス・ブラバスやガーリックシュリンプ（gambas al ajillo）にぴったり。",
+      "casual": 2,
+      "alt": [
+        "¡Qué sabor más intenso!",
+        "Pica justo lo necesario."
+      ]
+    },
+    {
+      "id": "es-ftast-08",
+      "scene": "taste",
+      "text": "¡Se nota que es súper fresco!",
+      "ja": "すっごく新鮮なのがわかる！",
+      "textbook": "Se percibe claramente la gran frescura de los ingredientes.",
+      "pronunciationTip": "セ ノタ ケ エス スーペル フレスコ！",
+      "nuance": "スペインの港町や市場のシーフード、ガスパチョなどを食べて素材の鮮度に感動したときの素直なリアクション。",
+      "casual": 1,
+      "alt": [
+        "¡Qué fresco está el pescado!",
+        "Súper ligero y fresco."
+      ]
+    },
+    {
+      "id": "es-ftast-09",
+      "scene": "taste",
+      "text": "Estoy enganchado a esto.",
+      "ja": "これ完全にハマっちゃった。",
+      "textbook": "Me he vuelto completamente aficionado a este sabor.",
+      "pronunciationTip": "エストイ エンガンチャド ア エスト（女性は enganchada エンガンチャダ）",
+      "nuance": "estar enganchado a 〜 はスペイン本土で「〜に病みつき・ドハマりしている」を表す超ネイティブな口語表現。",
+      "casual": 2,
+      "alt": [
+        "¡Es un vicio! (これはもう中毒レベル！)",
+        "No puedo parar de comer esto."
+      ]
+    },
+    {
+      "id": "es-ftast-10",
+      "scene": "taste",
+      "text": "¡La mejor comida de todo el viaje!",
+      "ja": "今回の旅で一番おいしい食事だよ！",
+      "textbook": "Esta ha sido la mejor comida de todo nuestro viaje.",
+      "pronunciationTip": "ラ メホール コミダ デ トド エル ビアヘ！",
+      "nuance": "大当たりのバルやレストランに出会ったときの最高の褒め言葉。店員さんに言うとすごく喜んでくれる。",
+      "casual": 1,
+      "alt": [
+        "¡Ha valido totalmente la pena! (来た甲斐があった！)",
+        "¡Qué festín! (最高のごちそう！)"
+      ]
+    },
+    {
+      "id": "es-fchk-01",
+      "scene": "checkout",
+      "text": "La cuenta, por favor.",
+      "ja": "お会計をお願いします。",
+      "textbook": "¿Podría traernos la cuenta, por favor?",
+      "pronunciationTip": "ラ クエンタ、ポル ファボール",
+      "nuance": "スペインのバル・レストラン会計の絶対定番！店員さんを呼ぶときは ¡Perdona! や ¡Disculpa! を添えよう。",
+      "casual": 1,
+      "alt": [
+        "¿Nos cobras cuando puedas? (手が空いたときにお会計お願い)",
+        "¡Vale, la cuenta por favor!"
+      ]
+    },
+    {
+      "id": "es-fchk-02",
+      "scene": "checkout",
+      "text": "¿Podemos pagar por separado?",
+      "ja": "別々にお会計できますか？",
+      "textbook": "¿Sería posible abonar cada parte por separado?",
+      "pronunciationTip": "ポデモス パガール ポル セパラド？",
+      "nuance": "友達と割り勘や個別会計をしたいときの定番フレーズ。均等割りなら A medias（半分ずつ）や Dividimos entre todos。",
+      "casual": 1,
+      "alt": [
+        "¿Lo podemos dividir con tarjeta?",
+        "Pagamos cada uno lo suyo."
+      ]
+    },
+    {
+      "id": "es-fchk-03",
+      "scene": "checkout",
+      "text": "¿El servicio está incluido?",
+      "ja": "サービス料は含まれていますか？",
+      "textbook": "¿El cargo por servicio ya está incluido en el total?",
+      "pronunciationTip": "エル セルビシオ エスタ インクルイド？",
+      "nuance": "スペインではチップ（propina）は義務ではない。サービスが良かったときに小銭や5〜10%程度をテーブルに残すのが自然。",
+      "casual": 1,
+      "alt": [
+        "Quédate con el cambio. (お釣りは取っておいて)",
+        "¿El pan se cobra aparte? (パンは別料金ですか？)"
+      ]
+    },
+    {
+      "id": "es-fchk-04",
+      "scene": "checkout",
+      "text": "¿Me lo puedes poner para llevar?",
+      "ja": "食べ残しを持ち帰り用に包んでもらえますか？",
+      "textbook": "¿Podría prepararme las sobras para llevar?",
+      "pronunciationTip": "メ ロ プエデス ポネール パラ ジェバール？",
+      "nuance": "パエリアやタパスを食べきれなかったとき、持ち帰り容器（táper）に入れてもらう自然なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "¿Tienes un táper para llevar lo que sobra?",
+        "Me gustaría llevarme el resto."
+      ]
+    },
+    {
+      "id": "es-fchk-05",
+      "scene": "checkout",
+      "text": "¿Puedo pagar con tarjeta?",
+      "ja": "カードで払えますか？",
+      "textbook": "¿Aceptan el pago con tarjeta bancaria?",
+      "pronunciationTip": "プエド パガール コン タルヘタ？",
+      "nuance": "スペインはタッチ決済（contactless）が非常に普及している。店員さんが端末（datáfono）を席まで持ってきてくれる。",
+      "casual": 1,
+      "alt": [
+        "Con tarjeta, por favor.",
+        "¿Puedo pagar con el móvil? (スマホ決済できますか？)"
+      ]
+    },
+    {
+      "id": "es-fchk-06",
+      "scene": "checkout",
+      "text": "¡Todo estaba riquísimo, muchas gracias!",
+      "ja": "どれもすごくおいしかったです、ありがとう！",
+      "textbook": "Todos los platos estaban excelentes, muchas gracias.",
+      "pronunciationTip": "トド エスタバ リキシモ、ムチャス グラシアス！",
+      "nuance": "「ごちそうさまでした」に一番近いスペイン語の温かい感謝。riquísimo（最高に美味しい）を使うと感動が伝わる！",
+      "casual": 1,
+      "alt": [
+        "¡Estaba todo buenísimo, gracias!",
+        "Hemos comido de lujo. (贅沢なくらい美味しかった！)"
+      ]
+    },
+    {
+      "id": "es-fchk-07",
+      "scene": "checkout",
+      "text": "¡Dale la enhorabuena al cocinero!",
+      "ja": "シェフに最高だったと伝えてください！",
+      "textbook": "Por favor, transmita mis felicitaciones al cocinero.",
+      "pronunciationTip": "ダレ ラ エノラブエナ アル コシネロ！",
+      "nuance": "enhorabuena（称賛・お祝い）はスペイン本土らしい温かみのある言葉。料理人に感動を伝える粋な決めゼリフ。",
+      "casual": 1,
+      "alt": [
+        "¡Felicidades al chef!",
+        "¡Un diez para la cocina! (キッチンに10点満点！)"
+      ]
+    },
+    {
+      "id": "es-fchk-08",
+      "scene": "checkout",
+      "text": "¡Volveremos seguro!",
+      "ja": "また絶対来ますね！",
+      "textbook": "Con toda seguridad volveremos a visitar este lugar.",
+      "pronunciationTip": "ボルベレモス セグロ！",
+      "nuance": "お気に入りのバルを出るときにかける嬉しい一言。スペインの陽気な店員さんと仲良くなれる定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "¡Hasta la próxima! (また今度！)",
+        "Repetiremos seguro."
+      ]
+    },
+    {
+      "id": "es-fchk-09",
+      "scene": "checkout",
+      "text": "¡Hay que dejar hueco para el postre!",
+      "ja": "デザートの分のお腹は空けておかないとね！",
+      "textbook": "Conviene reservar un poco de espacio para el postre.",
+      "pronunciationTip": "アイ ケ デハール ウエコ パラ エル ポストレ！",
+      "nuance": "hueco は「隙間・スペース」。クレマ・カタラーナやバスクチーズケーキを前に「デザートは別腹」を伝える楽しい一言。",
+      "casual": 2,
+      "alt": [
+        "Siempre hay hueco para el postre.",
+        "¿Pedimos la carta de postres?"
+      ]
+    },
+    {
+      "id": "es-fchk-10",
+      "scene": "checkout",
+      "text": "¡Gracias por todo, hasta luego!",
+      "ja": "いろいろありがとう、またね！",
+      "textbook": "Muchas gracias por su excelente atención, hasta pronto.",
+      "pronunciationTip": "グラシアス ポル トド、アスタ ルエゴ！",
+      "nuance": "スペイン本土では初めてのお店でも別れ際に明るく ¡Hasta luego!（またね！）と言うのがごく自然でフレンドリー。",
+      "casual": 1,
+      "alt": [
+        "¡Muchas gracias, buen día!",
+        "¡Gracias por el trato, un saludo!"
+      ]
+    }
+  ]
+}

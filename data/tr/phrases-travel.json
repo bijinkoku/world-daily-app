@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "チェックイン・入国審査・乗継・荷物トラブルまでイスタンブール空港等で即役立つトルコ語"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "タクシー・メトロ・トラム・バス・乗り換えをスムーズにこなす移動フレーズ"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、朝食（kahvaltı）・部屋のトラブル対応まで頼れる表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "ロカンタやケバブ店での席案内・アレルギー伝達・細かい注文をスマートにこなす表現"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "試着・サイズ確認・免税（Tax Free）手続き・返品交換まで安心のショッピング表現"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "モスクや宮殿のチケット購入・待ち時間・営業時間・写真撮影の定番"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・薬局（Eczane）での相談・受診と保険まで体調不良時のサバイバル表現"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・決済エラー・112緊急通報など万が一のときに命を守るフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "tr-air-01",
+      "scene": "airport",
+      "text": "Check-in yaptırmak istiyorum, lütfen.",
+      "ja": "チェックインをお願いします",
+      "textbook": "Uçuşum için check-in işlemini gerçekleştirmek istiyorum.",
+      "pronunciationTip": "チェッキン ヤプトゥルマック イスティヨルム、リュトフェン（ıはウ寄り）",
+      "nuance": "空港カウンターでの定番表現。トルコ語は語順が日本語と似ていて覚えやすい！",
+      "casual": 1,
+      "alt": [
+        "Burada check-in yapabilir miyim? (ここでチェックインできますか？)",
+        "Tokyo uçuşu için check-in yapacağım. (東京便のチェックインをします)"
+      ]
+    },
+    {
+      "id": "tr-air-02",
+      "scene": "airport",
+      "text": "Mümkünse cam kenarı olsun, lütfen.",
+      "ja": "できれば窓側の席でお願いします",
+      "textbook": "Eğer müsaitse pencere kenarında bir koltuk tercih ederim.",
+      "pronunciationTip": "ミュムキュンセ ジャム ケナル オルスン、リュトフェン（cはジ）",
+      "nuance": "cam kenarı（窓際）が航空会社カウンターの定番。通路側なら koridor kenarı（コリドル ケナル）。",
+      "casual": 1,
+      "alt": [
+        "Cam kenarı alabilir miyim? (窓側の席をもらえますか？)",
+        "Koridor kenarı olsun, lütfen. (通路側でお願いします)"
+      ]
+    },
+    {
+      "id": "tr-air-03",
+      "scene": "airport",
+      "text": "Turist olarak geldim.",
+      "ja": "観光で来ました",
+      "textbook": "Ziyaretimin amacı turizmdir.",
+      "pronunciationTip": "トゥリスト オララック ゲルディム",
+      "nuance": "イスタンブール空港の入国審査で滞在目的を聞かれたときの簡潔な答え方。仕事なら İş için geldim.。",
+      "casual": 1,
+      "alt": [
+        "Tatil için geldim. (休暇で来ました)",
+        "Gezmeye geldim. (観光・見て回りに来ました)"
+      ]
+    },
+    {
+      "id": "tr-air-04",
+      "scene": "airport",
+      "text": "Beş gün kalacağım.",
+      "ja": "5日間滞在します",
+      "textbook": "Ülkenizde beş gün süreyle konaklayacağım.",
+      "pronunciationTip": "ベシュ ギュン カラジャウム（ğは発音せず伸ばす）",
+      "nuance": "「Ne kadar kalacaksınız?（どれくらい滞在しますか？）」への即答。1週間なら Bir hafta。",
+      "casual": 1,
+      "alt": [
+        "Yaklaşık bir hafta kalacağım. (だいたい1週間滞在します)",
+        "Sadece beş gün. (5日間だけです)"
+      ]
+    },
+    {
+      "id": "tr-air-05",
+      "scene": "airport",
+      "text": "Bagaj teslim nerede?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Kayıtlı bagajımı nereden teslim alabilirim?",
+      "pronunciationTip": "バガジュ テスリム ネレデ？（jはジュ）",
+      "nuance": "トルコの空港表示「Bagaj Teslim」をそのまま使った自然な質問。",
+      "casual": 1,
+      "alt": [
+        "Bavulumu nereden alacağım? (スーツケースはどこで受け取りますか？)",
+        "Bagaj bandı nerede? (荷物ベルトはどこですか？)"
+      ]
+    },
+    {
+      "id": "tr-air-06",
+      "scene": "airport",
+      "text": "Uçuşum hangi kapıda?",
+      "ja": "私の便は何番ゲートですか？",
+      "textbook": "Uçuşum hangi biniş kapısından kalkacak?",
+      "pronunciationTip": "ウチュシュム ハンギ カプダ？（çはチ、şはシュ）",
+      "nuance": "広大なイスタンブール空港でゲート（kapı）をスタッフにサッと確認できる必須フレーズ。",
+      "casual": 1,
+      "alt": [
+        "On iki numaralı kapı nerede? (12番ゲートはどこですか？)",
+        "Hangi kapıdan biniyoruz? (何番ゲートから乗りますか？)"
+      ]
+    },
+    {
+      "id": "tr-air-07",
+      "scene": "airport",
+      "text": "Aktarmalı uçuşum var.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "Başka bir uçağa aktarma yapmam gerekiyor.",
+      "pronunciationTip": "アクタルマル ウチュシュム ヴァル",
+      "nuance": "イスタンブールは巨大ハブ空港なので、乗り継ぎ（aktarma）を伝えるこの一言が大活躍。",
+      "casual": 1,
+      "alt": [
+        "Aktarma yapacağım. (乗り継ぎをします)",
+        "Transfer bölümü nerede? (乗り継ぎエリアはどこですか？)"
+      ]
+    },
+    {
+      "id": "tr-air-08",
+      "scene": "airport",
+      "text": "Uçağım rötar yaptı.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "Uçuşumun kalkış saati ertelendi.",
+      "pronunciationTip": "ウチャウム ロタル ヤプトゥ（rötarはフランス語由来の遅延）",
+      "nuance": "トルコでは遅延を rötar yaptı と言うのが超定番！欠航なら iptal oldu（イプタル オルドゥ）。",
+      "casual": 1,
+      "alt": [
+        "Uçuşum gecikti. (便が遅れました)",
+        "Uçağım iptal oldu. (飛行機が欠航になりました)"
+      ]
+    },
+    {
+      "id": "tr-air-09",
+      "scene": "airport",
+      "text": "Bavulum çıkmadı.",
+      "ja": "荷物が出てきませんでした",
+      "textbook": "Bagajım teslim bandında görünmedi.",
+      "pronunciationTip": "バヴルム チクマドゥ",
+      "nuance": "ターンテーブルでスーツケース（bavul / valiz）が出てこないとき、カウンターでそのまま通じる短い一言。",
+      "casual": 2,
+      "alt": [
+        "Valizimi bulamıyorum. (スーツケースが見つかりません)",
+        "Bagajım kayboldu. (荷物が紛失しました)"
+      ]
+    },
+    {
+      "id": "tr-air-10",
+      "scene": "airport",
+      "text": "Burada ücretsiz Wi-Fi var mı?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Bu alanda ücretsiz kablosuz internet erişimi mevcut mu?",
+      "pronunciationTip": "ブラダ ユジュレツィズ ワイファイ ヴァル ム？",
+      "nuance": "「〜 var mı?（〜はありますか？）」はトルコ語旅行最強の質問パターン。",
+      "casual": 1,
+      "alt": [
+        "Bedava Wi-Fi var mı? (無料Wi-Fiはありますか？・カジュアル)",
+        "Wi-Fi'ye nasıl bağlanabilirim? (Wi-Fiにはどうやって繋ぎますか？)"
+      ]
+    },
+    {
+      "id": "tr-trn-01",
+      "scene": "transit",
+      "text": "Bu adrese, lütfen.",
+      "ja": "この住所までお願いします",
+      "textbook": "Lütfen beni bu adrese götürün.",
+      "pronunciationTip": "ブ アドレセ、リュトフェン",
+      "nuance": "タクシーに乗ったあと、スマホの地図やホテルの住所を見せながら伝える最強の短い一言。",
+      "casual": 1,
+      "alt": [
+        "Beni buraya götürebilir misiniz? (ここへ連れて行ってもらえますか？)",
+        "Bu otele gidelim, lütfen. (このホテルへお願いします)"
+      ]
+    },
+    {
+      "id": "tr-trn-02",
+      "scene": "transit",
+      "text": "Beni burada bırakabilir misiniz?",
+      "ja": "ここで降ろしてもらえますか？",
+      "textbook": "İnmem için aracı burada durdurabilir misiniz?",
+      "pronunciationTip": "ベニ ブラダ ブラカビリル ミシニズ？",
+      "nuance": "タクシーやミニバス（ドルムシュ）で降りたい場所を伝える丁寧な定番。短く Burada inebilir miyim? も頻出。",
+      "casual": 1,
+      "alt": [
+        "Burası uygun, teşekkürler! (ここで大丈夫です、ありがとう！)",
+        "Müsait bir yerde inebilir miyim? (停めやすいところで降りられますか？・ドルムシュ定番)"
+      ]
+    },
+    {
+      "id": "tr-trn-03",
+      "scene": "transit",
+      "text": "Bu metro merkeze gider mi?",
+      "ja": "この電車（メトロ）は中心街に行きますか？",
+      "textbook": "Bu metro hattı şehir merkezine doğru mu gidiyor?",
+      "pronunciationTip": "ブ メトロ メルケゼ ギデル ミ？",
+      "nuance": "merkez が中心街。トラムなら Bu tramvay、バスなら Bu otobüs に差し替えてそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Bu tramvay Sultanahmet'e gider mi? (このトラムはスルタンアフメットに行きますか？)",
+        "Bu otobüs merkeze gidiyor mu? (このバスは中心街に行きますか？)"
+      ]
+    },
+    {
+      "id": "tr-trn-04",
+      "scene": "transit",
+      "text": "Hangi hatta binmeliyim?",
+      "ja": "どの路線に乗ればいいですか？",
+      "textbook": "Hangi metro hattını kullanmam gerekiyor?",
+      "pronunciationTip": "ハンギ ハッタ ビンメリイム？",
+      "nuance": "イスタンブールのメトロやマルマライで路線を聞くときのシンプルな一言。",
+      "casual": 1,
+      "alt": [
+        "Hangi trene binmeliyim? (どの電車に乗ればいいですか？)",
+        "Hangi peron? (何番ホームですか？)"
+      ]
+    },
+    {
+      "id": "tr-trn-05",
+      "scene": "transit",
+      "text": "Nerede aktarma yapmalıyım?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "Hangi istasyonda aktarma yapmam gerekiyor?",
+      "pronunciationTip": "ネレデ アクタルマ ヤプマルユム？",
+      "nuance": "aktarma（乗り換え）は電車・バス・飛行機すべて共通で使える便利な単語！",
+      "casual": 1,
+      "alt": [
+        "Nerede inip aktarma yapacağım? (どこで降りて乗り換えますか？)",
+        "Aktarma yapmam gerekiyor mu? (乗り換えが必要ですか？)"
+      ]
+    },
+    {
+      "id": "tr-trn-06",
+      "scene": "transit",
+      "text": "Doğru durak burası mı?",
+      "ja": "ここで合っていますか？",
+      "textbook": "İnmem gereken doğru durak burası mıdır?",
+      "pronunciationTip": "ドウル ドゥラック ブラス ム？",
+      "nuance": "バスやトラムを降りる直前に運転手や隣の人に確認する実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Burada mı inmeliyim? (ここで降りるべきですか？)",
+        "Bir sonraki durak benimki mi? (次が私の降りる駅ですか？)"
+      ]
+    },
+    {
+      "id": "tr-trn-07",
+      "scene": "transit",
+      "text": "Buradan yürüyerek gidebilir miyim?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Buradan oraya yürüme mesafesinde mi?",
+      "pronunciationTip": "ブラダン ユリュイェレク ギデビリル ミイム？",
+      "nuance": "イスタンブールは坂道が多いので、歩く前に距離感を確認しておくと安心！",
+      "casual": 2,
+      "alt": [
+        "Yürüyerek uzak mı? (歩いて遠いですか？)",
+        "Yürüme mesafesinde mi? (徒歩圏内ですか？)"
+      ]
+    },
+    {
+      "id": "tr-trn-08",
+      "scene": "transit",
+      "text": "Hangi yöne gitmeliyim, gösterebilir misiniz?",
+      "ja": "どちらの方向か教えてもらえますか？",
+      "textbook": "Gitmem gereken yönü bana gösterebilir misiniz?",
+      "pronunciationTip": "ハンギ ヨネ ギットメリイム、ギョステレビリル ミシニズ？",
+      "nuance": "スマホの地図を見ながら方向がわからないとき、親切なトルコ人が指さしで教えてくれる一言。",
+      "casual": 1,
+      "alt": [
+        "Ne tarafa gitmeliyim? (どっちの方向へ行けばいいですか？)",
+        "Doğru yöne mi gidiyorum? (合っている方向に行っていますか？)"
+      ]
+    },
+    {
+      "id": "tr-trn-09",
+      "scene": "transit",
+      "text": "Otobüs ne sıklıkla geçiyor?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "Otobüs seferlerinin sıklığı nedir?",
+      "pronunciationTip": "オトビュス ネ スクルクラ ゲチヨル？",
+      "nuance": "バス停で待ち時間の目安を知りたいときの質問。次のバスを聞くなら Bir sonraki otobüs ne zaman?。",
+      "casual": 1,
+      "alt": [
+        "Bir sonraki otobüs ne zaman geliyor? (次のバスはいつ来ますか？)",
+        "Kaç dakikada bir geçiyor? (何分おきに来ますか？)"
+      ]
+    },
+    {
+      "id": "tr-trn-10",
+      "scene": "transit",
+      "text": "Önceden bilet almam gerekiyor mu?",
+      "ja": "先に切符を買う必要がありますか？",
+      "textbook": "Binmeden önce bilet satın almam zorunlu mu?",
+      "pronunciationTip": "オンジェデン ビレット アルマム ゲレキヨル ム？",
+      "nuance": "イスタンブールカード（İstanbulkart）や切符を事前に買うべきか確認する一言。",
+      "casual": 1,
+      "alt": [
+        "Bileti nereden alabilirim? (切符はどこで買えますか？)",
+        "Otobüste ödeyebilir miyim? (バスの中で払えますか？)"
+      ]
+    },
+    {
+      "id": "tr-htl-01",
+      "scene": "hotel",
+      "text": "Rezervasyonum var.",
+      "ja": "予約しています",
+      "textbook": "Otelinizde adıma yapılmış bir rezervasyon bulunmaktadır.",
+      "pronunciationTip": "レゼルヴァスヨヌム ヴァル",
+      "nuance": "ホテルのフロント（resepsiyon）で最初に言う基本フレーズ。レストラン予約でもそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Check-in yapmak istiyorum, rezervasyonum var. (チェックインをお願いします、予約しています)",
+        "İnternetten oda ayırttım. (ネットで部屋を予約しました)"
+      ]
+    },
+    {
+      "id": "tr-htl-02",
+      "scene": "hotel",
+      "text": "Bavullarımı buraya bırakabilir miyim?",
+      "ja": "ここに荷物を預けられますか？",
+      "textbook": "Check-in saatine kadar eşyalarımı emanete bırakabilir miyim?",
+      "pronunciationTip": "バヴルラルム ブラヤ ブラカビリル ミイム？",
+      "nuance": "チェックイン前後に荷物を預けて身軽に観光したいときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Bagaj emanet odanız var mı? (荷物預かり所はありますか？)",
+        "Valizimi biraz bırakabilir miyim? (少しスーツケースを置かせてもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-htl-03",
+      "scene": "hotel",
+      "text": "Check-out saat kaçta?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "Odadan çıkış saati kaçtır?",
+      "pronunciationTip": "チェッカウト サアット カチタ？",
+      "nuance": "チェックイン時に確認しておくと安心。朝食なら Kahvaltı saat kaçta? に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Çıkış saat kaçta? (チェックアウトは何時ですか？)",
+        "Kahvaltı saat kaçta başlıyor? (朝食は何時から始まりますか？)"
+      ]
+    },
+    {
+      "id": "tr-htl-04",
+      "scene": "hotel",
+      "text": "Wi-Fi şifresi nedir?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "İnternet ağına bağlanmak için şifreyi öğrenebilir miyim?",
+      "pronunciationTip": "ワイファイ シフレシ ネディル？（şはシュ）",
+      "nuance": "ホテルでもカフェでも即使える最短フレーズ。şifre（シフレ）がパスワード。",
+      "casual": 2,
+      "alt": [
+        "Wi-Fi şifresi ne? (Wi-Fiのパスワードは何？・カジュアル)",
+        "Şifreyi yazabilir misiniz? (パスワードを書いてもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-htl-05",
+      "scene": "hotel",
+      "text": "Geç check-out yapabilir miyim?",
+      "ja": "レイトチェックアウトはできますか？",
+      "textbook": "Çıkış saatimi uzatmam mümkün müdür?",
+      "pronunciationTip": "ゲチ チェッカウト ヤパビリル ミイム？",
+      "nuance": "夜便までの時間調整などで遅めのチェックアウトを相談できる丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Geç çıkış mümkün mü? (遅めのチェックアウトは可能ですか？)",
+        "Odayı bir saat daha kullanabilir miyim? (部屋をもう1時間使えますか？)"
+      ]
+    },
+    {
+      "id": "tr-htl-06",
+      "scene": "hotel",
+      "text": "Oda kartım çalışmıyor.",
+      "ja": "カードキーが使えません",
+      "textbook": "Oda kapısının manyetik kartı kapıyı açmıyor.",
+      "pronunciationTip": "オダ カルトゥム チャルシュムヨル",
+      "nuance": "「〜 çalışmıyor（〜が動かない／機能しない）」は部屋の設備トラブル全般に使える万能表現。",
+      "casual": 1,
+      "alt": [
+        "Odamın kapısı açılmıyor. (部屋のドアが開きません)",
+        "Kartı yenileyebilir misiniz? (カードを再設定してもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-htl-07",
+      "scene": "hotel",
+      "text": "Sıcak su akmıyor.",
+      "ja": "お湯が出ません",
+      "textbook": "Banyoda sıcak su tesisatı çalışmamaktadır.",
+      "pronunciationTip": "スジャック ス アクムヨル",
+      "nuance": "エアコンなら Klima çalışmıyor.（クリマ チャルシュムヨル）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Odada sıcak su yok. (部屋にお湯がありません)",
+        "Klima çalışmıyor. (エアコンが動きません)"
+      ]
+    },
+    {
+      "id": "tr-htl-08",
+      "scene": "hotel",
+      "text": "Biraz daha havlu alabilir miyim?",
+      "ja": "タオルを追加でもらえますか？",
+      "textbook": "Odama ilave havlu gönderebilir misiniz?",
+      "pronunciationTip": "ビラズ ダハ ハヴル アラビリル ミイム？",
+      "nuance": "枕なら yastık（ヤストゥック）、毛布なら battaniye（バッタニイェ）に差し替えられる。",
+      "casual": 1,
+      "alt": [
+        "İki tane daha havlu getirebilir misiniz? (タオルをあと2枚持ってきてもらえますか？)",
+        "Ekstra yastık alabilir miyim? (枕を追加でもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-htl-09",
+      "scene": "hotel",
+      "text": "Kahvaltı dahil mi?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "Oda fiyatına kahvaltı dahil midir?",
+      "pronunciationTip": "カフヴァルトゥ ダヒル ミ？",
+      "nuance": "トルコの豪華な朝食（kahvaltı）は旅の醍醐味！チェックイン時にぜひ確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Fiyata kahvaltı dahil mi? (料金に朝食は含まれていますか？)",
+        "Kahvaltı nerede veriliyor? (朝食はどこで食べられますか？)"
+      ]
+    },
+    {
+      "id": "tr-htl-10",
+      "scene": "hotel",
+      "text": "Bana bir taksi çağırabilir misiniz?",
+      "ja": "タクシーを呼んでもらえますか？",
+      "textbook": "Benim için bir taksi çağırmanızı rica edebilir miyim?",
+      "pronunciationTip": "バナ ビル タクシ チャウラビリル ミシニズ？",
+      "nuance": "フロントにタクシー手配をお願いする定番。空港行きなら Havalimanına（ハヴァリマヌナ）を添えよう。",
+      "casual": 1,
+      "alt": [
+        "Havalimanı için taksi çağırabilir misiniz? (空港行きのタクシーを呼んでもらえますか？)",
+        "Yarın sabah için taksi ayarlayabilir misiniz? (明日の朝にタクシーを手配してもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-din-01",
+      "scene": "dining",
+      "text": "İki kişilik masa, lütfen.",
+      "ja": "2名です",
+      "textbook": "İki kişi için bir masa rica ediyorum.",
+      "pronunciationTip": "イキ キシリック マサ、リュトフェン",
+      "nuance": "レストランに入ってすぐ人数を伝える定番。1人なら Tek kişilik、4人なら Dört kişilik。",
+      "casual": 1,
+      "alt": [
+        "İki kişiyiz. (2人です)",
+        "İki kişilik yeriniz var mı? (2人用の席はありますか？)"
+      ]
+    },
+    {
+      "id": "tr-din-02",
+      "scene": "dining",
+      "text": "İngilizce menü var mı?",
+      "ja": "英語のメニューはありますか？",
+      "textbook": "İngilizce olarak hazırlanmış bir menünüz mevcut mu?",
+      "pronunciationTip": "インギリズジェ メニュ ヴァル ム？",
+      "nuance": "日本語メニューなら Japonca menü var mı?、写真付きなら Fotoğraflı menü var mı?。",
+      "casual": 1,
+      "alt": [
+        "Fotoğraflı menü var mı? (写真付きのメニューはありますか？)",
+        "Japonca menü var mı? (日本語のメニューはありますか？)"
+      ]
+    },
+    {
+      "id": "tr-din-03",
+      "scene": "dining",
+      "text": "Kuruyemişe alerjim var.",
+      "ja": "ナッツアレルギーがあります",
+      "textbook": "Kuruyemiş türlerine karşı alerjim bulunmaktadır.",
+      "pronunciationTip": "クルイェミシェ アレルジム ヴァル",
+      "nuance": "トルコのスイーツ（バクラヴァ等）はピスタチオ（fıstık）やクルミ（ceviz）が多いので超重要！",
+      "casual": 1,
+      "alt": [
+        "Fıstığa alerjim var. (ピスタチオ／ピーナッツアレルギーがあります)",
+        "Bunun içinde kuruyemiş var mı? (この中にナッツは入っていますか？)"
+      ]
+    },
+    {
+      "id": "tr-din-04",
+      "scene": "dining",
+      "text": "Soğansız olsun, lütfen.",
+      "ja": "玉ねぎ抜きでお願いします",
+      "textbook": "Lütfen bu yemeği soğan eklemeden hazırlayınız.",
+      "pronunciationTip": "ソアンスズ オルスン、リュトフェン（-sızで「〜抜き」）",
+      "nuance": "トルコ語は名詞の後ろに「-sız/-siz/-suz/-süz」を付けるだけで「〜抜き」が作れる！氷抜きは Buzsuz olsun。",
+      "casual": 2,
+      "alt": [
+        "Soğan koymazsanız sevinirim. (玉ねぎを入れないでいただけると嬉しいです)",
+        "Buzsuz olsun, lütfen. (氷抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "tr-din-05",
+      "scene": "dining",
+      "text": "Sosu ayrı getirebilir misiniz?",
+      "ja": "ソースを別添えにしてもらえますか？",
+      "textbook": "Sosu ayrı bir kapta servis edebilir misiniz?",
+      "pronunciationTip": "ソス アイル ゲティレビリル ミシニズ？",
+      "nuance": "ドレッシングやヨーグルトソースを別皿にしてほしいときの丁寧な頼み方。",
+      "casual": 2,
+      "alt": [
+        "Sos yanında olsun, lütfen. (ソースは横に添えてください)",
+        "Sosu üstüne dökmeyin, lütfen. (ソースを上にかけないでください)"
+      ]
+    },
+    {
+      "id": "tr-din-06",
+      "scene": "dining",
+      "text": "Bu yemek acı mı?",
+      "ja": "この料理は辛いですか？",
+      "textbook": "Bu yemeğin tadı acı mıdır?",
+      "pronunciationTip": "ブ イェメック アジュ ム？",
+      "nuance": "アダナケバブなど辛い料理もあるので確認すると安心。辛さ控えめは Az acılı olsun、辛さなしは Acısız olsun。",
+      "casual": 1,
+      "alt": [
+        "Çok acı mı? (すごく辛いですか？)",
+        "Acısız olsun, lütfen. (辛くないものでお願いします)"
+      ]
+    },
+    {
+      "id": "tr-din-07",
+      "scene": "dining",
+      "text": "Vejetaryen seçenekleriniz var mı?",
+      "ja": "ベジタリアン向けのメニューはありますか？",
+      "textbook": "Vejetaryen beslenenler için uygun yemekleriniz var mı?",
+      "pronunciationTip": "ヴェジェタルイェン セチェネクレリニズ ヴァル ム？",
+      "nuance": "トルコは前菜（メゼ）や豆料理など野菜メニューも豊富。肉なしなら Etsiz yemek var mı?。",
+      "casual": 1,
+      "alt": [
+        "Etsiz bir şey var mı? (お肉なしのものはありますか？)",
+        "Vegan seçeneğiniz var mı? (ヴィーガン向けはありますか？)"
+      ]
+    },
+    {
+      "id": "tr-din-08",
+      "scene": "dining",
+      "text": "Bir tane daha alabilir miyim?",
+      "ja": "おかわりをもらえますか？",
+      "textbook": "Aynı içecekten bir bardak daha rica edebilir miyim?",
+      "pronunciationTip": "ビル タネ ダハ アラビリル ミイム？",
+      "nuance": "チャイ（çay）やお水のおかわりを頼むときの超定番！パンのおかわりなら Biraz daha ekmek alabilir miyim?。",
+      "casual": 1,
+      "alt": [
+        "Bir çay daha alabilir miyim? (チャイをもう一杯もらえますか？)",
+        "Biraz daha su alabilir miyim? (お水をもう少しもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-din-09",
+      "scene": "dining",
+      "text": "Bunu paket yapabilir misiniz?",
+      "ja": "これを持ち帰り用に包んでもらえますか？",
+      "textbook": "Kalan yemeği götürmem için paketleyebilir misiniz?",
+      "pronunciationTip": "ブヌ パケット ヤパビリル ミシニズ？",
+      "nuance": "食べきれなかった料理を持ち帰りたいときの定番。paket yap-（包む・テイクアウトにする）はとても便利。",
+      "casual": 2,
+      "alt": [
+        "Paket olsun, lütfen. (持ち帰りでお願いします)",
+        "Kalanını paket yaptırabilir miyim? (残りを持ち帰り用に包んでもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-din-10",
+      "scene": "dining",
+      "text": "Sanırım hesapta bir yanlışlık var.",
+      "ja": "お会計に間違いがあるようです",
+      "textbook": "Hesap fişinde bir hata olduğunu düşünüyorum.",
+      "pronunciationTip": "サヌルム ヘサプタ ビル ヤンルシュルク ヴァル",
+      "nuance": "Sanırım（〜だと思うのですが）を付けて角を立てずに確認をお願いする大人の表現。",
+      "casual": 1,
+      "alt": [
+        "Pardon, hesabı tekrar kontrol edebilir misiniz? (すみません、お会計をもう一度確認してもらえますか？)",
+        "Bunu sipariş etmedik. (これは注文していません)"
+      ]
+    },
+    {
+      "id": "tr-shp-01",
+      "scene": "shopping",
+      "text": "Bunu deneyebilir miyim?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "Bu kıyafeti üzerimde denemem mümkün mü?",
+      "pronunciationTip": "ブヌ デネイェビリル ミイム？",
+      "nuance": "洋服や靴の試着に即使える定番フレーズ。バザールやお店で毎日使える。",
+      "casual": 2,
+      "alt": [
+        "Bunları deneyebilir miyim? (これらを試着してもいいですか？・靴など)",
+        "Deneyebilir miyim? (試してもいいですか？)"
+      ]
+    },
+    {
+      "id": "tr-shp-02",
+      "scene": "shopping",
+      "text": "Deneme kabini nerede?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Kıyafet deneme kabinleri ne tarafta bulunmaktadır?",
+      "pronunciationTip": "デネメ カビニ ネレデ？",
+      "nuance": "お店で試着室の場所を尋ねる定番。単に Kabin nerede? でも100%通じる。",
+      "casual": 1,
+      "alt": [
+        "Kabin nerede? (試着室はどこですか？)",
+        "Nerede deneyebilirim? (どこで試着できますか？)"
+      ]
+    },
+    {
+      "id": "tr-shp-03",
+      "scene": "shopping",
+      "text": "Daha küçük bedeni var mı?",
+      "ja": "もう少し小さいサイズはありますか？",
+      "textbook": "Bu ürünün daha küçük bir bedeni mevcut mudur?",
+      "pronunciationTip": "ダハ キュチュック ベデニ ヴァル ム？",
+      "nuance": "服のサイズは beden（ベデン）、靴のサイズは numara（ヌマラ）。大きいサイズなら daha büyük（ダハ ビュユック）。",
+      "casual": 1,
+      "alt": [
+        "Bir küçük bedeni var mı? (ワンサイズ下はありますか？)",
+        "Daha büyük bedeni var mı? (もう少し大きいサイズはありますか？)"
+      ]
+    },
+    {
+      "id": "tr-shp-04",
+      "scene": "shopping",
+      "text": "Bu indirimde mi?",
+      "ja": "これはセール品ですか？",
+      "textbook": "Bu ürün şu anda indirim kampanyasına dahil mi?",
+      "pronunciationTip": "ブ インディリムデ ミ？",
+      "nuance": "トルコのセール看板「İNDİRİM（インディリム）」と同じ単語。割引確認の最短フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Bunda indirim var mı? (これに割引はありますか？)",
+        "İndirimli fiyatı bu mu? (これが割引価格ですか？)"
+      ]
+    },
+    {
+      "id": "tr-shp-05",
+      "scene": "shopping",
+      "text": "Tax-free yapıyor musunuz?",
+      "ja": "免税は対応していますか？",
+      "textbook": "Yabancı turistler için KDV iadesi hizmeti sunuyor musunuz?",
+      "pronunciationTip": "タックスフリー ヤプヨル ムスヌズ？",
+      "nuance": "トルコのショッピングモールやブランド店では Tax-free（vergi iadesi）が利用可能。パスポートを持参しよう。",
+      "casual": 1,
+      "alt": [
+        "Vergi iadesi var mı? (免税還付はありますか？)",
+        "Tax-free formu alabilir miyim? (免税書類をもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-shp-06",
+      "scene": "shopping",
+      "text": "Hediye paketi yapabilir misiniz?",
+      "ja": "ギフト用に包んでもらえますか？",
+      "textbook": "Bu ürünü hediye olarak paketlemenizi rica edebilir miyim?",
+      "pronunciationTip": "ヘディイェ パケティ ヤパビリル ミシニズ？",
+      "nuance": "お土産やプレゼントを買うときの定番。hediye（ヘディイェ）が贈り物。",
+      "casual": 1,
+      "alt": [
+        "Hediye olacak, paketler misiniz? (プレゼント用なので包んでもらえますか？)",
+        "Hediye paketi var mı? (ギフト包装はありますか？)"
+      ]
+    },
+    {
+      "id": "tr-shp-07",
+      "scene": "shopping",
+      "text": "Bir poşet alabilir miyim, lütfen?",
+      "ja": "袋をもらえますか？",
+      "textbook": "Alışveriş poşeti rica edebilir miyim?",
+      "pronunciationTip": "ビル ポシェット アラビリル ミイム、リュトフェン？",
+      "nuance": "トルコではレジ袋は poşet（ポシェット）で、スーパーでは有料。いらないときは Poşet istemiyorum, teşekkürler.。",
+      "casual": 1,
+      "alt": [
+        "Poşet alabilir miyim? (袋をもらえますか？)",
+        "Poşete gerek yok, teşekkürler. (袋はいりません、ありがとう)"
+      ]
+    },
+    {
+      "id": "tr-shp-08",
+      "scene": "shopping",
+      "text": "Olmazsa iade edebilir miyim?",
+      "ja": "サイズが合わなければ返品できますか？",
+      "textbook": "Beden uymadığı takdirde iade koşullarınız nelerdir?",
+      "pronunciationTip": "オルマッサ イアデ エデビリル ミイム？",
+      "nuance": "お土産に服を買うときに安心な確認表現。交換（değişim）できるかも一緒に確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Olmazsa değiştirebilir miyim? (合わなければ交換できますか？)",
+        "İade süresi kaç gün? (返品期限は何日間ですか？)"
+      ]
+    },
+    {
+      "id": "tr-shp-09",
+      "scene": "shopping",
+      "text": "Bunu değiştirmek istiyorum.",
+      "ja": "これを交換したいです",
+      "textbook": "Bu ürünü başka bir ürünle değiştirmek istiyorum.",
+      "pronunciationTip": "ブヌ デイシュティルメック イスティヨルム",
+      "nuance": "レシート（fiş）と商品を見せながらカウンターでそのまま言える丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Bunu M bedenle değiştirebilir miyim? (これをMサイズに交換できますか？)",
+        "İade etmek istiyorum, lütfen. (返品をお願いしたいです)"
+      ]
+    },
+    {
+      "id": "tr-shp-10",
+      "scene": "shopping",
+      "text": "Fiş alabilir miyim?",
+      "ja": "レシートをもらえますか？",
+      "textbook": "Alışveriş fişini rica edebilir miyim?",
+      "pronunciationTip": "フィシュ アラビリル ミイム？",
+      "nuance": "トルコではレシートは fiş（フィシュ）。領収書・請求書なら fatura（ファトゥラ）。",
+      "casual": 1,
+      "alt": [
+        "Fişi alabilir miyim, lütfen? (レシートをもらえますか？)",
+        "Fatura alabilir miyim? (領収書をもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-sgt-01",
+      "scene": "sightseeing",
+      "text": "İki yetişkin bileti, lütfen.",
+      "ja": "大人2枚お願いします",
+      "textbook": "İki adet tam bilet satın almak istiyorum.",
+      "pronunciationTip": "イキ イェティシュキン ビレティ、リュトフェン",
+      "nuance": "トプカプ宮殿や博物館の窓口で使える基本表現。子どもは çocuk、学生は öğrenci。",
+      "casual": 1,
+      "alt": [
+        "Bir yetişkin, bir çocuk, lütfen. (大人1枚と子ども1枚お願いします)",
+        "İki bilet alabilir miyim? (チケットを2枚もらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-sgt-02",
+      "scene": "sightseeing",
+      "text": "Bekleme süresi ne kadar?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "Sırada tahmini olarak ne kadar beklememiz gerekir?",
+      "pronunciationTip": "ベクレメ スレシ ネ カダル？",
+      "nuance": "アヤソフィアや地下宮殿など人気観光スポットの行列でサッと聞ける定番。",
+      "casual": 1,
+      "alt": [
+        "Ne kadar bekleriz? (どれくらい待ちますか？)",
+        "Sıra çok uzun mu? (行列はとても長いですか？)"
+      ]
+    },
+    {
+      "id": "tr-sgt-03",
+      "scene": "sightseeing",
+      "text": "Bileti internetten alabilir miyim?",
+      "ja": "オンラインでチケットを予約できますか？",
+      "textbook": "Bilet rezervasyonunu çevrimiçi olarak yapabilir miyim?",
+      "pronunciationTip": "ビレティ インテルネッテン アラビリル ミイム？",
+      "nuance": "当日券が並んでいるときや事前予約制の施設で確認する実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Rezervasyon gerekiyor mu? (予約が必要ですか？)",
+        "Online bilet satılıyor mu? (オンラインでチケットは売っていますか？)"
+      ]
+    },
+    {
+      "id": "tr-sgt-04",
+      "scene": "sightseeing",
+      "text": "Saat kaçta kapanıyor?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Burası saat kaça kadar ziyarete açıktır?",
+      "pronunciationTip": "サアット カチタ カパヌヨル？",
+      "nuance": "博物館やバザールで閉店時間を確認するときの定番。最終入場は Son giriş saat kaçta?。",
+      "casual": 1,
+      "alt": [
+        "Saat kaça kadar açık? (何時まで開いていますか？)",
+        "Son giriş saat kaçta? (最終入場は何時ですか？)"
+      ]
+    },
+    {
+      "id": "tr-sgt-05",
+      "scene": "sightseeing",
+      "text": "Sesli rehber var mı?",
+      "ja": "音声ガイドはありますか？",
+      "textbook": "Ziyaretçiler için sesli rehber hizmeti mevcut mu?",
+      "pronunciationTip": "セスリ レフベル ヴァル ム？",
+      "nuance": "宮殿や博物館で音声ガイドを借りるときの一言。日本語があるか聞くなら Japonca var mı? を続けよう。",
+      "casual": 1,
+      "alt": [
+        "Japonca sesli rehber var mı? (日本語の音声ガイドはありますか？)",
+        "İngilizce harita var mı? (英語のマップはありますか？)"
+      ]
+    },
+    {
+      "id": "tr-sgt-06",
+      "scene": "sightseeing",
+      "text": "Burada fotoğraf çekebilir miyim?",
+      "ja": "ここで写真を撮ってもいいですか？",
+      "textbook": "Bu alanda fotoğraf çekilmesine izin veriliyor mu?",
+      "pronunciationTip": "ブラダ フォトグラフ チェケビリル ミイム？",
+      "nuance": "モスクや宮殿内で撮影OKか確認するマナー表現。フラッシュなしなら flaşsız（フラッシュスズ）。",
+      "casual": 1,
+      "alt": [
+        "Fotoğraf çekmek serbest mi? (写真撮影は許可されていますか？)",
+        "Flaşsız çekebilir miyim? (フラッシュなしで撮ってもいいですか？)"
+      ]
+    },
+    {
+      "id": "tr-sgt-07",
+      "scene": "sightseeing",
+      "text": "Giriş nerede?",
+      "ja": "入口はどこですか？",
+      "textbook": "Ana giriş kapısı ne tarafta bulunmaktadır?",
+      "pronunciationTip": "ギリシュ ネレデ？",
+      "nuance": "広い宮殿や駅構内で入口を探すときの一言。出口は Çıkış nerede?（チュクシュ ネレデ？）。",
+      "casual": 1,
+      "alt": [
+        "Nereden giriliyor? (どこから入りますか？)",
+        "Çıkış nerede? (出口はどこですか？)"
+      ]
+    },
+    {
+      "id": "tr-sgt-08",
+      "scene": "sightseeing",
+      "text": "Tuvalet nerede?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Lavabo ne tarafta acaba?",
+      "pronunciationTip": "トゥヴァレット ネレデ？",
+      "nuance": "どこでも必ず通じる必須フレーズ。レストランなど少し丁寧に聞きたいときは Lavabo nerede?（ラヴァボ）も上品。",
+      "casual": 1,
+      "alt": [
+        "Lavabo nerede, acaba? (お手洗いはどちらでしょうか？・丁寧)",
+        "Tuvaleti kullanabilir miyim? (トイレを借りてもいいですか？)"
+      ]
+    },
+    {
+      "id": "tr-sgt-09",
+      "scene": "sightseeing",
+      "text": "Tekrar giriş yapılabilir mi?",
+      "ja": "再入場はできますか？",
+      "textbook": "Aynı biletle dışarı çıkıp tekrar içeri girebilir miyim?",
+      "pronunciationTip": "テクラル ギリシュ ヤプラビリル ミ？",
+      "nuance": "観光施設から一度ランチに出て戻りたいときに確認する一言。",
+      "casual": 1,
+      "alt": [
+        "Çıkıp tekrar girebilir miyim? (一度出てまた入れますか？)",
+        "Bu bilet gün boyu geçerli mi? (このチケットは1日中有効ですか？)"
+      ]
+    },
+    {
+      "id": "tr-sgt-10",
+      "scene": "sightseeing",
+      "text": "Bir tane daha çekebilir misiniz?",
+      "ja": "もう一枚撮ってもらえますか？",
+      "textbook": "Zahmet olmazsa bir fotoğraf daha çekebilir misiniz?",
+      "pronunciationTip": "ビル タネ ダハ チェケビリル ミシニズ？",
+      "nuance": "カッパドキアやボスポラス海峡の絶景でもう一枚頼みたいときに笑顔で言える一言。",
+      "casual": 2,
+      "alt": [
+        "Bir tane daha, lütfen? (もう一枚お願いします)",
+        "Bir de dikey çekebilir misiniz? (縦向きでもう一枚撮ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-med-01",
+      "scene": "medical",
+      "text": "Kendimi iyi hissetmiyorum.",
+      "ja": "体調がよくありません",
+      "textbook": "Sağlık durumum şu anda pek iyi değil.",
+      "pronunciationTip": "ケンディミ イイ ヒッセトミヨルム",
+      "nuance": "病院・薬局・ホテルで体調不良を伝える第一声。相手からはきっと「Geçmiş olsun!（お大事に！）」と温かい言葉が返ってくる。",
+      "casual": 1,
+      "alt": [
+        "Pek iyi değilim. (あまり調子がよくないです)",
+        "Hastayım. (体調が悪い／病気です)"
+      ]
+    },
+    {
+      "id": "tr-med-02",
+      "scene": "medical",
+      "text": "Başım çok ağrıyor.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "Şiddetli bir baş ağrısı çekiyorum.",
+      "pronunciationTip": "バシュム チョク アウルヨル（ğは伸ばす）",
+      "nuance": "「部位 + ağrıyor（〜が痛い）」でどこでも言える万能表現！喉なら Boğazım ağrıyor.。",
+      "casual": 2,
+      "alt": [
+        "Çok kötü baş ağrım var. (ひどい頭痛があります)",
+        "Boğazım ağrıyor. (喉が痛いです)"
+      ]
+    },
+    {
+      "id": "tr-med-03",
+      "scene": "medical",
+      "text": "Sanırım ateşim var.",
+      "ja": "熱があるみたいです",
+      "textbook": "Vücut ısımın yükseldiğini düşünüyorum.",
+      "pronunciationTip": "サヌルム アテシム ヴァル",
+      "nuance": "ateş（火・熱）で発熱を表す。寒気があるときは Üşüyorum.（寒気がします）を添えよう。",
+      "casual": 2,
+      "alt": [
+        "Ateşim var. (熱があります)",
+        "Ateşim çıkmış gibi. (熱が出たみたいです)"
+      ]
+    },
+    {
+      "id": "tr-med-04",
+      "scene": "medical",
+      "text": "Karnım ağrıyor.",
+      "ja": "お腹が痛いです",
+      "textbook": "Karın bölgemde ağrı hissediyorum.",
+      "pronunciationTip": "カルヌム アウルヨル",
+      "nuance": "お腹全体なら Karnım ağrıyor、胃の痛みなら Midem ağrıyor（ミデム アウルヨル）。",
+      "casual": 2,
+      "alt": [
+        "Midem ağrıyor. (胃が痛いです)",
+        "Midem bozuldu. (お腹を壊しました)"
+      ]
+    },
+    {
+      "id": "tr-med-05",
+      "scene": "medical",
+      "text": "Midem bulanıyor.",
+      "ja": "吐き気がします",
+      "textbook": "Mide bulantısı hissediyorum.",
+      "pronunciationTip": "ミデム ブラヌヨル",
+      "nuance": "乗り物酔いや食あたりで気持ち悪いときの定番表現。めまいなら Başım dönüyor（バシュム ドニュヨル）。",
+      "casual": 2,
+      "alt": [
+        "Kusacak gibi hissediyorum. (吐きそうです)",
+        "Başım dönüyor. (めまいがします)"
+      ]
+    },
+    {
+      "id": "tr-med-06",
+      "scene": "medical",
+      "text": "Soğuk algınlığı için bir ilacınız var mı?",
+      "ja": "風邪に効く薬はありますか？",
+      "textbook": "Soğuk algınlığına iyi gelecek bir ilaç önerebilir misiniz?",
+      "pronunciationTip": "ソウック アルグンルウ イチン ビル イラジュヌズ ヴァル ム？",
+      "nuance": "薬局（Eczane）で薬剤師に相談する万能フレーズ。痛み止めは ağrı kesici（アウル ケシジ）。",
+      "casual": 1,
+      "alt": [
+        "Grip için ne önerirsiniz? (風邪／インフルには何がおすすめですか？)",
+        "Ağrı kesici alabilir miyim? (痛み止めをもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-med-07",
+      "scene": "medical",
+      "text": "Bunu ne sıklıkla içmeliyim?",
+      "ja": "これはどのくらいの間隔で飲めばいいですか？",
+      "textbook": "Bu ilacın kullanım sıklığı ve dozu nedir?",
+      "pronunciationTip": "ブヌ ネ スクルクラ イチメリイム？",
+      "nuance": "トルコ語では薬を飲むのも içmek（飲む）を使う。食後なら Yemekten sonra mı? と確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Günde kaç tane içmeliyim? (1日何錠飲めばいいですか？)",
+        "Tok karnına mı içmeliyim? (食後に飲むべきですか？)"
+      ]
+    },
+    {
+      "id": "tr-med-08",
+      "scene": "medical",
+      "text": "Doktora görünmem gerekiyor.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "Bir hekim tarafından muayene edilmem gerekmektedir.",
+      "pronunciationTip": "ドクトラ ギョリュンメム ゲレキヨル",
+      "nuance": "ホテルのフロントや同行者に病院へ案内してほしいときに伝える明確な一言。",
+      "casual": 1,
+      "alt": [
+        "Yakında bir klinik var mı? (近くにクリニックはありますか？)",
+        "En yakın hastane nerede? (一番近い病院はどこですか？)"
+      ]
+    },
+    {
+      "id": "tr-med-09",
+      "scene": "medical",
+      "text": "En yakın eczane nerede?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Buraya en yakın eczane ne tarafta bulunmaktadır?",
+      "pronunciationTip": "エン ヤクン エジュザネ ネレデ？",
+      "nuance": "トルコの薬局は赤い「E」マークの看板（ECZANE）が目印。夜間当番薬局は nöbetçi eczane。",
+      "casual": 1,
+      "alt": [
+        "Yakında eczane var mı? (近くに薬局はありますか？)",
+        "Nöbetçi eczane nerede? (夜間当番薬局はどこですか？)"
+      ]
+    },
+    {
+      "id": "tr-med-10",
+      "scene": "medical",
+      "text": "Seyahat sigortam var.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "Yurt dışı seyahat sağlık sigortam bulunmaktadır.",
+      "pronunciationTip": "セヤハット シゴルタム ヴァル",
+      "nuance": "病院の受付で保険証券を見せながら伝える重要フレーズ。",
+      "casual": 1,
+      "alt": [
+        "İşte sigorta bilgilerim. (こちらが保険の情報です)",
+        "Sigorta için fatura lazım. (保険用の領収書が必要です)"
+      ]
+    },
+    {
+      "id": "tr-emg-01",
+      "scene": "emergency",
+      "text": "İmdat! Polis çağırın!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Lütfen bana yardım edin ve derhal polisi arayın.",
+      "pronunciationTip": "イムダット！ポリス チャウルン！（はっきり大きな声で）",
+      "nuance": "緊急時の最優先フレーズ。トルコの緊急通報は警察・救急・消防すべて統合番号の112！",
+      "casual": 2,
+      "alt": [
+        "112'yi arayın! (112番に電話して！)",
+        "Yardım edin, lütfen! (助けてください！)"
+      ]
+    },
+    {
+      "id": "tr-emg-02",
+      "scene": "emergency",
+      "text": "Ambulans çağırın!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Acilen bir ambulans çağırmanızı rica ediyorum.",
+      "pronunciationTip": "アンビュランス チャウルン！",
+      "nuance": "急病や大ケガのときの緊急表現。トルコの救急車も112番に電話すれば繋がる。",
+      "casual": 2,
+      "alt": [
+        "Acil ambulans lazım! (至急救急車が必要です！)",
+        "Hemen doktora ihtiyacımız var! (すぐ医者が必要です！)"
+      ]
+    },
+    {
+      "id": "tr-emg-03",
+      "scene": "emergency",
+      "text": "Cüzdanım çalındı.",
+      "ja": "財布を盗まれました",
+      "textbook": "Cüzdanım kimliği belirsiz kişilerce çalındı.",
+      "pronunciationTip": "ジュズダヌム チャルンドゥ",
+      "nuance": "スリや置き引きに遭ったとき警察（polis）やホテルで伝える一言。スマホなら Telefonum、バッグなら Çantam。",
+      "casual": 1,
+      "alt": [
+        "Telefonum çalındı. (スマホを盗まれました)",
+        "Polis raporu almam gerekiyor. (盗難証明書をもらう必要があります)"
+      ]
+    },
+    {
+      "id": "tr-emg-04",
+      "scene": "emergency",
+      "text": "Pasaportumu kaybettim.",
+      "ja": "パスポートをなくしました",
+      "textbook": "Pasaportumu kaybetmiş bulunmaktayım.",
+      "pronunciationTip": "パサポルトゥム カイベッティム",
+      "nuance": "紛失に気づいた瞬間にホテル・空港・警察へ伝える緊急フレーズ。すぐ警察と大使館・総領事館へ連絡しよう。",
+      "casual": 1,
+      "alt": [
+        "Pasaportumu bulamıyorum. (パスポートが見つかりません)",
+        "Pasaportum kayboldu. (パスポートがなくなりました)"
+      ]
+    },
+    {
+      "id": "tr-emg-05",
+      "scene": "emergency",
+      "text": "Telefonumu metroda unuttum.",
+      "ja": "電車（メトロ）にスマホを忘れました",
+      "textbook": "Cep telefonumu metronun içinde unutmuşum.",
+      "pronunciationTip": "テレフォヌム メトロダ ウヌットゥム",
+      "nuance": "タクシーなら takside（タクシデ）、お店なら kafede に変えるだけ。unuttum（忘れた）が超便利。",
+      "casual": 2,
+      "alt": [
+        "Çantamı takside unuttum. (タクシーにバッグを忘れました)",
+        "Sanırım telefonumu burada düşürdüm. (ここにスマホを落としたようです)"
+      ]
+    },
+    {
+      "id": "tr-emg-06",
+      "scene": "emergency",
+      "text": "Kayıp eşya bürosu nerede?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Kayıp eşya ofisi ne tarafta bulunmaktadır?",
+      "pronunciationTip": "カイプ エシャ ビュロス ネレデ？",
+      "nuance": "空港・駅・ショッピングモールで落とし物を探すときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Buraya bir telefon getirildi mi? (ここにスマホは届けられましたか？)",
+        "Kayıp eşya için nereye başvurmalıyım? (落とし物はどこに届け出ればいいですか？)"
+      ]
+    },
+    {
+      "id": "tr-emg-07",
+      "scene": "emergency",
+      "text": "Kartım çekmiyor.",
+      "ja": "カードが通りません",
+      "textbook": "Kredi kartı ödemem onaylanmadı.",
+      "pronunciationTip": "カルトゥム チェクミヨル",
+      "nuance": "トルコではレジで決済できないとき Kartım çekmiyor / geçmiyor が自然な口語表現。",
+      "casual": 2,
+      "alt": [
+        "Kartım reddedildi. (カードが拒否されました)",
+        "Başka bir kart deneyeyim. (別のカードを試してみます)"
+      ]
+    },
+    {
+      "id": "tr-emg-08",
+      "scene": "emergency",
+      "text": "Telefonumun şarjı bitti.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "Cep telefonumun bataryası tamamen tükendi.",
+      "pronunciationTip": "テレフォヌムン シャルジュ ビッティ",
+      "nuance": "トルコではバッテリー残量・充電を şarj（シャルジュ）と言う。カフェで充電できるか聞くのも一般的。",
+      "casual": 2,
+      "alt": [
+        "Şarjım bitti. (充電が切れました・短い定番)",
+        "Telefonumu burada şarj edebilir miyim? (ここでスマホを充電できますか？)"
+      ]
+    },
+    {
+      "id": "tr-emg-09",
+      "scene": "emergency",
+      "text": "Telefonunuzu kullanabilir miyim?",
+      "ja": "電話を借りてもいいですか？",
+      "textbook": "Bir arama yapmak için telefonunuzu ödünç alabilir miyim?",
+      "pronunciationTip": "テレフォヌヌズ クッラナビリル ミイム？",
+      "nuance": "スマホ紛失・充電切れのときにホテルやお店で電話を借りる一言。緊急時は Acil bir durum var. を添えよう。",
+      "casual": 1,
+      "alt": [
+        "Kısa bir arama yapabilir miyim? (ちょっと電話をかけてもいいですか？)",
+        "Acil bir durum, telefonunuzu kullanabilir miyim? (緊急なのですが電話を借りられますか？)"
+      ]
+    },
+    {
+      "id": "tr-emg-10",
+      "scene": "emergency",
+      "text": "Japonya Büyükelçiliği ile iletişime geçmem gerekiyor.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "Japonya Büyükelçiliği ile irtibata geçmem gerekmektedir.",
+      "pronunciationTip": "ジャポンヤ ビュユケルチリイ イレ イレティシメ ゲチメム ゲレキヨル",
+      "nuance": "アンカラの日本大使館（Büyükelçilik）や、イスタンブールの日本総領事館（Başkonsolosluk）へ連絡したいときの重要表現。",
+      "casual": 1,
+      "alt": [
+        "Japonya Başkonsolosluğu nerede? (日本総領事館はどこですか？・イスタンブール)",
+        "Japonya Büyükelçiliği'ni aramama yardım eder misiniz? (日本大使館に電話するのを手伝ってもらえますか？)"
+      ]
+    }
+  ]
+}

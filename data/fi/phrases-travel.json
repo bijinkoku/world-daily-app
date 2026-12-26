@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "ヘルシンキ・ヴァンター空港でのチェックイン・入国審査・乗継・荷物トラブルに役立つ表現"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "HSLトラム・メトロ・VR鉄道・バス・タクシー移動をスムーズにこなすフィンランド語"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、Wi-Fi確認、サウナや部屋のトラブル対応まで頼れる表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "カフェやレストランでの席案内・アレルギー伝達・細かい注文＆お会計フレーズ"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "北欧デザイン雑貨や洋服の試着・サイズ確認・免税手続き・返品交換まで安心の表現"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "美術館やサウナ・オーロラツアーのチケット購入・待ち時間・営業時間・写真撮影の定番"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・Apteekki（薬局）での相談・受診と保険まで体調不良時の必須表現"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・カード決済エラー・112緊急通報など万が一のときに命を守るフィンランド語"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "air-01",
+      "scene": "airport",
+      "text": "Haluaisin tehdä lähtöselvityksen, kiitos.",
+      "ja": "チェックインをお願いします",
+      "textbook": "Haluaisin suorittaa lähtöselvityksen lennolleni.",
+      "pronunciationTip": "ハルアイシン テフダ ラハトセルヴィテュクセン、キートス（語頭にアクセント）",
+      "nuance": "ヘルシンキ・ヴァンター空港のカウンターで使える丁寧な第一声。Haluaisin（〜したいのですが）は丁寧依頼の鉄板。",
+      "casual": 1,
+      "alt": [
+        "Voinko tehdä lähtöselvityksen tässä? (ここでチェックインできますか？)",
+        "Hei, tulin lähtöselvitykseen. (こんにちは、チェックインに来ました)"
+      ]
+    },
+    {
+      "id": "air-02",
+      "scene": "airport",
+      "text": "Ikkunapaikka, jos mahdollista.",
+      "ja": "できれば窓側の席でお願いします",
+      "textbook": "Toivoisin ikkunapaikkaa, mikäli se on saatavilla.",
+      "pronunciationTip": "イックナパイッカ、ヨス マハドッリスタ（kkとllはしっかり詰める）",
+      "nuance": "座席希望をスマートに伝える定番。通路側は käytäväpaikka（カウタヴァパイッカ）に差し替えよう。",
+      "casual": 1,
+      "alt": [
+        "Saisinko ikkunapaikan? (窓側の席をもらえますか？)",
+        "Käytäväpaikka, kiitos. (通路側をお願いします)"
+      ]
+    },
+    {
+      "id": "air-03",
+      "scene": "airport",
+      "text": "Olen täällä lomalla.",
+      "ja": "観光で来ました",
+      "textbook": "Matkani tarkoitus on matkailu.",
+      "pronunciationTip": "オレン ターッラ ロマッラ（ääは長めのア・エの中間）",
+      "nuance": "入国審査で滞在目的を聞かれたときの最も自然な答え。仕事なら työmatkalla（出張で）に変えればOK。",
+      "casual": 1,
+      "alt": [
+        "Ihan lomalla. (観光だけです)",
+        "Olen täällä turistina. (観光客として来ています)"
+      ]
+    },
+    {
+      "id": "air-04",
+      "scene": "airport",
+      "text": "Viivyn viisi päivää.",
+      "ja": "5日間滞在します",
+      "textbook": "Aion oleskella maassa viisi päivää.",
+      "pronunciationTip": "ヴィーヴュン ヴィーシ パイヴァー（長母音はしっかり伸ばす）",
+      "nuance": "滞在期間を答えるときの定番。約1週間なら noin viikon（ノイン ヴィーコン）と答えよう。",
+      "casual": 1,
+      "alt": [
+        "Noin viikon. (だいたい1週間です)",
+        "Olen täällä viisi päivää. (5日間ここにいます)"
+      ]
+    },
+    {
+      "id": "air-05",
+      "scene": "airport",
+      "text": "Missä on matkatavaroiden luovutus?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Mistä voin noutaa ruumaan menevät matkatavarani?",
+      "pronunciationTip": "ミッサ オン マトカタヴァロイデン ルオヴトゥス？",
+      "nuance": "空港の案内表示にもある「手荷物受取所」を聞く定番表現。もっと短く Missä matkatavarat saa? でも通じる。",
+      "casual": 1,
+      "alt": [
+        "Mistä haen matkalaukkuni? (スーツケースはどこで受け取りますか？)",
+        "Mihin suuntaan matkatavarat? (手荷物はどちらの方向ですか？)"
+      ]
+    },
+    {
+      "id": "air-06",
+      "scene": "airport",
+      "text": "Miltä portilta lentoni lähtee?",
+      "ja": "私の便は何番ゲートですか？",
+      "textbook": "Miltä lähtöportilta lentoni on määrä lähteä?",
+      "pronunciationTip": "ミルタ ポルティルタ レントニ ラハテー？",
+      "nuance": "搭乗券を見せながら係員に聞くときのクリアな表現。portti は「ゲート」。",
+      "casual": 1,
+      "alt": [
+        "Missä on portti kaksitoista? (12番ゲートはどこですか？)",
+        "Mikä portti se on? (何番ゲートですか？)"
+      ]
+    },
+    {
+      "id": "air-07",
+      "scene": "airport",
+      "text": "Minulla on jatkolento.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "Minun täytyy vaihtaa jatkolennolle.",
+      "pronunciationTip": "ミヌッラ オン ヤトコレント（jはヤ行）",
+      "nuance": "ヘルシンキはヨーロッパ各地への乗継ハブ空港なので超実用！話し言葉では Mulla on jatkolento. とも言う。",
+      "casual": 1,
+      "alt": [
+        "Mulla on jatkolento. (乗り継ぎ便があります・口語)",
+        "Mihin menen jatkolennolle? (乗り継ぎはどこへ行けばいいですか？)"
+      ]
+    },
+    {
+      "id": "air-08",
+      "scene": "airport",
+      "text": "Lentoni on myöhässä.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "Lentoni lähtö on viivästynyt.",
+      "pronunciationTip": "レントニ オン ミュオハッサ",
+      "nuance": "乗継カウンターやホテルへの連絡でそのまま使える短いフレーズ。欠航なら peruttu（ペルトゥットゥ）。",
+      "casual": 1,
+      "alt": [
+        "Lento myöhästyi. (便が遅れました)",
+        "Lentoni peruttiin. (飛行機が欠航しました)"
+      ]
+    },
+    {
+      "id": "air-09",
+      "scene": "airport",
+      "text": "Matkalaukkuni ei tullut.",
+      "ja": "荷物が出てきませんでした",
+      "textbook": "Ruumaan jätetty matkalaukkuni ei saapunut hihnalle.",
+      "pronunciationTip": "マトカラウックニ エイ トゥッルト",
+      "nuance": "ターンテーブルで荷物が見つからないとき、手荷物カウンターでそのまま伝えられる分かりやすい一言。",
+      "casual": 1,
+      "alt": [
+        "En löydä matkalaukkuani. (スーツケースが見つかりません)",
+        "Matkalaukkuni on kadonnut. (スーツケースがなくなりました)"
+      ]
+    },
+    {
+      "id": "air-10",
+      "scene": "airport",
+      "text": "Onko täällä ilmainen wifi?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Onko lentoasemalla maksuton langaton verkkoyhteys?",
+      "pronunciationTip": "オンコ ターッラ イルマイネン ウィフィ？",
+      "nuance": "空港・カフェ・列車などどこでも使える鉄板フレーズ。フィンランドでは wlan（ヴェーラン）と呼ぶこともある。",
+      "casual": 1,
+      "alt": [
+        "Onko teillä ilmainen wifi? (無料Wi-Fiはありますか？)",
+        "Miten yhdistän wifiin? (Wi-Fiにはどう接続しますか？)"
+      ]
+    },
+    {
+      "id": "trn-01",
+      "scene": "transit",
+      "text": "Tähän osoitteeseen, kiitos.",
+      "ja": "この住所までお願いします",
+      "textbook": "Voisitteko viedä minut tähän osoitteeseen?",
+      "pronunciationTip": "タハン オソイッテーセーン、キートス",
+      "nuance": "タクシーでスマホの地図やホテルの住所を見せながら伝える最強の短い一言。",
+      "casual": 1,
+      "alt": [
+        "Voisitko viedä minut tänne? (ここへ連れて行ってもらえますか？)",
+        "Tähän hotelliin, kiitos. (このホテルまでお願いします)"
+      ]
+    },
+    {
+      "id": "trn-02",
+      "scene": "transit",
+      "text": "Voitko jättää minut tähän?",
+      "ja": "ここで降ろしてもらえますか？",
+      "textbook": "Voisitteko pysäyttää auton tähän jäädäkseni pois?",
+      "pronunciationTip": "ヴォイトコ ヤッター ミヌット タハン？",
+      "nuance": "タクシーで降車地点を伝える自然な表現。もっと丁寧にするなら Voisitteko jättää minut tähän?。",
+      "casual": 1,
+      "alt": [
+        "Tämä on hyvä, kiitos. (ここで大丈夫です、ありがとう)",
+        "Voit pysähtyä tähän. (ここで止めて大丈夫です)"
+      ]
+    },
+    {
+      "id": "trn-03",
+      "scene": "transit",
+      "text": "Meneekö tämä juna keskustaan?",
+      "ja": "この電車は中心街に行きますか？",
+      "textbook": "Kulkeeko tämä juna kohti kaupungin keskustaa?",
+      "pronunciationTip": "メネーコ タマ ユナ ケスクスターン？",
+      "nuance": "空港からヘルシンキ中央駅へ向かう電車（I線・P線）やトラムの確認に大活躍。トラムは raitiovaunu（口語で ratikka）。",
+      "casual": 1,
+      "alt": [
+        "Meneekö tämä bussi keskustaan? (このバスは中心街に行きますか？)",
+        "Pysähtyykö tämä rautatieasemalla? (これは中央駅に止まりますか？)"
+      ]
+    },
+    {
+      "id": "trn-04",
+      "scene": "transit",
+      "text": "Mikä linja minun pitäisi ottaa?",
+      "ja": "どの路線に乗ればいいですか？",
+      "textbook": "Mitä joukkoliikennelinjaa minun tulee käyttää?",
+      "pronunciationTip": "ミカ リンヤ ミヌン ピタイシ オッター？",
+      "nuance": "トラムやバスの路線番号を尋ねる表現。話し言葉では Mikä linja mun kannattaa ottaa? もよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Millä ratikalla pääsen sinne? (どのトラムでそこへ行けますか？)",
+        "Miltä raiteelta juna lähtee? (何番ホームから出発しますか？)"
+      ]
+    },
+    {
+      "id": "trn-05",
+      "scene": "transit",
+      "text": "Missä minun pitää vaihtaa?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "Millä asemalla minun tulee suorittaa vaihto?",
+      "pronunciationTip": "ミッサ ミヌン ピター ヴァイフター？",
+      "nuance": "電車・メトロ・バスの乗り換え地点を確認する定番。vaihtaa は「乗り換える・交換する」。",
+      "casual": 1,
+      "alt": [
+        "Pitääkö minun vaihtaa? (乗り換えが必要ですか？)",
+        "Missä vaihdan metroon? (どこでメトロに乗り換えますか？)"
+      ]
+    },
+    {
+      "id": "trn-06",
+      "scene": "transit",
+      "text": "Onko tämä oikea pysäkki?",
+      "ja": "ここで合っていますか？",
+      "textbook": "Onko tämä se pysäkki, jolla minun kuuluu jäädä pois?",
+      "pronunciationTip": "オンコ タマ オイケア ピュサッキ？",
+      "nuance": "トラムやバスの停留所（pysäkki）で降りる直前に確認する実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Pitääkö minun jäädä tässä pois? (ここで降りるべきですか？)",
+        "Onko seuraava pysäkki oikea? (次の停留所で合っていますか？)"
+      ]
+    },
+    {
+      "id": "trn-07",
+      "scene": "transit",
+      "text": "Voiko sinne kävellä täältä?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Onko kohde kävelymatkan päässä täältä?",
+      "pronunciationTip": "ヴォイコ シンネ カヴェッラ タールタ？",
+      "nuance": "ヘルシンキ中心部は徒歩で回れるスポットも多いので、歩ける距離か聞くのにとても便利。",
+      "casual": 2,
+      "alt": [
+        "Onko se kävelymatkan päässä? (徒歩圏内ですか？)",
+        "Kauanko sinne kävelee? (歩いてどのくらいかかりますか？)"
+      ]
+    },
+    {
+      "id": "trn-08",
+      "scene": "transit",
+      "text": "Voisitko näyttää suunnan?",
+      "ja": "どちらの方向か教えてもらえますか？",
+      "textbook": "Voisitteko osoittaa minulle oikean kulkusuunnan?",
+      "pronunciationTip": "ヴォイシトコ ナウッター スーンナン？",
+      "nuance": "地図アプリの向きがわからなくなったとき、フィンランドの人に指さしで教えてもらえる丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Mihin suuntaan se on? (それはどちらの方向ですか？)",
+        "Olenko menossa oikeaan suuntaan? (正しい方向に向かっていますか？)"
+      ]
+    },
+    {
+      "id": "trn-09",
+      "scene": "transit",
+      "text": "Kuinka usein bussi kulkee?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "Mikä on tämän bussilinjan vuoroväli?",
+      "pronunciationTip": "クインカ ウセイン ブッシ クルケー？",
+      "nuance": "郊外や冬場の寒いバス停で、あと何分くらい待つのか確認したいときに役立つ。",
+      "casual": 1,
+      "alt": [
+        "Milloin seuraava bussi tulee? (次のバスはいつ来ますか？)",
+        "Kauanko seuraavaan junaan on? (次の電車までどのくらいですか？)"
+      ]
+    },
+    {
+      "id": "trn-10",
+      "scene": "transit",
+      "text": "Pitääkö lippu ostaa etukäteen?",
+      "ja": "先に切符を買う必要がありますか？",
+      "textbook": "Onko matkalippu hankittava ennen kyytiin nousemista?",
+      "pronunciationTip": "ピターコ リップ オスター エトゥカテーン？",
+      "nuance": "ヘルシンキのHSLはアプリや券売機での事前購入、または車内タッチ決済が基本。乗車前の確認に必須。",
+      "casual": 1,
+      "alt": [
+        "Mistä voin ostaa lipun? (どこで切符を買えますか？)",
+        "Voiko bussissa maksaa kortilla? (バスの中でカード払いできますか？)"
+      ]
+    },
+    {
+      "id": "htl-01",
+      "scene": "hotel",
+      "text": "Minulla on varaus.",
+      "ja": "予約しています",
+      "textbook": "Olen tehnyt huonevarauksen tästä hotellista.",
+      "pronunciationTip": "ミヌッラ オン ヴァラウス",
+      "nuance": "ホテルのフロントでの第一声。続けて nimellä 〜（〜という名前で）と自分の名前を伝えれば完璧。",
+      "casual": 1,
+      "alt": [
+        "Tulin kirjautumaan sisään. (チェックインに来ました)",
+        "Varasin huoneen netistä. (ネットで部屋を予約しました)"
+      ]
+    },
+    {
+      "id": "htl-02",
+      "scene": "hotel",
+      "text": "Voinko jättää laukkuni tänne?",
+      "ja": "ここに荷物を預けられますか？",
+      "textbook": "Onko minulla mahdollisuus jättää matkatavarani säilytykseen?",
+      "pronunciationTip": "ヴォインコ ヤッター ラウックニ タンネ？",
+      "nuance": "チェックイン前・チェックアウト後に荷物を預けたいときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Onko teillä matkatavarasäilytys? (荷物預かり所はありますか？)",
+        "Voinko säilyttää laukkuni täällä? (ここにスーツケースを預けられますか？)"
+      ]
+    },
+    {
+      "id": "htl-03",
+      "scene": "hotel",
+      "text": "Mihin aikaan on uloskirjautuminen?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "Mihin kellonaikaan mennessä huone on luovutettava?",
+      "pronunciationTip": "ミヒン アイカーン オン ウロスキルヤウトゥミネン？",
+      "nuance": "チェックイン時に確認しておくと安心な一言。朝食時間なら Mihin aikaan on aamiainen? に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Milloin huone pitää luovuttaa? (部屋は何時に空ける必要がありますか？)",
+        "Mihin aikaan on aamiainen? (朝食は何時ですか？)"
+      ]
+    },
+    {
+      "id": "htl-04",
+      "scene": "hotel",
+      "text": "Mikä on wifin salasana?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Voisitteko kertoa langattoman verkon salasanan?",
+      "pronunciationTip": "ミカ オン ウィフィン サラサナ？",
+      "nuance": "salasana は「秘密の言葉＝パスワード」。ホテルでもカフェでもそのまま使える超シンプル表現。",
+      "casual": 1,
+      "alt": [
+        "Onko wifiin salasana? (Wi-Fiにパスワードはありますか？)",
+        "Voitko kirjoittaa salasanan ylös? (パスワードを書いてもらえますか？)"
+      ]
+    },
+    {
+      "id": "htl-05",
+      "scene": "hotel",
+      "text": "Onnistuuko myöhäinen uloskirjautuminen?",
+      "ja": "レイトチェックアウトはできますか？",
+      "textbook": "Onko uloskirjautumisaikaa mahdollista pidentää?",
+      "pronunciationTip": "オンニストゥーコ ミュオハイネン ウロスキルヤウトゥミネン？",
+      "nuance": "Onnistuuko 〜?（〜は可能ですか？）はホテルやレストランのお願いで万能に使える上品な表現。",
+      "casual": 1,
+      "alt": [
+        "Voinko kirjautua ulos myöhemmin? (遅めにチェックアウトできますか？)",
+        "Saammeko jäädä tunnin pidempään? (あと1時間長くいられますか？)"
+      ]
+    },
+    {
+      "id": "htl-06",
+      "scene": "hotel",
+      "text": "Avainkorttini ei toimi.",
+      "ja": "カードキーが使えません",
+      "textbook": "Huoneeni avainkortti ei avaa ovea.",
+      "pronunciationTip": "アヴァインコルッティニ エイ トイミ",
+      "nuance": "〜 ei toimi（〜が動かない・使えない）はホテルのトラブル対応で必ず役立つ最重要フレーズ。",
+      "casual": 1,
+      "alt": [
+        "En pääse huoneeseeni. (部屋に入れません)",
+        "Voitko aktivoida avainkortin uudelleen? (カードを再有効化してもらえますか？)"
+      ]
+    },
+    {
+      "id": "htl-07",
+      "scene": "hotel",
+      "text": "Lämmintä vettä ei tule.",
+      "ja": "お湯が出ません",
+      "textbook": "Suihkusta ei tule kuumaa vettä.",
+      "pronunciationTip": "ランミンタ ヴェッタ エイ トゥレ",
+      "nuance": "寒い北欧でお湯が出ないのは死活問題！暖房が効かないときは Lämmitys ei toimi.（ランミテュス エイ トイミ）。",
+      "casual": 1,
+      "alt": [
+        "Huoneessani ei ole lämmintä vettä. (部屋でお湯が出ません)",
+        "Lämmitys ei toimi. (暖房が効きません)"
+      ]
+    },
+    {
+      "id": "htl-08",
+      "scene": "hotel",
+      "text": "Saisinko lisää pyyhkeitä?",
+      "ja": "タオルを追加でもらえますか？",
+      "textbook": "Voisitteko tuoda huoneeseeni ylimääräisiä pyyhkeitä?",
+      "pronunciationTip": "サイシンコ リサー ピュウフケイタ？",
+      "nuance": "Saisinko 〜?（〜をいただけますか？）はフィンランドで最も丁寧で自然な依頼表現。サウナ利用後にもよく使う！",
+      "casual": 1,
+      "alt": [
+        "Voinko saada pari pyyhettä lisää? (タオルをもう2枚もらえますか？)",
+        "Saisinko lisätyynyn? (枕をもう一つもらえますか？)"
+      ]
+    },
+    {
+      "id": "htl-09",
+      "scene": "hotel",
+      "text": "Kuuluuko aamiainen hintaan?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "Sisältyykö aamiainen huoneen hintaan?",
+      "pronunciationTip": "クールーコ アーミアイネン ヒンターン？",
+      "nuance": "フィンランドのホテルは豪華な朝食ビュッフェが付くことが多い。サウナが含まれるか聞くなら Kuuluuko sauna hintaan?。",
+      "casual": 1,
+      "alt": [
+        "Sisältyykö aamiainen? (朝食は含まれますか？)",
+        "Missä aamiainen tarjoillaan? (朝食はどこで提供されますか？)"
+      ]
+    },
+    {
+      "id": "htl-10",
+      "scene": "hotel",
+      "text": "Voisitko tilata minulle taksin?",
+      "ja": "タクシーを呼んでもらえますか？",
+      "textbook": "Olisitteko ystävällinen ja tilaisitte minulle taksin?",
+      "pronunciationTip": "ヴォイシトコ ティラタ ミヌッレ タクシン？",
+      "nuance": "空港行きや雪の日にフロントへタクシー手配を頼む定番。lentokentälle（空港まで）を足せば完璧。",
+      "casual": 1,
+      "alt": [
+        "Voitko soittaa taksin? (タクシーを呼んでもらえますか？)",
+        "Haluaisin taksin huomenaamuksi. (明日の朝にタクシーをお願いしたいです)"
+      ]
+    },
+    {
+      "id": "din-01",
+      "scene": "dining",
+      "text": "Pöytä kahdelle, kiitos.",
+      "ja": "2名です",
+      "textbook": "Haluaisimme pöydän kahdelle henkilölle.",
+      "pronunciationTip": "ポウタ カハデッレ、キートス",
+      "nuance": "レストランに入ってすぐ人数を伝える定番。1人なら yhdelle、3人なら kolmelle、4人なら neljälle。",
+      "casual": 1,
+      "alt": [
+        "Meitä on kaksi. (私たちは2人です)",
+        "Onko teillä pöytää kahdelle? (2人用の席はありますか？)"
+      ]
+    },
+    {
+      "id": "din-02",
+      "scene": "dining",
+      "text": "Onko teillä englanninkielistä ruokalistaa?",
+      "ja": "英語のメニューはありますか？",
+      "textbook": "Olisiko teillä tarjota englanninkielinen ruokalista?",
+      "pronunciationTip": "オンコ テイッラ エングランニンキエリスタ ルオカリスター？",
+      "nuance": "少し長いが英語メニュー（englanninkielinen ruokalista）はよく使う。短く Englanniksi menu? でも通じる。",
+      "casual": 1,
+      "alt": [
+        "Saisinko menun englanniksi? (英語のメニューをもらえますか？)",
+        "Onko teillä kuvallista ruokalistaa? (写真付きのメニューはありますか？)"
+      ]
+    },
+    {
+      "id": "din-03",
+      "scene": "dining",
+      "text": "Olen allerginen pähkinöille.",
+      "ja": "ナッツアレルギーがあります",
+      "textbook": "Minulla on pähkinäallergia.",
+      "pronunciationTip": "オレン アッレルギネン パハキノイッレ",
+      "nuance": "フィンランドはアレルギー表記（L=乳糖フリー、G=グルテンフリー等）がとても親切。甲殻類は äyriäisille、卵は kananmunalle。",
+      "casual": 1,
+      "alt": [
+        "Minulla on pähkinäallergia. (ナッツアレルギーがあります)",
+        "Onko tässä pähkinää? (これにナッツは入っていますか？)"
+      ]
+    },
+    {
+      "id": "din-04",
+      "scene": "dining",
+      "text": "Ilman sipulia, kiitos.",
+      "ja": "玉ねぎ抜きでお願いします",
+      "textbook": "Voisitteko valmistaa tämän annoksen ilman sipulia?",
+      "pronunciationTip": "イルマン シプリア、キートス",
+      "nuance": "Ilman 〜（〜抜きで）を覚えれば苦手な食材を簡単に伝えられる。氷抜きなら ilman jäitä。",
+      "casual": 2,
+      "alt": [
+        "Saisinko tämän ilman sipulia? (これを玉ねぎ抜きでもらえますか？)",
+        "Ei sipulia, kiitos. (玉ねぎなしでお願いします)"
+      ]
+    },
+    {
+      "id": "din-05",
+      "scene": "dining",
+      "text": "Saisinko kastikkeen erikseen?",
+      "ja": "別添えにしてもらえますか？",
+      "textbook": "Voisitteko tarjoilla kastikkeen erillisessä astiassa?",
+      "pronunciationTip": "サイシンコ カスティッケーン エリクセーン？",
+      "nuance": "erikseen（別々に）はソースの別添えにも、お会計の別払い（Maksetaan erikseen）にも使える便利語！",
+      "casual": 1,
+      "alt": [
+        "Kastike erikseen, kiitos. (ソースは別添えでお願いします)",
+        "Voiko kastikkeen laittaa sivuun? (ソースを横に添えられますか？)"
+      ]
+    },
+    {
+      "id": "din-06",
+      "scene": "dining",
+      "text": "Onko tämä ruoka tulista?",
+      "ja": "この料理は辛いですか？",
+      "textbook": "Onko tämä ruokalaji voimakkaasti maustettu?",
+      "pronunciationTip": "オンコ タマ ルオカ トゥリスタ？",
+      "nuance": "tulinen（辛い）は火（tuli）から来た覚えやすい単語。辛さ控えめなら Ei liian tulista, kiitos.。",
+      "casual": 1,
+      "alt": [
+        "Kuinka tulista tämä on? (これはどのくらい辛いですか？)",
+        "Saisinko miedon version? (マイルドにできますか？)"
+      ]
+    },
+    {
+      "id": "din-07",
+      "scene": "dining",
+      "text": "Onko teillä kasvisruokaa?",
+      "ja": "ベジタリアン向けのメニューはありますか？",
+      "textbook": "Löytyykö ruokalistaltanne kasvisvaihtoehtoja?",
+      "pronunciationTip": "オンコ テイッラ カスヴィスルオカー？",
+      "nuance": "フィンランドはベジ・ヴィーガン対応が非常に充実している。ヴィーガンなら vegaanista ruokaa。",
+      "casual": 1,
+      "alt": [
+        "Onko teillä vegaanisia vaihtoehtoja? (ヴィーガン向けの選択肢はありますか？)",
+        "Onko jotain ilman lihaa? (お肉なしのものはありますか？)"
+      ]
+    },
+    {
+      "id": "din-08",
+      "scene": "dining",
+      "text": "Saisinko lisää kahvia?",
+      "ja": "おかわりをもらえますか？",
+      "textbook": "Voisinko saada toisen kupillisen kahvia?",
+      "pronunciationTip": "サイシンコ リサー カハヴィア？",
+      "nuance": "コーヒー消費量世界トップのフィンランドでは、ランチのコーヒーがおかわり自由（santsikuppi）のことも多い！",
+      "casual": 1,
+      "alt": [
+        "Saisinko lisää vettä? (お水をもう少しもらえますか？)",
+        "Kuuluuko santsikuppi hintaan? (おかわりは料金に含まれますか？)"
+      ]
+    },
+    {
+      "id": "din-09",
+      "scene": "dining",
+      "text": "Voinko ottaa loput mukaan?",
+      "ja": "これを持ち帰り用の箱に入れてもらえますか？",
+      "textbook": "Saisinko pakata loput ruoasta mukaan vietäväksi?",
+      "pronunciationTip": "ヴォインコ オッター ロプトゥ ムカーン？",
+      "nuance": "mukaan（一緒に・持ち帰りで）はカフェのテイクアウト（Mukaan, kiitos）でも毎日使える必須ワード。",
+      "casual": 2,
+      "alt": [
+        "Saisinko rasian tätä varten? (これを入れる箱をもらえますか？)",
+        "Voitko pakata tämän mukaan? (これを持ち帰り用に包んでもらえますか？)"
+      ]
+    },
+    {
+      "id": "din-10",
+      "scene": "dining",
+      "text": "Luulen, että laskussa on virhe.",
+      "ja": "お会計に間違いがあるようです",
+      "textbook": "Tässä laskussa vaikuttaa olevan laskuvirhe.",
+      "pronunciationTip": "ルーレン、エッタ ラスクッサ オン ヴィルヘ",
+      "nuance": "Luulen, että 〜（〜だと思います）を添えることで、控えめで丁寧なフィンランド流の確認になる。",
+      "casual": 1,
+      "alt": [
+        "Anteeksi, voitko tarkistaa tämän? (すみません、これを確認してもらえますか？)",
+        "Emme tilanneet tätä. (これは注文していません)"
+      ]
+    },
+    {
+      "id": "shp-01",
+      "scene": "shopping",
+      "text": "Voinko sovittaa tätä?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "Saanko kokeilla tämän vaatteen sopivuutta?",
+      "pronunciationTip": "ヴォインコ ソヴィッター タタ？",
+      "nuance": "マリメッコなどのショップで服や靴を試したいときの定番。靴（複数）なら Voinko sovittaa näitä?。",
+      "casual": 1,
+      "alt": [
+        "Saanko sovittaa tätä? (試着してもいいですか？)",
+        "Voinko sovittaa näitä? (これらを試着できますか？)"
+      ]
+    },
+    {
+      "id": "shp-02",
+      "scene": "shopping",
+      "text": "Missä on sovituskoppi?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Missä tämän myymälän sovitushuoneet sijaitsevat?",
+      "pronunciationTip": "ミッサ オン ソヴィトゥスコッピ？",
+      "nuance": "sovituskoppi（試着室）はお店の中でよく使う重要単語。",
+      "casual": 1,
+      "alt": [
+        "Missä voin sovittaa? (どこで試着できますか？)",
+        "Onko teillä sovituskoppia? (試着室はありますか？)"
+      ]
+    },
+    {
+      "id": "shp-03",
+      "scene": "shopping",
+      "text": "Onko teillä pienempää kokoa?",
+      "ja": "もう少し小さいサイズはありますか？",
+      "textbook": "Löytyykö tätä tuotetta pienemmässä koossa?",
+      "pronunciationTip": "オンコ テイッラ ピエネンパー ココア？",
+      "nuance": "北欧ブランドはサイズが大きめなので超頻出！大きいサイズなら suurempaa kokoa（スーレンパー ココア）。",
+      "casual": 1,
+      "alt": [
+        "Onko tätä koossa S? (これのSサイズはありますか？)",
+        "Onko teillä suurempaa kokoa? (もう少し大きいサイズはありますか？)"
+      ]
+    },
+    {
+      "id": "shp-04",
+      "scene": "shopping",
+      "text": "Onko tämä alennuksessa?",
+      "ja": "これはセール品ですか？",
+      "textbook": "Kuuluuko tämä tuote alennusmyyntiin?",
+      "pronunciationTip": "オンコ タマ アレンヌクセッサ？",
+      "nuance": "お店の看板に書かれている「ALE」は alennus（セール・割引）の略！覚えておくと買い物が一気に楽しくなる。",
+      "casual": 1,
+      "alt": [
+        "Saako tästä alennusta? (これは割引になりますか？)",
+        "Onko tämä tarjouksessa? (これは特売品ですか？)"
+      ]
+    },
+    {
+      "id": "shp-05",
+      "scene": "shopping",
+      "text": "Onko teillä tax free -palvelua?",
+      "ja": "免税は対応していますか？",
+      "textbook": "Voinko ostaa tämän verovapaasti turistina?",
+      "pronunciationTip": "オンコ テイッラ タックスフリー パルヴェルア？",
+      "nuance": "フィンランドの免税基準額（40ユーロ〜）は比較的低く利用しやすい。イッタラやマリメッコで買うときはぜひ確認を！",
+      "casual": 1,
+      "alt": [
+        "Saanko tax free -lomakkeen? (免税書類をもらえますか？)",
+        "Onnistuuko tax free täällä? (ここで免税はできますか？)"
+      ]
+    },
+    {
+      "id": "shp-06",
+      "scene": "shopping",
+      "text": "Voitko paketoida tämän lahjaksi?",
+      "ja": "ギフト用に包んでもらえますか？",
+      "textbook": "Voisitteko kääriä tämän tuotteen lahjapaperiin?",
+      "pronunciationTip": "ヴォイトコ パケトイダ タマン ラハヤクシ？",
+      "nuance": "北欧雑貨をお土産に買うときに大活躍。値札を外してほしいときは Voitko ottaa hintalapun pois?。",
+      "casual": 1,
+      "alt": [
+        "Tämä tulee lahjaksi, voitko paketoida? (プレゼントなので包んでもらえますか？)",
+        "Onko teillä lahjapaketointia? (ギフトラッピングはありますか？)"
+      ]
+    },
+    {
+      "id": "shp-07",
+      "scene": "shopping",
+      "text": "Saisinko kassin, kiitos?",
+      "ja": "袋をもらえますか？",
+      "textbook": "Voisinko ostaa ostoskassin?",
+      "pronunciationTip": "サイシンコ カッシン、キートス？",
+      "nuance": "フィンランドでもレジ袋（kassi / muovipussi）は有料。エコバッグがあるなら Ei kiitos, minulla on oma kassi.。",
+      "casual": 1,
+      "alt": [
+        "Tarvitsen kassin. (袋が必要です)",
+        "Ei kassia, kiitos. (袋はいりません、ありがとう)"
+      ]
+    },
+    {
+      "id": "shp-08",
+      "scene": "shopping",
+      "text": "Voiko tämän palauttaa, jos se ei sovi?",
+      "ja": "サイズが合わなければ返品できますか？",
+      "textbook": "Millaiset palautusehdot teillä on, jos koko on väärä?",
+      "pronunciationTip": "ヴォイコ タマン パラウッター、ヨス セ エイ ソヴィ？",
+      "nuance": "お土産を買うときの安心フレーズ。palauttaa（返品する）と vaihtaa（交換する）をセットで覚えよう。",
+      "casual": 1,
+      "alt": [
+        "Onko tällä palautusoikeus? (これには返品権がありますか？)",
+        "Voiko ale-tuotteen vaihtaa? (セール品は交換できますか？)"
+      ]
+    },
+    {
+      "id": "shp-09",
+      "scene": "shopping",
+      "text": "Haluaisin vaihtaa tämän.",
+      "ja": "これを交換したいです",
+      "textbook": "Haluaisin vaihtaa tämän tuotteen toiseen.",
+      "pronunciationTip": "ハルアイシン ヴァイフター タマン",
+      "nuance": "不良品やサイズ違いを交換したいときにレシートと一緒に伝える丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Voinko vaihtaa tämän M-kokoon? (これをMサイズに交換できますか？)",
+        "Haluaisin palauttaa tämän. (これを返品したいです)"
+      ]
+    },
+    {
+      "id": "shp-10",
+      "scene": "shopping",
+      "text": "Saisinko kuitin?",
+      "ja": "レシートをもらえますか？",
+      "textbook": "Voisinko saada ostokuitin tästä ostoksesta?",
+      "pronunciationTip": "サイシンコ クイッティン？",
+      "nuance": "レジで「Kuitti?（レシートいりますか？）」とよく聞かれる。必要なときは Joo, kiitos!、自分から頼むときはこれ。",
+      "casual": 1,
+      "alt": [
+        "Kuitti, kiitos. (レシートをお願いします)",
+        "En tarvitse kuittia, kiitos. (レシートは不要です、ありがとう)"
+      ]
+    },
+    {
+      "id": "sgt-01",
+      "scene": "sightseeing",
+      "text": "Kaksi aikuisten lippua, kiitos.",
+      "ja": "大人2枚お願いします",
+      "textbook": "Haluaisin ostaa kaksi pääsylippua aikuisille.",
+      "pronunciationTip": "カクシ アイクイステン リップア、キートス",
+      "nuance": "美術館（アテネウムやキアズマ等）やフェリーの窓口で使う基本。子どもは lasten lippu、学生は opiskelijalippu。",
+      "casual": 1,
+      "alt": [
+        "Yksi aikuinen ja yksi lapsi, kiitos. (大人1名と子ども1名)",
+        "Saisinko kaksi lippua? (チケットを2枚もらえますか？)"
+      ]
+    },
+    {
+      "id": "sgt-02",
+      "scene": "sightseeing",
+      "text": "Kuinka pitkä jono on?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "Kuinka kauan jonottaminen kestää arviolta?",
+      "pronunciationTip": "クインカ ピトカ ヨノ オン？",
+      "nuance": "jono（列）の長さを聞くシンプルな表現。待ち時間そのものを聞くなら Kuinka pitkä odotusaika on?。",
+      "casual": 1,
+      "alt": [
+        "Kauanko pitää odottaa? (どのくらい待つ必要がありますか？)",
+        "Kuinka pitkä odotusaika on? (待ち時間はどのくらいですか？)"
+      ]
+    },
+    {
+      "id": "sgt-03",
+      "scene": "sightseeing",
+      "text": "Voiko lipun varata netistä?",
+      "ja": "オンラインでチケットを予約できますか？",
+      "textbook": "Onko pääsylippu mahdollista varata verkosta?",
+      "pronunciationTip": "ヴォイコ リプン ヴァラタ ネティスタ？",
+      "nuance": "人気サウナ（Löyly等）や美術館はオンライン予約が必要なことも多い。netistä（ネットから）が自然な口語。",
+      "casual": 1,
+      "alt": [
+        "Pitääkö varata etukäteen? (事前予約が必要ですか？)",
+        "Onko tälle päivälle vielä lippuja? (今日のチケットはまだありますか？)"
+      ]
+    },
+    {
+      "id": "sgt-04",
+      "scene": "sightseeing",
+      "text": "Mihin aikaan suljette?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Mihin kellonaikaan asti tämä paikka on avoinna?",
+      "pronunciationTip": "ミヒン アイカーン スルイェッテ？",
+      "nuance": "観光施設やショップの閉店時間を確認する定番表現。最終入場を聞くなら Mihin aikaan on viimeinen sisäänpääsy?。",
+      "casual": 1,
+      "alt": [
+        "Mihin asti olette auki? (何時まで開いていますか？)",
+        "Milloin on viimeinen sisäänpääsy? (最終入場は何時ですか？)"
+      ]
+    },
+    {
+      "id": "sgt-05",
+      "scene": "sightseeing",
+      "text": "Onko täällä ääniopastusta?",
+      "ja": "音声ガイドはありますか？",
+      "textbook": "Tarjoatteko vierailijoille ääniopaslaitteita?",
+      "pronunciationTip": "オンコ ターッラ アーニオパストゥスタ？",
+      "nuance": "美術館やスオメンリンナ要塞などで役立つ一言。日本語があるか聞くなら japaniksi（ヤパニクシ）を添えよう。",
+      "casual": 1,
+      "alt": [
+        "Onko ääniopasta japaniksi? (日本語の音声ガイドはありますか？)",
+        "Onko teillä karttaa japaniksi? (日本語の地図はありますか？)"
+      ]
+    },
+    {
+      "id": "sgt-06",
+      "scene": "sightseeing",
+      "text": "Saako täällä ottaa kuvia?",
+      "ja": "ここで写真を撮ってもいいですか？",
+      "textbook": "Onko valokuvaaminen sallittua tässä tilassa?",
+      "pronunciationTip": "サーコ ターッラ オッター クヴィア？",
+      "nuance": "美術館や教会（テンペリアウキオ教会など）で撮影可否を確認するマナー表現。フラッシュなしなら ilman salamaa。",
+      "casual": 1,
+      "alt": [
+        "Saako täällä kuvata? (ここで撮影してもいいですか？)",
+        "Saako ottaa kuvia ilman salamaa? (フラッシュなしなら撮れますか？)"
+      ]
+    },
+    {
+      "id": "sgt-07",
+      "scene": "sightseeing",
+      "text": "Missä on sisäänkäynti?",
+      "ja": "入口はどこですか？",
+      "textbook": "Voisitteko kertoa, missä pääsisäänkäynti sijaitsee?",
+      "pronunciationTip": "ミッサ オン シサーンカウンティ？",
+      "nuance": "建物の入口を探す一言。出口なら Missä on uloskäynti?（ウロスカウンティ）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Mihin suuntaan on sisäänkäynti? (入口はどちらですか？)",
+        "Missä on uloskäynti? (出口はどこですか？)"
+      ]
+    },
+    {
+      "id": "sgt-08",
+      "scene": "sightseeing",
+      "text": "Missä on vessa?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Voisitteko kertoa, missä wc-tilat sijaitsevat?",
+      "pronunciationTip": "ミッサ オン ヴェッサ？",
+      "nuance": "vessa はフィンランドで老若男女だれもが使う最も自然なお手洗いの言い方。少し丁寧にするなら Anteeksi, missä on wc?。",
+      "casual": 1,
+      "alt": [
+        "Anteeksi, missä on wc? (すみません、お手洗いはどこですか？)",
+        "Voinko käyttää vessaa? (お手洗いをお借りできますか？)"
+      ]
+    },
+    {
+      "id": "sgt-09",
+      "scene": "sightseeing",
+      "text": "Voinko tulla takaisin myöhemmin?",
+      "ja": "再入場はできますか？",
+      "textbook": "Oikeuttaako tämä lippu uudelleen sisäänpääsyyn?",
+      "pronunciationTip": "ヴォインコ トゥッラ タカイシン ミュオヘンミン？",
+      "nuance": "一度外に出て戻れるか聞く自然な表現。チケットが1日有効かも合わせて確認すると安心。",
+      "casual": 1,
+      "alt": [
+        "Onko tämä lippu voimassa koko päivän? (このチケットは一日中有効ですか？)",
+        "Tarvitsenko leiman? (スタンプが必要ですか？)"
+      ]
+    },
+    {
+      "id": "sgt-10",
+      "scene": "sightseeing",
+      "text": "Voisitko ottaa vielä yhden?",
+      "ja": "もう一枚撮ってもらえますか？",
+      "textbook": "Voisitteko ystävällisesti ottaa vielä yhden valokuvan?",
+      "pronunciationTip": "ヴォイシトコ オッター ヴィエラ ユフデン？",
+      "nuance": "写真を撮ってもらったあと、もう一枚お願いするときの感じのよい一言。vielä yksi（もう一つ）は買い物でも使える。",
+      "casual": 2,
+      "alt": [
+        "Otetaan vielä yksi varmuuden vuoksi? (念のためもう一枚お願いできますか？)",
+        "Voisitko ottaa yhden pystykuvan? (縦でも一枚撮ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "med-01",
+      "scene": "medical",
+      "text": "En voi hyvin.",
+      "ja": "体調がよくありません",
+      "textbook": "Vointini on tällä hetkellä huono.",
+      "pronunciationTip": "エン ヴォイ ヒュヴィン",
+      "nuance": "短くて確実に伝わる体調不良の第一声。口語では Mulla on huono olo.（気分が悪い）もよく使う。",
+      "casual": 1,
+      "alt": [
+        "Minulla on huono olo. (気分が悪いです)",
+        "Olen kipeä. (体調が悪いです・風邪をひきました)"
+      ]
+    },
+    {
+      "id": "med-02",
+      "scene": "medical",
+      "text": "Minulla on kova päänsärky.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "Kärsin voimakkaasta päänsärystä.",
+      "pronunciationTip": "ミヌッラ オン コヴァ パーンサルキュ",
+      "nuance": "kova（強い・ひどい）で痛みの度合いが伝わる。喉の痛みは kurkkukipu（クルックキプ）、咳は yskä。",
+      "casual": 2,
+      "alt": [
+        "Päätäni särkee. (頭が痛みます)",
+        "Kurkkuni on kipeä. (喉が痛いです)"
+      ]
+    },
+    {
+      "id": "med-03",
+      "scene": "medical",
+      "text": "Luulen, että minulla on kuumetta.",
+      "ja": "熱があるみたいです",
+      "textbook": "Epäilen, että ruumiinlämpöni on kohonnut.",
+      "pronunciationTip": "ルーレン、エッタ ミヌッラ オン クーメッタ",
+      "nuance": "kuume（熱）を部分格 kuumetta にして使うのがフィンランド語のポイント。寒気があるなら Minua paleltaa.。",
+      "casual": 2,
+      "alt": [
+        "Minulla on kuumetta. (熱があります)",
+        "Olo on kuumeinen. (熱っぽいです)"
+      ]
+    },
+    {
+      "id": "med-04",
+      "scene": "medical",
+      "text": "Vatsani on kipeä.",
+      "ja": "お腹が痛いです",
+      "textbook": "Minulla on vatsakipuja.",
+      "pronunciationTip": "ヴァツァニ オン キペア",
+      "nuance": "「部位＋on kipeä」でどこが痛いか全部言える万能パターン。お腹（vatsa / maha）、背中（selkä）、喉（kurkku）。",
+      "casual": 2,
+      "alt": [
+        "Mahaan sattuu. (お腹が痛みます・口語)",
+        "Vatsani on sekaisin. (お腹を壊しています)"
+      ]
+    },
+    {
+      "id": "med-05",
+      "scene": "medical",
+      "text": "Minua oksettaa.",
+      "ja": "吐き気がします",
+      "textbook": "Tunnen voimakasta pahoinvointia.",
+      "pronunciationTip": "ミヌア オクセッター",
+      "nuance": "乗り物酔いや体調不良で気持ち悪いときに病院・薬局で即伝わる表現。めまいなら Minua huimaa.（フイマー）。",
+      "casual": 2,
+      "alt": [
+        "Minulla on pahoinvointia. (吐き気があります・丁寧)",
+        "Minua huimaa. (めまいがします)"
+      ]
+    },
+    {
+      "id": "med-06",
+      "scene": "medical",
+      "text": "Onko teillä jotain flunssaan?",
+      "ja": "風邪に効く薬はありますか？",
+      "textbook": "Voisitteko suositella lääkettä flunssan oireisiin?",
+      "pronunciationTip": "オンコ テイッラ ヨタイン フルンッサーン？",
+      "nuance": "薬局（Apteekki）の薬剤師さんは英語も堪能でとても親切。頭痛薬なら päänsärkyyn、痛み止めなら särkylääkettä。",
+      "casual": 1,
+      "alt": [
+        "Mitä suosittelet flunssaan? (風邪には何がおすすめですか？)",
+        "Tarvitsen särkylääkettä. (痛み止めが必要です)"
+      ]
+    },
+    {
+      "id": "med-07",
+      "scene": "medical",
+      "text": "Kuinka usein tätä pitää ottaa?",
+      "ja": "これはどのくらいの間隔で飲めばいいですか？",
+      "textbook": "Mikä on tämän lääkkeen suositeltu annostus?",
+      "pronunciationTip": "クインカ ウセイン タタ ピター オッター？",
+      "nuance": "薬を飲むときも動詞は ottaa（取る）を使う。用量・服用回数は必ず薬剤師に確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Montako tablettia päivässä? (1日何錠ですか？)",
+        "Pitääkö tämä ottaa ruoan kanssa? (食事と一緒に飲むべきですか？)"
+      ]
+    },
+    {
+      "id": "med-08",
+      "scene": "medical",
+      "text": "Minun pitää päästä lääkäriin.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "Tarvitsen lääkärin vastaanottoa.",
+      "pronunciationTip": "ミヌン ピター パースタ ラーカリーン",
+      "nuance": "ホテルのフロントで近くの私立クリニック（MehiläinenやTerveystaloなど）を案内してもらうときの明確な一言。",
+      "casual": 1,
+      "alt": [
+        "Onko lähellä lääkäriasemaa? (近くにクリニックはありますか？)",
+        "Voitko suositella sairaalaa? (病院を紹介してもらえますか？)"
+      ]
+    },
+    {
+      "id": "med-09",
+      "scene": "medical",
+      "text": "Missä on lähin apteekki?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Voisitteko neuvoa tien lähimpään apteekkiin?",
+      "pronunciationTip": "ミッサ オン ラヒン アプテークキ？",
+      "nuance": "フィンランドでは市販薬もスーパーではなく薬局（Apteekki）でしか買えないものが多いので超必須フレーズ！",
+      "casual": 1,
+      "alt": [
+        "Onko täällä lähellä apteekkia? (この近くに薬局はありますか？)",
+        "Onko lähellä 24h-apteekkia? (近くに24時間薬局はありますか？)"
+      ]
+    },
+    {
+      "id": "med-10",
+      "scene": "medical",
+      "text": "Minulla on matkavakuutus.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "Minulla on voimassa oleva matkavakuutus.",
+      "pronunciationTip": "ミヌッラ オン マトカヴァクートゥス",
+      "nuance": "病院の受付で必ず聞かれる保険の確認フレーズ。証券やカードを見せながら伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Tässä on vakuutuskorttini. (こちらが保険証です)",
+        "Tarvitsen kuitin vakuutusyhtiölle. (保険会社用に領収書が必要です)"
+      ]
+    },
+    {
+      "id": "emg-01",
+      "scene": "emergency",
+      "text": "Apua! Soittakaa poliisi!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Pyydän apua, kutsukaa poliisi välittömästi!",
+      "pronunciationTip": "アプア！ソイッタカー ポリーシ！",
+      "nuance": "危険を感じたときに周囲へ助けを求める最優先フレーズ。フィンランドの緊急番号（警察・救急・消防）は 112！",
+      "casual": 2,
+      "alt": [
+        "Soittakaa 112! (112に電話して！)",
+        "Auttakaa minua! (私を助けてください！)"
+      ]
+    },
+    {
+      "id": "emg-02",
+      "scene": "emergency",
+      "text": "Soittakaa ambulanssi!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Pyydän teitä soittamaan ambulanssin kiireellisesti!",
+      "pronunciationTip": "ソイッタカー アンブランッシ！",
+      "nuance": "急病や転倒などの大ケガ（冬の凍結路面など）のときにすぐ口に出せるよう覚えたい一言。番号は 112。",
+      "casual": 2,
+      "alt": [
+        "Tarvitsemme ambulanssin! (救急車が必要です！)",
+        "Tarvitsemme lääkärin heti! (すぐ医者が必要です！)"
+      ]
+    },
+    {
+      "id": "emg-03",
+      "scene": "emergency",
+      "text": "Lompakkoni varastettiin.",
+      "ja": "財布を盗まれました",
+      "textbook": "Joku on varastanut lompakkoni.",
+      "pronunciationTip": "ロンパッコニ ヴァラステッティーン",
+      "nuance": "スリ被害に遭ったとき警察やホテルで伝える一言。バッグなら Laukkuni、スマホなら Puhelimeni に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Joku varasti lompakkoni. (誰かが私の財布を盗みました)",
+        "Haluan tehdä rikosilmoituksen. (盗難届を出したいです)"
+      ]
+    },
+    {
+      "id": "emg-04",
+      "scene": "emergency",
+      "text": "Kadotin passini.",
+      "ja": "パスポートをなくしました",
+      "textbook": "Olen hukannut passini.",
+      "pronunciationTip": "カドティン パッシニ",
+      "nuance": "短く明確に紛失を伝える緊急フレーズ。在フィンランド日本国大使館はヘルシンキ中心部にある。",
+      "casual": 1,
+      "alt": [
+        "Passini on kadonnut. (パスポートがなくなりました)",
+        "En löydä passiani. (パスポートが見つかりません)"
+      ]
+    },
+    {
+      "id": "emg-05",
+      "scene": "emergency",
+      "text": "Unohdin puhelimeni junaan.",
+      "ja": "電車にスマホを忘れました",
+      "textbook": "Jätin matkapuhelimeni vahingossa junaan.",
+      "pronunciationTip": "ウノフディン プヘリメニ ユナーン",
+      "nuance": "フィンランド語では置き忘れも unohtaa（忘れる）で表現する。タクシーなら taksiin、トラムなら ratikkaan。",
+      "casual": 1,
+      "alt": [
+        "Unohdin laukkuni taksiin. (タクシーにバッグを忘れました)",
+        "Luulen, että pudotin puhelimeni tänne. (ここでスマホを落としたと思います)"
+      ]
+    },
+    {
+      "id": "emg-06",
+      "scene": "emergency",
+      "text": "Missä on löytötavaratoimisto?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Missä sijaitsee kadonneiden tavaroiden toimisto?",
+      "pronunciationTip": "ミッサ オン ロウトタヴァラトイミスト？",
+      "nuance": "長い単語だが「löytö（拾った）＋tavara（物）＋toimisto（事務所）」と分解すると覚えやすい！",
+      "casual": 1,
+      "alt": [
+        "Onko kukaan tuonut puhelinta tänne? (誰かここにスマホを届けていませんか？)",
+        "Mistä voin kysyä kadonneesta tavarasta? (落とし物はどこで聞けますか？)"
+      ]
+    },
+    {
+      "id": "emg-07",
+      "scene": "emergency",
+      "text": "Korttini ei toimi.",
+      "ja": "カードが通りません",
+      "textbook": "Maksukorttini maksu hylättiin.",
+      "pronunciationTip": "コルッティニ エイ トイミ",
+      "nuance": "フィンランドは超キャッシュレス社会なので、カード決済エラー時のこの一言は知っておくと心強い。",
+      "casual": 2,
+      "alt": [
+        "Maksu ei mennyt läpi. (決済が通りませんでした)",
+        "Kokeilen toista korttia. (別のカードを試します)"
+      ]
+    },
+    {
+      "id": "emg-08",
+      "scene": "emergency",
+      "text": "Puhelimestani loppui akku.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "Matkapuhelimeni akku on tyhjentynyt kokonaan.",
+      "pronunciationTip": "プヘリメスタニ ロップイ アック",
+      "nuance": "冬の北欧は極寒でスマホのバッテリーが一気に減りやすい！充電場所を聞くフレーズとセットで覚えよう。",
+      "casual": 2,
+      "alt": [
+        "Akku loppui. (充電が切れました・口語)",
+        "Voinko ladata puhelintani täällä? (ここでスマホを充電できますか？)"
+      ]
+    },
+    {
+      "id": "emg-09",
+      "scene": "emergency",
+      "text": "Voinko lainata puhelintasi?",
+      "ja": "電話を借りてもいいですか？",
+      "textbook": "Saisinko lainata puhelintanne yhden puhelun soittamiseksi?",
+      "pronunciationTip": "ヴォインコ ライナタ プヘリンタシ？",
+      "nuance": "スマホを紛失・充電切れしたときにホテルやお店で借りる一言。緊急時は Tämä on hätätilanne. を添えよう。",
+      "casual": 1,
+      "alt": [
+        "Voinko soittaa yhden puhelun? (一度だけ電話をかけてもいいですか？)",
+        "Tämä on hätätilanne, voinko soittaa? (緊急なので電話できますか？)"
+      ]
+    },
+    {
+      "id": "emg-10",
+      "scene": "emergency",
+      "text": "Minun pitää ottaa yhteyttä Japanin suurlähetystöön.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "Minun on saatava yhteys Japanin suurlähetystöön.",
+      "pronunciationTip": "ミヌン ピター オッター ユフテュッタ ヤパニン スールラヘテュストーン",
+      "nuance": "パスポート紛失や重大トラブル時にホテルスタッフや警察へ伝える重要フレーズ。suurlähetystö が「大使館」。",
+      "casual": 1,
+      "alt": [
+        "Missä on Japanin suurlähetystö? (日本大使館はどこですか？)",
+        "Voitko auttaa minua soittamaan Japanin suurlähetystöön? (日本大使館への電話を手伝ってもらえますか？)"
+      ]
+    }
+  ]
+}

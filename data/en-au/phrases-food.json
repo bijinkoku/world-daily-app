@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "メルボルン流カフェ・コーヒー",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "フラットホワイト・ロングブラック・ピッコロなど世界最高峰の豪州カフェ注文"
+    },
+    {
+      "id": "restaurant",
+      "title": "レストラン・BYO・シェア料理",
+      "icon": "🍽️",
+      "color": "#d97706",
+      "desc": "BYO（お酒持ち込み）やシェアプレート、モダンオーストラリアンの注文定番"
+    },
+    {
+      "id": "diner",
+      "title": "ブレッキー・ブランチ文化",
+      "icon": "🥑",
+      "color": "#ea580c",
+      "desc": "スマッシュドアボ・エッグベネディクト・ビッグブレッキーなど豪州朝の定番"
+    },
+    {
+      "id": "street",
+      "title": "マーケット・ミートパイ・海辺",
+      "icon": "🥧",
+      "color": "#dc2626",
+      "desc": "ミートパイ・チキンソルトのチップス・ソーセージシズルなどローカルの味"
+    },
+    {
+      "id": "bar",
+      "title": "パブ・スクーナー・クラフトビール",
+      "icon": "🍺",
+      "color": "#7c3aed",
+      "desc": "スクーナーやポット、パブ飯のパルマ、ラウンドの奢り合いまでオージー流パブ"
+    },
+    {
+      "id": "dietary",
+      "title": "GF・DF・アレルギー・カスタム",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "GF/DF/Vegoなどアレルギー対応先進国オーストラリアでスマートに伝える表現"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・オージー流の感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "Heaps good・Unreal・Spot onなど気さくでリアルなオージーの褒め言葉"
+    },
+    {
+      "id": "checkout",
+      "title": "会計・週末サーチャージ・持ち帰り",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "カウンター会計・週末サーチャージ確認・タッチ決済・Cheersまでスマートな締め"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "au-fcafe-01",
+      "scene": "cafe",
+      "text": "Can I grab a regular flat white on oat, please?",
+      "ja": "オーツミルクのフラットホワイト、レギュラーで1つお願いします。",
+      "textbook": "May I order a regular-sized flat white made with oat milk?",
+      "pronunciationTip": "キャナイ グラバ レギュラー フラット ホワイト オン オート、プリーズ？",
+      "nuance": "オーストラリア発祥のフラットホワイト！豪州カフェではミルク変更をwithではなく「on oat / on soy」と言うのが超ネイティブ。",
+      "casual": 2,
+      "alt": [
+        "A small oat flat white, please.",
+        "Large flat white on bonsoy, please. (Bonsoy豆乳指定)"
+      ]
+    },
+    {
+      "id": "au-fcafe-02",
+      "scene": "cafe",
+      "text": "Just a long black with a dash of cold milk, please.",
+      "ja": "ロングブラックに冷たいミルクを少しだけお願いします。",
+      "textbook": "I would like a long black coffee with a small splash of cold milk.",
+      "pronunciationTip": "ジャスタ ロング ブラック ウィズ ア ダッシュ オブ コールド ミルク、プリーズ",
+      "nuance": "豪州ではアメリカーノではなく、お湯の上にエスプレッソを落とす「long black」が定番。クレマが濃くて香ばしい。",
+      "casual": 1,
+      "alt": [
+        "Iced long black, please.",
+        "Short black, please. (エスプレッソシングル)"
+      ]
+    },
+    {
+      "id": "au-fcafe-03",
+      "scene": "cafe",
+      "text": "Do you guys do a Magic?",
+      "ja": "マジック（メルボルン名物コーヒー）って作れますか？",
+      "textbook": "Do you serve the Melbourne-style Magic coffee?",
+      "pronunciationTip": "ドゥユー ガイズ ドゥー ア マジック？",
+      "nuance": "メルボルンの裏メニュー的定番「Magic」＝ダブルリストレット＋少なめスチームミルク。コーヒー好きに大好評。",
+      "casual": 2,
+      "alt": [
+        "Could I get a piccolo latte, please?",
+        "A dirty chai on almond, please. (エスプレッソ入りチャイ)"
+      ]
+    },
+    {
+      "id": "au-fcafe-04",
+      "scene": "cafe",
+      "text": "Having here or takeaway? — Takeaway, thanks.",
+      "ja": "店内ですか、持ち帰りですか？ — 持ち帰りでお願いします。",
+      "textbook": "I would like to take it away, thank you.",
+      "pronunciationTip": "ハヴィング ヒア オー テイカウェイ？ — テイカウェイ、サンクス",
+      "nuance": "オーストラリアもイギリス同様、持ち帰りは「takeaway」、店内は「have here」と言うのが基本。",
+      "casual": 1,
+      "alt": [
+        "Have here, please.",
+        "I've got a KeepCup! (マイカップ持参！豪州で超一般的)"
+      ]
+    },
+    {
+      "id": "au-fcafe-05",
+      "scene": "cafe",
+      "text": "Could I get that extra hot and half strength?",
+      "ja": "それを熱めで、エスプレッソ半分（薄め）にしてもらえますか？",
+      "textbook": "Could you please make it hotter than usual with half the caffeine?",
+      "pronunciationTip": "クダイ ゲット ザット エクストラ ホット アンド ハーフ ストレングス？",
+      "nuance": "豪州カフェはカスタム文化の極み。「half strength（カフェイン半分）」「weak（薄め）」「extra shot（濃め）」が普通に飛び交う。",
+      "casual": 1,
+      "alt": [
+        "Weak latte, please.",
+        "Decaf cappuccino, please."
+      ]
+    },
+    {
+      "id": "au-fcafe-06",
+      "scene": "cafe",
+      "text": "Could I grab an iced latte — no ice cream?",
+      "ja": "アイスラテを1つ、アイスクリームなしでお願いします。",
+      "textbook": "May I have an iced latte without ice cream?",
+      "pronunciationTip": "キャナイ グラバン アイスト ラテ — ノウ アイス クリーム？",
+      "nuance": "豪州の「iced coffee」はバニラアイス＆ホイップ乗せの甘いデザートドリンク！普通の冷たいカフェラテは「iced latte」と頼むのが鉄則。",
+      "casual": 1,
+      "alt": [
+        "Just an iced latte over ice, please.",
+        "Cold brew on ice, please."
+      ]
+    },
+    {
+      "id": "au-fcafe-07",
+      "scene": "cafe",
+      "text": "What single origin have you got on today?",
+      "ja": "今日のシングルオリジン豆は何ですか？",
+      "textbook": "Which single-origin coffee beans are you serving today?",
+      "pronunciationTip": "ワット シングル オリジン ハヴュー ゴット オン トゥデイ？",
+      "nuance": "スペシャルティコーヒー天国のメルボルンやシドニーで、本日の豆を聞くときの通な一言。",
+      "casual": 2,
+      "alt": [
+        "What's on batch brew today?",
+        "Could I get a pour-over?"
+      ]
+    },
+    {
+      "id": "au-fcafe-08",
+      "scene": "cafe",
+      "text": "Can I get a babycino for my little one?",
+      "ja": "うちの子にベビチーノを1つもらえますか？",
+      "textbook": "May I order a babycino for my child?",
+      "pronunciationTip": "キャナイ ゲタ ベビチーノ フォー マイ リトル ワン？",
+      "nuance": "オーストラリアのカフェ文化の可愛い象徴「babycino」（泡立てミルク＋ココアパウダー＋マシュマロ）。子供連れに大定番。",
+      "casual": 2,
+      "alt": [
+        "A fluffy, please. (NZ寄り)",
+        "Hot chocolate with marshmallows, please."
+      ]
+    },
+    {
+      "id": "au-fcafe-09",
+      "scene": "cafe",
+      "text": "Could you toast that banana bread with butter?",
+      "ja": "そのバナナブレッド、バター付きでトーストしてもらえますか？",
+      "textbook": "Could you please toast the banana bread and serve it with butter?",
+      "pronunciationTip": "クッジュ トースト ザット バナナ ブレッド ウィズ バター？",
+      "nuance": "豪州カフェのショーケースの定番「バナナブレッド」。トーストしてバターを溶かすのがオージー流の最高の食べ方。",
+      "casual": 1,
+      "alt": [
+        "A toasted ham and cheese croissant, please.",
+        "Could you heat this up, please?"
+      ]
+    },
+    {
+      "id": "au-fcafe-10",
+      "scene": "cafe",
+      "text": "Cheers, legend! Have a good one.",
+      "ja": "ありがとう、最高だよ！いい1日を。",
+      "textbook": "Thank you very much. Have a great day.",
+      "pronunciationTip": "チアーズ、レジェンド！ ハヴァ グッド ワン",
+      "nuance": "バリスタからコーヒーを受け取るときの気さくなオージー流のお礼。legendは「ありがとう・助かるよ」の親愛表現。",
+      "casual": 3,
+      "alt": [
+        "Thanks heaps, mate!",
+        "Ta! Have a good one."
+      ]
+    },
+    {
+      "id": "au-frest-01",
+      "scene": "restaurant",
+      "text": "Is this place BYO wine?",
+      "ja": "こちらのお店はワインの持ち込み（BYO）OKですか？",
+      "textbook": "Does this restaurant allow customers to bring their own wine?",
+      "pronunciationTip": "イズ ディス プレイス ビーワイオー ワイン？",
+      "nuance": "オーストラリア独特の楽しい文化「BYO（Bring Your Own）」。近所のボトルショップで好きなワインを買って持ち込める店が多い。",
+      "casual": 1,
+      "alt": [
+        "How much is corkage per bottle? (抜栓料はいくら？)",
+        "Are you fully licensed or BYO?"
+      ]
+    },
+    {
+      "id": "au-frest-02",
+      "scene": "restaurant",
+      "text": "Hey, we've got a booking for four at seven.",
+      "ja": "こんにちは、7時に4名で予約しています。",
+      "textbook": "Hello, we have a reservation for four people at 7:00 PM.",
+      "pronunciationTip": "ヘイ、ウィーヴ ゴッタ ブッキング フォー フォー アット セヴン",
+      "nuance": "オーストラリアのレストランはとてもフレンドリー。HeyやHiから明るく始めてOK。",
+      "casual": 1,
+      "alt": [
+        "Table for four under Tanaka.",
+        "Any chance of a table for two? (予約なし)"
+      ]
+    },
+    {
+      "id": "au-frest-03",
+      "scene": "restaurant",
+      "text": "Are these dishes meant to be shared?",
+      "ja": "これらの料理はシェアする前提のサイズですか？",
+      "textbook": "Are these menu items designed for sharing at the table?",
+      "pronunciationTip": "アー ディーズ ディッシーズ メント トゥ ビー シェアード？",
+      "nuance": "モダンオーストラリアンはシェアプレート（share plates）スタイルが非常に多い。注文前に量感を確認するとスマート。",
+      "casual": 1,
+      "alt": [
+        "How many plates would you recommend for two?",
+        "Should we do the 'feed me' menu? (おまかせコース)"
+      ]
+    },
+    {
+      "id": "au-frest-04",
+      "scene": "restaurant",
+      "text": "Just tap water for the table, thanks.",
+      "ja": "お水は普通の水道水（無料）で大丈夫です、ありがとう。",
+      "textbook": "We would just like free tap water for our table, thank you.",
+      "pronunciationTip": "ジャスト タップ ウォーター フォー ザ テーブル、サンクス",
+      "nuance": "オーストラリアの水道水は美味しくて安全。Still or sparkling?と聞かれたら笑顔でこれで返せばOK。",
+      "casual": 1,
+      "alt": [
+        "Tap is great, cheers.",
+        "A bottle of sparkling, please."
+      ]
+    },
+    {
+      "id": "au-frest-05",
+      "scene": "restaurant",
+      "text": "What's your catch of the day?",
+      "ja": "本日のおすすめ鮮魚は何ですか？",
+      "textbook": "What is today's fresh fish special?",
+      "pronunciationTip": "ワッツ ユア キャッチ オブ ザ デイ？",
+      "nuance": "バラマンディやキングフィッシュ、シドニーロックオイスターなど新鮮なシーフードが自慢の豪州レストランでの定番質問。",
+      "casual": 1,
+      "alt": [
+        "Have you got any local oysters today?",
+        "What are the specials tonight?"
+      ]
+    },
+    {
+      "id": "au-frest-06",
+      "scene": "restaurant",
+      "text": "We'll do the 'Feed Me' menu, please.",
+      "ja": "シェフおまかせ（Feed Me）コースにします。",
+      "textbook": "We would like to order the chef's tasting menu.",
+      "pronunciationTip": "ウィル ドゥー ザ フィード ミー メニュー、プリーズ",
+      "nuance": "オーストラリアの人気レストランでおまかせコースは「Feed Me」と呼ばれることが多い！迷ったときに最高。",
+      "casual": 2,
+      "alt": [
+        "Let's go with the banquet menu.",
+        "Can we leave it up to the chef?"
+      ]
+    },
+    {
+      "id": "au-frest-07",
+      "scene": "restaurant",
+      "text": "Could we grab a table out on the deck?",
+      "ja": "外のデッキ席（テラス）に座れますか？",
+      "textbook": "May we sit at a table on the outdoor deck?",
+      "pronunciationTip": "クッドウィー グラバ テーブル アウト オン ザ デック？",
+      "nuance": "海沿いや公園沿いのテラス席が充実しているオーストラリア。grab a tableは気さくな定番表現。",
+      "casual": 2,
+      "alt": [
+        "Is there anything in the shade? (日陰の席)",
+        "Could we sit outside?"
+      ]
+    },
+    {
+      "id": "au-frest-08",
+      "scene": "restaurant",
+      "text": "Do we order at the counter or is it table service?",
+      "ja": "カウンターで注文ですか、それともテーブルオーダーですか？",
+      "textbook": "Should we order at the counter, or will a server take our order at the table?",
+      "pronunciationTip": "ドゥウィー オーダー アット ザ カウンター オー イジット テーブル サーヴィス？",
+      "nuance": "オーストラリアのカフェやパブは席番号を覚えてカウンターで注文＆先払いするスタイルも多いので、最初に聞くと安心。",
+      "casual": 1,
+      "alt": [
+        "Do we scan the QR code to order?",
+        "What's our table number?"
+      ]
+    },
+    {
+      "id": "au-frest-09",
+      "scene": "restaurant",
+      "text": "Could we get a couple of extra plates for sharing?",
+      "ja": "取り皿を2枚ほどいただけますか？",
+      "textbook": "May we have two extra small plates to share our food?",
+      "pronunciationTip": "クッドウィー ゲタ カップル オブ エクストラ プレイツ フォー シェアリング？",
+      "nuance": "シェア料理を分け合うときの定番。extra plates / side platesで通じる。",
+      "casual": 1,
+      "alt": [
+        "Could we grab some side plates?",
+        "Any chance of an extra spoon?"
+      ]
+    },
+    {
+      "id": "au-frest-10",
+      "scene": "restaurant",
+      "text": "Give us another five minutes, we're still deciding.",
+      "ja": "まだ迷っているので、あと5分もらえますか？",
+      "textbook": "Please give us five more minutes to look at the menu.",
+      "pronunciationTip": "ギヴァス アナザー ファイヴ ミニッツ、ウィア スティル ディサイディング",
+      "nuance": "オージー流のフランクで感じのいい「もう少し待って」。笑顔で言えばまったく失礼にならない。",
+      "casual": 2,
+      "alt": [
+        "Just need a few more mins, thanks!",
+        "We're ready whenever you are. (準備OK)"
+      ]
+    },
+    {
+      "id": "au-fdiner-01",
+      "scene": "diner",
+      "text": "Can I get the smashed avo on sourdough with poached eggs?",
+      "ja": "サワードウのスマッシュドアボカド、ポーチドエッグ付きでお願いします。",
+      "textbook": "May I order smashed avocado on sourdough toast with poached eggs?",
+      "pronunciationTip": "キャナイ ゲット ザ スマッシュド アヴォ オン サワードウ ウィズ ポーチド エッグズ？",
+      "nuance": "オーストラリアのブランチの象徴「smashed avo」。アボカドをavo（アヴォ）と略すのが超オージー流！",
+      "casual": 1,
+      "alt": [
+        "Smashed avo with feta and dukkah, please.",
+        "Can I add a side of halloumi? (焼きハルーミチーズ追加)"
+      ]
+    },
+    {
+      "id": "au-fdiner-02",
+      "scene": "diner",
+      "text": "Where should we go for brekkie tomorrow?",
+      "ja": "明日の朝ごはん（ブレッキー）どこ行く？",
+      "textbook": "Where should we go for breakfast tomorrow morning?",
+      "pronunciationTip": "ウェア シュッド ウィー ゴー フォー ブレッキー トゥモロウ？",
+      "nuance": "breakfast＝brekkie（ブレッキー）！オーストラリアの週末朝カフェ文化を語るのに絶対に欠かせない国民的単語。",
+      "casual": 2,
+      "alt": [
+        "Fancy grabbing some brekkie?",
+        "I'm starving — let's get a big brekkie!"
+      ]
+    },
+    {
+      "id": "au-fdiner-03",
+      "scene": "diner",
+      "text": "Just a bacon and egg roll with BBQ sauce, please.",
+      "ja": "ベーコン＆エッグロールをBBQソースでお願いします。",
+      "textbook": "I would like a bacon and egg sandwich with barbecue sauce.",
+      "pronunciationTip": "ジャスタ ベーコン アンド エッグ ロール ウィズ バーベキュー ソース、プリーズ",
+      "nuance": "豪州カフェの朝定番「B&E roll」。必ずソースを「BBQ, tomato, or aioli?」と聞かれる。",
+      "casual": 1,
+      "alt": [
+        "B and E roll with tomato relish, please.",
+        "Can I add a hash brown inside?"
+      ]
+    },
+    {
+      "id": "au-fdiner-04",
+      "scene": "diner",
+      "text": "I'll have the eggs benny with smoked salmon, please.",
+      "ja": "スモークサーモンのエッグベネディクトをお願いします。",
+      "textbook": "I would like to order the eggs Benedict with smoked salmon.",
+      "pronunciationTip": "アイル ハヴ ジ エッグズ ベニー ウィズ スモークト サーモン、プリーズ",
+      "nuance": "エッグベネディクトもオージー流に「eggs benny」と略すのが定番。ソース別添えならhollandaise on the side。",
+      "casual": 2,
+      "alt": [
+        "Eggs benny with crispy bacon, please.",
+        "Chilli scrambled eggs, please. (豪州カフェの大人気メニュー)"
+      ]
+    },
+    {
+      "id": "au-fdiner-05",
+      "scene": "diner",
+      "text": "How would you like your eggs? — Scrambled, please.",
+      "ja": "卵はどうしますか？ — スクランブルでお願いします。",
+      "textbook": "I would like my eggs scrambled, please.",
+      "pronunciationTip": "ハウ ウッジュ ライク ユア エッグズ？ — スクランブルド、プリーズ",
+      "nuance": "豪州ブランチで「Eggs your way」を頼むと必ず聞かれる。poached / fried / scrambledから選ぶ。",
+      "casual": 1,
+      "alt": [
+        "Poached, nice and runny.",
+        "Fried, over easy, please."
+      ]
+    },
+    {
+      "id": "au-fdiner-06",
+      "scene": "diner",
+      "text": "Could I add a side of grilled halloumi and avo?",
+      "ja": "グリルしたハルーミチーズとアボカドをサイド追加できますか？",
+      "textbook": "May I add grilled halloumi cheese and avocado as side orders?",
+      "pronunciationTip": "クダイ アダ サイド オブ グリルド ハルーミ アンド アヴォ？",
+      "nuance": "豪州ブランチの超人気トッピング「halloumi（焼いても溶けない塩気のあるチーズ）」。一度食べるとハマる。",
+      "casual": 1,
+      "alt": [
+        "Can I add crispy bacon on the side?",
+        "Extra sourdough toast, please."
+      ]
+    },
+    {
+      "id": "au-fdiner-07",
+      "scene": "diner",
+      "text": "I'll go for the Big Brekkie — no mushrooms, please.",
+      "ja": "ビッグブレッキーにします、マッシュルーム抜きでお願いします。",
+      "textbook": "I will order the large breakfast platter without mushrooms.",
+      "pronunciationTip": "アイル ゴー フォー ザ ビッグ ブレッキー — ノウ マッシュルームズ、プリーズ",
+      "nuance": "卵・ベーコン・ソーセージ・ハッシュブラウン・トマト・トーストが山盛りのBig Brekkie。抜き指定も気軽にOK。",
+      "casual": 2,
+      "alt": [
+        "Can I swap the sausage for avo?",
+        "Is the Big Brekkie huge?"
+      ]
+    },
+    {
+      "id": "au-fdiner-08",
+      "scene": "diner",
+      "text": "Do you have Vegemite on toast?",
+      "ja": "ベジマイト・トーストはありますか？",
+      "textbook": "Do you serve toast with Vegemite?",
+      "pronunciationTip": "ドゥユー ハヴ ヴェジマイト オン トースト？",
+      "nuance": "オーストラリアの国民的スプレッド「Vegemite」。バターたっぷり＋ベジマイト極薄塗りが美味しく食べるコツ！",
+      "casual": 1,
+      "alt": [
+        "Light on the Vegemite, please! (薄塗りで！)",
+        "Avo and Vegemite on sourdough."
+      ]
+    },
+    {
+      "id": "au-fdiner-09",
+      "scene": "diner",
+      "text": "Can I get an acai bowl with extra peanut butter?",
+      "ja": "アサイーボウルにピーナッツバター追加でお願いします。",
+      "textbook": "May I order an acai bowl with additional peanut butter?",
+      "pronunciationTip": "キャナイ ゲタン アサイー ボウル ウィズ エクストラ ピーナッツ バター？",
+      "nuance": "シドニーのボンダイビーチやバイロンベイなど、海辺のヘルシーカフェの鉄板メニュー。",
+      "casual": 1,
+      "alt": [
+        "A green smoothie, please.",
+        "Bircher muesli, please. (豪州定番の冷たいオートミール)"
+      ]
+    },
+    {
+      "id": "au-fdiner-10",
+      "scene": "diner",
+      "text": "Are you still doing the all-day brekkie?",
+      "ja": "終日ブレッキーメニューはまだ頼めますか？",
+      "textbook": "Is the all-day breakfast menu still available?",
+      "pronunciationTip": "アーユー スティル ドゥーイング ジ オールデイ ブレッキー？",
+      "nuance": "オーストラリアのカフェは午後2時〜3時に閉まることも多く、キッチンラストオーダーの確認に便利。",
+      "casual": 2,
+      "alt": [
+        "What time does the kitchen close?",
+        "Are you still serving food?"
+      ]
+    },
+    {
+      "id": "au-fstreet-01",
+      "scene": "street",
+      "text": "One chunky beef pie with tomato sauce, please.",
+      "ja": "ゴロッと牛肉のミートパイをトマトソース（ケチャップ）付きで1つください。",
+      "textbook": "I would like one chunky beef meat pie with ketchup.",
+      "pronunciationTip": "ワン チャンキー ビーフ パイ ウィズ トマト ソース、プリーズ",
+      "nuance": "オーストラリアのソウルフード「ミートパイ」！豪州ではケチャップをtomato sauceと呼ぶのが基本。",
+      "casual": 1,
+      "alt": [
+        "A sausage roll, please.",
+        "Steak and pepper pie, please."
+      ]
+    },
+    {
+      "id": "au-fstreet-02",
+      "scene": "street",
+      "text": "Small hot chips with chicken salt, please!",
+      "ja": "ホットチップス（フライドポテト）のSサイズ、チキンソルトでお願いします！",
+      "textbook": "May I have a small order of french fries seasoned with chicken salt?",
+      "pronunciationTip": "スモール ホット チップス ウィズ チキン ソルト、プリーズ！",
+      "nuance": "オーストラリア名物の魔法のスパイス「chicken salt」！フィッシュ＆チップス店で絶対試したい国民的フレーバー。",
+      "casual": 1,
+      "alt": [
+        "Minimum chips with chicken salt, please. (一番小さいサイズ)",
+        "Grilled flake and chips, please. (メルボルン定番のサメの白身魚)"
+      ]
+    },
+    {
+      "id": "au-fstreet-03",
+      "scene": "street",
+      "text": "One snag in bread with onions, please!",
+      "ja": "玉ねぎ乗せのソーセージサンドを1つください！",
+      "textbook": "I would like one grilled sausage in a slice of bread with fried onions.",
+      "pronunciationTip": "ワン スナッグ イン ブレッド ウィズ オニオンズ、プリーズ！",
+      "nuance": "週末のホームセンター（Bunnings）やマーケット名物の「sausage sizzle」。snagはソーセージのオージー俗語！",
+      "casual": 3,
+      "alt": [
+        "Sausage on bread, onions and BBQ sauce, please.",
+        "Classic Bunnings snag!"
+      ]
+    },
+    {
+      "id": "au-fstreet-04",
+      "scene": "street",
+      "text": "Can I grab a crispy pork banh mi with chilli?",
+      "ja": "カリカリポークのバインミーをチリ入りで1つください。",
+      "textbook": "May I order a crispy roast pork banh mi sandwich with chili peppers?",
+      "pronunciationTip": "キャナイ グラバ クリスピー ポーク バインミー ウィズ チリ？",
+      "nuance": "オーストラリアのランチの超定番・ベトナム風バインミー！安くて激ウマで必ず「Chilli and coriander?」と聞かれる。",
+      "casual": 1,
+      "alt": [
+        "No chilli, extra coriander, please.",
+        "Chicken banh mi with everything on it."
+      ]
+    },
+    {
+      "id": "au-fstreet-05",
+      "scene": "street",
+      "text": "A couple of steamed dim sims with soy sauce, please.",
+      "ja": "蒸しディムシムを2つ、醤油付きでください。",
+      "textbook": "I would like two steamed Australian dim sims with soy sauce.",
+      "pronunciationTip": "ア カップル オブ スチームド ディム シムズ ウィズ ソイ ソース、プリーズ",
+      "nuance": "メルボルン発祥の巨大シュウマイ風スナック「dim sim（通称dimmy）」。クイーン・ビクトリア・マーケットの名物！",
+      "casual": 2,
+      "alt": [
+        "Two fried dimmies, please!",
+        "Potato cake, please. (メルボルン名物／シドニーではpotato scallop)"
+      ]
+    },
+    {
+      "id": "au-fstreet-06",
+      "scene": "street",
+      "text": "Half a dozen Sydney rock oysters, please.",
+      "ja": "シドニー・ロックオイスターをハーフダース（6個）ください。",
+      "textbook": "May I order six Sydney rock oysters, please?",
+      "pronunciationTip": "ハーファ ダズン シドニー ロック オイスターズ、プリーズ",
+      "nuance": "シドニー・フィッシュマーケットでの必須フレーズ。生（natural）か焼き（Kilpatrick）かも選べる。",
+      "casual": 1,
+      "alt": [
+        "Just natural with lemon, please.",
+        "How much for a kilo of cooked prawns? (茹でエビ1キロ)"
+      ]
+    },
+    {
+      "id": "au-fstreet-07",
+      "scene": "street",
+      "text": "Can I try a sample of that mango?",
+      "ja": "そのマンゴー、味見させてもらえますか？",
+      "textbook": "May I have a small taste of that mango?",
+      "pronunciationTip": "キャナイ トライ ア サンプル オブ ザット マンゴー？",
+      "nuance": "ファーマーズマーケットや果物屋台で甘さを確かめるときの気軽なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Are these sweet?",
+        "Which ones are ready to eat today?"
+      ]
+    },
+    {
+      "id": "au-fstreet-08",
+      "scene": "street",
+      "text": "Can I get a hot jam doughnut, fresh out of the fryer?",
+      "ja": "揚げたてのホットジャムドーナツを1つください。",
+      "textbook": "May I have one freshly fried hot jam doughnut?",
+      "pronunciationTip": "キャナイ ゲタ ホット ジャム ドーナツ、フレッシュ アウト オブ ザ フライヤー？",
+      "nuance": "メルボルンのマーケットの行列名物・熱々ジャムドーナツ。砂糖たっぷりでやけど注意の絶品。",
+      "casual": 1,
+      "alt": [
+        "Two hot jam doughnuts, please.",
+        "Watch out, the jam's boiling hot! (店員の定番注意)"
+      ]
+    },
+    {
+      "id": "au-fstreet-09",
+      "scene": "street",
+      "text": "Just wrap it in paper, I'll eat it on the beach.",
+      "ja": "紙に包むだけで大丈夫です、ビーチで食べるので。",
+      "textbook": "Please wrap it in paper since I am going to eat it at the beach.",
+      "pronunciationTip": "ジャスト ラッピット イン ペーパー、アイル イーティット オン ザ ビーチ",
+      "nuance": "海辺のフィッシュ＆チップス店でのリアルな一言。カモメに狙われないように注意！",
+      "casual": 2,
+      "alt": [
+        "Got any extra lemon wedges?",
+        "Could I grab a few napkins?"
+      ]
+    },
+    {
+      "id": "au-fstreet-10",
+      "scene": "street",
+      "text": "Do you take card or is it cash only?",
+      "ja": "カード使えますか、それとも現金のみですか？",
+      "textbook": "Do you accept credit cards, or do you only take cash?",
+      "pronunciationTip": "ドゥユー テイク カード オー イジット キャッシュ オンリー？",
+      "nuance": "オーストラリアは屋台でもほぼカードOKだが、マーケットの小さな露店では確認しておくと安心。",
+      "casual": 1,
+      "alt": [
+        "Can I tap? (タッチ決済できますか？)",
+        "Is there a minimum spend for card?"
+      ]
+    },
+    {
+      "id": "au-fbar-01",
+      "scene": "bar",
+      "text": "Could I grab a schooner of pale ale, please?",
+      "ja": "ペールエールをスクーナーで1杯ください。",
+      "textbook": "May I order a schooner glass of pale ale?",
+      "pronunciationTip": "クダイ グラバ スクーナー オブ ペイル エイル、プリーズ？",
+      "nuance": "オーストラリアのビールサイズは州によって呼び方が違う！シドニーや全国で定番の「schooner（約425ml）」を覚えるとプロっぽい。",
+      "casual": 1,
+      "alt": [
+        "A pot of lager, please. (メルボルンの小グラス285ml)",
+        "A pint of IPA, please. (大グラス570ml)"
+      ]
+    },
+    {
+      "id": "au-fbar-02",
+      "scene": "bar",
+      "text": "What local craft beers have you got on tap?",
+      "ja": "地元のクラフトビールで生は何がありますか？",
+      "textbook": "Which local craft beers are currently available on draft?",
+      "pronunciationTip": "ワット ローカル クラフト ビアーズ ハヴュー ゴット オン タップ？",
+      "nuance": "オーストラリアはクラフトビール大国！Stone & WoodやBalterなどご当地ビールを聞くのが楽しい。",
+      "casual": 1,
+      "alt": [
+        "What's fresh on tap?",
+        "Anything crisp and easy-drinking? (スッキリ飲みやすいもの)"
+      ]
+    },
+    {
+      "id": "au-fbar-03",
+      "scene": "bar",
+      "text": "Let's grab a parma and a pint at the local.",
+      "ja": "近所のパブでパルマ（チキンカツ）とパイントいこうよ！",
+      "textbook": "Let's go to the neighborhood pub for chicken parmigiana and a pint of beer.",
+      "pronunciationTip": "レッツ グラバ パルマ アンド ア パイント アット ザ ローカル",
+      "nuance": "豪州パブ飯の絶対王者「Chicken Parmigiana」！メルボルンではparma、シドニーやパースではparmiと呼び、論争が絶えない。",
+      "casual": 3,
+      "alt": [
+        "Fancy a parmi night? (パブの割引デー)",
+        "Good pub feed! (美味しいパブ飯)"
+      ]
+    },
+    {
+      "id": "au-fbar-04",
+      "scene": "bar",
+      "text": "My shout! What are you drinking?",
+      "ja": "ここは私のおごり！何飲む？",
+      "textbook": "It is my treat. What would you like to drink?",
+      "pronunciationTip": "マイ シャウト！ ワタユー ドリンキング？",
+      "nuance": "オーストラリアで「おごる」は「shout」！My shout（私のおごり）はパブやカフェで超頻出の国民的表現。",
+      "casual": 3,
+      "alt": [
+        "Let me shout you a cold one. (冷たいビールおごるよ)",
+        "I'll get the next round."
+      ]
+    },
+    {
+      "id": "au-fbar-05",
+      "scene": "bar",
+      "text": "Can I get a glass of Barossa Shiraz, please?",
+      "ja": "バロッサバレーのシラーズをグラスで1杯ください。",
+      "textbook": "May I have a glass of Shiraz wine from the Barossa Valley?",
+      "pronunciationTip": "キャナイ ゲタ グラス オブ バロッサ シラーズ、プリーズ？",
+      "nuance": "南オーストラリア州バロッサやマーガレットリバーなど、豪州はワイン天国。気軽にグラスで楽しめる。",
+      "casual": 1,
+      "alt": [
+        "A glass of Sav Blanc, please. (ソーヴィニヨン・ブラン)",
+        "What Aussie reds do you recommend?"
+      ]
+    },
+    {
+      "id": "au-fbar-06",
+      "scene": "bar",
+      "text": "I'll have a lemon, lime and bitters, please.",
+      "ja": "レモン・ライム＆ビターズを1杯ください。",
+      "textbook": "I would like a lemon, lime and bitters drink, please.",
+      "pronunciationTip": "アイル ハヴァ レモン、ライム アンド ビターズ、プリーズ",
+      "nuance": "オーストラリアのパブで超定番の爽やかノンアル系ドリンク（LLB）。お酒を飲まない人でもパブの雰囲気を楽しめる。",
+      "casual": 1,
+      "alt": [
+        "Just an LLB, please.",
+        "Do you have any zero-alcohol beers?"
+      ]
+    },
+    {
+      "id": "au-fbar-07",
+      "scene": "bar",
+      "text": "Same again, please, mate.",
+      "ja": "同じものをもう1杯お願いします。",
+      "textbook": "I would like the same drink again, please.",
+      "pronunciationTip": "セイム アゲイン、プリーズ、メイト",
+      "nuance": "バーカウンターでおかわりを頼む一番自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Another schooner of that, please.",
+        "I'll grab one more."
+      ]
+    },
+    {
+      "id": "au-fbar-08",
+      "scene": "bar",
+      "text": "Can we start a bar tab?",
+      "ja": "ツケ（まとめて後払いタブ）にできますか？",
+      "textbook": "May we open a bar tab and pay at the end?",
+      "pronunciationTip": "キャンウィー スタート ア バー タブ？",
+      "nuance": "グループで飲むときにカードを預けてまとめて会計してもらう定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Just put it on the tab.",
+        "I'd like to close my tab, please."
+      ]
+    },
+    {
+      "id": "au-fbar-09",
+      "scene": "bar",
+      "text": "Can I get a tasting paddle of four beers?",
+      "ja": "ビール4種の飲み比べセットをいただけますか？",
+      "textbook": "May I order a tasting flight of four different beers?",
+      "pronunciationTip": "キャナイ ゲタ テイスティング パドル オブ フォー ビアーズ？",
+      "nuance": "オーストラリアのブルワリーでは飲み比べセットをflightではなく「tasting paddle」と呼ぶことが多い。",
+      "casual": 1,
+      "alt": [
+        "Could I try a quick taste of the hazy pale?",
+        "Which four do you recommend for the paddle?"
+      ]
+    },
+    {
+      "id": "au-fbar-10",
+      "scene": "bar",
+      "text": "Cheers, guys! Good to be here!",
+      "ja": "みんな乾杯！ここに来れて最高だよ！",
+      "textbook": "Cheers everyone! It is great to be here.",
+      "pronunciationTip": "チアーズ、ガイズ！ グッド トゥ ビー ヒア！",
+      "nuance": "パブやバービー（BBQ）での明るく気さくな乾杯。",
+      "casual": 2,
+      "alt": [
+        "Cheers, mate!",
+        "To a ripper weekend! (最高の週末に乾杯！)"
+      ]
+    },
+    {
+      "id": "au-fdiet-01",
+      "scene": "dietary",
+      "text": "Can this be made GF (gluten-free)?",
+      "ja": "これ、グルテンフリーに変更できますか？",
+      "textbook": "Is it possible to prepare this dish gluten-free?",
+      "pronunciationTip": "キャン ディス ビー メイド ジーエフ（グルテンフリー）？",
+      "nuance": "オーストラリアのカフェメニューには必ずGFO（Gluten Free Option）と書かれているほど対応が徹底している。",
+      "casual": 1,
+      "alt": [
+        "Do you have gluten-free bread?",
+        "Is the fryer separate for GF chips?"
+      ]
+    },
+    {
+      "id": "au-fdiet-02",
+      "scene": "dietary",
+      "text": "Is this dairy-free? I can't have milk or butter.",
+      "ja": "これ乳製品不使用ですか？牛乳やバターがダメなんです。",
+      "textbook": "Is this dish free of dairy? I cannot consume milk or butter.",
+      "pronunciationTip": "イズ ディス デアリーフリー？ アイ キャント ハヴ ミルク オー バター",
+      "nuance": "豪州ではDF（Dairy-Free）も一般的。植物性ミルクの種類もオーツ・豆乳・アーモンド・マカダミアなど超豊富。",
+      "casual": 1,
+      "alt": [
+        "Could you do it DF?",
+        "No cheese or butter, please."
+      ]
+    },
+    {
+      "id": "au-fdiet-03",
+      "scene": "dietary",
+      "text": "Could I get that without coriander, please?",
+      "ja": "パクチー抜きでお願いできますか？",
+      "textbook": "Please make that without coriander.",
+      "pronunciationTip": "クダイ ゲット ザット ウィザウト コリアンダー、プリーズ？",
+      "nuance": "オーストラリアでもパクチーはcilantroではなく「coriander」。アジア系フュージョン料理が多いので超役立つ。",
+      "casual": 1,
+      "alt": [
+        "No coriander on mine, thanks.",
+        "Hold the coriander, please."
+      ]
+    },
+    {
+      "id": "au-fdiet-04",
+      "scene": "dietary",
+      "text": "I'm vego — what's good on the menu?",
+      "ja": "ベジタリアンなのですが、おすすめはどれですか？",
+      "textbook": "I am a vegetarian. What dishes do you recommend?",
+      "pronunciationTip": "アイム ヴェジョ — ワッツ グッド オン ザ メニュー？",
+      "nuance": "オージー英語ではベジタリアンを親しみやすく「vego（ヴェジョ）」と略す！カフェでも普通に伝わる。",
+      "casual": 2,
+      "alt": [
+        "Do you have vegan options?",
+        "Can we make this one vego?"
+      ]
+    },
+    {
+      "id": "au-fdiet-05",
+      "scene": "dietary",
+      "text": "Just a heads-up, I've got a severe nut allergy.",
+      "ja": "念のためお伝えすると、重いナッツアレルギーがあります。",
+      "textbook": "Please be aware that I have a serious nut allergy.",
+      "pronunciationTip": "ジャスタ ヘッズアップ、アイヴ ゴッタ シヴィア ナット アラジー",
+      "nuance": "豪州の飲食店はアレルギー管理がとても丁寧。heads-up（事前共有）を添えると自然かつ確実に伝わる。",
+      "casual": 1,
+      "alt": [
+        "I'm allergic to shellfish. (甲殻類アレルギー)",
+        "Does this have any peanuts or sesame?"
+      ]
+    },
+    {
+      "id": "au-fdiet-06",
+      "scene": "dietary",
+      "text": "Could I get the sauce on the side, please?",
+      "ja": "ソースは別添えにしてもらえますか？",
+      "textbook": "Could you please serve the sauce separately?",
+      "pronunciationTip": "クダイ ゲット ザ ソース オン ザ サイド、プリーズ？",
+      "nuance": "ブランチのオランデーズソースやサラダのドレッシングを別添えにする定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Dressing on the side, please.",
+        "Easy on the mayo, thanks."
+      ]
+    },
+    {
+      "id": "au-fdiet-07",
+      "scene": "dietary",
+      "text": "No chilli for me, please — I'm a bit of a wimp with spice.",
+      "ja": "チリ抜きでお願いします、辛いのにちょっと弱くて。",
+      "textbook": "Please leave out the chili peppers, as I do not handle spicy food well.",
+      "pronunciationTip": "ノウ チリ フォー ミー、プリーズ — アイム ア ビット オブ ア ウィンプ ウィズ スパイス",
+      "nuance": "笑いを交えながら辛さ控えめを頼むオージー流の気さくな表現。",
+      "casual": 2,
+      "alt": [
+        "Mild, please.",
+        "Could we get the chilli on the side?"
+      ]
+    },
+    {
+      "id": "au-fdiet-08",
+      "scene": "dietary",
+      "text": "Is this cooked in peanut oil?",
+      "ja": "これ、ピーナッツオイルで揚げていますか？",
+      "textbook": "Is this food fried using peanut oil?",
+      "pronunciationTip": "イズ ディス クックト イン ピーナッツ オイル？",
+      "nuance": "アジア系レストランやマーケットで揚げ油を確認するときの大切な質問。",
+      "casual": 1,
+      "alt": [
+        "What oil do you fry in?",
+        "Is there any fish sauce in this?"
+      ]
+    },
+    {
+      "id": "au-fdiet-09",
+      "scene": "dietary",
+      "text": "Could I swap the bacon for smoked salmon?",
+      "ja": "ベーコンをスモークサーモンに変更できますか？",
+      "textbook": "Could I substitute smoked salmon for the bacon?",
+      "pronunciationTip": "クダイ スワップ ザ ベーコン フォー スモークト サーモン？",
+      "nuance": "豚肉を避けたいときや好みの具材に変えたいとき、豪州カフェはカスタマイズにとても柔軟。",
+      "casual": 1,
+      "alt": [
+        "No pork, please.",
+        "Can I sub avo instead of bacon?"
+      ]
+    },
+    {
+      "id": "au-fdiet-10",
+      "scene": "dietary",
+      "text": "Are there any raw ingredients? I'm pregnant.",
+      "ja": "生の食材は入っていますか？妊娠中なんです。",
+      "textbook": "Does this dish contain any raw ingredients? I am pregnant.",
+      "pronunciationTip": "アー ゼア エニー ロー イングリーディエンツ？ アイム プレグナント",
+      "nuance": "生卵・生魚・非加熱チーズを避けたいときに安心して確認できる表現。",
+      "casual": 1,
+      "alt": [
+        "Could you cook the eggs well done, please?",
+        "Is the cheese pasteurised? (殺菌済みですか？)"
+      ]
+    },
+    {
+      "id": "au-ftaste-01",
+      "scene": "taste",
+      "text": "Whoa, this is heaps good!",
+      "ja": "わあ、これめちゃくちゃ美味しい！",
+      "textbook": "This food is very delicious.",
+      "pronunciationTip": "ウォウ、ディス イズ ヒープス グッド！",
+      "nuance": "オーストラリア英語の象徴「heaps（めちゃくちゃ・たくさん）」。heaps goodは超オージーらしい最高の褒め言葉！",
+      "casual": 3,
+      "alt": [
+        "Bloody good, this! (マジでうまい！)",
+        "So good!"
+      ]
+    },
+    {
+      "id": "au-ftaste-02",
+      "scene": "taste",
+      "text": "That flat white is spot on.",
+      "ja": "このフラットホワイト、完璧な味だね。",
+      "textbook": "That flat white tastes exactly right.",
+      "pronunciationTip": "ザット フラット ホワイト イズ スポット オン",
+      "nuance": "メルボルンのカフェでバリスタの腕を絶賛する一言。spot onは「完璧・ドンピシャ」。",
+      "casual": 2,
+      "alt": [
+        "Unreal coffee! (信じられないくらい美味しい！)",
+        "Best coffee I've had all trip."
+      ]
+    },
+    {
+      "id": "au-ftaste-03",
+      "scene": "taste",
+      "text": "These oysters are unreal — so fresh!",
+      "ja": "この牡蠣ヤバいくらい美味しい、めっちゃ新鮮！",
+      "textbook": "These oysters are extraordinarily delicious and very fresh.",
+      "pronunciationTip": "ディーズ オイスターズ アー アンリアル — ソウ フレッシュ！",
+      "nuance": "unreal（現実離れしてる＝ヤバいほど最高）はオーストラリアで頻繁に飛び出すテンション高めの絶賛ワード。",
+      "casual": 3,
+      "alt": [
+        "Tastes like the ocean!",
+        "Ripper oysters! (最高な牡蠣！)"
+      ]
+    },
+    {
+      "id": "au-ftaste-04",
+      "scene": "taste",
+      "text": "Chicken salt makes everything ten times better.",
+      "ja": "チキンソルトをかけると何でも10倍美味しくなるね。",
+      "textbook": "Chicken salt greatly enhances the flavor of everything.",
+      "pronunciationTip": "チキン ソルト メイクス エヴリシング テン タイムズ ベター",
+      "nuance": "オージーと一瞬で意気投合できる魔法のグルメトーク！",
+      "casual": 2,
+      "alt": [
+        "I'm obsessed with chicken salt.",
+        "Can't beat hot chips by the beach."
+      ]
+    },
+    {
+      "id": "au-ftaste-05",
+      "scene": "taste",
+      "text": "That really hits the spot.",
+      "ja": "これ、まさに今の気分にドンピシャだわ。",
+      "textbook": "This is completely satisfying.",
+      "pronunciationTip": "ザット リアリー ヒッツ ザ スポット",
+      "nuance": "サーフィン後の冷たいビールや、朝の濃いフラットホワイトを飲んだときの極上の一言。",
+      "casual": 2,
+      "alt": [
+        "Just what I needed.",
+        "That's the stuff!"
+      ]
+    },
+    {
+      "id": "au-ftaste-06",
+      "scene": "taste",
+      "text": "Love the crunch on this sourdough.",
+      "ja": "このサワードウのカリッと食感がたまらないね。",
+      "textbook": "I really enjoy the crispy texture of this sourdough bread.",
+      "pronunciationTip": "ラヴ ザ クランチ オン ディス サワードウ",
+      "nuance": "食感を褒めるときのネイティブらしい表現。crunch（カリカリ感）やflaky（サクサク）がよく使われる。",
+      "casual": 2,
+      "alt": [
+        "Super crispy!",
+        "The texture is amazing."
+      ]
+    },
+    {
+      "id": "au-ftaste-07",
+      "scene": "taste",
+      "text": "It's got a nice little kick to it.",
+      "ja": "ピリッとちょうどいい辛さが効いてるね。",
+      "textbook": "It has a pleasant level of spiciness.",
+      "pronunciationTip": "イッツ ゴッタ ナイス リトル キック トゥ イット",
+      "nuance": "チリスクランブルエッグやバインミーの心地よい辛さを褒めるおしゃれなフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Just the right amount of spice.",
+        "A bit of heat, I love it!"
+      ]
+    },
+    {
+      "id": "au-ftaste-08",
+      "scene": "taste",
+      "text": "Not bad at all — actually, it's a ripper!",
+      "ja": "悪くないどころか、マジで最高じゃん！",
+      "textbook": "It is actually fantastic.",
+      "pronunciationTip": "ノット バッド アット オール — アクチュアリー、イッツ ア リッパー！",
+      "nuance": "ripper（最高・抜群）は昔ながらの愛すべきオージースラング。現地の人がニヤッと喜ぶ表現。",
+      "casual": 3,
+      "alt": [
+        "Absolute cracker of a meal!",
+        "Top notch!"
+      ]
+    },
+    {
+      "id": "au-ftaste-09",
+      "scene": "taste",
+      "text": "I'm in a total food coma right now.",
+      "ja": "食べすぎて今完全にフードコーマ（眠気MAX）だよ。",
+      "textbook": "I ate so much that I feel very sleepy.",
+      "pronunciationTip": "アイム イン ア トータル フード コーマ ライト ナウ",
+      "nuance": "ビッグブレッキーやパブのパルマを完食した後のリアルな一言。",
+      "casual": 3,
+      "alt": [
+        "I'm absolutely stuffed!",
+        "Need a walk on the beach after that."
+      ]
+    },
+    {
+      "id": "au-ftaste-10",
+      "scene": "taste",
+      "text": "That was delicious — compliments to the chef!",
+      "ja": "すごく美味しかったです、シェフにもお伝えください！",
+      "textbook": "The meal was wonderful. Please give my compliments to the chef.",
+      "pronunciationTip": "ザット ワズ デリシャス — コンプリメンツ トゥ ザ シェフ！",
+      "nuance": "食後に店員さんに感謝を伝える丁寧かつ温かいフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Everything was amazing, thanks heaps!",
+        "Best meal we've had in Melbourne."
+      ]
+    },
+    {
+      "id": "au-fcheck-01",
+      "scene": "checkout",
+      "text": "Could we grab the bill when you're ready?",
+      "ja": "お時間あるときに、お会計をお願いできますか？",
+      "textbook": "May we have the bill when it is convenient?",
+      "pronunciationTip": "クッドウィー グラブ ザ ビル ウェン ユア レディ？",
+      "nuance": "オーストラリアも会計はbill。フレンドリーにgrab the billと言うのが自然。",
+      "casual": 1,
+      "alt": [
+        "Can we settle up, please?",
+        "We're ready to pay at the counter."
+      ]
+    },
+    {
+      "id": "au-fcheck-02",
+      "scene": "checkout",
+      "text": "Can we split the bill, or is it one bill per table?",
+      "ja": "別会計にできますか？それともテーブルごとの一括ですか？",
+      "textbook": "Is it possible to split the bill, or do you only allow one payment per table?",
+      "pronunciationTip": "キャンウィー スプリット ザ ビル、オー イジット ワン ビル パー テーブル？",
+      "nuance": "オーストラリアの人気店では混雑時に「no split bills（個別会計不可）」のルールがあることも多いので確認するとスマート。",
+      "casual": 1,
+      "alt": [
+        "Can we split it evenly on two cards?",
+        "No worries, I'll put it all on mine."
+      ]
+    },
+    {
+      "id": "au-fcheck-03",
+      "scene": "checkout",
+      "text": "Is there a weekend surcharge today?",
+      "ja": "今日は週末サーチャージ（割増料金）がかかりますか？",
+      "textbook": "Is a weekend surcharge applied to the bill today?",
+      "pronunciationTip": "イズ ゼア ア ウィークエンド サーチャージ トゥデイ？",
+      "nuance": "オーストラリア特有の重要ルール！日曜や祝日は人件費の関係で10〜15%のサーチャージが加算されるのが一般的。",
+      "casual": 1,
+      "alt": [
+        "Public holiday surcharge is 15%, right?",
+        "Is there a card surcharge?"
+      ]
+    },
+    {
+      "id": "au-fcheck-04",
+      "scene": "checkout",
+      "text": "I'll just tap, thanks.",
+      "ja": "タッチ決済で払いますね、ありがとう。",
+      "textbook": "I will pay using contactless payment, thank you.",
+      "pronunciationTip": "アイル ジャスト タップ、サンクス",
+      "nuance": "オーストラリアは世界トップクラスのキャッシュレス社会。カードやスマホをかざすときは「tap」の一言でOK。",
+      "casual": 1,
+      "alt": [
+        "Card, please.",
+        "EFTPOS, please. (豪州のデビット決済)"
+      ]
+    },
+    {
+      "id": "au-fcheck-05",
+      "scene": "checkout",
+      "text": "Could I get a takeaway container for the leftovers?",
+      "ja": "食べ残しを入れる持ち帰り容器をもらえますか？",
+      "textbook": "May I have a container to take the remaining food home?",
+      "pronunciationTip": "クダイ ゲタ テイカウェイ コンテイナー フォー ザ レフトオーヴァーズ？",
+      "nuance": "豪州の料理はボリュームたっぷりなので、食べ残しの持ち帰りはごく普通で歓迎される。",
+      "casual": 1,
+      "alt": [
+        "Could we box the rest up?",
+        "Any chance of a doggy bag?"
+      ]
+    },
+    {
+      "id": "au-fcheck-06",
+      "scene": "checkout",
+      "text": "Do we need to tip here, or is it all good?",
+      "ja": "ここはチップ必要ですか？それともなしで大丈夫？",
+      "textbook": "Is tipping expected here, or is it not necessary?",
+      "pronunciationTip": "ドゥウィー ニード トゥ ティップ ヒア、オー イジット オール グッド？",
+      "nuance": "オーストラリアは最低賃金が高いため基本的にチップ不要！高級店や特別なサービス時だけ任意で渡す文化。",
+      "casual": 2,
+      "alt": [
+        "Keep the change, mate.",
+        "No tipping required in Oz!"
+      ]
+    },
+    {
+      "id": "au-fcheck-07",
+      "scene": "checkout",
+      "text": "All good without a receipt, thanks.",
+      "ja": "レシートは大丈夫です、ありがとう。",
+      "textbook": "I do not need a receipt, thank you.",
+      "pronunciationTip": "オール グッド ウィザウト ア リシート、サンクス",
+      "nuance": "「Need a receipt?」と聞かれたときのオージー流の軽快な返事。",
+      "casual": 2,
+      "alt": [
+        "No receipt needed, cheers.",
+        "Could I get a tax invoice, please? (領収書)"
+      ]
+    },
+    {
+      "id": "au-fcheck-08",
+      "scene": "checkout",
+      "text": "Sorry, I think we got charged for an extra coffee.",
+      "ja": "すみません、コーヒーが1杯多くカウントされているみたいです。",
+      "textbook": "Excuse me, I believe we were charged for one extra coffee.",
+      "pronunciationTip": "ソーリー、アイ シンク ウィー ゴット チャージド フォー アン エクストラ コーヒー",
+      "nuance": "会計のミスに気づいたときに穏やかに伝える自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Could you double-check this item?",
+        "I think this drink wasn't ours."
+      ]
+    },
+    {
+      "id": "au-fcheck-09",
+      "scene": "checkout",
+      "text": "We're table 12 — ready to pay.",
+      "ja": "12番テーブルです、お会計お願いします。",
+      "textbook": "We are at table twelve and would like to pay our bill.",
+      "pronunciationTip": "ウィア テーブル トゥエルヴ — レディ トゥ ペイ",
+      "nuance": "カウンターでテーブル番号を伝えて会計する豪州カフェ・レストランの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Paying for table 12, please.",
+        "Just the two coffees and smashed avo on table 12."
+      ]
+    },
+    {
+      "id": "au-fcheck-10",
+      "scene": "checkout",
+      "text": "Thanks heaps! Have a ripper day!",
+      "ja": "本当にありがとう！素敵な1日を！",
+      "textbook": "Thank you very much! Have a wonderful day!",
+      "pronunciationTip": "サンクス ヒープス！ ハヴァ リッパー デイ！",
+      "nuance": "お店を出るときの明るくてオージー感全開の挨拶。店員さんも満面の笑みで返してくれる。",
+      "casual": 2,
+      "alt": [
+        "Cheers guys, see ya!",
+        "Thanks so much, take it easy!"
+      ]
+    }
+  ]
+}

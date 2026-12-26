@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "リスボンカフェ・Bica・パステルデナタ",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "リスボンのエスプレッソ（ビカ）・ガラン・焼きたてパステル・デ・ナタのシナモン指定まで欧州ポルトガル語"
+    },
+    {
+      "id": "restaurant",
+      "title": "レストラン・タスカ入店・メニュー相談",
+      "icon": "🍽️",
+      "color": "#d97706",
+      "desc": "テラス席（エスプラナーダ）・前菜クヴェール確認・本日の料理・バカリャウ相談などお店で役立つ定番"
+    },
+    {
+      "id": "diner",
+      "title": "タスカ大衆食堂・ビファーナ・フランセジーニャ",
+      "icon": "🥪",
+      "color": "#ea580c",
+      "desc": "名物ポークサンド（ビファーナ）・ポルトのフランセジーニャ・半人前（メイア・ドーズ）など本場食堂注文"
+    },
+    {
+      "id": "street",
+      "title": "市場・ペティスコス・街角食べ歩き",
+      "icon": "🥧",
+      "color": "#dc2626",
+      "desc": "市場の小皿料理（ペティスコス）・焼き栗・ジンジーニャ・試食・持ち帰りまでリスボン＆ポルトの街角表現"
+    },
+    {
+      "id": "bar",
+      "title": "ワインバー・インペリアル・乾杯",
+      "icon": "🍷",
+      "color": "#7c3aed",
+      "desc": "生ビール（インペリアル/フィーノ）・ヴィーニョヴェルデ・ポートワイン・乾杯（サウーデ！）まで夜の表現"
+    },
+    {
+      "id": "dietary",
+      "title": "食の好み・パクチー抜き・アレルギー",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "パクチー抜き（ポルトガル料理は多用！）・甲殻類や魚介アレルギー・ベジタリアン・グルテンフリー表現"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・リアルな味の感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "イシュタ・オティモ！パリパリのパイ生地・絶妙な焼き加減・病みつきなどポルトガル人が喜ぶ感想フレーズ"
+    },
+    {
+      "id": "checkout",
+      "title": "会計・持ち帰り・ごちそうさま",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "ア・コンタ・ポル・ファヴォール・ムルティバンコ決済・別会計・食べ残し持ち帰りまでスマートな締めくくり"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "pt-pt-fcafe-01",
+      "scene": "cafe",
+      "text": "Queria uma bica e um pastel de nata, se faz favor.",
+      "ja": "エスプレッソ（ビカ）とパステル・デ・ナタを1つずつお願いします。",
+      "textbook": "Por favor, gostaria de pedir um café expresso e um pastel de nata.",
+      "pronunciationTip": "クリア ウマ ビカ イ ウン パシュテル ドゥ ナタ、ス ファシュ ファヴォール",
+      "nuance": "リスボンの朝の鉄板セット！ポルトでは bica の代わりに cimbalino（シンバリーノ）または単に um café と言う。",
+      "casual": 1,
+      "alt": [
+        "Um café e um pastel de nata, por favor. (全国共通：エスプレッソとナタ1つ)",
+        "Queria um pastel de nata quentinho! (焼きたて温かいパステル・デ・ナタを！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcafe-02",
+      "scene": "cafe",
+      "text": "Um galão, por favor.",
+      "ja": "ガラン（グラス入りカフェラテ）を1つお願いします。",
+      "textbook": "Gostaria de beber um galão, por favor.",
+      "pronunciationTip": "ウン ガラォン、ポル ファヴォール",
+      "nuance": "背の高いグラスにたっぷりミルクとエスプレッソが入ったポルトガル定番の朝ドリンク。カップ入りなら meia de leite。",
+      "casual": 1,
+      "alt": [
+        "Uma meia de leite, se faz favor. (カップ入りカフェオレを1つ)",
+        "Um abatanado, por favor. (アメリカーノ風の大きめブラックを1つ)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcafe-03",
+      "scene": "cafe",
+      "text": "Tem canela e açúcar em pó?",
+      "ja": "シナモンと粉砂糖はありますか？",
+      "textbook": "Poderia trazer canela e açúcar em pó, por favor?",
+      "pronunciationTip": "テン カネラ イ アスーカル エン ポー？",
+      "nuance": "焼きたてパステル・デ・ナタにシナモン（canela）と粉砂糖をたっぷり振りかけて食べるのがリスボン流！",
+      "casual": 1,
+      "alt": [
+        "Pode pôr canela, por favor? (シナモンをかけてもらえますか？)",
+        "Queria mais um pastel de nata! (パステル・デ・ナタをもう1つ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcafe-04",
+      "scene": "cafe",
+      "text": "Tem bebida de aveia?",
+      "ja": "オーツミルクはありますか？",
+      "textbook": "Têm opção de bebida vegetal de aveia?",
+      "pronunciationTip": "テン ブビーダ ドゥ アヴェイア？（欧州ポルトガル語では leite より bebida de aveia と言うことも多い）",
+      "nuance": "リスボンやポルトのおしゃれカフェでそのまま使えるカスタム表現。豆乳は bebida de soja、ラクトースフリーは leite sem lactose。",
+      "casual": 1,
+      "alt": [
+        "Pode ser com leite sem lactose? (ラクトースフリーミルクにできますか？)",
+        "Queria um descafeinado, por favor. (デカフェを1つお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcafe-05",
+      "scene": "cafe",
+      "text": "Um café com gelo, por favor.",
+      "ja": "アイスコーヒー（氷入りエスプレッソ）を1つお願いします。",
+      "textbook": "Gostaria de um café servido com gelo, por favor.",
+      "pronunciationTip": "ウン カフェ コン ジェール、ポル ファヴォール",
+      "nuance": "ポルトガルの伝統カフェではエスプレッソと氷入りグラスが別に出て自分で注ぐスタイルが一般的！氷少なめは com pouco gelo。",
+      "casual": 1,
+      "alt": [
+        "Com pouco gelo, por favor. (氷少なめでお願いします)",
+        "Sem gelo, por favor. (氷なしでお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcafe-06",
+      "scene": "cafe",
+      "text": "É para tomar aqui.",
+      "ja": "店内でいただきます。",
+      "textbook": "Vou consumir aqui no café.",
+      "pronunciationTip": "エ パラ トマール アキ（持ち帰りは Para levar パラ ルヴァール）",
+      "nuance": "パステラリア（菓子カフェ）で「店内ですか、持ち帰りですか？（Para aqui ou para levar?）」と聞かれたときの定番の返し。",
+      "casual": 1,
+      "alt": [
+        "É para levar, por favor. (持ち帰りでお願いします)",
+        "Pode pôr numa caixinha? (箱に入れてもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcafe-07",
+      "scene": "cafe",
+      "text": "Uma torrada em pão de forma e um sumo de laranja natural.",
+      "ja": "バタートーストと生搾りオレンジジュースを1つずつ。",
+      "textbook": "Queria uma torrada e um sumo de laranja espremido na hora.",
+      "pronunciationTip": "ウマ トラーダ エン パォン ドゥ フォルマ イ ウン スーモ ドゥ ラランジャ ナトゥラル",
+      "nuance": "ポルトガルの朝食（pequeno-almoço）の超定番！欧州ポルトガル語ではジュースは「sumo」（ブラジルの suco ではない）。",
+      "casual": 1,
+      "alt": [
+        "Uma tosta mista, se faz favor. (ハムチーズのホットサンドを1つ)",
+        "Com pouca manteiga, por favor. (バター少なめでお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcafe-08",
+      "scene": "cafe",
+      "text": "Pode aquecer isto um bocadinho?",
+      "ja": "これを少し温めてもらえますか？",
+      "textbook": "Poderia aquecer isto ligeiramente, por favor?",
+      "pronunciationTip": "ポードゥ アケセール イシュトゥ ウン ボカディーニョ？（um bocadinho＝少し・欧州ポルトガル語らしい表現）",
+      "nuance": "クロワッサンやエンパーダ（ミートパイ）を温め直してほしいときの自然な一言。",
+      "casual": 1,
+      "alt": [
+        "Está quentinho? (温かいですか？)",
+        "Queria uma empada de galinha. (チキンパイを1つください)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcafe-09",
+      "scene": "cafe",
+      "text": "Qual é a palavra-passe do Wi-Fi?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Poderia indicar-me a palavra-passe do Wi-Fi?",
+      "pronunciationTip": "クアル エ ア パラヴラ・パッス ドゥ ワイファイ？（password でも通じる）",
+      "nuance": "欧州ポルトガル語ではパスワードを palavra-passe（または código）と言う。",
+      "casual": 1,
+      "alt": [
+        "Têm Wi-Fi aqui? (ここにWi-Fiはありますか？)",
+        "Há alguma tomada por aqui? (この辺にコンセントはありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcafe-10",
+      "scene": "cafe",
+      "text": "Um copo de água, se faz favor.",
+      "ja": "お水を1杯いただけますか？",
+      "textbook": "Poderia trazer-me um copo de água, por favor?",
+      "pronunciationTip": "ウン コープ ドゥ アーグア、ス ファシュ ファヴォール",
+      "nuance": "ボトル水なら uma garrafa de água。ポルトガル名物の微発泡天然炭酸水なら Água das Pedras（ペドラス）！",
+      "casual": 1,
+      "alt": [
+        "Uma água com gás, por favor. (炭酸水を1本)",
+        "Uma água sem gás fresca. (冷たいガスなしの水を1本)"
+      ]
+    },
+    {
+      "id": "pt-pt-frest-01",
+      "scene": "restaurant",
+      "text": "Têm mesa para duas pessoas?",
+      "ja": "2人用のテーブルは空いていますか？",
+      "textbook": "Boa noite, têm uma mesa disponível para duas pessoas?",
+      "pronunciationTip": "テン メーザ パラ ドゥアシュ プソアシュ？",
+      "nuance": "レストランやタスカ（大衆食堂）に入って最初に使う基本表現。予約があるなら Tenho reserva。",
+      "casual": 1,
+      "alt": [
+        "Tenho reserva em nome de... (〜の名前で予約しています)",
+        "É preciso esperar muito tempo? (結構待ちますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-frest-02",
+      "scene": "restaurant",
+      "text": "Podemos ficar na esplanada?",
+      "ja": "外のテラス席（エスプラナーダ）に座れますか？",
+      "textbook": "Seria possível sentarmo-nos na esplanada?",
+      "pronunciationTip": "ポデーモシュ フィカール ナ イシュプラナーダ？",
+      "nuance": "esplanada（エスプラナーダ）は欧州ポルトガル語でオープンテラス席のこと！リスボンの坂道や広場で最高の特等席。",
+      "casual": 1,
+      "alt": [
+        "Preferíamos ficar lá dentro. (中の席の方がいいです)",
+        "Esta mesa está livre? (この席は空いていますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-frest-03",
+      "scene": "restaurant",
+      "text": "Qual é o prato do dia?",
+      "ja": "本日の日替わりランチ（おすすめ）は何ですか？",
+      "textbook": "Quais são os pratos do dia hoje?",
+      "pronunciationTip": "クアル エ オ プラートゥ ドゥ ディーア？",
+      "nuance": "ポルトガルのタスカでは「Prato do dia」が安くて驚くほど美味しい家庭料理の宝庫！",
+      "casual": 1,
+      "alt": [
+        "O que recomenda hoje? (今日のおすすめは何ですか？)",
+        "Qual é o peixe fresco de hoje? (今日の新鮮なお魚は何ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-frest-04",
+      "scene": "restaurant",
+      "text": "Não queremos o couvert, obrigado.",
+      "ja": "お通し（パンやオリーブ等のクヴェール）は結構です、ありがとう。",
+      "textbook": "Agradecemos, mas não vamos querer as entradas do couvert.",
+      "pronunciationTip": "ナォン クレーモシュ オ クヴェール、オブリガード（女性は obrigada）",
+      "nuance": "ポルトガル超重要マナー！席に着くと頼んでいないパン・チーズ・オリーブ（couvert）が置かれるが、食べると有料、手をつけず断れば無料！",
+      "casual": 1,
+      "alt": [
+        "O couvert é pago à parte? (この前菜は別料金ですか？)",
+        "Ficamos só com o pão e as azeitonas. (パンとオリーブだけいただきます)"
+      ]
+    },
+    {
+      "id": "pt-pt-frest-05",
+      "scene": "restaurant",
+      "text": "Queria experimentar um prato de bacalhau.",
+      "ja": "バカリャウ（干し鱈）料理を試してみたいです。",
+      "textbook": "Gostaria de provar uma especialidade de bacalhau.",
+      "pronunciationTip": "クリア イシュプリメンタール ウン プラートゥ ドゥ バカリャウ",
+      "nuance": "ポルトガルには365日分以上あると言われるバカリャウ料理！細切りポテトと卵の「Bacalhau à Brás」は間違いなしの絶品。",
+      "casual": 1,
+      "alt": [
+        "Queria bacalhau à Brás, por favor. (バカリャウ・ア・ブラースをください)",
+        "Tem arroz de marisco? (シーフードリゾットはありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-frest-06",
+      "scene": "restaurant",
+      "text": "Uma dose dá para duas pessoas?",
+      "ja": "1人前（ドーズ）で2人で足りますか？",
+      "textbook": "Uma dose inteira é suficiente para duas pessoas?",
+      "pronunciationTip": "ウマ ドーズ ダ パラ ドゥアシュ プソアシュ？",
+      "nuance": "ポルトガルの食堂の「1 dose（1人前）」は2人でシェアできるほど山盛りなことも！少なめなら meia dose（半人前）。",
+      "casual": 1,
+      "alt": [
+        "Queremos dividir este prato. (この料理をシェアしたいです)",
+        "Pode ser meia dose? (半人前にできますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-frest-07",
+      "scene": "restaurant",
+      "text": "Pode trazer-nos a ementa em inglês?",
+      "ja": "英語のメニューを持ってきてもらえますか？",
+      "textbook": "Seria possível ver a ementa em inglês, por favor?",
+      "pronunciationTip": "ポードゥ トラゼールヌシュ ア イメンタ エン イングレーシュ？（ementa＝メニュー・欧州ポルトガル語）",
+      "nuance": "ブラジルでは cardápio だが、ポルトガルでは「ementa（イメンタ）」または「menu」を使う。",
+      "casual": 1,
+      "alt": [
+        "Podemos ver a carta de vinhos? (ワインリストを見せてもらえますか？)",
+        "Precisamos de mais uns minutos. (決めるのにもう数分ください)"
+      ]
+    },
+    {
+      "id": "pt-pt-frest-08",
+      "scene": "restaurant",
+      "text": "O que leva este prato?",
+      "ja": "この料理には何が入っていますか？",
+      "textbook": "Quais são os ingredientes deste prato?",
+      "pronunciationTip": "オ ク レーヴァ イシュトゥ プラートゥ？",
+      "nuance": "聞き慣れない郷土料理の食材を気軽に確認できる自然な表現。",
+      "casual": 1,
+      "alt": [
+        "É picante? (辛いですか？)",
+        "O peixe tem muitas espinhas? (このお魚は小骨が多いですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-frest-09",
+      "scene": "restaurant",
+      "text": "Pode trazer mais dois pratos para partilhar?",
+      "ja": "シェア用の取り皿を2枚いただけますか？",
+      "textbook": "Poderia trazer dois pratos pequenos para partilharmos?",
+      "pronunciationTip": "ポードゥ トラゼール マイシュ ドイシュ プラートゥシュ パラ パルティリャール？",
+      "nuance": "ペティスコス（小皿料理）やバカリャウをみんなで取り分けるときに便利。",
+      "casual": 1,
+      "alt": [
+        "Pode trazer mais guardanapos? (ナプキンをもう少しいただけますか？)",
+        "Falta-nos um garfo. (フォークが1本足りません)"
+      ]
+    },
+    {
+      "id": "pt-pt-frest-10",
+      "scene": "restaurant",
+      "text": "Desculpe, o nosso pedido ainda não chegou.",
+      "ja": "すみません、注文した料理がまだ届いていないのですが。",
+      "textbook": "Com licença, o prato que pedimos ainda não veio.",
+      "pronunciationTip": "ディシュクルプ、オ ノッソ プディードゥ アインダ ナォン シュゴウ",
+      "nuance": "ゆったりしたポルトガルのディナーで、丁寧に進み具合を確認したいときに役立つ。",
+      "casual": 1,
+      "alt": [
+        "Ainda vai demorar muito? (まだ少しかかりそうですか？)",
+        "Já podemos pedir. (注文をお願いできますか)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiner-01",
+      "scene": "diner",
+      "text": "Queria uma bifana com mostarda, por favor.",
+      "ja": "ビファーナ（ポークサンド）をマスタード付きで1つください。",
+      "textbook": "Por favor, gostaria de uma bifana no pão com mostarda.",
+      "pronunciationTip": "クリア ウマ ビファナ コン モシュタルダ、ポル ファヴォール",
+      "nuance": "リスボン＆ポルトのローカル食堂（タスカ）最強のB級グルメ！ニンニク白ワイン煮の薄切り豚肉をパンに挟んだ逸品。",
+      "casual": 1,
+      "alt": [
+        "Um prego no pão, por favor. (ガーリック牛肉サンド・プレーゴを1つ)",
+        "Com um pouco de piri-piri! (ピリ辛ソースを少し付けて！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiner-02",
+      "scene": "diner",
+      "text": "Queria uma francesinha com ovo e batatas fritas.",
+      "ja": "フランセジーニャを目玉焼き＆フライドポテト付きで1つ。",
+      "textbook": "Gostaria de pedir uma francesinha especial com ovo e batata frita.",
+      "pronunciationTip": "クリア ウマ フランセジーニャ コン オーヴォ イ バタータシュ フリータシュ",
+      "nuance": "ポルト発祥の超豪快ご当地グルメ！ステーキ・ハム・ソーセージを挟んだチーズトーストに濃厚ビールトマトソースがたっぷり。",
+      "casual": 1,
+      "alt": [
+        "Meia francesinha, por favor. (ハーフサイズのフランセジーニャで)",
+        "O molho é muito picante? (ソースはかなり辛いですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiner-03",
+      "scene": "diner",
+      "text": "Um caldo verde para começar, por favor.",
+      "ja": "前菜にカルド・ヴェルデ（ケールとじゃがいものスープ）を1杯。",
+      "textbook": "Para entrada, queria uma tigela de caldo verde.",
+      "pronunciationTip": "ウン カルドゥ ヴェールドゥ パラ コムサール、ポル ファヴォール",
+      "nuance": "ポルトガルの国民的ほっこりスープ！チョリソー（chouriço）の旨味とオリーブオイルが染み渡る。",
+      "casual": 1,
+      "alt": [
+        "Qual é a sopa do dia? (本日のスープは何ですか？)",
+        "Sem chouriço, por favor. (チョリソー抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiner-04",
+      "scene": "diner",
+      "text": "Queria sardinhas assadas com batata cozida.",
+      "ja": "イワシの炭火塩焼きを茹でじゃがいも添えでお願いします。",
+      "textbook": "Gostaria de uma dose de sardinhas assadas com batata cozida.",
+      "pronunciationTip": "クリア サルディーニャシュ アサーダシュ コン バタータ コジーダ",
+      "nuance": "特に6月のリスボン名物！脂の乗った大ぶりイワシを豪快に炭火焼きしたポルトガルの夏の風物詩。",
+      "casual": 1,
+      "alt": [
+        "Polvo à lagareiro, por favor. (タコのオリーブオイル焼きを1つ)",
+        "Um pouco de limão, se faz favor. (レモンを少しいただけますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiner-05",
+      "scene": "diner",
+      "text": "Quero a carne mal passada, por favor.",
+      "ja": "お肉はレアでお願いします。",
+      "textbook": "Gostaria que a carne viesse mal passada, por favor.",
+      "pronunciationTip": "ケーロ ア カルヌ マル パサーダ、ポル ファヴォール",
+      "nuance": "焼き加減の基本3種：レア＝mal passada、ミディアム＝média / no ponto、ウェルダン＝bem passada。",
+      "casual": 1,
+      "alt": [
+        "Média, por favor. (ミディアムでお願いします)",
+        "Bem passada, por favor. (ウェルダンでお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiner-06",
+      "scene": "diner",
+      "text": "Pode ser meia dose?",
+      "ja": "半人前（メイア・ドーズ）にできますか？",
+      "textbook": "É possível pedir apenas meia dose deste prato?",
+      "pronunciationTip": "ポードゥ セール メイア ドーズ？",
+      "nuance": "タスカの1人前は巨大なので、1人旅や色々食べたいときに「meia dose」を頼むのはポルトガル旅の鉄則！",
+      "casual": 1,
+      "alt": [
+        "Uma meia dose de arroz de pato. (鴨ごはんを半人前で)",
+        "Uma dose inteira para dois. (2人で1人前をシェアします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiner-07",
+      "scene": "diner",
+      "text": "Posso trocar as batatas por salada?",
+      "ja": "付け合わせのポテトをサラダに変えられますか？",
+      "textbook": "Seria possível substituir as batatas fritas por salada?",
+      "pronunciationTip": "ポッソ トロカール アシュ バタータシュ ポル サラーダ？",
+      "nuance": "グリルチキン（frango assado）やビフテキの付け合わせを調整したいときに便利。",
+      "casual": 1,
+      "alt": [
+        "Com arroz e salada, por favor. (ご飯とサラダ添えで)",
+        "Com legumes grelhados. (グリル野菜添えで)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiner-08",
+      "scene": "diner",
+      "text": "Têm piri-piri?",
+      "ja": "ピリ・ピリ（唐辛子オイル）はありますか？",
+      "textbook": "Poderia trazer um pouco de molho piri-piri?",
+      "pronunciationTip": "テン ピリ・ピリ？",
+      "nuance": "ポルトガル風炭火焼きチキン（frango com piri-piri）やビファーナに少し垂らすと旨味が爆発する名物ソース！",
+      "casual": 1,
+      "alt": [
+        "Pode trazer azeite e vinagre? (オリーブオイルとお酢をいただけますか？)",
+        "Um frango assado com piri-piri! (ピリピリチキンを1つ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiner-09",
+      "scene": "diner",
+      "text": "Para mim é o mesmo, por favor.",
+      "ja": "私にも同じものをお願いします。",
+      "textbook": "Eu também vou querer o mesmo prato, por favor.",
+      "pronunciationTip": "パラ ミン エ オ メージュモ、ポル ファヴォール",
+      "nuance": "連れと同じメニューをスマートに注文できる定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Igual para mim! (私も同じので！)",
+        "Mais um igual, se faz favor. (同じのをもう1つお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiner-10",
+      "scene": "diner",
+      "text": "Onde fica a casa de banho, por favor?",
+      "ja": "お手洗いはどちらですか？",
+      "textbook": "Desculpe, poderia indicar-me onde fica a casa de banho?",
+      "pronunciationTip": "オンドゥ フィーカ ア カーザ ドゥ バーニョ、ポル ファヴォール？",
+      "nuance": "欧州ポルトガル語ではトイレを「casa de banho」（ブラジルの banheiro ではない）と言う！",
+      "casual": 1,
+      "alt": [
+        "Têm casa de banho? (お手洗いはありますか？)",
+        "Muito obrigado! (ありがとうございます！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fstreet-01",
+      "scene": "street",
+      "text": "Queria dois pastéis de bacalhau, por favor.",
+      "ja": "パステル・デ・バカリャウ（干し鱈コロッケ）を2個ください。",
+      "textbook": "Gostaria de comprar dois pastéis de bacalhau, por favor.",
+      "pronunciationTip": "クリア ドイシュ パシュテイシュ ドゥ バカリャウ、ポル ファヴォール",
+      "nuance": "リスボンやポルトの市場・食べ歩きの定番！外はカリッ、中はほくほくの鱈とじゃがいも。チーズ入りも人気。",
+      "casual": 1,
+      "alt": [
+        "Um rissol de camarão, por favor. (エビのクリーム揚げパイを1つ)",
+        "Um croquete de carne. (ビーフコロッケを1つ)"
+      ]
+    },
+    {
+      "id": "pt-pt-fstreet-02",
+      "scene": "street",
+      "text": "Uma ginjinha com elas, por favor!",
+      "ja": "ジンジーニャ（さくらんぼリキュール）を実入りで1杯！",
+      "textbook": "Queria um copo de ginjinha com cereja, por favor.",
+      "pronunciationTip": "ウマ ジンジーニャ コン エラシュ、ポル ファヴォール！（com elas＝さくらんぼの実入り、sem elas＝実なし）",
+      "nuance": "リスボン・ロシオ広場周辺の名物立ち飲みリキュール！「Com elas（実入り）？」と必ず聞かれるのでこれを知っていると完全に地元通！",
+      "casual": 2,
+      "alt": [
+        "Sem elas, por favor. (実なしでお願いします)",
+        "Em copo de chocolate! (食べられるチョコカップで！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fstreet-03",
+      "scene": "street",
+      "text": "Quanto custa isto?",
+      "ja": "これはいくらですか？",
+      "textbook": "Desculpe, qual é o preço disto?",
+      "pronunciationTip": "クアントゥ クシュタ イシュトゥ？",
+      "nuance": "タイムアウトマーケットやボリャン市場（ポルト）で値段を確認する基本表現。",
+      "casual": 1,
+      "alt": [
+        "Quanto é o quilo? (1キロいくらですか？)",
+        "Quanto fica tudo? (全部でいくらになりますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fstreet-04",
+      "scene": "street",
+      "text": "Posso provar um bocadinho?",
+      "ja": "少し試食してもいいですか？",
+      "textbook": "Importa-se que eu prove um pouco?",
+      "pronunciationTip": "ポッソ プロヴァール ウン ボカディーニョ？",
+      "nuance": "市場でセーラ・ダ・エストレーラチーズや生ハム（presunto）、オリーブを買う前に味見をお願いできる一言。",
+      "casual": 1,
+      "alt": [
+        "Que queijo é este? (これは何というチーズですか？)",
+        "É muito forte? (味はかなり濃厚ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fstreet-05",
+      "scene": "street",
+      "text": "Uma dúzia de castanhas assadas, por favor!",
+      "ja": "焼き栗を1ダース（1袋）ください！",
+      "textbook": "Queria um cartucho de castanhas assadas, por favor.",
+      "pronunciationTip": "ウマ ドゥージア ドゥ カシュターニャシュ アサーダシュ、ポル ファヴォール！",
+      "nuance": "秋冬のリスボン＆ポルトの街角で煙と香ばしい匂いを漂わせる焼き栗屋台（Quentes e boas!）の定番注文。",
+      "casual": 1,
+      "alt": [
+        "Meia dúzia, por favor. (半ダース＝6個ください)",
+        "Estão bem quentinhas! (すごく熱々ですね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fstreet-06",
+      "scene": "street",
+      "text": "Queria meia dúzia de pastéis de nata para levar.",
+      "ja": "パステル・デ・ナタを6個、持ち帰りでください。",
+      "textbook": "Gostaria de levar uma caixa com seis pastéis de nata.",
+      "pronunciationTip": "クリア メイア ドゥージア ドゥ パシュテイシュ ドゥ ナタ パラ ルヴァール",
+      "nuance": "ベレンの老舗や人気店で定番の6個入りボックス（caixa de seis）を買うときのスマートな表現！",
+      "casual": 1,
+      "alt": [
+        "Uma caixa de seis, por favor. (6個入りの箱を1つください)",
+        "Pode pôr canela à parte? (シナモンを別添えでもらえますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fstreet-07",
+      "scene": "street",
+      "text": "Que petiscos têm hoje?",
+      "ja": "今日はどんなペティスコス（小皿おつまみ）がありますか？",
+      "textbook": "Quais são os petiscos disponíveis hoje?",
+      "pronunciationTip": "ク プティシュコシュ テン オージュ？",
+      "nuance": "ポルトガル版タパス「petiscos」！アサリのニンニク白ワイン蒸し（amêijoas à Bulhão Pato）やタコサラダが絶品。",
+      "casual": 1,
+      "alt": [
+        "Queria amêijoas à Bulhão Pato! (アサリの白ワイン蒸しをください！)",
+        "Uma salada de polvo, por favor. (タコサラダを1つ)"
+      ]
+    },
+    {
+      "id": "pt-pt-fstreet-08",
+      "scene": "street",
+      "text": "Duas bolas de gelado, por favor.",
+      "ja": "ジェラートを2スクープください。",
+      "textbook": "Queria um gelado de duas bolas, por favor.",
+      "pronunciationTip": "ドゥアシュ ボーラシュ ドゥ ジュラードゥ、ポル ファヴォール（欧州ポルトガル語では sorvete ではなく gelado）",
+      "nuance": "リスボンの老舗ジェラート屋サンティーニ等で使える表現。カップは em copo、コーンは em cone。",
+      "casual": 1,
+      "alt": [
+        "Em copo, por favor. (カップでお願いします)",
+        "Em cone, por favor. (コーンでお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fstreet-09",
+      "scene": "street",
+      "text": "Pode embrulhar para viagem?",
+      "ja": "持ち歩き（お土産）用に包んでもらえますか？",
+      "textbook": "Poderia embrulhar isto bem para viagem?",
+      "pronunciationTip": "ポードゥ エンブルリャール パラ ヴィアージェン？",
+      "nuance": "市場でイワシの缶詰（conservas）やチーズ、お菓子を買うときに便利な一言。",
+      "casual": 1,
+      "alt": [
+        "Precisa de frigorífico? (冷蔵保存が必要ですか？)",
+        "Queria um saco, por favor. (袋を1枚いただけますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fstreet-10",
+      "scene": "street",
+      "text": "Já está pronto?",
+      "ja": "もうすぐできますか？",
+      "textbook": "Desculpe, o meu pedido já está pronto?",
+      "pronunciationTip": "ジャ イシュタ プロントゥ？",
+      "nuance": "タイムアウトマーケットや屋台の受け取り口で気軽に確認できる一言。",
+      "casual": 2,
+      "alt": [
+        "Demora muito? (結構かかりますか？)",
+        "Sem pressa! (急がないので大丈夫ですよ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fbar-01",
+      "scene": "bar",
+      "text": "Duas imperiais, se faz favor!",
+      "ja": "生ビール（インペリアル）を2杯お願いします！",
+      "textbook": "Por favor, podia trazer duas imperiais bem frescas?",
+      "pronunciationTip": "ドゥアシュ インプリアイシュ、ス ファシュ ファヴォール！（ポルトでは dois finos ドイシュ フィーノシュ）",
+      "nuance": "リスボンでは小グラスの生ビールを「imperial」、ポルトでは「fino」と呼ぶ！これを使い分けられたら地元民も大喜び。",
+      "casual": 1,
+      "alt": [
+        "Dois finos, por favor! (ポルト流：生ビールを2杯！)",
+        "Uma caneca de cerveja! (大ジョッキの生ビールを1杯！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fbar-02",
+      "scene": "bar",
+      "text": "Saúde!",
+      "ja": "乾杯！",
+      "textbook": "À nossa saúde!",
+      "pronunciationTip": "サウードゥ！（欧州ポルトガル語では語尾の e がごく弱く「ドゥ」に近い）",
+      "nuance": "ミラドウロ（展望台）のキオスクやワインバーでグラスを合わせるときの定番乾杯フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Tchim-tchim! (チンチン！カジュアルな乾杯)",
+        "À nossa! (私たちに乾杯！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fbar-03",
+      "scene": "bar",
+      "text": "Um copo de vinho verde bem fresco, por favor.",
+      "ja": "よく冷えたヴィーニョ・ヴェルデ（緑ワイン）をグラスで1杯。",
+      "textbook": "Gostaria de um copo de vinho verde fresco, por favor.",
+      "pronunciationTip": "ウン コープ ドゥ ヴィーニョ ヴェールドゥ ベン フレシュコ、ポル ファヴォール",
+      "nuance": "ポルトガル北部名物の爽やかな微発泡白ワイン！暑い日のランチやシーフードに信じられないほど合う。",
+      "casual": 1,
+      "alt": [
+        "Um copo de vinho tinto do Douro. (ドウロ産の赤ワインを1杯)",
+        "Um jarro de vinho da casa. (ハウスワインをカラフェで)"
+      ]
+    },
+    {
+      "id": "pt-pt-fbar-04",
+      "scene": "bar",
+      "text": "Queria provar um vinho do Porto Tawny.",
+      "ja": "トニー・ポートワインを試してみたいです。",
+      "textbook": "Gostaria de degustar um copo de vinho do Porto Tawny.",
+      "pronunciationTip": "クリア プロヴァール ウン ヴィーニョ ドゥ ポルトゥ トニー",
+      "nuance": "ポルトの名産酒精強化ワイン！食後酒にナッツ香るTawny、アペリティフには白ポート＋トニック（Porto Tónico）が最高。",
+      "casual": 1,
+      "alt": [
+        "Um Porto Tónico, por favor! (白ポートのトニック割りを1杯！)",
+        "Qual é a diferença entre Ruby e Tawny? (ルビーとトニーの違いは何ですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fbar-05",
+      "scene": "bar",
+      "text": "Têm cerveja artesanal portuguesa?",
+      "ja": "ポルトガルのクラフトビールはありますか？",
+      "textbook": "Têm alguma cerveja artesanal nacional?",
+      "pronunciationTip": "テン セルヴェージャ アルテザナル ポルトゥゲーザ？",
+      "nuance": "定番の Super Bock や Sagres だけでなく、リスボンやポルトはクラフトビールバーも急増中！",
+      "casual": 1,
+      "alt": [
+        "Uma Super Bock bem fria! (よく冷えたスーパーボックを1本！)",
+        "Qual é a mais leve? (一番軽くて飲みやすいのはどれですか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fbar-06",
+      "scene": "bar",
+      "text": "Mais uma rodada, por favor!",
+      "ja": "同じものをもう1巡（おかわり）お願いします！",
+      "textbook": "Poderia trazer mais uma rodada igual, por favor?",
+      "pronunciationTip": "マイシュ ウマ ホダーダ、ポル ファヴォール！",
+      "nuance": "仲間とバーで楽しく飲んでいるときのカッコいいおかわりフレーズ。1杯だけなら Mais um igual, por favor。",
+      "casual": 2,
+      "alt": [
+        "Mais um copo igual, por favor. (同じものをもう1杯ください)",
+        "Mais uma imperial! (生ビールもう1杯！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fbar-07",
+      "scene": "bar",
+      "text": "Têm uns tremoços ou azeitonas para acompanhar?",
+      "ja": "おつまみにトレモッソ（ルピナス豆）かオリーブはありますか？",
+      "textbook": "Têm tremoços ou azeitonas para petiscar?",
+      "pronunciationTip": "テン ウンシュ トレモッソシュ オウ アゼイトーナシュ パラ アコンパニャール？",
+      "nuance": "tremoços（塩漬けの黄色い豆）はポルトガルのビールに欠かせない超ローカルおつまみ！皮をプチッとむいて食べる。",
+      "casual": 1,
+      "alt": [
+        "Uma tábua de queijos e enchidos. (チーズと生ハム盛り合わせを1つ)",
+        "Tem algo para petiscar? (何か軽くつまめるものはありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fbar-08",
+      "scene": "bar",
+      "text": "Têm algum cocktail sem álcool?",
+      "ja": "ノンアルコールカクテルはありますか？",
+      "textbook": "Dispõem de opções de cocktails sem álcool?",
+      "pronunciationTip": "テン アルグン コクテイル セン アルコオル？",
+      "nuance": "お酒を飲まない人もバーやキオスクの雰囲気を楽しめる一言。ノンアルビールは cerveja sem álcool。",
+      "casual": 1,
+      "alt": [
+        "Uma cerveja sem álcool, por favor. (ノンアルコールビールを1本)",
+        "Hoje não vou beber álcool. (今日はお酒を飲みません)"
+      ]
+    },
+    {
+      "id": "pt-pt-fbar-09",
+      "scene": "bar",
+      "text": "Posso pagar tudo no fim?",
+      "ja": "お会計は最後にまとめて払えますか？",
+      "textbook": "É possível deixar a conta aberta e pagar no final?",
+      "pronunciationTip": "ポッソ パガール トゥードゥ ノ フィン？",
+      "nuance": "バイロ・アルトのバーやキオスクで支払い方式を確認したいときに便利。",
+      "casual": 1,
+      "alt": [
+        "Pago já agora. (今すぐ払います)",
+        "Ponha na minha conta, por favor. (私の伝票につけておいてください)"
+      ]
+    },
+    {
+      "id": "pt-pt-fbar-10",
+      "scene": "bar",
+      "text": "A que horas fecham?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Até que horas estão abertos hoje?",
+      "pronunciationTip": "ア ク オーラシュ フェシャォン？",
+      "nuance": "バーやタスカで閉店時間・キッチン終了時間を確認する定番表現。",
+      "casual": 1,
+      "alt": [
+        "A cozinha ainda está aberta? (キッチンはまだ開いていますか？)",
+        "Ainda podemos pedir comida? (まだフードも頼めますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiet-01",
+      "scene": "dietary",
+      "text": "Sem coentros, por favor.",
+      "ja": "パクチーは抜きでお願いします。",
+      "textbook": "Por favor, pode preparar este prato sem coentros?",
+      "pronunciationTip": "セン コエントロシュ、ポル ファヴォール（coentros＝パクチー）",
+      "nuance": "実はポルトガル料理（特にアサリ蒸しや魚介リゾット、スープ）はヨーロッパで一番パクチーを多用する国！苦手な人は必携フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Não gosto de coentros. (パクチーが苦手なんです)",
+        "Com salsa em vez de coentros? (パクチーの代わりにパセリにできますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiet-02",
+      "scene": "dietary",
+      "text": "Sou alérgico a marisco.",
+      "ja": "甲殻類（シーフード）アレルギーがあります。",
+      "textbook": "Tenho alergia a marisco e crustáceos.",
+      "pronunciationTip": "ソウ アレルジコ ア マリシュコ（女性は alérgica アレルジカ）",
+      "nuance": "大西洋の魚介天国ポルトガルではエビ・カニ・貝の出汁がよく使われるので、アレルギーは最初に必ず伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Isto leva marisco ou camarão? (これに貝類やエビは入っていますか？)",
+        "Sou alérgico a peixe. (魚アレルギーです)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiet-03",
+      "scene": "dietary",
+      "text": "Sou alérgico a frutos secos.",
+      "ja": "ナッツ類のアレルギーがあります。",
+      "textbook": "Tenho alergia grave a frutos secos.",
+      "pronunciationTip": "ソウ アレルジコ ア フルートゥシュ セーコシュ",
+      "nuance": "ポルトガルの伝統菓子（アルガルヴェのアーモンド菓子等）にはナッツが多いので確認に重要。",
+      "casual": 1,
+      "alt": [
+        "Isto tem amêndoa ou nozes? (これにアーモンドやクルミは入っていますか？)",
+        "Sem frutos secos, por favor. (ナッツ抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiet-04",
+      "scene": "dietary",
+      "text": "Sou vegetariano, têm opções sem carne nem peixe?",
+      "ja": "ベジタリアンなのですが、お肉も魚もなしのメニューはありますか？",
+      "textbook": "Sou vegetariano, quais são as opções vegetarianas do menu?",
+      "pronunciationTip": "ソウ ヴジュタリアーノ、テン オプソインシュ セン カルヌ ネン ペイシュ？（女性は vegetariana）",
+      "nuance": "伝統食堂では「肉なし＝魚」と解釈されることもあるので、「nem peixe（魚もなし）」と添えると確実！",
+      "casual": 1,
+      "alt": [
+        "Têm pratos vegan? (ヴィーガン料理はありますか？)",
+        "Não como carne nem peixe. (お肉もお魚も食べません)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiet-05",
+      "scene": "dietary",
+      "text": "Têm opções sem glúten?",
+      "ja": "グルテンフリーのメニューはありますか？",
+      "textbook": "Dispõem de pratos ou pão sem glúten?",
+      "pronunciationTip": "テン オプソインシュ セン グルーテン？",
+      "nuance": "炭火焼き魚や米料理（arroz）が多いポルトガルはグルテンフリー対応もしやすい。",
+      "casual": 1,
+      "alt": [
+        "Sou celíaco. (セリアック病・グルテン不耐症です)",
+        "Isto leva farinha de trigo? (これに小麦粉は入っていますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiet-06",
+      "scene": "dietary",
+      "text": "Sou intolerante à lactose.",
+      "ja": "乳糖不耐症（乳製品NG）です。",
+      "textbook": "Não posso consumir produtos lácteos.",
+      "pronunciationTip": "ソウ イントゥレラントゥ ア ラクトーズ",
+      "nuance": "クリーム系バカリャウ（Bacalhau com natas）やチーズを避けたいときにすぐ伝わる表現。",
+      "casual": 1,
+      "alt": [
+        "Isto leva natas ou manteiga? (これに生クリームやバターは入っていますか？)",
+        "Sem queijo, por favor. (チーズ抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiet-07",
+      "scene": "dietary",
+      "text": "Não como carne de porco.",
+      "ja": "豚肉は食べません。",
+      "textbook": "Não consumo carne de porco nem enchidos.",
+      "pronunciationTip": "ナォン コーモ カルヌ ドゥ ポルコ",
+      "nuance": "スープのチョリソーやビファーナなど豚肉が多いポルトガルで、鶏肉（frango）や牛肉（vaca）を選びたいときに。",
+      "casual": 1,
+      "alt": [
+        "Sem chouriço nem presunto, por favor. (チョリソーも生ハムも抜きで)",
+        "Prefiro frango ou peixe. (鶏肉か魚の方がいいです)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiet-08",
+      "scene": "dietary",
+      "text": "Sem alho nem cebola, se possível.",
+      "ja": "もし可能なら、ニンニクと玉ねぎ抜きでお願いします。",
+      "textbook": "Seria possível preparar sem alho nem cebola?",
+      "pronunciationTip": "セン アーリョ ネン スボーラ、ス ポッシーヴェル",
+      "nuance": "香味野菜を控えたいときの丁寧なカスタム表現。",
+      "casual": 1,
+      "alt": [
+        "Sem cebola crua, por favor. (生玉ねぎ抜きでお願いします)",
+        "Pouco sal, por favor. (塩控えめでお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiet-09",
+      "scene": "dietary",
+      "text": "O molho à parte, por favor.",
+      "ja": "ソースは別添えでお願いします。",
+      "textbook": "Poderia servir o molho à parte, por favor?",
+      "pronunciationTip": "オ モーリョ ア パルトゥ、ポル ファヴォール",
+      "nuance": "フランセジーニャの濃厚ソースやサラダのドレッシングを自分で調整したいときに便利。",
+      "casual": 1,
+      "alt": [
+        "Sem molho, por favor. (ソースなしでお願いします)",
+        "Com pouco azeite. (オリーブオイル少なめで)"
+      ]
+    },
+    {
+      "id": "pt-pt-fdiet-10",
+      "scene": "dietary",
+      "text": "Isto tem ovo?",
+      "ja": "これに卵は入っていますか？",
+      "textbook": "Este prato ou sobremesa contém ovo?",
+      "pronunciationTip": "イシュトゥ テン オーヴォ？",
+      "nuance": "ポルトガルの修道院スイーツ（パステル・デ・ナタ等）は卵黄をたっぷり使うので、卵アレルギー確認に超重要！",
+      "casual": 1,
+      "alt": [
+        "Sou alérgico a ovo. (卵アレルギーです)",
+        "Têm fruta fresca para sobremesa? (デザートにフレッシュフルーツはありますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-ftaste-01",
+      "scene": "taste",
+      "text": "Está ótimo!",
+      "ja": "すごく美味しいです！",
+      "textbook": "A comida está verdadeiramente ótima!",
+      "pronunciationTip": "イシュタ オーティモ！（欧州ポルトガル語では Está が「シュタ」のように短く発音されることも）",
+      "nuance": "ポルトガルで一番よく使われる自然で上品な「美味しい！」。店員さんに「Está tudo bem?」と聞かれたときのベストな返し。",
+      "casual": 1,
+      "alt": [
+        "Está delicioso! (絶品です！)",
+        "Que maravilha! (なんて素晴らしい味！)"
+      ]
+    },
+    {
+      "id": "pt-pt-ftaste-02",
+      "scene": "taste",
+      "text": "Que espetáculo! Está mesmo bom!",
+      "ja": "最高すぎる！本当に美味しい！",
+      "textbook": "Está espetacular, gostei imenso!",
+      "pronunciationTip": "ク イシュペタークロ！イシュタ メージュモ ボン！",
+      "nuance": "欧州ポルトガル語ならではの強調表現「mesmo bom（マジで美味い）」と「espetáculo（最高）」の組み合わせ。",
+      "casual": 2,
+      "alt": [
+        "Está divinal! (神がかりな美味しさ！)",
+        "É mesmo fixe este sítio! (このお店ほんと最高だね！)"
+      ]
+    },
+    {
+      "id": "pt-pt-ftaste-03",
+      "scene": "taste",
+      "text": "A massa está super estaladiça!",
+      "ja": "パイ生地が超サックサク！",
+      "textbook": "A massa folhada está perfeitamente estaladiça.",
+      "pronunciationTip": "ア マッサ イシュタ スーペル イシュタラディーサ！（estaladiço＝サクサク・パリパリ）",
+      "nuance": "焼きたてパステル・デ・ナタや子豚の丸焼き（leitão）のパリパリ皮を褒める最高のポルトガル語ワード！",
+      "casual": 2,
+      "alt": [
+        "Está crocante por fora e cremoso por dentro! (外はサクサク、中はとろとろ！)",
+        "Acabadinho de sair do forno! (オーブンから出たて！)"
+      ]
+    },
+    {
+      "id": "pt-pt-ftaste-04",
+      "scene": "taste",
+      "text": "Derrete-se na boca!",
+      "ja": "口の中でとろける！",
+      "textbook": "Está tão tenro que se derrete na boca.",
+      "pronunciationTip": "デヘットゥス ナ ボーカ！",
+      "nuance": "ほろほろのバカリャウやタコのオリーブオイル焼き、濃厚なセーラチーズを食べたときにぴったり。",
+      "casual": 2,
+      "alt": [
+        "Está super tenro! (すごく柔らかい！)",
+        "Que textura incrível! (なんて素晴らしい食感！)"
+      ]
+    },
+    {
+      "id": "pt-pt-ftaste-05",
+      "scene": "taste",
+      "text": "Está mesmo no ponto!",
+      "ja": "まさに完璧な加減（ちょうどいい）！",
+      "textbook": "O ponto de cozedura e o tempero estão perfeitos.",
+      "pronunciationTip": "イシュタ メージュモ ノ ポントゥ！",
+      "nuance": "ステーキの焼き加減、お魚の火入れ、塩加減すべてに使えるネイティブ絶賛フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Não está demasiado doce, está perfeito. (甘すぎずちょうどいい！)",
+        "Tem um tempero fantástico. (味付けが素晴らしい)"
+      ]
+    },
+    {
+      "id": "pt-pt-ftaste-06",
+      "scene": "taste",
+      "text": "Sabe mesmo a mar, super fresco!",
+      "ja": "海の恵みそのもの、めちゃくちゃ新鮮！",
+      "textbook": "O peixe está fresquíssimo, nota-se logo.",
+      "pronunciationTip": "サーブ メージュモ ア マール、スーペル フレシュコ！",
+      "nuance": "大西洋の獲れたてイワシ、アサリ、スズキの塩焼きを食べたときに店員さんが嬉しくなる褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "O peixe está fresquíssimo! (お魚が超新鮮です！)",
+        "Cheira tão bem! (すごくいい香り！)"
+      ]
+    },
+    {
+      "id": "pt-pt-ftaste-07",
+      "scene": "taste",
+      "text": "Tem sabor a comida caseira!",
+      "ja": "心がほっとする家庭料理の味ですね！",
+      "textbook": "Sabe mesmo a comida tradicional caseira.",
+      "pronunciationTip": "テン サボール ア コミーダ カゼイラ！",
+      "nuance": "昔ながらのタスカでこれを言うと、店主が誇らしげに微笑んでくれる温かい一言。",
+      "casual": 1,
+      "alt": [
+        "Parabéns à cozinha! (キッチンの方に素晴らしいと伝えてください！)",
+        "Que conforto! (ホッとする美味しさ！)"
+      ]
+    },
+    {
+      "id": "pt-pt-ftaste-08",
+      "scene": "taste",
+      "text": "Este vinho combina perfeitamente com o prato.",
+      "ja": "このワイン、料理と完璧に合いますね。",
+      "textbook": "Este vinho harmoniza perfeitamente com a comida.",
+      "pronunciationTip": "イシュトゥ ヴィーニョ コンビーナ ペルフェイタメントゥ コン オ プラートゥ",
+      "nuance": "ポルトガルはコスパ最強のワイン大国！ソムリエや店員さんのおすすめワインを褒めると会話が弾む。",
+      "casual": 1,
+      "alt": [
+        "Que vinho tão bom! (なんて美味しいワイン！)",
+        "Está bem fresquinho! (よく冷えてて美味しい！)"
+      ]
+    },
+    {
+      "id": "pt-pt-ftaste-09",
+      "scene": "taste",
+      "text": "É viciante, não consigo parar de comer!",
+      "ja": "病みつきになる、食べるのが止まらない！",
+      "textbook": "Está tão bom que é impossível parar de comer.",
+      "pronunciationTip": "エ ヴィシアントゥ、ナォン コンスィーゴ パラール ドゥ コメール！",
+      "nuance": "焼きたてパステル・デ・ナタやペティスコスにハマったときのリアルな食レポ表現。",
+      "casual": 2,
+      "alt": [
+        "Vou ter de pedir mais um! (もう1個頼まなきゃ！)",
+        "Vamos voltar de certeza! (絶対また来ます！)"
+      ]
+    },
+    {
+      "id": "pt-pt-ftaste-10",
+      "scene": "taste",
+      "text": "Estou cheio, mas estava tudo incrível!",
+      "ja": "もうお腹いっぱいですが、全部最高でした！",
+      "textbook": "Fiquei muito satisfeito, estava tudo excelente.",
+      "pronunciationTip": "イシュトウ シェイオ、マシュ イシュターヴァ トゥードゥ インクリーヴェル！（女性は cheia）",
+      "nuance": "食後の満足感を自然に伝える締めフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Não consigo comer mais nada! (もう一口も入らないくらい満腹！)",
+        "Adorámos o jantar! (ディナー最高でした！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcheck-01",
+      "scene": "checkout",
+      "text": "A conta, por favor.",
+      "ja": "お会計をお願いします。",
+      "textbook": "Poderia trazer-nos a conta, se faz favor?",
+      "pronunciationTip": "ア コンタ、ポル ファヴォール（または A conta, se faz favor）",
+      "nuance": "ポルトガル全土のカフェ・タスカ・レストランで通じる王道のお会計フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Pode trazer a conta, se faz favor? (お会計を持ってきていただけますか？)",
+        "Queria pagar, por favor. (お会計をお願いします)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcheck-02",
+      "scene": "checkout",
+      "text": "Aceitam cartão ou só Multibanco?",
+      "ja": "クレジットカードは使えますか、それとも国内デビット（Multibanco）のみですか？",
+      "textbook": "Posso pagar com cartão de crédito internacional?",
+      "pronunciationTip": "アセイタォン カルタォン オウ ソー ムルティバンコ？",
+      "nuance": "ポルトガル旅の超重要知識！ローカルなタスカではポルトガル国内専用「Multibanco」しか通らず海外カード不可のこともあるので事前確認が安心。",
+      "casual": 1,
+      "alt": [
+        "Posso pagar com cartão? (カードで払えますか？)",
+        "Vou pagar em dinheiro. (現金で払います)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcheck-03",
+      "scene": "checkout",
+      "text": "Podemos pagar em separado?",
+      "ja": "別々にお会計できますか？",
+      "textbook": "Seria possível dividir a conta em separado?",
+      "pronunciationTip": "ポデーモシュ パガール エン スパラードゥ？",
+      "nuance": "友達と別会計をお願いしたいときの自然な一言。まとめて払うなら Tudo junto。",
+      "casual": 1,
+      "alt": [
+        "É tudo junto, por favor. (全部まとめてお願いします)",
+        "Podemos dividir a meias? (2人で半分こにできますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcheck-04",
+      "scene": "checkout",
+      "text": "Pode pôr o resto numa caixa para levar?",
+      "ja": "残った分を持ち帰り用の箱に入れてもらえますか？",
+      "textbook": "Poderia embalar o que sobrou para levar para casa?",
+      "pronunciationTip": "ポードゥ ポール オ ヘシュトゥ ヌマ カイシャ パラ ルヴァール？",
+      "nuance": "ボリュームたっぷりのバカリャウや肉料理が食べきれなかったときに快く詰めてくれる。",
+      "casual": 1,
+      "alt": [
+        "Posso levar o que sobrou? (残りを持って帰ってもいいですか？)",
+        "Não queremos desperdiçar comida. (食べ物を無駄にしたくないので)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcheck-05",
+      "scene": "checkout",
+      "text": "Pode ficar com o troco, obrigado.",
+      "ja": "お釣りは取っておいてください（チップとしてどうぞ）、ありがとう。",
+      "textbook": "Fique com o troco, muito obrigado pelo serviço.",
+      "pronunciationTip": "ポードゥ フィカール コン オ トローコ、オブリガード",
+      "nuance": "ポルトガルはチップ強制ではないが、良いサービスに対して5〜10%やお釣りの端数を残すととても喜ばれる。",
+      "casual": 1,
+      "alt": [
+        "Isto é para si, obrigado! (これあなたへ、ありがとう！)",
+        "O serviço já está incluído? (サービス料は含まれていますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcheck-06",
+      "scene": "checkout",
+      "text": "Desculpe, acho que há um engano na conta.",
+      "ja": "すみません、伝票に間違いがあるようです。",
+      "textbook": "Com licença, poderia verificar a conta? Parece haver um erro.",
+      "pronunciationTip": "ディシュクルプ、アーショ ク アー ウン エンガーノ ナ コンタ",
+      "nuance": "手をつけなかった couvert（お通し）が計上されていたときなどに、穏やかに確認をお願いできる表現。",
+      "casual": 1,
+      "alt": [
+        "Nós não comemos o couvert. (お通しは食べていません)",
+        "Não pedimos isto. (これは注文していません)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcheck-07",
+      "scene": "checkout",
+      "text": "Sem contribuinte, obrigado.",
+      "ja": "納税者番号（NIF）はなしで大丈夫です、ありがとう。",
+      "textbook": "Não preciso de fatura com número de contribuinte.",
+      "pronunciationTip": "セン コントゥリヴイントゥ、オブリガード",
+      "nuance": "ポルトガルのレジで100%聞かれる「Fatura com contribuinte?（納税者番号入れますか？）」への完璧な返し！旅行者はこれでOK。",
+      "casual": 1,
+      "alt": [
+        "Não preciso de recibo, obrigado. (レシートは不要です)",
+        "Pode dar-me o recibo, por favor? (レシートをいただけますか？)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcheck-08",
+      "scene": "checkout",
+      "text": "Hoje pago eu!",
+      "ja": "今日は僕のおごりだよ！",
+      "textbook": "Deixa estar, hoje o jantar é por minha conta.",
+      "pronunciationTip": "オージュ パーゴ エウ！",
+      "nuance": "シンプルで男前（・粋）なおごりフレーズ！",
+      "casual": 2,
+      "alt": [
+        "É por minha conta! (ここは私が出すよ！)",
+        "Muito obrigado pelo convite! (ごちそうさまでした！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcheck-09",
+      "scene": "checkout",
+      "text": "Muito obrigado, estava tudo delicioso!",
+      "ja": "ありがとうございました、すべて美味しかったです！",
+      "textbook": "Muito obrigado pela refeição, estava tudo delicioso.",
+      "pronunciationTip": "ムイントゥ オブリガード、イシュターヴァ トゥードゥ ドゥリスィオーゾ！（女性は obrigada）",
+      "nuance": "お店を出るときに笑顔で伝えたい温かい感謝フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Obrigado por tudo! (いろいろありがとうございました！)",
+        "Gostámos imenso! (すごく気に入りました！)"
+      ]
+    },
+    {
+      "id": "pt-pt-fcheck-10",
+      "scene": "checkout",
+      "text": "Boa noite, até à próxima!",
+      "ja": "おやすみなさい（良い夜を）、また今度！",
+      "textbook": "Tenha uma ótima noite, voltaremos em breve!",
+      "pronunciationTip": "ボア ノイトゥ、アテー ア プロッスィマ！",
+      "nuance": "ディナー後の気持ちよい別れ際。昼間なら Boa tarde（こんにちは/良い午後を）や Bom resto de dia!（良い残り一日を！）。",
+      "casual": 1,
+      "alt": [
+        "Bom resto de dia! (良い一日をお過ごしください！)",
+        "Adeus, obrigado! (さようなら、ありがとう！)"
+      ]
+    }
+  ]
+}

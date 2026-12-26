@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "チェックイン・入国審査・乗継・荷物トラブルまで空港で即役立つタガログ語"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "タクシー・Grab・ジプニー・道案内をスムーズにこなす移動フレーズ"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、部屋の設備トラブル対応まで頼れる表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "席の案内・アレルギー伝達・細かい注文をpo付きで優しく伝える表現"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "試着・サイズ確認・免税手続き・返品交換まで安心のショッピング表現"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "チケット購入・待ち時間・営業時間・写真撮影など観光地で使える定番"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・薬局での相談・受診と保険まで体調不良時のサバイバル表現"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・決済エラー・緊急通報など万が一のときに命を守るフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "fil-tr-01",
+      "scene": "airport",
+      "text": "Magche-check in po ako.",
+      "ja": "チェックインをお願いします",
+      "textbook": "Nais ko pong magpatala para sa aking biyahe.",
+      "pronunciationTip": "マグチェチェックイン ポ アコ（poで丁寧に）",
+      "nuance": "マニラやセブの空港カウンターでパスポートを出しながら言う自然なタグリッシュ表現。",
+      "casual": 1,
+      "alt": [
+        "Check-in po para sa Tokyo. (東京行きのチェックインです)",
+        "Saan po ang check-in counter? (チェックインカウンターはどこですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-02",
+      "scene": "airport",
+      "text": "Pwede po bang window seat kung meron?",
+      "ja": "できれば窓側の席でお願いします",
+      "textbook": "Maaari po bang sa tabi ng bintana ang aking upuan?",
+      "pronunciationTip": "プウェデ ポ バン ウィンドウ シート クン メロン？",
+      "nuance": "Pwede po bang 〜?（〜できますか？）は旅行中の最強丁寧フレーズ。通路側なら aisle seat。",
+      "casual": 1,
+      "alt": [
+        "Sa tabi po ng bintana kung pwede. (できれば窓側でお願いします)",
+        "Aisle seat po sana. (通路側がいいのですが)"
+      ]
+    },
+    {
+      "id": "fil-tr-03",
+      "scene": "airport",
+      "text": "Magbabakasyon po ako dito.",
+      "ja": "観光（休暇）で来ました",
+      "textbook": "Ang layunin ng aking pagbisita ay pamamasyal.",
+      "pronunciationTip": "マグババカション ポ アコ ディト",
+      "nuance": "入国審査で滞在目的を聞かれたときの定番。bakasyon＝休暇・観光。仕事なら Para sa trabaho po.。",
+      "casual": 1,
+      "alt": [
+        "Bakasyon lang po. (ただの観光です)",
+        "Para sa business po. (仕事で来ました)"
+      ]
+    },
+    {
+      "id": "fil-tr-04",
+      "scene": "airport",
+      "text": "Limang araw po ako dito.",
+      "ja": "5日間滞在します",
+      "textbook": "Mananatili po ako rito sa loob ng limang araw.",
+      "pronunciationTip": "リマン アラウ ポ アコ ディト",
+      "nuance": "入国審査で滞在日数を答える自然な表現。1週間なら isang linggo（イサン リンゴ）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Mga isang linggo po. (1週間くらいです)",
+        "Limang araw lang po. (5日間だけです)"
+      ]
+    },
+    {
+      "id": "fil-tr-05",
+      "scene": "airport",
+      "text": "Saan po ang baggage claim?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Saan po matatagpuan ang kunan ng mga bagahe?",
+      "pronunciationTip": "サアン ポ アン バゲッジ クレイム？",
+      "nuance": "到着後に預け荷物を受け取る場所を聞く定番。Saan po ang 〜? で「〜はどこですか？」。",
+      "casual": 1,
+      "alt": [
+        "Saan po kinukuha ang bagahe? (荷物はどこで受け取りますか？)",
+        "Alin po ang daan papuntang baggage claim? (手荷物受取所はどの道ですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-06",
+      "scene": "airport",
+      "text": "Anong gate po ang flight ko?",
+      "ja": "私の便は何番ゲートですか？",
+      "textbook": "Sa aling lagusan po aalis ang aking eroplano?",
+      "pronunciationTip": "アノン ゲイト ポ アン フライト コ？",
+      "nuance": "搭乗券を見せながら空港スタッフにパッと確認できる短いフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Saan po ang gate 12? (12番ゲートはどこですか？)",
+        "Anong oras po ang boarding? (搭乗は何時ですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-07",
+      "scene": "airport",
+      "text": "May connecting flight po ako.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "Mayroon po akong kasunod na biyahe sa eroplano.",
+      "pronunciationTip": "マイ コネクティング フライト ポ アコ",
+      "nuance": "マニラ空港はターミナル移動が必要なことも多いので、スタッフに急ぎを伝える際に大活躍！",
+      "casual": 1,
+      "alt": [
+        "Paano po pumunta sa Terminal 3? (ターミナル3へはどう行きますか？)",
+        "Saan po ang transfer area? (乗り継ぎエリアはどこですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-08",
+      "scene": "airport",
+      "text": "Na-delay po ang flight ko.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "Naantala po ang pag-alis ng aking eroplano.",
+      "pronunciationTip": "ナディレイ ポ アン フライト コ",
+      "nuance": "送迎ドライバーやホテルに遅れる事情を伝える自然なタグリッシュ。欠航は Na-cancel po。",
+      "casual": 1,
+      "alt": [
+        "Delayed po ang eroplano namin. (私たちの便が遅れています)",
+        "Na-cancel po ang flight ko. (便が欠航になりました)"
+      ]
+    },
+    {
+      "id": "fil-tr-09",
+      "scene": "airport",
+      "text": "Hindi po lumabas ang bagahe ko.",
+      "ja": "荷物が出てきませんでした",
+      "textbook": "Hindi po dumating ang aking maleta sa carousel.",
+      "pronunciationTip": "ヒンディ ポ ルマバス アン バガヘ コ",
+      "nuance": "ターンテーブルでスーツケースが見つからないとき、手荷物カウンターでそのまま伝えられる表現。",
+      "casual": 2,
+      "alt": [
+        "Hindi ko po makita ang maleta ko. (スーツケースが見当たりません)",
+        "Nawawala po ang bagahe ko. (荷物がなくなりました)"
+      ]
+    },
+    {
+      "id": "fil-tr-10",
+      "scene": "airport",
+      "text": "May libreng Wi-Fi po ba dito?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Mayroon po bang libreng internet sa lugar na ito?",
+      "pronunciationTip": "マイ リブレン ワイファイ ポ バ ディト？",
+      "nuance": "libre（リブレ）＝無料。到着直後に通信手段を確保したいときの一言。カフェでもそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Paano po kumonek sa Wi-Fi? (Wi-Fiにはどう繋ぎますか？)",
+        "Ano po ang password ng Wi-Fi? (Wi-Fiのパスワードは何ですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-11",
+      "scene": "transit",
+      "text": "Sa address po na ito, pakiusap.",
+      "ja": "この住所までお願いします",
+      "textbook": "Pakidala po ako sa tirahang ito.",
+      "pronunciationTip": "サ アドレス ポ ナ イト、パキウサップ",
+      "nuance": "タクシーやトライシクルに乗ったら、スマホの地図やホテル画面を見せながらこれだけ言えばOK。",
+      "casual": 1,
+      "alt": [
+        "Sa hotel po na ito, Kuya. (このホテルまでお願いします、お兄さん)",
+        "Pwede po ba tayo pumunta dito? (ここへ行ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-12",
+      "scene": "transit",
+      "text": "Dito na lang po, salamat.",
+      "ja": "ここで降ろしてもらえますか？",
+      "textbook": "Pakihinto po ang sasakyan dito upang makababa ako.",
+      "pronunciationTip": "ディト ナ ラン ポ、サラマット",
+      "nuance": "タクシー・Grab・ジプニーで「ここで大丈夫です！」と伝える超定番。ジプニーでは Para po!（停めて！）も有名。",
+      "casual": 1,
+      "alt": [
+        "Para po! (ここで停めてください！・ジプニーやバスの定番)",
+        "Pwede na po dito, Kuya. (ここで大丈夫ですよ、運転手さん)"
+      ]
+    },
+    {
+      "id": "fil-tr-13",
+      "scene": "transit",
+      "text": "Dadaan po ba ito sa sentro?",
+      "ja": "これは中心街に行きますか？",
+      "textbook": "Papunta po ba ang sasakyang ito sa kabayanan?",
+      "pronunciationTip": "ダダアン ポ バ イト サ セントロ？",
+      "nuance": "バスやジプニーに乗る前に行き先を確認するときの定番。sentro を空港（airport）などに差し替えよう。",
+      "casual": 1,
+      "alt": [
+        "Papunta po ba ito sa mall? (これはモールに行きますか？)",
+        "Dadaan po ba ito sa SM? (SMモールを通りますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-14",
+      "scene": "transit",
+      "text": "Anong linya po ang sasakyan ko?",
+      "ja": "どの路線に乗ればいいですか？",
+      "textbook": "Aling ruta po ng tren ang dapat kong sakyan?",
+      "pronunciationTip": "アノン リニャ ポ アン ササクヤン コ？",
+      "nuance": "マニラのMRT/LRTやバス乗り場で、どの路線・便に乗ればいいか聞くときにパッと通じる。",
+      "casual": 1,
+      "alt": [
+        "Anong bus po ang sasakyan ko? (どのバスに乗ればいいですか？)",
+        "Saan po ang sakayan papuntang Makati? (マカティ行きの乗り場はどこですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-15",
+      "scene": "transit",
+      "text": "Saan po ako lilipat ng tren?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "Sa aling istasyon po ako dapat lumipat ng linya?",
+      "pronunciationTip": "サアン ポ アコ リリパット ナン トレン？",
+      "nuance": "電車やバスの乗り換え駅を確認するシンプルな一言。lilipat＝移動する・乗り換える。",
+      "casual": 1,
+      "alt": [
+        "Kailangan ko po bang lumipat? (乗り換える必要がありますか？)",
+        "Saan po ang lipatan ng bus? (バスの乗り換えはどこですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-16",
+      "scene": "transit",
+      "text": "Dito na po ba ako bababa?",
+      "ja": "ここで降りて合っていますか？",
+      "textbook": "Ito na po ba ang tamang babaan para sa akin?",
+      "pronunciationTip": "ディト ナ ポ バ アコ バババ？",
+      "nuance": "バスや電車を降りる直前に運転手や隣の乗客に「ここで降りて合ってる？」と確認する実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Malapit na po ba tayo? (もうすぐ着きますか？)",
+        "Sa susunod na stop po ba? (次の停留所ですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-17",
+      "scene": "transit",
+      "text": "Pwede po bang lakarin mula dito?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Maaari po bang marating ito sa pamamagitan ng paglalakad?",
+      "pronunciationTip": "プウェデ ポ バン ラカリン ムラ ディト？",
+      "nuance": "Grabを呼ぶか歩いて行ける距離か迷ったときにパッと聞ける便利な表現。lakad＝歩く。",
+      "casual": 2,
+      "alt": [
+        "Malayo po ba kung lalakarin? (歩くと遠いですか？)",
+        "Ilang minuto po kung lalakarin? (歩いて何分くらいですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-18",
+      "scene": "transit",
+      "text": "Saan po ang daan papunta dito?",
+      "ja": "どちらの方向か教えてもらえますか？",
+      "textbook": "Maaari po bang ituro ninyo sa akin ang tamang direksyon?",
+      "pronunciationTip": "サアン ポ アン ダアン パプンタ ディト？",
+      "nuance": "スマホの地図を見せながら指さしで方向を教えてもらえる頼もしい一言。",
+      "casual": 1,
+      "alt": [
+        "Tama po ba itong daan? (この道で合っていますか？)",
+        "Aling direksyon po? (どちらの方向ですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-19",
+      "scene": "transit",
+      "text": "Gaano po katagal bago dumating ang bus?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "Tuwing ilang minuto po dumarating ang susunod na bus?",
+      "pronunciationTip": "ガアノ ポ カタガル バゴ ドゥマティン アン バス？",
+      "nuance": "バス停で次の便まであと何分くらい待つのか目安を知るための実用質問。",
+      "casual": 1,
+      "alt": [
+        "Anong oras po ang susunod na bus? (次のバスは何時ですか？)",
+        "Matagal po ba maghintay? (長く待ちますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-20",
+      "scene": "transit",
+      "text": "Kailangan ko po bang bumili ng tiket muna?",
+      "ja": "先に切符を買う必要がありますか？",
+      "textbook": "Kinakailangan po bang kumuha ng tiket bago sumakay?",
+      "pronunciationTip": "カイランガン コ ポ バン ブミリ ナン ティケット ムナ？",
+      "nuance": "乗車前に窓口で買うのか、車内で車掌さんに払うのか迷ったときに確認できる一言。",
+      "casual": 1,
+      "alt": [
+        "Saan po bumibili ng tiket? (どこで切符を買いますか？)",
+        "Pwede po bang magbayad sa loob? (中で払えますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-21",
+      "scene": "hotel",
+      "text": "May reservation po ako.",
+      "ja": "予約しています",
+      "textbook": "Mayroon po akong nakareserbang kuwarto dito.",
+      "pronunciationTip": "マイ レザヴェイション ポ アコ",
+      "nuance": "ホテルのフロントで最初に言う基本フレーズ。続けて自分の名前や予約画面を見せれば完璧。",
+      "casual": 1,
+      "alt": [
+        "Magche-check in po ako, nag-book na po ako online. (チェックインです、ネットで予約済みです)",
+        "Naka-reserve po sa pangalang Tanaka. (タナカの名前で予約しています)"
+      ]
+    },
+    {
+      "id": "fil-tr-22",
+      "scene": "hotel",
+      "text": "Pwede po bang mag-iwan muna ng bagahe dito?",
+      "ja": "ここに荷物を預けられますか？",
+      "textbook": "Maaari ko po bang ipatago muna ang aking mga gamit dito?",
+      "pronunciationTip": "プウェデ ポ バン マグイワン ムナ ナン バガヘ ディト？",
+      "nuance": "チェックイン前やチェックアウト後に身軽に観光したいとき、フロントで使える鉄板表現。",
+      "casual": 1,
+      "alt": [
+        "Paki-iwan po muna ng bag ko. (少しバッグを預けてもいいですか)",
+        "May baggage storage po ba kayo? (荷物預かり所はありますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-23",
+      "scene": "hotel",
+      "text": "Anong oras po ang check-out?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "Anong oras po ang nakatakdang pag-alis sa kuwarto?",
+      "pronunciationTip": "アノン オラス ポ アン チェックアウト？",
+      "nuance": "チェックイン時に確認しておくと安心。朝食時間なら Anong oras po ang breakfast? に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Hanggang anong oras po kami pwedeng mag-stay? (何時まで滞在できますか？)",
+        "Anong oras po ang almusal? (朝食は何時ですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-24",
+      "scene": "hotel",
+      "text": "Ano po ang password ng Wi-Fi?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Maaari ko po bang malaman ang password para sa Wi-Fi?",
+      "pronunciationTip": "アノ ポ アン パスワード ナン ワイファイ？",
+      "nuance": "ホテルのフロントやセブのカフェで毎日使える最短フレーズ。",
+      "casual": 2,
+      "alt": [
+        "May password po ba ang Wi-Fi? (Wi-Fiにパスワードはありますか？)",
+        "Pakisulat po ang password ng Wi-Fi. (Wi-Fiのパスワードを書いていただけますか)"
+      ]
+    },
+    {
+      "id": "fil-tr-25",
+      "scene": "hotel",
+      "text": "Pwede po bang mag-late check-out?",
+      "ja": "レイトチェックアウトはできますか？",
+      "textbook": "Maaari po bang pahabain ang oras ng aking check-out?",
+      "pronunciationTip": "プウェデ ポ バン マグレイト チェックアウト？",
+      "nuance": "フライトが夜遅いときや朝ゆっくりしたいときにフロントで相談できる丁寧表現。",
+      "casual": 1,
+      "alt": [
+        "Available po ba ang late check-out? (レイトチェックアウトは可能ですか？)",
+        "Magkano po ang dagdag para sa late check-out? (レイトチェックアウトの追加料金はいくらですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-26",
+      "scene": "hotel",
+      "text": "Hindi po gumagana ang key card ko.",
+      "ja": "カードキーが使えません",
+      "textbook": "Hindi po mabuksan ng key card ang pinto ng aking kuwarto.",
+      "pronunciationTip": "ヒンディ ポ グマガナ アン キー カード コ",
+      "nuance": "gumagana＝作動する・動く。磁気不良時にフロントで部屋番号と一緒に言えばすぐ直してもらえる。",
+      "casual": 1,
+      "alt": [
+        "Naiwan ko po ang susi sa loob. (部屋に鍵を置き忘れました)",
+        "Pwede po bang pa-reset ng key card? (カードキーをリセットしてもらえますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-27",
+      "scene": "hotel",
+      "text": "Walang mainit na tubig sa kuwarto ko.",
+      "ja": "部屋のお湯が出ません",
+      "textbook": "Hindi po gumagana ang pampainit ng tubig sa aking banyo.",
+      "pronunciationTip": "ワラン マイニット ナ トゥビッグ サ クワルト コ",
+      "nuance": "フィリピンではエアコン故障も多いので Hindi malamig ang aircon.（エアコンが冷えない）も併せて覚えよう。",
+      "casual": 1,
+      "alt": [
+        "Hindi po gumagana ang heater. (お湯のヒーターが動きません)",
+        "Hindi po lumalamig ang aircon. (エアコンが冷えません)"
+      ]
+    },
+    {
+      "id": "fil-tr-28",
+      "scene": "hotel",
+      "text": "Pwede po bang humingi ng dagdag na tuwalya?",
+      "ja": "タオルを追加でもらえますか？",
+      "textbook": "Maaari po bang magpadala ng karagdagang tuwalya sa aking silid?",
+      "pronunciationTip": "プウェデ ポ バン フミンギ ナン ダグダグ ナ トゥワリャ？",
+      "nuance": "dagdag na 〜（追加の〜）は超便利！水なら tubig、枕なら unan（ウナン）に差し替えよう。",
+      "casual": 1,
+      "alt": [
+        "Pahingi po ng isa pang tuwalya. (もう一枚タオルをください)",
+        "Pwede po bang humingi ng extra pillow? (追加の枕をもらえますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-29",
+      "scene": "hotel",
+      "text": "Kasama na po ba ang breakfast?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "Kabilang na po ba ang almusal sa bayad ng kuwarto?",
+      "pronunciationTip": "カサマ ナ ポ バ アン ブレックファスト？",
+      "nuance": "kasama（カサマ）＝含まれている・一緒。チェックイン時に確認する定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "May libreng almusal po ba? (無料朝食はありますか？)",
+        "Saan po ang kainan para sa breakfast? (朝食会場はどこですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-30",
+      "scene": "hotel",
+      "text": "Pwede po bang magpatawag ng taxi?",
+      "ja": "タクシーを呼んでもらえますか？",
+      "textbook": "Maaari po bang ikuha ninyo ako ng taxi?",
+      "pronunciationTip": "プウェデ ポ バン マグパタワグ ナン タクシー？",
+      "nuance": "雨の日や空港へ向かうときにフロントやドアマンへお願いする定番表現。",
+      "casual": 1,
+      "alt": [
+        "Patawag po ng taxi papuntang airport. (空港行きのタクシーを呼んでください)",
+        "Pwede po bang magpa-book ng taxi para bukas? (明日のタクシーを予約できますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-31",
+      "scene": "dining",
+      "text": "Mesa po para sa dalawa.",
+      "ja": "2名です",
+      "textbook": "Nais po namin ng lamesa para sa dalawang tao.",
+      "pronunciationTip": "メサ ポ パラ サ ダラワ",
+      "nuance": "レストランに入ってすぐ人数を伝える定番。1人なら isa、3人なら tatlo、4人なら apat に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Dalawa lang po kami. (2人だけです)",
+        "May bakante pa po bang mesa para sa dalawa? (2人用の席は空いていますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-32",
+      "scene": "dining",
+      "text": "May menu po ba kayo na may picture?",
+      "ja": "写真付きのメニューはありますか？",
+      "textbook": "Mayroon po ba kayong talaan ng pagkain na may mga larawan?",
+      "pronunciationTip": "マイ メニュー ポ バ カヨ ナ マイ ピクチャー？",
+      "nuance": "フィリピンは英語メニューが基本なので、ローカル料理のイメージを知りたいときは写真付きを聞くと便利！",
+      "casual": 1,
+      "alt": [
+        "May English menu po ba? (英語のメニューはありますか？)",
+        "May Japanese menu po ba kayo? (日本語メニューはありますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-33",
+      "scene": "dining",
+      "text": "Allergic po ako sa mani.",
+      "ja": "ピーナッツアレルギーがあります",
+      "textbook": "Mayroon po akong allergy sa mga mani.",
+      "pronunciationTip": "アラージック ポ アコ サ マニ",
+      "nuance": "カレカレなどピーナッツソースを使うフィリピン料理もあるので重要！エビは hipon、海鮮は seafood。",
+      "casual": 1,
+      "alt": [
+        "May mani po ba ito? (これにピーナッツは入っていますか？)",
+        "Allergic po ako sa hipon. (エビアレルギーがあります)"
+      ]
+    },
+    {
+      "id": "fil-tr-34",
+      "scene": "dining",
+      "text": "Walang sibuyas po, pakiusap.",
+      "ja": "玉ねぎ抜きでお願いします",
+      "textbook": "Pakiluto po ito nang walang kasamang sibuyas.",
+      "pronunciationTip": "ワラン シブヤス ポ、パキウサップ",
+      "nuance": "Walang 〜 po.（〜抜きで）は超万能！氷抜きは Walang yelo po.、ニンニク抜きは Walang bawang po.。",
+      "casual": 2,
+      "alt": [
+        "Huwag na pong lagyan ng sibuyas. (玉ねぎは入れないでください)",
+        "Walang yelo po. (氷抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "fil-tr-35",
+      "scene": "dining",
+      "text": "Pwede po bang hiwalay ang sauce?",
+      "ja": "ソースは別添えにしてもらえますか？",
+      "textbook": "Maaari po bang ilagay sa hiwalay na lalagyan ang sarsa?",
+      "pronunciationTip": "プウェデ ポ バン ヒワライ アン ソース？",
+      "nuance": "hiwalay（ヒワライ）＝別々・分ける。ドレッシングや辛いタレを別皿にしてほしいときの定番。",
+      "casual": 2,
+      "alt": [
+        "Pakihiwalay po ang dressing. (ドレッシングは別にしてください)",
+        "Sa gilid na lang po ang sauce. (ソースは添えるだけでお願いします)"
+      ]
+    },
+    {
+      "id": "fil-tr-36",
+      "scene": "dining",
+      "text": "Maanghang po ba ito?",
+      "ja": "この料理は辛いですか？",
+      "textbook": "Ang ulam po bang ito ay maanghang?",
+      "pronunciationTip": "マアンハン ポ バ イト？",
+      "nuance": "ビコールエクスプレスなど辛い料理の確認に必須。辛くないものがよければ Hindi maanghang po.。",
+      "casual": 1,
+      "alt": [
+        "Sobrang anghang po ba? (すごく辛いですか？)",
+        "Konting anghang lang po. (少しだけの辛さにしてください)"
+      ]
+    },
+    {
+      "id": "fil-tr-37",
+      "scene": "dining",
+      "text": "May vegetarian option po ba kayo?",
+      "ja": "ベジタリアン向けのメニューはありますか？",
+      "textbook": "Mayroon po ba kayong mga pagkaing walang karne?",
+      "pronunciationTip": "マイ ヴェジタリアン オプション ポ バ カヨ？",
+      "nuance": "肉料理が多いフィリピンで野菜中心のメニューを探したいときに大活躍。お肉抜きは walang karne。",
+      "casual": 1,
+      "alt": [
+        "May ulam po ba na walang karne? (お肉が入っていないおかずはありますか？)",
+        "Puro gulay lang po sana. (野菜だけのものがいいです)"
+      ]
+    },
+    {
+      "id": "fil-tr-38",
+      "scene": "dining",
+      "text": "Pwede po bang magpa-refill ng tubig?",
+      "ja": "お水をおかわりできますか？",
+      "textbook": "Maaari po bang humingi ng karagdagang tubig na inumin?",
+      "pronunciationTip": "プウェデ ポ バン マグパリフィル ナン トゥビッグ？",
+      "nuance": "フィリピンの食堂ではご飯のおかわり（unli rice）も有名。おかわり全般に pa-refill が通じる。",
+      "casual": 1,
+      "alt": [
+        "Pahingi pa po ng tubig. (お水をもう少しください)",
+        "Libre po ba ang refill? (おかわりは無料ですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-39",
+      "scene": "dining",
+      "text": "Pwede po bang pa-take out ito?",
+      "ja": "これを持ち帰り用にしてもらえますか？",
+      "textbook": "Maaari po bang ipabalot ito upang maiuwi ko?",
+      "pronunciationTip": "プウェデ ポ バン パテイクアウト イト？",
+      "nuance": "食べきれない料理を持ち帰りたいときの定番。タガログ語では pa-balot（パバロット＝包んで）もよく使う。",
+      "casual": 2,
+      "alt": [
+        "Pabalot po nito, salamat. (これを包んでください、ありがとう)",
+        "For take-out po ito. (これは持ち帰りでお願いします)"
+      ]
+    },
+    {
+      "id": "fil-tr-40",
+      "scene": "dining",
+      "text": "Parang may mali po sa bill.",
+      "ja": "お会計に間違いがあるようです",
+      "textbook": "Paumanhin po, tila may pagkakamali sa aming resibo.",
+      "pronunciationTip": "パラン マイ マリ ポ サ ビル",
+      "nuance": "Parang（〜のようです）を付けることで、角を立てずに確認をお願いできる丁寧な表現。",
+      "casual": 1,
+      "alt": [
+        "Paki-double check po ng bill. (お会計をもう一度確認してもらえますか)",
+        "Hindi ko po ito inorder. (これは注文していません)"
+      ]
+    },
+    {
+      "id": "fil-tr-41",
+      "scene": "shopping",
+      "text": "Pwede ko po bang isukat ito?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "Maaari ko po bang subukan ang damit na ito?",
+      "pronunciationTip": "プウェデ コ ポ バン イスカット イト？",
+      "nuance": "isukat（イスカット）＝試着する・サイズを合わせる。服にも靴にもそのまま使えるド定番。",
+      "casual": 2,
+      "alt": [
+        "Pasukat po nito. (これ試着させてください)",
+        "Pwede po bang itry ito? (これを試してもいいですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-42",
+      "scene": "shopping",
+      "text": "Saan po ang fitting room?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Saan po matatagpuan ang silid-bihisan?",
+      "pronunciationTip": "サアン ポ アン フィッティング ルーム？",
+      "nuance": "フィリピンのショッピングモール（SMやAyalaなど）では fitting room が100%通じる。",
+      "casual": 1,
+      "alt": [
+        "May fitting room po ba dito? (ここに試着室はありますか？)",
+        "Saan po pwedeng magsukat? (どこで試着できますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-43",
+      "scene": "shopping",
+      "text": "May mas maliit po bang size?",
+      "ja": "もう少し小さいサイズはありますか？",
+      "textbook": "Mayroon po ba kayong mas maliit na sukat nito?",
+      "pronunciationTip": "マイ マス マリイット ポ バン サイズ？",
+      "nuance": "mas maliit＝より小さい。大きいサイズなら mas malaki（マス マラキ）に変えるだけ！",
+      "casual": 1,
+      "alt": [
+        "May mas malaki po bang size? (もう少し大きいサイズはありますか？)",
+        "May ibang kulay po ba? (他の色はありますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-44",
+      "scene": "shopping",
+      "text": "Naka-sale po ba ito?",
+      "ja": "これはセール品ですか？",
+      "textbook": "Mayroon po bang diskwento ang produktong ito?",
+      "pronunciationTip": "ナカセイル ポ バ イト？",
+      "nuance": "モールで割引対象か確認するときの自然な口語。市場で値切るときは May tawad po ba?（まけてくれる？）。",
+      "casual": 1,
+      "alt": [
+        "May discount po ba ito? (これに割引はありますか？)",
+        "Pwede pong tumawad? (少し安くしてもらえますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-45",
+      "scene": "shopping",
+      "text": "May tax-free shopping po ba dito?",
+      "ja": "免税は対応していますか？",
+      "textbook": "Nag-aalok po ba kayo ng tax refund para sa mga turista?",
+      "pronunciationTip": "マイ タックスフリー ショッピング ポ バ ディト？",
+      "nuance": "大型モールや免税対応店でレジの前に確認したい一言。パスポートを提示しよう。",
+      "casual": 1,
+      "alt": [
+        "Pwede po ba ang tax refund dito? (ここで免税手続きはできますか？)",
+        "Paano po ang VAT refund? (付加価値税の還付はどうしますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-46",
+      "scene": "shopping",
+      "text": "Pwede po bang ipabalot pang-regalo?",
+      "ja": "ギフト用に包んでもらえますか？",
+      "textbook": "Maaari po bang balutin ito bilang isang regalo?",
+      "pronunciationTip": "プウェデ ポ バン イパバロット パンレガロ？",
+      "nuance": "regalo（レガロ）＝プレゼント。お土産（pasalubong）を綺麗に包んでほしいときに使える。",
+      "casual": 1,
+      "alt": [
+        "May gift wrap po ba kayo? (ギフト包装はありますか？)",
+        "Pakitanggal po ang price tag. (値札を外してください)"
+      ]
+    },
+    {
+      "id": "fil-tr-47",
+      "scene": "shopping",
+      "text": "Pwede po bang makahingi ng bag?",
+      "ja": "袋をもらえますか？",
+      "textbook": "Maaari po bang bigyan ninyo ako ng supot o bag?",
+      "pronunciationTip": "プウェデ ポ バン マカヒンギ ナン バッグ？",
+      "nuance": "エコバッグ推進で紙袋が有料のモールも多い。袋がいらないときは Hindi na po kailangan ng bag.。",
+      "casual": 1,
+      "alt": [
+        "May paper bag po ba? (紙袋はありますか？)",
+        "Okay na po, walang bag. (袋なしで大丈夫です)"
+      ]
+    },
+    {
+      "id": "fil-tr-48",
+      "scene": "shopping",
+      "text": "Pwede po bang ibalik kung hindi kasya?",
+      "ja": "サイズが合わなければ返品できますか？",
+      "textbook": "Maaari ko po bang isauli ito kung hindi tama ang sukat?",
+      "pronunciationTip": "プウェデ ポ バン イバリック クン ヒンディ カシャ？",
+      "nuance": "kasya（カシャ）＝サイズが合う。お土産や服を買う前に確認しておくと安心な一言。",
+      "casual": 1,
+      "alt": [
+        "Pwede po bang papalitan ng size? (サイズ交換はできますか？)",
+        "Ano po ang return policy ninyo? (返品ポリシーはどうなっていますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-49",
+      "scene": "shopping",
+      "text": "Gusto ko po sanang papalitan ito.",
+      "ja": "これを交換したいです",
+      "textbook": "Nais ko pong ipagpalit ang binili kong ito.",
+      "pronunciationTip": "グスト コ ポ サナン パパリタン イト",
+      "nuance": "sana（サナ）を入れると控えめで丁寧な響きになる。不良品やサイズ違いを交換するときに最適。",
+      "casual": 1,
+      "alt": [
+        "May sira po ito, pwede bang palitan? (壊れているので交換できますか？)",
+        "Pwede po bang pa-refund? (返金してもらえますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-50",
+      "scene": "shopping",
+      "text": "Pwede po bang makahingi ng resibo?",
+      "ja": "レシートをもらえますか？",
+      "textbook": "Maaari po bang ibigay sa akin ang opisyal na resibo?",
+      "pronunciationTip": "プウェデ ポ バン マカヒンギ ナン レシボ？",
+      "nuance": "resibo（レシボ）＝レシート・領収書。免税手続きや返品、経費精算のために覚えておこう。",
+      "casual": 1,
+      "alt": [
+        "Pahingi po ng resibo. (レシートをください)",
+        "Kailangan ko po ng official receipt. (正式な領収書が必要です)"
+      ]
+    },
+    {
+      "id": "fil-tr-51",
+      "scene": "sightseeing",
+      "text": "Dalawang adult ticket po.",
+      "ja": "大人2枚お願いします",
+      "textbook": "Bibili po ako ng dalawang tiket para sa matatanda.",
+      "pronunciationTip": "ダラワン アダルト ティケット ポ",
+      "nuance": "観光スポットやフェリーの窓口でパッと言える基本。子どもは child / bata（バタ）に変えよう。",
+      "casual": 1,
+      "alt": [
+        "Isang adult at isang bata po. (大人1枚と子ども1枚お願いします)",
+        "Magkano po ang entrance fee? (入場料はいくらですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-52",
+      "scene": "sightseeing",
+      "text": "Gaano po katagal ang pila?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "Gaano po kahaba ang oras ng paghihintay sa pila?",
+      "pronunciationTip": "ガアノ ポ カタガル アン ピラ？",
+      "nuance": "pila（ピラ）＝行列・列。人気スポットやレストランで待ち時間の目安を聞く定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Matagal pa po ba kami makakapasok? (入れるまでまだ長くかかりますか？)",
+        "Mga ilang minuto pa po? (あと何分くらいですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-53",
+      "scene": "sightseeing",
+      "text": "Pwede po bang mag-book ng ticket online?",
+      "ja": "オンラインでチケットを予約できますか？",
+      "textbook": "Maaari po bang bumili ng tiket sa pamamagitan ng internet?",
+      "pronunciationTip": "プウェデ ポ バン マグブック ナン ティケット オンライン？",
+      "nuance": "事前予約が必要なツアーや施設で確認するときの実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Kailangan po ba ng reservation? (予約は必要ですか？)",
+        "Nag-book na po ako online. (オンラインで予約済みです)"
+      ]
+    },
+    {
+      "id": "fil-tr-54",
+      "scene": "sightseeing",
+      "text": "Anong oras po kayo nagsasara?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Hanggang anong oras po bukas ang lugar na ito?",
+      "pronunciationTip": "アノン オラス ポ カヨ ナグササラ？",
+      "nuance": "観光施設やお店で閉店時間を確認する定番。開店時間なら nagbubukas（ナグブブカス）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Hanggang anong oras po bukas? (何時まで開いていますか？)",
+        "Anong oras po ang last entry? (最終入場は何時ですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-55",
+      "scene": "sightseeing",
+      "text": "May audio guide po ba dito?",
+      "ja": "音声ガイドはありますか？",
+      "textbook": "Mayroon po ba kayong gabay na audio para sa mga bisita?",
+      "pronunciationTip": "マイ オーディオ ガイド ポ バ ディト？",
+      "nuance": "博物館やイントラムロスなどの歴史スポットでガイドや日本語マップがあるか確認するときの一言。",
+      "casual": 1,
+      "alt": [
+        "May mapa po ba na Japanese? (日本語の地図はありますか？)",
+        "May tour guide po ba dito? (ツアーガイドはいますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-56",
+      "scene": "sightseeing",
+      "text": "Pwede po bang mag-picture dito?",
+      "ja": "ここで写真を撮ってもいいですか？",
+      "textbook": "Pinapayagan po ba ang pagkuha ng litrato sa lugar na ito?",
+      "pronunciationTip": "プウェデ ポ バン マグピクチャー ディト？",
+      "nuance": "教会や美術館で撮影OKか確認するマナー表現。フラッシュなしなら walang flash を添えて。",
+      "casual": 1,
+      "alt": [
+        "Pwede po bang kumuha ng litrato? (写真を撮ってもいいですか？)",
+        "Okay lang po ba kung walang flash? (フラッシュなしなら大丈夫ですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-57",
+      "scene": "sightseeing",
+      "text": "Saan po ang entrance?",
+      "ja": "入口はどこですか？",
+      "textbook": "Saan po matatagpuan ang pangunahing pasukan?",
+      "pronunciationTip": "サアン ポ アン エントランス？",
+      "nuance": "広い施設やモールで入口を探す最短フレーズ。出口なら Saan po ang exit? に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Saan po ang pasukan? (入口はどこですか？・タガログ語)",
+        "Saan po ang exit? (出口はどこですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-58",
+      "scene": "sightseeing",
+      "text": "Saan po ang CR?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Saan po matatagpuan ang palikuran?",
+      "pronunciationTip": "サアン ポ アン シーアール？（CR＝Comfort Room）",
+      "nuance": "フィリピンではトイレのことを100%「CR（シーアール）」と呼ぶ！現地で最も通じる超必須ワード。",
+      "casual": 1,
+      "alt": [
+        "May CR po ba dito? (ここにトイレはありますか？)",
+        "Pwede po bang makigamit ng CR? (トイレをお借りしてもいいですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-59",
+      "scene": "sightseeing",
+      "text": "Pwede po bang lumabas tapos pumasok ulit?",
+      "ja": "一度外に出て再入場できますか？",
+      "textbook": "Pinapayagan po ba ang muling pagpasok matapos lumabas?",
+      "pronunciationTip": "プウェデ ポ バン ルマバス タポス プマソック ウリット？",
+      "nuance": "テーマパークや施設から一度出て戻りたいときに確認する実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Allowed po ba ang re-entry? (再入場は認められていますか？)",
+        "Kailangan po ba ng stamp sa kamay? (手にスタンプが必要ですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-60",
+      "scene": "sightseeing",
+      "text": "Pwede po bang isa pa pong picture?",
+      "ja": "もう一枚撮ってもらえますか？",
+      "textbook": "Maaari po ba kayong kumuha ng isa pang larawan?",
+      "pronunciationTip": "プウェデ ポ バン イサ パ ポン ピクチャー？",
+      "nuance": "写真を撮ってもらったあと、目をつぶってしまったときや別カットでもう一枚頼みたいときに笑顔で使える。",
+      "casual": 2,
+      "alt": [
+        "Isa pa po, please! (もう一枚お願いします！)",
+        "Pwede po bang patayo naman? (今度は縦向きで撮ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-61",
+      "scene": "medical",
+      "text": "Masama po ang pakiramdam ko.",
+      "ja": "体調がよくありません",
+      "textbook": "Hindi po maganda ang kondisyon ng aking katawan.",
+      "pronunciationTip": "マサマ ポ アン パキラムダム コ",
+      "nuance": "pakiramdam＝体調・気分。病院・薬局・ホテルなど誰に対しても使える体調不良の第一声。",
+      "casual": 1,
+      "alt": [
+        "Hindi po maganda ang pakiramdam ko. (あまり具合がよくないです)",
+        "May sakit po ako. (体調を崩しています)"
+      ]
+    },
+    {
+      "id": "fil-tr-62",
+      "scene": "medical",
+      "text": "Ang sakit po ng ulo ko.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "Nakakaramdam po ako ng matinding pananakit ng ulo.",
+      "pronunciationTip": "アン サキット ポ ナン ウロ コ",
+      "nuance": "「〜が痛い」は Masakit po ang + 部位。喉なら lalamunan（ララムナン）、歯なら ngipin（ンギピン）。",
+      "casual": 2,
+      "alt": [
+        "Masakit po ang ulo ko. (頭が痛いです)",
+        "Masakit po ang lalamunan ko. (喉が痛いです)"
+      ]
+    },
+    {
+      "id": "fil-tr-63",
+      "scene": "medical",
+      "text": "Parang may lagnat po ako.",
+      "ja": "熱があるみたいです",
+      "textbook": "Sa tingin ko po ay mataas ang aking temperatura.",
+      "pronunciationTip": "パラン マイ ラグナット ポ アコ",
+      "nuance": "lagnat（ラグナット）＝発熱。寒気があるときは Giniginaw po ako.（ギニギナウ ポ アコ）を添えよう。",
+      "casual": 2,
+      "alt": [
+        "Nilalagnat po ako. (熱が出ています)",
+        "Giniginaw po ako. (寒気がします)"
+      ]
+    },
+    {
+      "id": "fil-tr-64",
+      "scene": "medical",
+      "text": "Masakit po ang tiyan ko.",
+      "ja": "お腹が痛いです",
+      "textbook": "Nanakit po ang aking sikmura.",
+      "pronunciationTip": "マサキット ポ アン ティヤン コ",
+      "nuance": "旅先で水や食べ物が合わなかったときの必須表現。下痢は Nagtatae po ako. / LBM po ako.（フィリピンではLBMが通じる）。",
+      "casual": 2,
+      "alt": [
+        "Sumasakit po ang tiyan ko. (お腹が痛んできました)",
+        "Nag-e-LBM po ako. (下痢をしています・現地定番)"
+      ]
+    },
+    {
+      "id": "fil-tr-65",
+      "scene": "medical",
+      "text": "Nasusuka po ako.",
+      "ja": "吐き気がします",
+      "textbook": "Nakakaramdam po ako ng pagduduwal.",
+      "pronunciationTip": "ナススカ ポ アコ",
+      "nuance": "乗り物酔いや食あたりで気持ち悪いときに病院や薬局で正確に伝わる表現。めまいは Nahihilo po ako.。",
+      "casual": 2,
+      "alt": [
+        "Nahihilo po ako. (めまいがします)",
+        "Nahihilo po ako sa biyahe. (乗り物酔いしました)"
+      ]
+    },
+    {
+      "id": "fil-tr-66",
+      "scene": "medical",
+      "text": "May gamot po ba kayo sa sipon?",
+      "ja": "風邪（鼻風邪）に効く薬はありますか？",
+      "textbook": "Mayroon po ba kayong mairerekomendang gamot para sa sipon?",
+      "pronunciationTip": "マイ ガモット ポ バ カヨ サ シポン？",
+      "nuance": "gamot＝薬、sipon＝鼻風邪、ubo＝咳、trangkaso＝インフルエンザ・高熱の風邪。薬局で症状を伝えよう。",
+      "casual": 1,
+      "alt": [
+        "May gamot po ba sa ubo? (咳止めはありますか？)",
+        "May painkiller po ba kayo? (痛み止めはありますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-67",
+      "scene": "medical",
+      "text": "Paano po inumin itong gamot?",
+      "ja": "この薬はどう飲めばいいですか？",
+      "textbook": "Ano po ang tamang dosis at oras ng pag-inom ng gamot na ito?",
+      "pronunciationTip": "パアノ ポ イヌミン イトン ガモット？",
+      "nuance": "服用回数とタイミングを必ず確認しよう。食後は pagkatapos kumain、1日3回は tatlong beses sa isang araw。",
+      "casual": 1,
+      "alt": [
+        "Ilang beses po sa isang araw? (1日何回ですか？)",
+        "Pagkatapos po ba kumain? (食後ですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-68",
+      "scene": "medical",
+      "text": "Kailangan ko pong magpatingin sa doktor.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "Kinakailangan ko pong kumonsulta sa isang manggagamot.",
+      "pronunciationTip": "カイランガン コ ポン マグパティンギン サ ドクトル",
+      "nuance": "ホテルのフロントや周囲の人に助けを求め、日本語対応病院やクリニックを案内してもらうときの一言。",
+      "casual": 1,
+      "alt": [
+        "May malapit po bang ospital dito? (近くに病院はありますか？)",
+        "May doktor po bang marunong mag-Japanese? (日本語ができる先生はいますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-69",
+      "scene": "medical",
+      "text": "Saan po ang pinakamalapit na botika?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Saan po matatagpuan ang pinakamalapit na parmasya?",
+      "pronunciationTip": "サアン ポ アン ピナカマラピット ナ ボティカ？",
+      "nuance": "botika（ボティカ）＝薬局。フィリピンでは Mercury Drug や Watsons が定番チェーン。",
+      "casual": 1,
+      "alt": [
+        "May pharmacy po ba malapit dito? (近くに薬局はありますか？)",
+        "May 24-hour drugstore po ba dito? (24時間営業の薬局はありますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-70",
+      "scene": "medical",
+      "text": "May travel insurance po ako.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "Mayroon po akong seguro sa paglalakbay.",
+      "pronunciationTip": "マイ トラヴェル インシュアランス ポ アコ",
+      "nuance": "病院の受付で必ず聞かれる保険の確認フレーズ。証券を見せながら伝えればキャッシュレス手続きもスムーズ。",
+      "casual": 1,
+      "alt": [
+        "Ito po ang travel insurance ko. (これが私の旅行保険証です)",
+        "Kailangan ko po ng resibo para sa insurance. (保険用の領収書が必要です)"
+      ]
+    },
+    {
+      "id": "fil-tr-71",
+      "scene": "emergency",
+      "text": "Tulong! Tumawag po kayo ng pulis!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Pakitulungan po ako at tawagan ang mga pulis agad!",
+      "pronunciationTip": "トゥロン！トゥマワグ ポ カヨ ナン プリス！",
+      "nuance": "危険を感じたときや被害に遭ったときの最優先フレーズ。フィリピンの緊急通報番号は911。",
+      "casual": 2,
+      "alt": [
+        "Tumawag po kayo ng 911! (911を呼んでください！)",
+        "Tulong po! (助けてください！)"
+      ]
+    },
+    {
+      "id": "fil-tr-72",
+      "scene": "emergency",
+      "text": "Tumawag po kayo ng ambulansya!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Pakiusap, tumawag po kayo ng ambulansya ngayon din!",
+      "pronunciationTip": "トゥマワグ ポ カヨ ナン アンブランシャ！",
+      "nuance": "自分や同行者が急病・大ケガをしたときの緊急表現。911で救急車も手配できる。",
+      "casual": 2,
+      "alt": [
+        "Kailangan po namin ng ambulansya! (救急車が必要です！)",
+        "May nasaktan po dito! (けが人がいます！)"
+      ]
+    },
+    {
+      "id": "fil-tr-73",
+      "scene": "emergency",
+      "text": "Nanakaw po ang wallet ko.",
+      "ja": "財布を盗まれました",
+      "textbook": "Ninakaw po ng iba ang aking pitaka.",
+      "pronunciationTip": "ナナカウ ポ アン ウォレット コ",
+      "nuance": "スリや置き引き被害を警察やホテルで伝える一言。バッグなら bag ko、スマホなら cellphone ko。",
+      "casual": 1,
+      "alt": [
+        "Nanakaw po ang cellphone ko. (スマホを盗まれました)",
+        "Kailangan ko po ng police report. (警察の盗難届が必要です)"
+      ]
+    },
+    {
+      "id": "fil-tr-74",
+      "scene": "emergency",
+      "text": "Nawala po ang passport ko.",
+      "ja": "パスポートをなくしました",
+      "textbook": "Nawawala po ang aking pasaporte.",
+      "pronunciationTip": "ナワラ ポ アン パスポート コ",
+      "nuance": "紛失に気づいた瞬間にホテル・空港・警察へ伝える緊急フレーズ。すぐ大使館・領事館へ連絡しよう。",
+      "casual": 1,
+      "alt": [
+        "Hindi ko po makita ang passport ko. (パスポートが見つかりません)",
+        "Nawawala po ang pasaporte ko. (パスポートが見当たりません)"
+      ]
+    },
+    {
+      "id": "fil-tr-75",
+      "scene": "emergency",
+      "text": "Naiwan ko po ang cellphone ko sa taxi.",
+      "ja": "タクシーにスマホを忘れました",
+      "textbook": "Nakalimutan ko po ang aking telepono sa loob ng taxi.",
+      "pronunciationTip": "ナイワン コ ポ アン セルフォン コ サ タクシー",
+      "nuance": "naiwan＝置き忘れた。フィリピンではスマホを cellphone（セルフォン）と呼ぶのが一般的。",
+      "casual": 2,
+      "alt": [
+        "Naiwan ko po ang bag ko sa cafe. (カフェにバッグを忘れました)",
+        "Parang nahulog po ang phone ko dito. (ここでスマホを落としたようです)"
+      ]
+    },
+    {
+      "id": "fil-tr-76",
+      "scene": "emergency",
+      "text": "Saan po ang lost and found?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Saan po ang tanggapan para sa mga nawawalang gamit?",
+      "pronunciationTip": "サアン ポ アン ロスト アンド ファウンド？",
+      "nuance": "空港や大型モールで落とし物を探すときの定番フレーズ。英語そのまま＋po で自然に伝わる。",
+      "casual": 1,
+      "alt": [
+        "May nakapulot po ba ng cellphone dito? (ここでスマホを拾った人はいますか？)",
+        "Saan po pwedeng mag-report ng nawalang gamit? (落とし物の届け出はどこですか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-77",
+      "scene": "emergency",
+      "text": "Hindi po gumagana ang card ko.",
+      "ja": "カードが通りません",
+      "textbook": "Hindi po tinatanggap ang aking credit card sa pagbabayad.",
+      "pronunciationTip": "ヒンディ ポ グマガナ アン カード コ",
+      "nuance": "海外利用ロックや通信エラーで決済できないときの一言。別のカードなら ibang card を試そう。",
+      "casual": 2,
+      "alt": [
+        "Subukan ko po ang ibang card. (別のカードを試してみます)",
+        "Cash na lang po ako magbabayad. (現金で払いますね)"
+      ]
+    },
+    {
+      "id": "fil-tr-78",
+      "scene": "emergency",
+      "text": "Lowbat na po ang cellphone ko.",
+      "ja": "スマホの充電が切れました（切れそうです）",
+      "textbook": "Naubusan na po ng baterya ang aking telepono.",
+      "pronunciationTip": "ローバット ナ ポ アン セルフォン コ",
+      "nuance": "lowbat（ローバット）はフィリピン全土で毎日使われる超定番ワード！充電場所も併せて聞こう。",
+      "casual": 2,
+      "alt": [
+        "Naubusan na po ako ng battery. (バッテリーが切れました)",
+        "Pwede po bang maki-charge sandali? (少し充電させてもらえますか？)"
+      ]
+    },
+    {
+      "id": "fil-tr-79",
+      "scene": "emergency",
+      "text": "Pwede po bang makitawag sandali?",
+      "ja": "少し電話を借りてもいいですか？",
+      "textbook": "Maaari po ba akong makigamit ng telepono para tumawag?",
+      "pronunciationTip": "プウェデ ポ バン マキタワグ サンダリ？",
+      "nuance": "makitawag＝電話を借りてかける、sandali＝少し。緊急時は Emergency po. を添えて。",
+      "casual": 1,
+      "alt": [
+        "Emergency po, pwede bang makigamit ng phone? (緊急なので電話を貸してもらえますか？)",
+        "Pakitawagan po itong number. (この番号にかけてもらえますか)"
+      ]
+    },
+    {
+      "id": "fil-tr-80",
+      "scene": "emergency",
+      "text": "Kailangan ko pong kontakin ang Japanese Embassy.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "Kinakailangan ko pong makipag-ugnayan sa Embahada ng Hapon.",
+      "pronunciationTip": "カイランガン コ ポン コンタキン アン ジャパニーズ エンバシー",
+      "nuance": "パスポート紛失や大きなトラブル時にホテルや警察へ伝える重要フレーズ。セブ領事事務所は Japanese Consulate。",
+      "casual": 1,
+      "alt": [
+        "Saan po ang Embahada ng Hapon? (日本大使館はどこですか？)",
+        "Patulong po tumawag sa Japanese Consulate. (日本領事館に電話するのを手伝ってください)"
+      ]
+    }
+  ]
+}

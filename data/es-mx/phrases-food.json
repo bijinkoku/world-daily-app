@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "メキシコのカフェ・コーヒー注文",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "café de ollaやオーツミルク変更、氷少なめなどメキシコシティのカフェで役立つ表現"
+    },
+    {
+      "id": "restaurant",
+      "title": "レストラン・フォンダ注文",
+      "icon": "🍽️",
+      "color": "#d97706",
+      "desc": "テラス席・日替わり定食（comida corrida）・agua frescaなどメキシコ外食の定番"
+    },
+    {
+      "id": "diner",
+      "title": "ローカル食堂・ブランチ・アントヒートス",
+      "icon": "🌯",
+      "color": "#ea580c",
+      "desc": "肉の焼き加減（término medio）・チラキレス・卵料理などメキシコの朝昼ごはん表現"
+    },
+    {
+      "id": "street",
+      "title": "タコス屋台・市場（メルカド）",
+      "icon": "🌮",
+      "color": "#dc2626",
+      "desc": "サルサの辛さ確認・全部のせ（con todo）・パストール注文など本場タコス屋台の活きた表現"
+    },
+    {
+      "id": "bar",
+      "title": "カンティーナ・chela・メスカル",
+      "icon": "🍺",
+      "color": "#7c3aed",
+      "desc": "キンキンのchela（ビール）・ミチェラーダ・メスカル・乾杯までメキシコの夜を楽しむ表現"
+    },
+    {
+      "id": "dietary",
+      "title": "食の好み・アレルギー・カスタム",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "グルテンフリー・乳製品確認・パクチー抜き（sin cilantro）など安心カスタム表現"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・リアルな味の感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "¡Qué rico! や程よい辛さ、口の中でとろけるなどメキシコ流の美味しさ表現"
+    },
+    {
+      "id": "checkout",
+      "title": "お会計・持ち帰り・ごちそうさま",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "La cuenta, porfa・別会計・チップ（propina）確認・持ち帰りまでスマートな締めくくり"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "mx-fcafe-01",
+      "scene": "cafe",
+      "text": "¿Me lo puedes hacer con leche de avena?",
+      "ja": "これ、オーツミルクに変更できますか？",
+      "textbook": "¿Sería posible prepararlo con leche de avena?",
+      "pronunciationTip": "メ ロ プエデス アセール コン レチェ デ アベナ？（メキシコではc/zも「サシスセソ」）",
+      "nuance": "ローマ地区やコンデサ地区などメキシコシティのおしゃれカフェで超定番のカスタム。アーモンドミルクは leche de almendra。",
+      "casual": 1,
+      "alt": [
+        "Con leche de avena, porfa.",
+        "¿Tienen leche deslactosada? (無乳糖ミルクありますか？)"
+      ]
+    },
+    {
+      "id": "mx-fcafe-02",
+      "scene": "cafe",
+      "text": "Un café de olla, por favor.",
+      "ja": "カフェ・デ・オジャ（シナモンと黒糖のメキシコ風コーヒー）を1つ。",
+      "textbook": "Quisiera pedir una taza de café de olla tradicional.",
+      "pronunciationTip": "ウン カフェ デ オジャ、ポル ファボール",
+      "nuance": "土鍋でシナモンとピロンシージョ（黒糖）と一緒に煮出すメキシコ伝統コーヒー！普通のブラックなら Un americano, por favor.。",
+      "casual": 1,
+      "alt": [
+        "Un americano, por favor. (ブラックコーヒー)",
+        "Un café negro, porfa."
+      ]
+    },
+    {
+      "id": "mx-fcafe-03",
+      "scene": "cafe",
+      "text": "¿Puede ser descafeinado?",
+      "ja": "デカフェにしてもらえますか？",
+      "textbook": "¿Podría preparármelo sin cafeína?",
+      "pronunciationTip": "プエデ セール デスカフェイナド？",
+      "nuance": "午後や夜にカフェインを控えたいときの定番。メキシコでは語尾に porfa（por favorの略）を添えると一気に現地っぽい！",
+      "casual": 1,
+      "alt": [
+        "Un latte descafeinado, porfa.",
+        "¿Tienen café descafeinado?"
+      ]
+    },
+    {
+      "id": "mx-fcafe-04",
+      "scene": "cafe",
+      "text": "No tan dulce, porfa.",
+      "ja": "甘さ控えめでお願いします。",
+      "textbook": "Por favor, prepárelo con menos azúcar.",
+      "pronunciationTip": "ノ タン ドゥルセ、ポルファ",
+      "nuance": "メキシコのカフェドリンクやアグア・フレスカ（agua fresca）は甘めが多いので、控えめにしたいときの必須フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Con poquita azúcar, por favor.",
+        "Sin azúcar, porfa. (無糖で)"
+      ]
+    },
+    {
+      "id": "mx-fcafe-05",
+      "scene": "cafe",
+      "text": "Con poquito hielo, por favor.",
+      "ja": "氷少なめでお願いします。",
+      "textbook": "Por favor, agregue menos hielo a mi bebida.",
+      "pronunciationTip": "コン ポキト イエロ、ポル ファボール",
+      "nuance": "メキシコ人は poco を poquito（ちょっとだけ）と縮小辞にするのが大好き！柔らかく親しみやすい響きになる。",
+      "casual": 1,
+      "alt": [
+        "Sin hielo, por favor. (氷なしで)",
+        "Con mucho hielo, porfa. (氷たっぷりで)"
+      ]
+    },
+    {
+      "id": "mx-fcafe-06",
+      "scene": "cafe",
+      "text": "Para aquí, por favor.",
+      "ja": "店内でいただきます。",
+      "textbook": "Lo voy a consumir aquí en el local.",
+      "pronunciationTip": "パラ アキ、ポル ファボール",
+      "nuance": "レジで「¿Para aquí o para llevar?（店内ですか、持ち帰りですか？）」と聞かれたときの即答フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Para comer aquí, gracias.",
+        "Para llevar, porfa. (持ち帰りで)"
+      ]
+    },
+    {
+      "id": "mx-fcafe-07",
+      "scene": "cafe",
+      "text": "¿Me lo puedes calentar tantito?",
+      "ja": "ちょっとだけ温めてもらえますか？",
+      "textbook": "¿Podría calentarlo un poco, por favor?",
+      "pronunciationTip": "メ ロ プエデス カレンタール タンティト？",
+      "nuance": "tantito はメキシコ特有の「ちょっとだけ」！パン・ドゥルセ（メキシコの甘いパン）やサンドイッチを温めるときに最高に自然。",
+      "casual": 2,
+      "alt": [
+        "¿Me lo calientas, porfa?",
+        "Bien calientito, por favor. (アツアツで)"
+      ]
+    },
+    {
+      "id": "mx-fcafe-08",
+      "scene": "cafe",
+      "text": "¿Tienen alguna bebida de temporada?",
+      "ja": "季節限定のドリンクはありますか？",
+      "textbook": "¿Cuentan con alguna bebida especial de temporada?",
+      "pronunciationTip": "ティエネン アルグナ ベビダ デ テンポラダ？（メキシコはustedesのtienen）",
+      "nuance": "メキシコではお店の人に常に ustedes（tienen）を使う。秋なら死者の日の pan de muerto と一緒に限定ラテが出ることも！",
+      "casual": 1,
+      "alt": [
+        "¿Cuál es su bebida especial?",
+        "¿Tienen chocolate caliente? (ホットチョコレートありますか？)"
+      ]
+    },
+    {
+      "id": "mx-fcafe-09",
+      "scene": "cafe",
+      "text": "Me das un espresso doble, porfa.",
+      "ja": "ダブルエスプレッソをください。",
+      "textbook": "Por favor, me gustaría pedir un espresso doble.",
+      "pronunciationTip": "メ ダス ウン エスプレッソ ドブレ、ポルファ",
+      "nuance": "メキシコのカフェや屋台では Me das 〜（〜ちょうだい）＋ porfa / por favor が一番自然で温かみのある注文スタイル。",
+      "casual": 2,
+      "alt": [
+        "Quiero un capuchino, por favor.",
+        "Me regalas un café, porfa. (メキシコ特有の超丁寧な「〜いただけますか」)"
+      ]
+    },
+    {
+      "id": "mx-fcafe-10",
+      "scene": "cafe",
+      "text": "¿Me regalas un vasito de agua?",
+      "ja": "お水を少しいただけますか？",
+      "textbook": "¿Podría darme un vaso pequeño de agua, por favor?",
+      "pronunciationTip": "メ レガラス ウン バシト デ アグア？",
+      "nuance": "regalar（プレゼントする）を「〜いただけますか？」の意味で使うのはメキシコならではの超定番丁寧表現！",
+      "casual": 1,
+      "alt": [
+        "¿Me das una manga para el vaso? (カップスリーブ)",
+        "¿Me regalas una tapa? (フタをいただけますか？)"
+      ]
+    },
+    {
+      "id": "mx-frest-01",
+      "scene": "restaurant",
+      "text": "¿Tienen mesa afuera en la terraza?",
+      "ja": "外のテラス席は空いていますか？",
+      "textbook": "¿Hay alguna mesa disponible en la terraza exterior?",
+      "pronunciationTip": "ティエネン メサ アフエラ エン ラ テラサ？",
+      "nuance": "メキシコシティやオアハカの心地よい気候ではテラス席が大人気。afuera（外）を添えるとさらに伝わりやすい。",
+      "casual": 1,
+      "alt": [
+        "¿Nos podemos sentar afuera?",
+        "Una mesa para dos en la terraza, porfa."
+      ]
+    },
+    {
+      "id": "mx-frest-02",
+      "scene": "restaurant",
+      "text": "¿Qué tienen hoy de comida corrida?",
+      "ja": "本日の日替わりランチ定食は何ですか？",
+      "textbook": "¿Cuál es el menú del día de hoy?",
+      "pronunciationTip": "ケ ティエネン オイ デ コミダ コリダ？",
+      "nuance": "メキシコの家庭料理食堂（fonda）の定番定食が comida corrida！スープ・ライス・メイン・agua fresca付きでコスパ最強。",
+      "casual": 1,
+      "alt": [
+        "¿Cuál es el plato del día?",
+        "¿Tienen algún especial hoy?"
+      ]
+    },
+    {
+      "id": "mx-frest-03",
+      "scene": "restaurant",
+      "text": "¿Cuál es el platillo más famoso aquí?",
+      "ja": "ここで一番人気の料理はどれですか？",
+      "textbook": "¿Cuál es el plato más popular de este restaurante?",
+      "pronunciationTip": "クアル エス エル プラティジョ マス ファモソ アキ？",
+      "nuance": "メキシコでは料理の一皿を plato より platillo（プラティジョ）と呼ぶのが圧倒的に自然！",
+      "casual": 1,
+      "alt": [
+        "¿Qué nos recomiendas?",
+        "¿Cuál es la especialidad de la casa?"
+      ]
+    },
+    {
+      "id": "mx-frest-04",
+      "scene": "restaurant",
+      "text": "Vamos a compartir esto al centro.",
+      "ja": "これは真ん中に置いてみんなでシェアします。",
+      "textbook": "Vamos a compartir este platillo entre todos.",
+      "pronunciationTip": "バモス ア コンパルティール エスト アル セントロ",
+      "nuance": "ワカモレ（guacamole）やケソ・フンディード（溶かしチーズ）をテーブル中央でシェアするときの定番表現。",
+      "casual": 1,
+      "alt": [
+        "Esto es para compartir.",
+        "Ponlo al centro, porfa."
+      ]
+    },
+    {
+      "id": "mx-frest-05",
+      "scene": "restaurant",
+      "text": "¿Nos regalas unos platitos para compartir?",
+      "ja": "シェア用の取り皿を何枚かいただけますか？",
+      "textbook": "¿Podría traernos unos platos pequeños adicionales?",
+      "pronunciationTip": "ノス レガラス ウノス プラティトス パラ コンパルティール？",
+      "nuance": "メキシコ流の柔らかいお願い「¿Nos regalas 〜?」で、店員さん（mesero）も気持ちよく取り皿を持ってきてくれる。",
+      "casual": 1,
+      "alt": [
+        "¿Nos traes dos platos extra, porfa?",
+        "Unos platitos, por favor."
+      ]
+    },
+    {
+      "id": "mx-frest-06",
+      "scene": "restaurant",
+      "text": "¿Las porciones están grandes?",
+      "ja": "一皿の量は大きめですか？",
+      "textbook": "¿El tamaño de las porciones es abundante?",
+      "pronunciationTip": "ラス ポルシオネス エスタン グランデス？",
+      "nuance": "メキシコ料理はボリュームたっぷりなことが多いので、頼みすぎ防止に一皿のサイズを確認しておくと安心。",
+      "casual": 1,
+      "alt": [
+        "¿Alcanza para dos personas? (2人で足りますか？)",
+        "¿Es muy grande el platillo?"
+      ]
+    },
+    {
+      "id": "mx-frest-07",
+      "scene": "restaurant",
+      "text": "Para empezar, un guacamole con totopos.",
+      "ja": "まず最初に、ワカモレとトルティーヤチップスをお願いします。",
+      "textbook": "Como entrada, nos gustaría pedir guacamole con totopos.",
+      "pronunciationTip": "パラ エンペサール、ウン ワカモレ コン トトポス",
+      "nuance": "メキシコではトルティーヤチップスをナチョスではなく totopos（トトポス）と呼ぶ。最初の一品に最高！",
+      "casual": 1,
+      "alt": [
+        "Empezamos con unas botanas. (おつまみから始めます)",
+        "Primero las entradas, porfa."
+      ]
+    },
+    {
+      "id": "mx-frest-08",
+      "scene": "restaurant",
+      "text": "Para mí lo mismo que pidió allá.",
+      "ja": "あちらの方が頼んだのと同じものをください。",
+      "textbook": "Quisiera pedir el mismo platillo que ordenaron en esa mesa.",
+      "pronunciationTip": "パラ ミ ロ ミスモ ケ ピディオ アジャ",
+      "nuance": "隣のテーブルのモーレやエンチラーダがおいしそうだったときに指さして使える自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "¿Qué es ese platillo de allá?",
+        "Yo quiero lo mismo, porfa."
+      ]
+    },
+    {
+      "id": "mx-frest-09",
+      "scene": "restaurant",
+      "text": "¿Nos das un minutito más, porfa?",
+      "ja": "もう少しだけ考える時間をもらえますか？",
+      "textbook": "¿Podría darnos unos minutos más para decidir?",
+      "pronunciationTip": "ノス ダス ウン ミヌティト マス、ポルファ？",
+      "nuance": "注文を聞きに来た mesero（店員）に笑顔で伝える定番。店員さんもよく「¡Claro, ahorita regreso!（もちろん、すぐ戻りますね！）」と返してくれる。",
+      "casual": 1,
+      "alt": [
+        "Todavía estamos viendo el menú.",
+        "Ahorita te llamamos, gracias. (決まったらすぐ呼びますね)"
+      ]
+    },
+    {
+      "id": "mx-frest-10",
+      "scene": "restaurant",
+      "text": "¿Qué aguas frescas tienen hoy?",
+      "ja": "今日のアグア・フレスカは何がありますか？",
+      "textbook": "¿De qué sabores tienen agua fresca el día de hoy?",
+      "pronunciationTip": "ケ アグアス フレスカス ティエネン オイ？",
+      "nuance": "メキシコの食卓に欠かせないフレッシュドリンク！オルチャータ（米＆シナモン）、ハマイカ（ハイビスカス）、タマリンドが三大定番。なおメキシコでは水道水は飲まずボトル水（agua natural）を頼むのが基本。",
+      "casual": 1,
+      "alt": [
+        "Un agua de horchata, por favor.",
+        "Un agua natural embotellada, porfa. (ボトルの普通の水)"
+      ]
+    },
+    {
+      "id": "mx-fdin-01",
+      "scene": "diner",
+      "text": "Término medio, por favor.",
+      "ja": "ミディアムでお願いします。",
+      "textbook": "Quisiera la carne en término medio, por favor.",
+      "pronunciationTip": "テルミノ メディオ、ポル ファボール",
+      "nuance": "メキシコでステーキやアラチェラ（牛ハラミ）の焼き加減を伝える定番！レアは término rojo、よく焼きは bien cocido。",
+      "casual": 1,
+      "alt": [
+        "Término tres cuartos, por favor. (ミディアムウェル)",
+        "Bien cocido, por favor. (ウェルダン)"
+      ]
+    },
+    {
+      "id": "mx-fdin-02",
+      "scene": "diner",
+      "text": "Huevos estrellados, por favor.",
+      "ja": "目玉焼きでお願いします。",
+      "textbook": "Quisiera mis huevos fritos estrellados, por favor.",
+      "pronunciationTip": "ウエボス エストレジャドス、ポル ファボール",
+      "nuance": "メキシコの朝食で定番の卵指定！スクランブルは huevos revueltos、サルサがけのメキシコ名物なら huevos rancheros。",
+      "casual": 1,
+      "alt": [
+        "Huevos revueltos, porfa. (スクランブルエッグ)",
+        "Huevos divorciados, por favor. (赤と緑2色サルサの目玉焼き)"
+      ]
+    },
+    {
+      "id": "mx-fdin-03",
+      "scene": "diner",
+      "text": "¿Puedo cambiar las papas por ensalada?",
+      "ja": "ポテトをサラダに変更できますか？",
+      "textbook": "¿Sería posible cambiar las papas fritas por ensalada?",
+      "pronunciationTip": "プエド カンビアール ラス パパス ポル エンサラダ？",
+      "nuance": "メキシコではじゃがいも・フライドポテトは papas（スペイン本土は patatas）！メキシコらしい付け合わせなら frijoles（豆）も定番。",
+      "casual": 1,
+      "alt": [
+        "¿Se puede cambiar por frijoles? (豆に変えられますか？)",
+        "Sin papas, mejor ensalada."
+      ]
+    },
+    {
+      "id": "mx-fdin-04",
+      "scene": "diner",
+      "text": "¿Me regalas más servilletas, porfa?",
+      "ja": "紙ナプキンを多めにもらえますか？",
+      "textbook": "¿Podría proporcionarme más servilletas de papel?",
+      "pronunciationTip": "メ レガラス マス セルビジェタス、ポルファ？",
+      "nuance": "ジューシーなタコスやトルタ（メキシコ風サンドイッチ）を食べるときに絶対欠かせない一言。",
+      "casual": 1,
+      "alt": [
+        "¿Tienen más servilletas?",
+        "¿Me pasas una servilleta?"
+      ]
+    },
+    {
+      "id": "mx-fdin-05",
+      "scene": "diner",
+      "text": "Ponle aguacate extra, por favor.",
+      "ja": "アボカドを追加でのせてください。",
+      "textbook": "Por favor, agregue una porción adicional de aguacate.",
+      "pronunciationTip": "ポンレ アワカテ エクストラ、ポル ファボール",
+      "nuance": "アボカドの本場メキシコでは何にでも aguacate を追加できる！ライム（limón）のおかわりも超定番。",
+      "casual": 2,
+      "alt": [
+        "¿Me regalas más limones? (ライムをもう少しいただけますか？)",
+        "Una orden de papas a la francesa. (フライドポテト1つ)"
+      ]
+    },
+    {
+      "id": "mx-fdin-06",
+      "scene": "diner",
+      "text": "¿Todavía tienen desayunos?",
+      "ja": "まだ朝食メニューは頼めますか？",
+      "textbook": "¿Siguen sirviendo el menú de desayunos?",
+      "pronunciationTip": "トダビア ティエネン デサユノス？",
+      "nuance": "メキシコの朝食（desayuno）は超豪華！昼過ぎまで朝食メニューを出すカフェや食堂も多いので確認してみよう。",
+      "casual": 1,
+      "alt": [
+        "¿Hasta qué hora sirven desayunos?",
+        "¿Tienen chilaquiles todo el día?"
+      ]
+    },
+    {
+      "id": "mx-fdin-07",
+      "scene": "diner",
+      "text": "En paquete, por favor.",
+      "ja": "セットにしてください。",
+      "textbook": "Lo quisiera en combo con bebida incluida.",
+      "pronunciationTip": "エン パケテ、ポル ファボール",
+      "nuance": "メキシコの食堂やカフェでコーヒー・フルーツ・メインがセットになった朝食パックを頼むときは en paquete または en combo！",
+      "casual": 1,
+      "alt": [
+        "Solo el platillo, gracias. (単品で)",
+        "En combo, porfa."
+      ]
+    },
+    {
+      "id": "mx-fdin-08",
+      "scene": "diner",
+      "text": "Unos chilaquiles verdes con pollo, por favor.",
+      "ja": "チキンのせ緑サルサのチラキレスをください。",
+      "textbook": "Quisiera pedir unos chilaquiles verdes con pollo deshebrado.",
+      "pronunciationTip": "ウノス チラキレス ベルデス コン ポジョ、ポル ファボール",
+      "nuance": "メキシコの国民的ブランチの王様！揚げたトルティーヤにサルサ・クリーム・チーズを絡めた絶品。赤なら rojos、目玉焼きのせは con huevo。",
+      "casual": 1,
+      "alt": [
+        "Chilaquiles rojos con huevo, porfa.",
+        "¿Me das refill de café? (コーヒーおかわりもらえますか？)"
+      ]
+    },
+    {
+      "id": "mx-fdin-09",
+      "scene": "diner",
+      "text": "Un jugo de naranja recién exprimido.",
+      "ja": "絞りたてのオレンジジュースを1つ。",
+      "textbook": "Quisiera un jugo de naranja natural recién exprimido.",
+      "pronunciationTip": "ウン フゴ デ ナランハ レシエン エクスプリミド",
+      "nuance": "メキシコではジュースは jugo（スペイン本土は zumo）！街角のジュース屋台（juguería）の jugo verde（グリーンスムージー）も大人気。",
+      "casual": 1,
+      "alt": [
+        "Un jugo verde, por favor. (メキシコ定番グリーンジュース)",
+        "¿El jugo es natural?"
+      ]
+    },
+    {
+      "id": "mx-fdin-10",
+      "scene": "diner",
+      "text": "Bien doradito, por favor.",
+      "ja": "カリッと香ばしく焼いてください。",
+      "textbook": "Por favor, prepárelo bien dorado y crujiente.",
+      "pronunciationTip": "ビエン ドラディト、ポル ファボール",
+      "nuance": "タコス・ドラードス（揚げタコス）やケサディーヤ、ベーコンをこんがりカリカリに焼いてほしいときのメキシコらしい表現。",
+      "casual": 1,
+      "alt": [
+        "Bien crujiente, porfa.",
+        "Con la tortilla doradita. (トルティーヤをカリッと)"
+      ]
+    },
+    {
+      "id": "mx-fstr-01",
+      "scene": "street",
+      "text": "¿Me das una probadita?",
+      "ja": "ちょっと試食してもいいですか？",
+      "textbook": "¿Podría probar una pequeña muestra?",
+      "pronunciationTip": "メ ダス ウナ プロバディタ？",
+      "nuance": "probadita（一口の味見）はメキシコの市場（mercado）やアイス屋で毎日使われる超キュートな現地ワード！",
+      "casual": 2,
+      "alt": [
+        "¿Puedo probar este?",
+        "¿Me dejas probar la salsa? (サルサ味見していい？)"
+      ]
+    },
+    {
+      "id": "mx-fstr-02",
+      "scene": "street",
+      "text": "¿Pica mucho esta salsa?",
+      "ja": "このサルサ、すごく辛いですか？",
+      "textbook": "¿Esta salsa es muy picante?",
+      "pronunciationTip": "ピカ ムチョ エスタ サルサ？",
+      "nuance": "タコス屋台（taquería）の命を守る最重要フレーズ！メキシコ人の「No pica（辛くないよ）」は日本人には辛いことも多いので少しずつ試そう。",
+      "casual": 1,
+      "alt": [
+        "¿Cuál es la que menos pica? (どれが一番辛くないですか？)",
+        "De la que no pica, porfa. (辛くないやつで)"
+      ]
+    },
+    {
+      "id": "mx-fstr-03",
+      "scene": "street",
+      "text": "¡Échale de la salsa que sí pica!",
+      "ja": "しっかり辛い方のサルサをかけて！",
+      "textbook": "Por favor, póngale de la salsa más picante.",
+      "pronunciationTip": "エチャレ デ ラ サルサ ケ シ ピカ！",
+      "nuance": "ハバネロやチレ・デ・アルボルの激辛サルサに挑戦するときの元気な一言。タコス職人（taquero）がニヤッと笑ってくれる！",
+      "casual": 3,
+      "alt": [
+        "Con salsa roja bien picosa. (激辛の赤サルサで)",
+        "¡Me encanta lo picoso! (辛いの大好き！)"
+      ]
+    },
+    {
+      "id": "mx-fstr-04",
+      "scene": "street",
+      "text": "¿De qué son estos tacos?",
+      "ja": "このタコス、何の具ですか？",
+      "textbook": "¿De qué ingrediente están preparados estos tacos?",
+      "pronunciationTip": "デ ケ ソン エストス タコス？",
+      "nuance": "タコス屋台やタマレス（tamales）・ケサディーヤ屋台で中身を聞くときの鉄板フレーズ。¿De qué tienes?（何の種類がある？）も超便利。",
+      "casual": 1,
+      "alt": [
+        "¿De qué tienes hoy?",
+        "¿Qué carne es esa? (そのお肉は何ですか？)"
+      ]
+    },
+    {
+      "id": "mx-fstr-05",
+      "scene": "street",
+      "text": "¿Están recién hechos?",
+      "ja": "これ、作りたてですか？",
+      "textbook": "¿Están recién preparados en este momento?",
+      "pronunciationTip": "エスタン レシエン エチョス？",
+      "nuance": "トルティーヤを手ごねで焼いている屋台や揚げたてチュロス、エローテ（焼きとうもろこし）屋台で確認する一言。",
+      "casual": 1,
+      "alt": [
+        "¿Las tortillas son hechas a mano? (トルティーヤは手作りですか？)",
+        "¿Están calientitos? (まだ温かいですか？)"
+      ]
+    },
+    {
+      "id": "mx-fstr-06",
+      "scene": "street",
+      "text": "Me das dos de pastor y uno de suadero.",
+      "ja": "パストールを2つと、スアデロを1つください。",
+      "textbook": "Quisiera pedir dos tacos al pastor y un taco de suadero.",
+      "pronunciationTip": "メ ダス ドス デ パストール イ ウノ デ スアデロ",
+      "nuance": "メキシコシティのタコス屋台の王道注文！pastor（スパイス豚＋パイナップル）と suadero（とろとろ牛バラ）は必食のツートップ。",
+      "casual": 2,
+      "alt": [
+        "Tres de carnitas, porfa. (豚のほろほろ煮込みを3つ)",
+        "Dos de bistec con queso. (チーズ入りビーフを2つ)"
+      ]
+    },
+    {
+      "id": "mx-fstr-07",
+      "scene": "street",
+      "text": "¡Con todo, por favor!",
+      "ja": "全部のせ（玉ねぎ＆パクチー）でお願いします！",
+      "textbook": "Los quiero con todos los acompañamientos, por favor.",
+      "pronunciationTip": "コン トド、ポル ファボール！",
+      "nuance": "タコス屋台で必ず聞かれる「¿Con todo?（全部のせていい？）」への王道回答！玉ねぎとパクチーがどっさり乗る。パイナップル付きなら con piña。",
+      "casual": 2,
+      "alt": [
+        "Con todo y piña, porfa. (全部のせ＋パイナップル)",
+        "Sin cebolla, por favor. (玉ねぎ抜きで)"
+      ]
+    },
+    {
+      "id": "mx-fstr-08",
+      "scene": "street",
+      "text": "¿Solo aceptan efectivo?",
+      "ja": "現金のみですか？",
+      "textbook": "¿Únicamente reciben pagos en efectivo?",
+      "pronunciationTip": "ソロ アセプタン エフェクティボ？",
+      "nuance": "メキシコの路上のタコス屋台や市場では現金（efectivo）のみが基本。しかも小額紙幣や小銭を用意しておくと喜ばれる！",
+      "casual": 1,
+      "alt": [
+        "¿Aceptan tarjeta?",
+        "¿Tienes cambio de doscientos? (200ペソのお釣りありますか？)"
+      ]
+    },
+    {
+      "id": "mx-fstr-09",
+      "scene": "street",
+      "text": "Disculpa, ¿aquí empieza la fila?",
+      "ja": "すみません、列の最後尾はここですか？",
+      "textbook": "Disculpe, ¿este es el final de la fila?",
+      "pronunciationTip": "ディスクルパ、アキ エンピエサ ラ フィラ？",
+      "nuance": "行列のできる人気タコス屋台やチュロス屋の前で確認するときの丁寧で自然な一言。メキシコでは列を fila と呼ぶ。",
+      "casual": 1,
+      "alt": [
+        "¿Estás formado? (並んでいますか？)",
+        "¿Dónde se pide? (注文はどこですか？)"
+      ]
+    },
+    {
+      "id": "mx-fstr-10",
+      "scene": "street",
+      "text": "¡Huele riquísimo por aquí!",
+      "ja": "こっち、めちゃくちゃいい匂いがしますね！",
+      "textbook": "Hay un aroma verdaderamente delicioso aquí.",
+      "pronunciationTip": "ウエレ リキシモ ポル アキ！",
+      "nuance": "タコスの焼ける香ばしい匂いに誘われて笑顔で言えば、陽気なメキシコの屋台の店主と一気に仲良くなれる！",
+      "casual": 2,
+      "alt": [
+        "¡Qué rico huele!",
+        "¡Se ve buenísimo! (めちゃくちゃ美味しそう！)"
+      ]
+    },
+    {
+      "id": "mx-fbar-01",
+      "scene": "bar",
+      "text": "Una chela bien fría, porfa.",
+      "ja": "キンキンに冷えたビールを1杯ちょうだい。",
+      "textbook": "Quisiera una cerveza muy fría, por favor.",
+      "pronunciationTip": "ウナ チェラ ビエン フリア、ポルファ",
+      "nuance": "メキシコでビール（cerveza）を親しみを込めて呼ぶ最強スラングが chela（チェラ）！生ビールなら de barril、地ビールは artesanal。",
+      "casual": 3,
+      "alt": [
+        "¿Qué cervezas artesanales tienen?",
+        "Una cerveza clara bien fría. (軽めのラガーを冷え冷えで)"
+      ]
+    },
+    {
+      "id": "mx-fbar-02",
+      "scene": "bar",
+      "text": "Una michelada con tajín, por favor.",
+      "ja": "タヒン（チリライム塩）付きのミチェラーダを1杯ください。",
+      "textbook": "Quisiera pedir una michelada escarchada con chile y limón.",
+      "pronunciationTip": "ウナ ミチェラーダ コン タヒン、ポル ファボール",
+      "nuance": "メキシコ名物のビアカクテル！グラスの縁にチリ＆塩を付け、ライムやスパイスソースで割ったクセになる一杯。ライムと塩だけなら chelada。",
+      "casual": 2,
+      "alt": [
+        "Una chelada, porfa. (ライム＆塩のシンプル版)",
+        "Algo refrescante y ligero."
+      ]
+    },
+    {
+      "id": "mx-fbar-03",
+      "scene": "bar",
+      "text": "¿Qué mezcal me recomiendas?",
+      "ja": "おすすめのメスカルはどれですか？",
+      "textbook": "¿Cuál mezcal me recomendaría probar?",
+      "pronunciationTip": "ケ メスカル メ レコミエンダス？",
+      "nuance": "メキシコが誇るスモーキーな蒸留酒メスカル（mezcal）。原料のアガベの種類（espadín, tobaláなど）で香りが全く違うのでバーテンダーに相談しよう！",
+      "casual": 1,
+      "alt": [
+        "Un mezcal espadín, por favor.",
+        "¿Puedo probar tantito antes?"
+      ]
+    },
+    {
+      "id": "mx-fbar-04",
+      "scene": "bar",
+      "text": "Derecho, con naranja y sal de gusano.",
+      "ja": "ストレートで、オレンジとサル・デ・グサノを添えてください。",
+      "textbook": "Lo prefiero solo, acompañado de rodajas de naranja y sal de gusano.",
+      "pronunciationTip": "デレチョ、コン ナランハ イ サル デ グサノ",
+      "nuance": "メキシコでストレートは derecho！メスカルはショットで一気飲みせず、オレンジと香ばしい塩（sal de gusano）と一緒にチビチビ味わうのが本場流。",
+      "casual": 2,
+      "alt": [
+        "Solo, sin hielo, por favor.",
+        "Para tomar a besitos. (少しずつ味わう用に)"
+      ]
+    },
+    {
+      "id": "mx-fbar-05",
+      "scene": "bar",
+      "text": "En las rocas, por favor.",
+      "ja": "ロック（氷入り）でお願いします。",
+      "textbook": "Por favor, sírvalo con cubos de hielo.",
+      "pronunciationTip": "エン ラス ロカス、ポル ファボール",
+      "nuance": "テキーラ・アネホやマルガリータをロックで頼むときの定番表現。フローズンではなくロックのマルガリータなら Margarita en las rocas！",
+      "casual": 1,
+      "alt": [
+        "Una margarita en las rocas, sin sal. (縁の塩なしで)",
+        "Con bastante hielo, porfa."
+      ]
+    },
+    {
+      "id": "mx-fbar-06",
+      "scene": "bar",
+      "text": "Otra igual, porfa.",
+      "ja": "同じものをもう一杯お願いします。",
+      "textbook": "Quisiera otra bebida igual, por favor.",
+      "pronunciationTip": "オトラ イグアル、ポルファ",
+      "nuance": "カンティーナ（大衆酒場）やメスカレリアでさらっとおかわりを頼む短くて粋な一言。",
+      "casual": 2,
+      "alt": [
+        "Me traes otra chela, porfa.",
+        "¡Otra ronda para la mesa! (テーブル全員分おかわり！)"
+      ]
+    },
+    {
+      "id": "mx-fbar-07",
+      "scene": "bar",
+      "text": "¿Podemos abrir cuenta aquí?",
+      "ja": "ここでツケ（まとめて会計）にできますか？",
+      "textbook": "¿Es posible mantener una cuenta abierta para pagar al final?",
+      "pronunciationTip": "ポデモス アブリール クエンタ アキ？",
+      "nuance": "バーカウンターで飲みながら最後にまとめて精算したいときに確認する表現。",
+      "casual": 1,
+      "alt": [
+        "Déjala abierta, porfa.",
+        "Agrégalo a mi cuenta. (私の会計に足しておいて)"
+      ]
+    },
+    {
+      "id": "mx-fbar-08",
+      "scene": "bar",
+      "text": "¿Tienen cócteles sin alcohol?",
+      "ja": "ノンアルコールカクテルはありますか？",
+      "textbook": "¿Ofrecen bebidas preparadas sin alcohol?",
+      "pronunciationTip": "ティエネン コクテレス シン アルコル？",
+      "nuance": "お酒を飲まない日でも楽しめる定番質問。メキシコのバーではフレッシュなライムソーダ（limonada mineral）も絶品！",
+      "casual": 1,
+      "alt": [
+        "Una limonada mineral, por favor. (炭酸ライムエード)",
+        "¿Tienen cerveza sin alcohol?"
+      ]
+    },
+    {
+      "id": "mx-fbar-09",
+      "scene": "bar",
+      "text": "Esta ronda va por mi cuenta.",
+      "ja": "この一杯は私のおごりね。",
+      "textbook": "Yo me encargo de pagar esta ronda de bebidas.",
+      "pronunciationTip": "エスタ ロンダ バ ポル ミ クエンタ",
+      "nuance": "友達とカンティーナで飲んでいるときにさらっと言えるかっこいい一言。Yo invito esta ronda. も自然。",
+      "casual": 2,
+      "alt": [
+        "Yo invito esta vez.",
+        "La siguiente la pago yo."
+      ]
+    },
+    {
+      "id": "mx-fbar-10",
+      "scene": "bar",
+      "text": "¡Salud! ¡Por una noche increíble!",
+      "ja": "乾杯！最高の夜に！",
+      "textbook": "¡Salud! Brindemos por esta maravillosa noche.",
+      "pronunciationTip": "サルード！ ポル ウナ ノチェ インクレイブレ！",
+      "nuance": "メキシコの乾杯は陽気に ¡Salud!。さらに盛り上げたいときは「¡Arriba, abajo, al centro y pa' dentro!（上、下、真ん中、そして中へ！）」の掛け声も有名。",
+      "casual": 2,
+      "alt": [
+        "¡Saludcita! (可愛く乾杯！)",
+        "¡Por este viaje increíble! (この最高の旅に乾杯！)"
+      ]
+    },
+    {
+      "id": "mx-fdiet-01",
+      "scene": "dietary",
+      "text": "¿Esto es libre de gluten?",
+      "ja": "これはグルテンフリーですか？",
+      "textbook": "¿Este alimento no contiene gluten?",
+      "pronunciationTip": "エスト エス リブレ デ グルテン？",
+      "nuance": "朗報：メキシコの伝統的なとうもろこしトルティーヤ（tortilla de maíz）はグルテンフリー！小麦（harina）ではないか確認すると安心。",
+      "casual": 1,
+      "alt": [
+        "¿La tortilla es de maíz? (トルティーヤはとうもろこしですか？)",
+        "¿Tienen opciones sin gluten?"
+      ]
+    },
+    {
+      "id": "mx-fdiet-02",
+      "scene": "dietary",
+      "text": "¿Este platillo lleva lácteos?",
+      "ja": "この料理に乳製品は入っていますか？",
+      "textbook": "¿Este platillo contiene productos lácteos?",
+      "pronunciationTip": "エステ プラティジョ ジェバ ラクテオス？",
+      "nuance": "メキシコ料理は仕上げにチーズ（queso）やサワークリーム（crema）をかけることが多いので、抜きたいときは事前確認が大事。",
+      "casual": 1,
+      "alt": [
+        "Sin queso ni crema, por favor. (チーズもクリームも抜きで)",
+        "¿Lleva mantequilla? (バター入っていますか？)"
+      ]
+    },
+    {
+      "id": "mx-fdiet-03",
+      "scene": "dietary",
+      "text": "Sin cilantro, por favor.",
+      "ja": "パクチー抜きでお願いします。",
+      "textbook": "Por favor, prepárelo sin cilantro.",
+      "pronunciationTip": "シン シラントロ、ポル ファボール",
+      "nuance": "メキシコ料理はタコスにもスープにもサルサにもパクチーがたっぷり使われる！苦手な人は絶対に覚えておきたい命綱フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Sin cilantro ni cebolla, porfa.",
+        "¿Se puede sin cilantro?"
+      ]
+    },
+    {
+      "id": "mx-fdiet-04",
+      "scene": "dietary",
+      "text": "La salsa aparte, por favor.",
+      "ja": "サルサ（ソース）は別添えでお願いします。",
+      "textbook": "Por favor, sirva la salsa por separado.",
+      "pronunciationTip": "ラ サルサ アパルテ、ポル ファボール",
+      "nuance": "辛さを自分で調整したいときに大活躍！ドレッシング別添えなら El aderezo aparte, por favor.。",
+      "casual": 1,
+      "alt": [
+        "Con poquita salsa, porfa.",
+        "El aderezo aparte, por favor. (ドレッシング別添え)"
+      ]
+    },
+    {
+      "id": "mx-fdiet-05",
+      "scene": "dietary",
+      "text": "Soy intolerante a la lactosa.",
+      "ja": "乳糖不耐症なんです。",
+      "textbook": "Tengo intolerancia a la lactosa.",
+      "pronunciationTip": "ソイ イントレランテ ア ラ ラクトサ",
+      "nuance": "メキシコのカフェやスーパーでは無乳糖ミルク（leche deslactosada）がどこでも手に入るので、これを伝えればすぐ対応してくれる。",
+      "casual": 1,
+      "alt": [
+        "Con leche deslactosada, porfa.",
+        "No puedo tomar leche normal."
+      ]
+    },
+    {
+      "id": "mx-fdiet-06",
+      "scene": "dietary",
+      "text": "¿Se puede hacer vegano?",
+      "ja": "これをヴィーガン対応にできますか？",
+      "textbook": "¿Es posible preparar este platillo en versión vegana?",
+      "pronunciationTip": "セ プエデ アセール ベガノ？",
+      "nuance": "メキシコ料理の豆（frijoles）やタマレスにはラード（manteca de cerdo）が使われることもあるので、ヴィーガンの人は確認しておこう。",
+      "casual": 1,
+      "alt": [
+        "¿Tienen opciones veganas?",
+        "¿Lleva manteca de cerdo? (ラードは入っていますか？)"
+      ]
+    },
+    {
+      "id": "mx-fdiet-07",
+      "scene": "dietary",
+      "text": "Soy alérgico a los mariscos.",
+      "ja": "甲殻類・魚介類のアレルギーがあります。",
+      "textbook": "Tengo alergia a los mariscos y crustáceos.",
+      "pronunciationTip": "ソイ アレルヒコ ア ロス マリスコス（女性は alérgica）",
+      "nuance": "セビーチェ（ceviche）やアグアチレ、エビのタコスなど魚介料理も豊富なメキシコで、アレルギーを明確に伝える必須句。",
+      "casual": 1,
+      "alt": [
+        "No puedo comer camarón. (エビが食べられません)",
+        "¿El caldo tiene mariscos?"
+      ]
+    },
+    {
+      "id": "mx-fdiet-08",
+      "scene": "dietary",
+      "text": "Sin azúcar añadida, por favor.",
+      "ja": "砂糖は加えないでください。",
+      "textbook": "Lo prefiero sin azúcar añadida.",
+      "pronunciationTip": "シン アスカル アニャディダ、ポル ファボール",
+      "nuance": "リクアド（メキシコ風スムージー）やフレッシュジュースを素材そのままの甘さで楽しみたいときに。",
+      "casual": 1,
+      "alt": [
+        "Natural, sin azúcar, porfa.",
+        "Sin jarabe, por favor. (シロップなしで)"
+      ]
+    },
+    {
+      "id": "mx-fdiet-09",
+      "scene": "dietary",
+      "text": "¿Lleva cacahuate o nueces?",
+      "ja": "ピーナッツやナッツは入っていますか？",
+      "textbook": "¿Este platillo contiene cacahuates o frutos secos?",
+      "pronunciationTip": "ジェバ カカワテ オ ヌエセス？",
+      "nuance": "メキシコではピーナッツは cacahuate（スペイン本土は cacahuete）。名物のモーレソース（mole）やサルサ・マチャにはピーナッツが入ることが多いので要確認！",
+      "casual": 1,
+      "alt": [
+        "Soy alérgico al cacahuate.",
+        "¿El mole lleva cacahuate? (モーレにピーナッツ入っていますか？)"
+      ]
+    },
+    {
+      "id": "mx-fdiet-10",
+      "scene": "dietary",
+      "text": "¿Puedo cambiar el puerco por pollo?",
+      "ja": "豚肉を鶏肉に変えてもらえますか？",
+      "textbook": "¿Sería posible sustituir la carne de cerdo por pollo?",
+      "pronunciationTip": "プエド カンビアール エル プエルコ ポル ポジョ？",
+      "nuance": "メキシコでは豚肉を日常会話で puerco と呼ぶことが多い（スペイン本土は cerdo）。具材を変更したいときにそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Sin carne de puerco, por favor.",
+        "¿Tienen de pollo o de hongos? (チキンかキノコはありますか？)"
+      ]
+    },
+    {
+      "id": "mx-ftast-01",
+      "scene": "taste",
+      "text": "¡Se deshace en la boca!",
+      "ja": "口の中でとろける！",
+      "textbook": "Es tan suave que se deshace inmediatamente en la boca.",
+      "pronunciationTip": "セ デサセ エン ラ ボカ！",
+      "nuance": "ほろほろに煮込んだバルバコア（barbacoa）やカルニータス、フランを食べたときの王道リアクション。",
+      "casual": 2,
+      "alt": [
+        "¡Está súper suavecito! (めちゃくちゃ柔らかい！)",
+        "¡Qué delicia!"
+      ]
+    },
+    {
+      "id": "mx-ftast-02",
+      "scene": "taste",
+      "text": "Está justo en su punto de dulce.",
+      "ja": "ちょうどいい甘さだね。",
+      "textbook": "Tiene el nivel exacto de dulzura.",
+      "pronunciationTip": "エスタ フスト エン ス プント デ ドゥルセ",
+      "nuance": "トレス・レチェス（3種のミルクケーキ）やチュロス、オルチャータが甘すぎず絶妙だったときにぴったりの褒め言葉。",
+      "casual": 1,
+      "alt": [
+        "No está nada empalagoso. (甘ったるくなくて最高)",
+        "¡Qué rico equilibrio!"
+      ]
+    },
+    {
+      "id": "mx-ftast-03",
+      "scene": "taste",
+      "text": "¡Está buenísimo, qué rico!",
+      "ja": "これ、めちゃくちゃ美味しい！最高！",
+      "textbook": "Este platillo está sumamente delicioso.",
+      "pronunciationTip": "エスタ ブエニシモ、ケ リコ！",
+      "nuance": "メキシコの食卓で1日何十回も飛び交う鉄板の美味しさ表現！¡Qué rico! と笑顔で言えば間違いなく喜ばれる。",
+      "casual": 2,
+      "alt": [
+        "¡Está de otro nivel! (別次元のうまさ！)",
+        "¡No manches, qué rico está esto! (マジでうますぎ！)"
+      ]
+    },
+    {
+      "id": "mx-ftast-04",
+      "scene": "taste",
+      "text": "¡Crujiente por fuera y jugoso por dentro!",
+      "ja": "外はサクサク、中はジューシー！",
+      "textbook": "Tiene una textura crujiente por fuera y jugosa por dentro.",
+      "pronunciationTip": "クルヒエンテ ポル フエラ イ フゴソ ポル デントロ！",
+      "nuance": "揚げたてのカルニータスやフィッシュタコス（tacos de pescado）、ケサディーヤを食べたときの完璧な食レポ。",
+      "casual": 2,
+      "alt": [
+        "¡Qué doradito está!",
+        "Súper jugoso."
+      ]
+    },
+    {
+      "id": "mx-ftast-05",
+      "scene": "taste",
+      "text": "Podría comer esto todos los días.",
+      "ja": "これ毎日でも食べられるわ。",
+      "textbook": "Este sabor es tan bueno que podría comerlo a diario.",
+      "pronunciationTip": "ポドリア コメール エスト トドス ロス ディアス",
+      "nuance": "毎日通いたくなるローカルのタコス屋台に出会ったとき、心からこぼれる最高の称賛フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Nunca me cansaría de estos tacos.",
+        "Me podría comer diez más. (あと10個いけるわ)"
+      ]
+    },
+    {
+      "id": "mx-ftast-06",
+      "scene": "taste",
+      "text": "Está un poquito pesado para mí.",
+      "ja": "私にはちょっと濃厚（重ため）かも。",
+      "textbook": "Me resulta un poco pesado para el estómago.",
+      "pronunciationTip": "エスタ ウン ポキト ペサド パラ ミ",
+      "nuance": "チーズたっぷりや揚げ物系のメキシコ料理がボリューム満点すぎるとき、角を立てずに伝える自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Está bien llenador. (かなりお腹にたまるね)",
+        "Muy cremoso y rico."
+      ]
+    },
+    {
+      "id": "mx-ftast-07",
+      "scene": "taste",
+      "text": "¡Está picosito pero súper rico!",
+      "ja": "ピリッと辛いけど、めちゃくちゃ美味しい！",
+      "textbook": "Tiene un toque picante muy sabroso.",
+      "pronunciationTip": "エスタ ピコシト ペロ スーペル リコ！",
+      "nuance": "メキシコでは「辛い」を picante より picoso（さらに可愛く picosito＝程よくピリ辛）と言うのが超ネイティブ流！",
+      "casual": 2,
+      "alt": [
+        "¡Sí pica, pero qué rico! (おお辛い、でもうまい！)",
+        "Tiene un picor perfecto."
+      ]
+    },
+    {
+      "id": "mx-ftast-08",
+      "scene": "taste",
+      "text": "¡Sabe súper fresco!",
+      "ja": "すっごくフレッシュな味！",
+      "textbook": "Tiene un sabor sumamente fresco.",
+      "pronunciationTip": "サベ スーペル フレスコ！",
+      "nuance": "作りたてのワカモレ、ライムを絞ったセビーチェ、アグア・フレスカを味わったときの素直なリアクション。",
+      "casual": 1,
+      "alt": [
+        "¡Qué fresco está el ceviche!",
+        "Súper ligero y fresco."
+      ]
+    },
+    {
+      "id": "mx-ftast-09",
+      "scene": "taste",
+      "text": "Ya me hice adicto a esto.",
+      "ja": "これ完全にハマっちゃった（中毒になった）。",
+      "textbook": "Me he vuelto completamente adicto a este platillo.",
+      "pronunciationTip": "ジャ メ イセ アディクト ア エスト（女性は adicta）",
+      "nuance": "一度食べたら止まらないタコス・アル・パストールやタヒンがけフルーツにぴったりのリアルな一言。",
+      "casual": 2,
+      "alt": [
+        "¡No puedo dejar de comer esto!",
+        "¡Está adictivo!"
+      ]
+    },
+    {
+      "id": "mx-ftast-10",
+      "scene": "taste",
+      "text": "¡Lo mejor que he comido en todo el viaje!",
+      "ja": "今回の旅で一番おいしい食事だよ！",
+      "textbook": "Es lo mejor que he probado durante todo mi viaje.",
+      "pronunciationTip": "ロ メホール ケ エ コミド エン トド エル ビアヘ！",
+      "nuance": "感動的なメキシコ料理に出会ったときの最高の褒め言葉。屋台のおばちゃんやシェフに言ったら大喜びしてくれる。",
+      "casual": 1,
+      "alt": [
+        "¡Valió totalmente la pena! (来た甲斐があった！)",
+        "¡Qué joya de lugar! (隠れた名店だね！)"
+      ]
+    },
+    {
+      "id": "mx-fchk-01",
+      "scene": "checkout",
+      "text": "La cuenta, porfa.",
+      "ja": "お会計をお願いします。",
+      "textbook": "¿Nos podría traer la cuenta, por favor?",
+      "pronunciationTip": "ラ クエンタ、ポルファ",
+      "nuance": "メキシコで一番よく聞くスマートなお会計フレーズ。丁寧に言うなら ¿Me traes la cuenta, por favor?。",
+      "casual": 2,
+      "alt": [
+        "¿Me cobras, por favor? (お会計お願いできますか？)",
+        "La cuenta, por favor."
+      ]
+    },
+    {
+      "id": "mx-fchk-02",
+      "scene": "checkout",
+      "text": "¿Nos puedes hacer cuentas separadas?",
+      "ja": "別々にお会計できますか？",
+      "textbook": "¿Sería posible dividir la cuenta por separado?",
+      "pronunciationTip": "ノス プエデス アセール クエンタス セパラダス？",
+      "nuance": "グループで各自の分を払いたいときの定番フレーズ。均等割りなら Dividida en partes iguales。",
+      "casual": 1,
+      "alt": [
+        "¿Podemos pagar por separado?",
+        "Todo junto, por favor. (まとめて1つで)"
+      ]
+    },
+    {
+      "id": "mx-fchk-03",
+      "scene": "checkout",
+      "text": "¿Incluye propina o es aparte?",
+      "ja": "チップは含まれていますか、それとも別ですか？",
+      "textbook": "¿La propina está incluida en el total o se añade aparte?",
+      "pronunciationTip": "インクルジェ プロピナ オ エス アパルテ？",
+      "nuance": "メキシコのレストランでは10〜15%のチップ（propina）が一般的！カード会計時に「¿Agrega servicio?（チップ足しますか？）」と聞かれるので確認しよう。",
+      "casual": 1,
+      "alt": [
+        "Agrégale el diez por ciento, porfa. (10%足してください)",
+        "Te dejo la propina en efectivo. (チップは現金で置きます)"
+      ]
+    },
+    {
+      "id": "mx-fchk-04",
+      "scene": "checkout",
+      "text": "¿Me lo pones para llevar, porfa?",
+      "ja": "食べ残しを持ち帰り用に包んでもらえますか？",
+      "textbook": "¿Podría empacar lo que sobró para llevar?",
+      "pronunciationTip": "メ ロ ポネス パラ ジェバール、ポルファ？",
+      "nuance": "メキシコでは食べ残しの持ち帰りはごく当たり前のマナー！気軽に店員さんに頼めば綺麗に容器へ入れてくれる。",
+      "casual": 1,
+      "alt": [
+        "¿Me regalas un recipiente para llevar?",
+        "Lo que sobró para llevar, por favor."
+      ]
+    },
+    {
+      "id": "mx-fchk-05",
+      "scene": "checkout",
+      "text": "¿Aceptan pago con tarjeta?",
+      "ja": "カード決済はできますか？",
+      "textbook": "¿Reciben pagos con tarjeta de crédito o débito?",
+      "pronunciationTip": "アセプタン パゴ コン タルヘタ？",
+      "nuance": "レストランではカード払い可能がほとんどだが、端末（terminal）をテーブルに持ってきてもらう前に一言確認するとスマート。",
+      "casual": 1,
+      "alt": [
+        "Voy a pagar con tarjeta.",
+        "¿Me traes la terminal, porfa? (カード端末持ってきてくれますか？)"
+      ]
+    },
+    {
+      "id": "mx-fchk-06",
+      "scene": "checkout",
+      "text": "¡Todo estuvo delicioso, muchas gracias!",
+      "ja": "どれもすごくおいしかったです、ありがとう！",
+      "textbook": "Todo estuvo exquisito, le agradecemos mucho.",
+      "pronunciationTip": "トド エストゥボ デリシオソ、ムチャス グラシアス！",
+      "nuance": "メキシコの温かいホスピタリティに笑顔で応える「ごちそうさまでした」。¡Estuvo riquísimo! も超定番。",
+      "casual": 1,
+      "alt": [
+        "¡Todo súper rico, gracias!",
+        "¡Muchas gracias, estuvo increíble!"
+      ]
+    },
+    {
+      "id": "mx-fchk-07",
+      "scene": "checkout",
+      "text": "¡Felicidades al chef, estuvo increíble!",
+      "ja": "シェフに最高だったと伝えてください！",
+      "textbook": "Por favor, felicite al chef de nuestra parte.",
+      "pronunciationTip": "フェリシダデス アル シェフ、エストゥボ インクレイブレ！",
+      "nuance": "本当に感動した料理を食べたとき、厨房スタッフへのリスペクトを伝える最高の決めゼリフ。",
+      "casual": 1,
+      "alt": [
+        "¡Dile a la cocina que estuvo diez de diez!",
+        "¡Mis respetos al cocinero!"
+      ]
+    },
+    {
+      "id": "mx-fchk-08",
+      "scene": "checkout",
+      "text": "¡Seguro regresamos pronto!",
+      "ja": "また絶対すぐ来ますね！",
+      "textbook": "Con toda seguridad regresaremos muy pronto.",
+      "pronunciationTip": "セグロ レグレサモス プロント！",
+      "nuance": "メキシコでは「戻る」に volver より regresar をよく使う。お気に入りになったお店を出るときの嬉しい一言。",
+      "casual": 1,
+      "alt": [
+        "¡Aquí nos vemos pronto!",
+        "¡Nos encantó, volveremos!"
+      ]
+    },
+    {
+      "id": "mx-fchk-09",
+      "scene": "checkout",
+      "text": "¡Siempre hay huequito para el postre!",
+      "ja": "デザートはいつでも別腹だよ！",
+      "textbook": "Siempre queda un poco de espacio para el postre.",
+      "pronunciationTip": "シエンプレ アイ ウエキト パラ エル ポストレ！",
+      "nuance": "huequito（小さな隙間）というメキシコらしい縮小辞が可愛い「デザートは別腹」フレーズ！フランやチュロスを前にぜひ。",
+      "casual": 2,
+      "alt": [
+        "Guarda espacio para el postre.",
+        "¿Vemos los postres?"
+      ]
+    },
+    {
+      "id": "mx-fchk-10",
+      "scene": "checkout",
+      "text": "¡Gracias por atendernos tan bien!",
+      "ja": "すごく親切に接客してくれてありがとう！",
+      "textbook": "Muchas gracias por su excelente atención.",
+      "pronunciationTip": "グラシアス ポル アテンデルノス タン ビエン！",
+      "nuance": "陽気で親切なメキシコの店員さんに感謝を伝える最高の一言。別れ際に ¡Buen día! や ¡Que les vaya súper bien! を添えると完璧。",
+      "casual": 1,
+      "alt": [
+        "¡Excelente servicio, gracias!",
+        "¡Gracias, que tengan bonito día!"
+      ]
+    }
+  ]
+}

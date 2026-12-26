@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "ベトナムカフェ・Cà phê sữa đá",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "練乳アイスコーヒー・エッグコーヒー・塩コーヒーから甘さ＆氷調整までベトナムカフェ必須表現"
+    },
+    {
+      "id": "restaurant",
+      "title": "レストラン入店・メニュー相談",
+      "icon": "🍽️",
+      "color": "#d97706",
+      "desc": "エアコン席やテラス席の希望・おすすめ相談・シェア注文までお店で役立つ定番ベトナム語"
+    },
+    {
+      "id": "diner",
+      "title": "フォー屋・バインミー・ローカル食堂",
+      "icon": "🍜",
+      "color": "#ea580c",
+      "desc": "フォーの牛肉部位・揚げパン追加・バインミーの具材調整など本場ローカル食堂のリアル注文"
+    },
+    {
+      "id": "street",
+      "title": "屋台・プラスチック椅子・市場",
+      "icon": "🥖",
+      "color": "#dc2626",
+      "desc": "路上の屋台飯・辛さ調整・ライム追加・持ち帰りなど活気あるベトナムの街角フレーズ"
+    },
+    {
+      "id": "bar",
+      "title": "ビアホイ・バー・乾杯",
+      "icon": "🍺",
+      "color": "#7c3aed",
+      "desc": "ハノイ名物ビアホイ・氷入りビール・モッハイバーヨーの乾杯まで夜のベトナムを楽しむ表現"
+    },
+    {
+      "id": "dietary",
+      "title": "食の好み・パクチー抜き・アレルギー",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "パクチー（香草）抜き・ヌックマムやエビペースト確認・精進料理（チャイ）対応の安心表現"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・リアルな味の感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "ンゴンクワーの先へ！スープが絶品・パリパリ食感・さっぱりなど現地人が喜ぶ感想表現"
+    },
+    {
+      "id": "checkout",
+      "title": "会計・持ち帰り・ごちそうさま",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "ティンティエン（お会計）・カード確認・食べ残し持ち帰り・笑顔の感謝までスマートな締め"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "vi-fcafe-01",
+      "scene": "cafe",
+      "text": "Cho em một ly cà phê sữa đá nhé.",
+      "ja": "ベトナム風練乳アイスコーヒーを1つお願いします。",
+      "textbook": "Làm ơn cho tôi một ly cà phê sữa đá ạ.",
+      "pronunciationTip": "チョー エム モット リー カフェ スア ダー ニェ（北部は ly の代わりに cốc コック）",
+      "nuance": "ベトナムに来たら絶対頼みたい定番中の定番！濃厚なドリップコーヒーと甘い練乳、氷の組み合わせが最高。",
+      "casual": 1,
+      "alt": [
+        "Cho em một nâu đá nhé. (ハノイ流：練乳アイスコーヒー1つ)",
+        "Cho em một cà phê đen đá. (ブラックアイスコーヒー1つ)"
+      ]
+    },
+    {
+      "id": "vi-fcafe-02",
+      "scene": "cafe",
+      "text": "Ít ngọt thôi nhé.",
+      "ja": "甘さ控えめでお願いします。",
+      "textbook": "Xin vui lòng làm ít ngọt giúp tôi ạ.",
+      "pronunciationTip": "イット ゴット トイ ニェ（ít＝少ない、ngọt＝甘い）",
+      "nuance": "ベトナムのミルクコーヒーやフルーツティーは甘めが多いので、注文時にこれを添えるとちょうどいい味に。",
+      "casual": 1,
+      "alt": [
+        "Không đường nhé. (砂糖なしでお願いします)",
+        "Ít sữa đặc thôi ạ. (練乳少なめでお願いします)"
+      ]
+    },
+    {
+      "id": "vi-fcafe-03",
+      "scene": "cafe",
+      "text": "Cho em một cà phê trứng nóng ạ.",
+      "ja": "ホットのエッグコーヒーを1つお願いします。",
+      "textbook": "Xin cho tôi một tách cà phê trứng nóng ạ.",
+      "pronunciationTip": "チョー エム モット カフェ チュン ノン ア（trứng＝卵、nóng＝ホット）",
+      "nuance": "ハノイ発祥の名物ドリンク。ふわふわのカスタード風フォームと苦いコーヒーがデザート感覚で絶品。",
+      "casual": 1,
+      "alt": [
+        "Cho em một cà phê muối nhé. (フエ名物の塩コーヒーを1つ)",
+        "Cho em một bạc xỉu đá. (練乳たっぷりの甘めミルクコーヒーを1つ)"
+      ]
+    },
+    {
+      "id": "vi-fcafe-04",
+      "scene": "cafe",
+      "text": "Ít đá thôi nhé.",
+      "ja": "氷少なめでお願いします。",
+      "textbook": "Xin cho ít đá thôi ạ.",
+      "pronunciationTip": "イット ダー トイ ニェ（đá＝氷）",
+      "nuance": "ベトナムのアイスドリンクは氷がぎっしり入るので、少し減らしたいときの定番フレーズ。氷なしは Không đá。",
+      "casual": 1,
+      "alt": [
+        "Không đá nhé. (氷なしで)",
+        "Đá để riêng được không ạ? (氷を別添えにできますか？)"
+      ]
+    },
+    {
+      "id": "vi-fcafe-05",
+      "scene": "cafe",
+      "text": "Đổi sang sữa yến mạch được không ạ?",
+      "ja": "オーツミルクに変更できますか？",
+      "textbook": "Tôi có thể đổi sang sữa yến mạch được không ạ?",
+      "pronunciationTip": "ドイ サン スア イェン マック ドゥオック ホン ア？",
+      "nuance": "ホーチミンやハノイのモダンなカフェで通じるカスタム表現。豆乳なら sữa đậu nành（スア ダウ ナン）。",
+      "casual": 1,
+      "alt": [
+        "Có sữa đậu nành không ạ? (豆乳はありますか？)",
+        "Không sữa đặc, dùng sữa tươi nhé. (練乳ではなく牛乳でお願いします)"
+      ]
+    },
+    {
+      "id": "vi-fcafe-06",
+      "scene": "cafe",
+      "text": "Uống ở đây ạ.",
+      "ja": "店内でいただきます。",
+      "textbook": "Tôi uống tại quán ạ.",
+      "pronunciationTip": "ウオン オー デイ ア（持ち帰りは Mang về マン ヴェー）",
+      "nuance": "カフェのレジで「店内ですか？持ち帰りですか？（Uống ở đây hay mang về?）」と聞かれたときの自然な返し。",
+      "casual": 1,
+      "alt": [
+        "Mang về nhé. (持ち帰りでお願いします)",
+        "Cho em mang đi ạ. (テイクアウトにします)"
+      ]
+    },
+    {
+      "id": "vi-fcafe-07",
+      "scene": "cafe",
+      "text": "Ở đây có trà đá miễn phí không ạ?",
+      "ja": "無料の冷たいお茶（チャーダー）はありますか？",
+      "textbook": "Quán có phục vụ trà đá miễn phí không ạ?",
+      "pronunciationTip": "オー デイ コー チャーダー ミエン フィー ホン ア？",
+      "nuance": "ベトナムのカフェでは濃厚なコーヒーと一緒にさっぱりした冷たいジャスミン茶（trà đá）が出てくるのが定番文化。",
+      "casual": 1,
+      "alt": [
+        "Cho em xin thêm trà đá nhé. (冷たいお茶をおかわりください)",
+        "Cho em một ly nước lọc ạ. (お水を1杯ください)"
+      ]
+    },
+    {
+      "id": "vi-fcafe-08",
+      "scene": "cafe",
+      "text": "Món nào ngon nhất ở đây ạ?",
+      "ja": "ここで一番美味しいメニューはどれですか？",
+      "textbook": "Đồ uống đặc trưng của quán là gì ạ?",
+      "pronunciationTip": "モン ナオ ンゴン ニャット オー デイ ア？",
+      "nuance": "ココナッツコーヒー（cà phê cốt dừa）やロータスティーなど名物が多いベトナムカフェで頼もしい一言。",
+      "casual": 1,
+      "alt": [
+        "Quán có món gì đặc biệt không ạ? (お店のスペシャルメニューはありますか？)",
+        "Cho em một cà phê cốt dừa nhé. (ココナッツコーヒーを1つください)"
+      ]
+    },
+    {
+      "id": "vi-fcafe-09",
+      "scene": "cafe",
+      "text": "Cho em xin mật khẩu wifi ạ.",
+      "ja": "Wi-Fiのパスワードを教えていただけますか？",
+      "textbook": "Làm ơn cho tôi biết mật khẩu wifi của quán ạ.",
+      "pronunciationTip": "チョー エム シン マット カウ ワイファイ ア",
+      "nuance": "ベトナムはカフェ天国でどこでも高速Wi-Fiが飛んでいる。レシートに書いてあることも多い。",
+      "casual": 1,
+      "alt": [
+        "Wifi ở đây là gì ạ? (ここのWi-Fiは何ですか？)",
+        "Ở đây có ổ cắm điện không ạ? (電源コンセントはありますか？)"
+      ]
+    },
+    {
+      "id": "vi-fcafe-10",
+      "scene": "cafe",
+      "text": "Hâm nóng bánh này giúp em được không ạ?",
+      "ja": "このパン（お菓子）を温めてもらえますか？",
+      "textbook": "Bạn có thể hâm nóng cái bánh này giúp tôi không ạ?",
+      "pronunciationTip": "ハム ノン バン ナイ ズップ エム ドゥオック ホン ア？",
+      "nuance": "カフェのクロワッサンやバインミーを温め直してほしいときに使える丁寧で自然な表現。",
+      "casual": 1,
+      "alt": [
+        "Nướng nóng lại giúp em nhé. (トーストし直してもらえますか？)",
+        "Cho em thêm một cái bánh này ạ. (このパンをもう1つください)"
+      ]
+    },
+    {
+      "id": "vi-frest-01",
+      "scene": "restaurant",
+      "text": "Bàn cho hai người ạ.",
+      "ja": "2人用のテーブルをお願いします。",
+      "textbook": "Cho tôi một bàn dành cho hai người ạ.",
+      "pronunciationTip": "バン チョー ハイ グオイ ア（1人なら một người、3人なら ba người）",
+      "nuance": "レストランに入ってすぐ使える基本のひと言。指で人数を示しながら言えば完璧に通じる。",
+      "casual": 1,
+      "alt": [
+        "Em đi hai người ạ. (2人で来ました)",
+        "Còn bàn trống không ạ? (空いている席はありますか？)"
+      ]
+    },
+    {
+      "id": "vi-frest-02",
+      "scene": "restaurant",
+      "text": "Ngồi trong phòng máy lạnh được không ạ?",
+      "ja": "エアコンのある室内の席に座れますか？",
+      "textbook": "Chúng tôi có thể ngồi trong phòng có điều hòa không ạ?",
+      "pronunciationTip": "ゴイ チョン フォン マイ ラン ドゥオック ホン ア？（北部では máy lạnh を điều hòa と言う）",
+      "nuance": "暑いホーチミンやダナンではエアコン席の希望が超実用的。外の席なら ngồi ngoài trời（ゴイ ゴアイ チョイ）。",
+      "casual": 1,
+      "alt": [
+        "Ngồi ngoài ban công được không ạ? (バルコニー・テラス席に座れますか？)",
+        "Ngồi chỗ này được không ạ? (ここに座ってもいいですか？)"
+      ]
+    },
+    {
+      "id": "vi-frest-03",
+      "scene": "restaurant",
+      "text": "Quán có món gì đặc sản không ạ?",
+      "ja": "このお店の名物料理はありますか？",
+      "textbook": "Nhà hàng có món ăn đặc sản nào nổi tiếng không ạ?",
+      "pronunciationTip": "クワン コー モン ジー ダック サン ホン ア？（đặc sản＝名物・特産）",
+      "nuance": "ベトナムは北部・中部・南部で名物料理がガラッと変わるので、店員さんにおすすめを聞くのが一番楽しい。",
+      "casual": 1,
+      "alt": [
+        "Anh/chị gợi ý giúp em vài món nhé. (いくつかおすすめを教えてもらえますか？)",
+        "Món này có ngon không ạ? (この料理は美味しいですか？)"
+      ]
+    },
+    {
+      "id": "vi-frest-04",
+      "scene": "restaurant",
+      "text": "Cho em xem thực đơn tiếng Anh được không ạ?",
+      "ja": "英語のメニューを見せてもらえますか？",
+      "textbook": "Xin vui lòng cho tôi xem thực đơn bằng tiếng Anh ạ.",
+      "pronunciationTip": "チョー エム セム トゥック ドン ティエン アン ドゥオック ホン ア？",
+      "nuance": "menu（メニュー）と言ってもそのまま通じるので、Cho em xem menu tiếng Anh ならさらに言いやすい！",
+      "casual": 1,
+      "alt": [
+        "Có menu có hình không ạ? (写真付きのメニューはありますか？)",
+        "Có menu tiếng Nhật không ạ? (日本語のメニューはありますか？)"
+      ]
+    },
+    {
+      "id": "vi-frest-05",
+      "scene": "restaurant",
+      "text": "Hai người ăn nhiêu đây đủ chưa ạ?",
+      "ja": "2人でこれくらいの量で足りますか？",
+      "textbook": "Hai người ăn từng này có đủ không ạ?",
+      "pronunciationTip": "ハイ グオイ アン ニエウ デイ ドゥ チュア ア？",
+      "nuance": "ベトナム料理も大皿シェアが多いので、頼みすぎ防止に店員さんへ確認するととても親切に教えてくれる。",
+      "casual": 2,
+      "alt": [
+        "Phần này có to không ạ? (この1人前は大きいですか？)",
+        "Gọi từng này là đủ rồi ạ. (注文はこれだけで十分です)"
+      ]
+    },
+    {
+      "id": "vi-frest-06",
+      "scene": "restaurant",
+      "text": "Cho em thêm một chén cơm trắng nhé.",
+      "ja": "白いご飯をもう1杯おかわりください。",
+      "textbook": "Xin cho tôi thêm một bát cơm trắng ạ.",
+      "pronunciationTip": "チョー エム テム モット チェン コム チャン ニェ（北部では chén の代わりに bát バット）",
+      "nuance": "魚の土鍋煮（cá kho tộ）や空芯菜炒めなど、ご飯泥棒なベトナム家庭料理に必須のフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Cho em thêm một đĩa rau muống xào tỏi. (空芯菜のニンニク炒めを追加で)",
+        "Cho em thêm bún nhé. (米麺のブンを追加でお願いします)"
+      ]
+    },
+    {
+      "id": "vi-frest-07",
+      "scene": "restaurant",
+      "text": "Cho em xin thêm chén và đũa nhé.",
+      "ja": "取り皿（お茶碗）とお箸をもう少しいただけますか？",
+      "textbook": "Làm ơn cho tôi xin thêm bát và đũa ạ.",
+      "pronunciationTip": "チョー エム シン テム チェン ヴァ ドゥア ニェ（đũa＝お箸）",
+      "nuance": "シェアするときや箸を落としてしまったときにすぐ使える。スプーンは thìa（北部）または muỗng（南部）。",
+      "casual": 1,
+      "alt": [
+        "Cho em xin một cái muỗng ạ. (スプーンを1つください・南部)",
+        "Cho em xin giấy ăn nhé. (ナプキン・ティッシュをください)"
+      ]
+    },
+    {
+      "id": "vi-frest-08",
+      "scene": "restaurant",
+      "text": "Khăn lạnh này có tính tiền không ạ?",
+      "ja": "このおしぼりは有料ですか？",
+      "textbook": "Khăn ướt này có tính phí không ạ?",
+      "pronunciationTip": "カン ラン ナイ コー ティン ティエン ホン ア？",
+      "nuance": "ベトナムの食堂では卓上の個包装おしぼり（khăn lạnh）を使うと数千ドン課金されるのが一般的。知っておくと安心！",
+      "casual": 1,
+      "alt": [
+        "Em không dùng khăn lạnh nhé. (おしぼりは使いませんね)",
+        "Trà đá này có tính tiền không ạ? (このお茶は有料ですか？)"
+      ]
+    },
+    {
+      "id": "vi-frest-09",
+      "scene": "restaurant",
+      "text": "Món này ăn như thế nào ạ?",
+      "ja": "この料理はどうやって食べるんですか？",
+      "textbook": "Xin hỏi món này thưởng thức như thế nào ạ?",
+      "pronunciationTip": "モン ナイ アン ニュー テー ナオ ア？",
+      "nuance": "バインセオを葉野菜で巻いたり、つけダレを混ぜたり、ベトナム料理には楽しい食べ方が多いので聞くと店員さんが実演してくれる。",
+      "casual": 1,
+      "alt": [
+        "Cái này chấm với nước mắm nào ạ? (これはどのタレにつけますか？)",
+        "Món này làm từ gì ạ? (これは何で作られていますか？)"
+      ]
+    },
+    {
+      "id": "vi-frest-10",
+      "scene": "restaurant",
+      "text": "Cho em xem menu thêm chút nữa nhé.",
+      "ja": "もう少しだけメニューを見てもいいですか？",
+      "textbook": "Xin vui lòng cho tôi thêm một chút thời gian để xem thực đơn ạ.",
+      "pronunciationTip": "チョー エム セム メニュー テム チュット ヌア ニェ",
+      "nuance": "メニューが豊富でまだ迷っているときに笑顔で伝える自然な一言。",
+      "casual": 1,
+      "alt": [
+        "Đợi em một chút nhé. (ちょっと待ってくださいね)",
+        "Gọi món nhé! (注文お願いします！)"
+      ]
+    },
+    {
+      "id": "vi-fdiner-01",
+      "scene": "diner",
+      "text": "Cho em một tô phở bò tái nạm nhé.",
+      "ja": "レア牛肉と煮込み牛肉のフォーを1杯ください。",
+      "textbook": "Xin cho tôi một bát phở bò tái nạm ạ.",
+      "pronunciationTip": "チョー エム モット トー フォー ボー タイ ナム ニェ（北部は tô の代わりに bát）",
+      "nuance": "tái（半生レア肉）＋nạm（柔らか煮込み肉）の組み合わせはフォー通の王道！鶏肉なら phở gà（フォー ガー）。",
+      "casual": 1,
+      "alt": [
+        "Cho em một phở gà không da nhé. (鶏皮なしの鶏フォーを1杯)",
+        "Cho em một tô phở đặc biệt. (全部乗せスペシャルフォーを1杯)"
+      ]
+    },
+    {
+      "id": "vi-fdiner-02",
+      "scene": "diner",
+      "text": "Cho em thêm một đĩa quẩy nhé.",
+      "ja": "揚げパン（クアイ）を1皿追加してください。",
+      "textbook": "Xin cho tôi gọi thêm một đĩa quẩy ạ.",
+      "pronunciationTip": "チョー エム テム モット ディア クアイ ニェ",
+      "nuance": "ハノイのフォー屋で絶対に試したいローカル流！サクサクの揚げパンをフォーのスープに浸して食べると絶品。",
+      "casual": 1,
+      "alt": [
+        "Cho em thêm một quả trứng chần nhé. (ポーチドエッグを追加で)",
+        "Cho em thêm nhiều thịt nhé. (お肉多めでお願いします)"
+      ]
+    },
+    {
+      "id": "vi-fdiner-03",
+      "scene": "diner",
+      "text": "Cho em một ổ bánh mì thập cẩm nhé.",
+      "ja": "ミックス（全部入り）のバインミーを1つください。",
+      "textbook": "Xin cho tôi một ổ bánh mì thập cẩm ạ.",
+      "pronunciationTip": "チョー エム モット オー バインミー タップ カム ニェ",
+      "nuance": "パテ・ハム・焼き豚・なます・ハーブが全部入った王道バインミー！焼き豚だけなら bánh mì thịt nướng。",
+      "casual": 1,
+      "alt": [
+        "Bánh mì ốp la nhé. (目玉焼きバインミーで)",
+        "Không ớt nhé. (唐辛子抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "vi-fdiner-04",
+      "scene": "diner",
+      "text": "Không hành nhé.",
+      "ja": "ネギ抜きでお願いします。",
+      "textbook": "Xin vui lòng không cho hành ạ.",
+      "pronunciationTip": "ホン ハン ニェ（hành＝ネギ）",
+      "nuance": "フォーには刻みネギやスライス玉ねぎがたっぷり入るので、苦手なときの必須表現。もやし抜きなら Không giá。",
+      "casual": 2,
+      "alt": [
+        "Ít hành thôi nhé. (ネギ少なめで)",
+        "Không bỏ giá nhé. (もやし抜きで)"
+      ]
+    },
+    {
+      "id": "vi-fdiner-05",
+      "scene": "diner",
+      "text": "Cho em một phần bún chả nhé.",
+      "ja": "ブンチャーを1人前お願いします。",
+      "textbook": "Xin cho tôi một suất bún chả ạ.",
+      "pronunciationTip": "チョー エム モット ファン ブン チャー ニェ",
+      "nuance": "炭火焼きの豚肉＆つくねを甘酸っぱいタレに浸し、米麺ブンとハーブをつけて食べるハノイ最強のランチ！",
+      "casual": 1,
+      "alt": [
+        "Cho em thêm hai cái nem rán nhé. (揚げ春巻きを2本追加で)",
+        "Cho em một phần cơm tấm sườn bì chả. (ホーチミン名物コムタム全部乗せで)"
+      ]
+    },
+    {
+      "id": "vi-fdiner-06",
+      "scene": "diner",
+      "text": "Cho em tô nhỏ thôi ạ.",
+      "ja": "小サイズ（少なめ）でお願いします。",
+      "textbook": "Xin cho tôi một bát cỡ nhỏ thôi ạ.",
+      "pronunciationTip": "チョー エム トー ニョー トイ ア（大サイズは tô lớn トー ロン）",
+      "nuance": "ベトナムは食べ歩きしたい料理が多すぎるので、フォーやブンを小サイズで頼んでハシゴするのが上級者。",
+      "casual": 1,
+      "alt": [
+        "Ít bánh phở thôi nhé. (麺少なめでお願いします)",
+        "Cho em tô đặc biệt nhé. (スペシャル大盛りで)"
+      ]
+    },
+    {
+      "id": "vi-fdiner-07",
+      "scene": "diner",
+      "text": "Cho em xin thêm chanh với ớt nhé.",
+      "ja": "ライムと唐辛子をもう少しもらえますか？",
+      "textbook": "Làm ơn cho tôi xin thêm chanh và ớt ạ.",
+      "pronunciationTip": "チョー エム シン テム チャン ヴォイ オット ニェ",
+      "nuance": "フォーの味変に欠かせないフレッシュライム（chanh）と生唐辛子（ớt）。ニンニク酢は giấm tỏi（ザム トイ）。",
+      "casual": 1,
+      "alt": [
+        "Cho em thêm rau sống nhé. (付け合わせの生野菜・ハーブをおかわりください)",
+        "Cho em xin nước mắm nhé. (ヌックマムをください)"
+      ]
+    },
+    {
+      "id": "vi-fdiner-08",
+      "scene": "diner",
+      "text": "Nước dùng nóng lắm, cẩn thận nhé!",
+      "ja": "スープすごく熱いから気をつけてね！",
+      "textbook": "Nước dùng rất nóng, hãy cẩn thận nhé.",
+      "pronunciationTip": "ヌオック ズン ノン ラム、カン タン ニェ！",
+      "nuance": "熱々のフォーやブンボーフエを友達と食べるときの自然な気遣いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Cẩn thận nóng đấy! (熱いから気をつけて！)",
+        "Thổi đi cho nguội. (フーフーして冷ましてね)"
+      ]
+    },
+    {
+      "id": "vi-fdiner-09",
+      "scene": "diner",
+      "text": "Cắt đôi giúp em được không ạ?",
+      "ja": "半分にカットしてもらえますか？",
+      "textbook": "Bạn có thể cắt đôi cái bánh mì giúp tôi không ạ?",
+      "pronunciationTip": "カット ドイ ズップ エム ドゥオック ホン ア？",
+      "nuance": "バインミーを友達と2人でシェアして食べ歩きしたいときに超便利な一言！屋台のおばちゃんが快く半分にしてくれる。",
+      "casual": 1,
+      "alt": [
+        "Cắt làm hai nhé. (2つに切ってください)",
+        "Để riêng nước sốt được không ạ? (ソース別添えにできますか？)"
+      ]
+    },
+    {
+      "id": "vi-fdiner-10",
+      "scene": "diner",
+      "text": "Cho em một ly nước mía nhé.",
+      "ja": "サトウキビジュースを1杯ください。",
+      "textbook": "Xin cho tôi một ly nước mía ạ.",
+      "pronunciationTip": "チョー エム モット リー ヌオック ミア ニェ",
+      "nuance": "バインミー屋やローカル食堂の隣によくある搾りたてサトウキビジュース。キンカン（tắc）入りで爽やか絶品！",
+      "casual": 1,
+      "alt": [
+        "Cho em một trái dừa tươi nhé. (フレッシュココナッツを1つ)",
+        "Cho em một ly sinh tố bơ. (アボカドスムージーを1杯)"
+      ]
+    },
+    {
+      "id": "vi-fstreet-01",
+      "scene": "street",
+      "text": "Cái này bao nhiêu tiền ạ?",
+      "ja": "これ、いくらですか？",
+      "textbook": "Món này giá bao nhiêu tiền ạ?",
+      "pronunciationTip": "カイ ナイ バオ ニエウ ティエン ア？",
+      "nuance": "屋台や市場で値段を聞く必須フレーズ。ベトナムドンは桁が大きいので、スマホ電卓を見せ合うのも安心。",
+      "casual": 1,
+      "alt": [
+        "Một phần bao nhiêu ạ? (1人前いくらですか？)",
+        "Tất cả bao nhiêu ạ? (全部でいくらですか？)"
+      ]
+    },
+    {
+      "id": "vi-fstreet-02",
+      "scene": "street",
+      "text": "Làm không cay nhé.",
+      "ja": "辛くしないで作ってください。",
+      "textbook": "Xin vui lòng làm không cay giúp tôi ạ.",
+      "pronunciationTip": "ラム ホン カイ ニェ（cay＝辛い）",
+      "nuance": "バインミーの刻み唐辛子やブンボーフエのラー油（sa tế）を抜きたいときの鉄板フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Cay ít thôi nhé. (ピリ辛くらいでお願いします)",
+        "Không bỏ ớt nhé. (唐辛子を入れないでください)"
+      ]
+    },
+    {
+      "id": "vi-fstreet-03",
+      "scene": "street",
+      "text": "Gói mang về giúp em nhé.",
+      "ja": "持ち帰り用に包んでください。",
+      "textbook": "Xin vui lòng gói mang về giúp tôi ạ.",
+      "pronunciationTip": "ゴイ マン ヴェー ズップ エム ニェ",
+      "nuance": "屋台のチェー（ベトナム風ぜんざい）や焼き鳥、おこわ（xôi）をホテルに持ち帰りたいときに大活躍。",
+      "casual": 1,
+      "alt": [
+        "Đem về nhé. (持ち帰りで・南部でよく使う)",
+        "Để nước dùng riêng nhé. (スープを別袋にしてください)"
+      ]
+    },
+    {
+      "id": "vi-fstreet-04",
+      "scene": "street",
+      "text": "Cho em thử một miếng được không ạ?",
+      "ja": "ひと口試食してもいいですか？",
+      "textbook": "Tôi có thể nếm thử một miếng được không ạ?",
+      "pronunciationTip": "チョー エム トゥ モット ミエン ドゥオック ホン ア？",
+      "nuance": "市場でドライフルーツや南国フルーツ、お菓子を買う前に味見をお願いできるフレンドリーな表現。",
+      "casual": 1,
+      "alt": [
+        "Cái này ngọt không ạ? (これは甘いですか？)",
+        "Cái này là gì ạ? (これは何ですか？)"
+      ]
+    },
+    {
+      "id": "vi-fstreet-05",
+      "scene": "street",
+      "text": "Cho em hai cái này nhé.",
+      "ja": "これを2つください。",
+      "textbook": "Xin cho tôi mua hai cái này ạ.",
+      "pronunciationTip": "チョー エム ハイ カイ ナイ ニェ",
+      "nuance": "指さしで何でも買える屋台最強フレーズ！1つなら một cái、3つなら ba cái。",
+      "casual": 1,
+      "alt": [
+        "Cho em một phần này nhé. (これを1人前ください)",
+        "Lấy cho em cái nóng nhé. (熱々のやつをください)"
+      ]
+    },
+    {
+      "id": "vi-fstreet-06",
+      "scene": "street",
+      "text": "Cho em một ly chè thập cẩm nhé.",
+      "ja": "ミックスチェー（ベトナム風ぜんざい）を1杯ください。",
+      "textbook": "Xin cho tôi một cốc chè thập cẩm ạ.",
+      "pronunciationTip": "チョー エム モット リー チェー タップ カム ニェ",
+      "nuance": "豆・ゼリー・タピオカ・ココナッツミルクがたっぷり入った屋台スイーツの定番！クラッシュアイスと一緒に食べる。",
+      "casual": 1,
+      "alt": [
+        "Cho em một chè bưởi nhé. (ザボン皮のチェーを1杯)",
+        "Ít đá thôi nhé. (氷少なめで)"
+      ]
+    },
+    {
+      "id": "vi-fstreet-07",
+      "scene": "street",
+      "text": "Có ghế trống không ạ?",
+      "ja": "空いている椅子はありますか？",
+      "textbook": "Quán còn ghế trống không ạ?",
+      "pronunciationTip": "コー ゲー チョン ホン ア？（ghế＝椅子）",
+      "nuance": "ベトナムの路上屋台は低いプラスチック椅子が名物！混んでいるときに聞くとお店の人がさっと椅子を出してくれる。",
+      "casual": 1,
+      "alt": [
+        "Ngồi đây được không ạ? (ここに座ってもいいですか？)",
+        "Cho em thêm một cái ghế nhé. (椅子をもう1脚ください)"
+      ]
+    },
+    {
+      "id": "vi-fstreet-08",
+      "scene": "street",
+      "text": "Nướng kỹ một chút nhé.",
+      "ja": "しっかりめに焼いてください。",
+      "textbook": "Xin vui lòng nướng chín kỹ một chút ạ.",
+      "pronunciationTip": "ヌオン キー モット チュット ニェ",
+      "nuance": "串焼き（thịt xiên nướng）や焼き貝、ベトナム風ピザ（bánh tráng nướng）を注文するときに安心な一言。",
+      "casual": 1,
+      "alt": [
+        "Cho em bánh tráng nướng nhé. (ベトナム風ライスペーパーピザを1つ)",
+        "Nướng giòn lên nhé. (カリカリに焼いてください)"
+      ]
+    },
+    {
+      "id": "vi-fstreet-09",
+      "scene": "street",
+      "text": "Gọt vỏ giúp em được không ạ?",
+      "ja": "皮をむいてもらえますか？",
+      "textbook": "Cô có thể gọt vỏ trái cây giúp tôi được không ạ?",
+      "pronunciationTip": "ゴット ヴォー ズップ エム ドゥオック ホン ア？",
+      "nuance": "市場でマンゴーやドラゴンフルーツ、ジャックフルーツを買うと手際よく皮をむいて袋詰めしてくれる。",
+      "casual": 1,
+      "alt": [
+        "Cắt sẵn giúp em nhé. (食べやすくカットしてください)",
+        "Cho em ít muối ớt nhé. (チリ塩を少しつけてください)"
+      ]
+    },
+    {
+      "id": "vi-fstreet-10",
+      "scene": "street",
+      "text": "Chờ lâu không ạ?",
+      "ja": "結構待ちますか？",
+      "textbook": "Tôi phải đợi có lâu không ạ?",
+      "pronunciationTip": "チョー ラウ ホン ア？",
+      "nuance": "行列のできる人気バインミー屋や屋台で、待ち時間の目安をさっと聞きたいときに便利。",
+      "casual": 1,
+      "alt": [
+        "Xong chưa ạ? (もうすぐできますか？)",
+        "Không sao, em đợi được ạ. (大丈夫です、待てますよ)"
+      ]
+    },
+    {
+      "id": "vi-fbar-01",
+      "scene": "bar",
+      "text": "Cho em hai cốc bia hơi nhé!",
+      "ja": "ビアホイ（生ビール）を2杯ください！",
+      "textbook": "Xin cho tôi hai cốc bia hơi ạ.",
+      "pronunciationTip": "チョー エム ハイ コック ビア ホイ ニェ！",
+      "nuance": "ハノイ名物の超激安・毎日仕込みの軽め生ビール！夕暮れの路上でプラスチック椅子に座って飲むのが最高。",
+      "casual": 2,
+      "alt": [
+        "Cho em hai chai bia Sài Gòn nhé. (サイゴンビールを2本ください)",
+        "Cho em một lon bia 333 nhé. (バーバーバービールを1缶ください)"
+      ]
+    },
+    {
+      "id": "vi-fbar-02",
+      "scene": "bar",
+      "text": "Một, hai, ba, dô!",
+      "ja": "1、2、3、乾杯！（モッ、ハイ、バー、ヨー！）",
+      "textbook": "Chúc sức khỏe!",
+      "pronunciationTip": "モッ、ハイ、バー、ヨー！（北部は dzô、南部は vô どちらもヨーに近い音）",
+      "nuance": "ベトナム全土で愛される超陽気な乾杯コール！これを一緒に叫べば現地の人と一瞬で仲良くなれる。",
+      "casual": 3,
+      "alt": [
+        "Trăm phần trăm! (100%！一気飲みだ！)",
+        "Chúc sức khỏe! (健康を祝して乾杯！)"
+      ]
+    },
+    {
+      "id": "vi-fbar-03",
+      "scene": "bar",
+      "text": "Cho em thêm đá nhé.",
+      "ja": "氷をもう少しください。",
+      "textbook": "Xin vui lòng cho tôi thêm đá ạ.",
+      "pronunciationTip": "チョー エム テム ダー ニェ",
+      "nuance": "ベトナムでもビールに大きな氷塊（đá cục）を入れて飲むのが王道！ぬるくならずにぐびぐび飲める。",
+      "casual": 1,
+      "alt": [
+        "Không cần đá nhé. (氷は要りません)",
+        "Cho em ly ướp lạnh nhé. (冷やしたグラスをください)"
+      ]
+    },
+    {
+      "id": "vi-fbar-04",
+      "scene": "bar",
+      "text": "Cho em một đĩa lạc luộc nhé.",
+      "ja": "茹でピーナッツを1皿ください。",
+      "textbook": "Xin cho tôi một đĩa đậu phộng luộc ạ.",
+      "pronunciationTip": "チョー エム モット ディア ラック ルオック ニェ（南部では lạc を đậu phộng と言う）",
+      "nuance": "ビアホイの定番おつまみ！塩茹でした落花生や発酵豚肉（nem chua）をつまみながら飲むのがローカル流。",
+      "casual": 1,
+      "alt": [
+        "Có đồ nhắm gì ngon không ạ? (美味しいおつまみはありますか？)",
+        "Cho em một đĩa nem chua nhé. (ネムチュアを1皿ください)"
+      ]
+    },
+    {
+      "id": "vi-fbar-05",
+      "scene": "bar",
+      "text": "Ở đây có bia thủ công không ạ?",
+      "ja": "ここにクラフトビールはありますか？",
+      "textbook": "Quán có phục vụ bia thủ công không ạ?",
+      "pronunciationTip": "オー デイ コー ビア トゥー コン ホン ア？（thủ công＝クラフト）",
+      "nuance": "ホーチミンやダナンはアジア有数のクラフトビール激戦区！パッションフルーツIPAなど南国フレーバーが人気。",
+      "casual": 1,
+      "alt": [
+        "Loại nào dễ uống nhất ạ? (一番飲みやすいのはどれですか？)",
+        "Cho em thử vị này được không ạ? (これを試飲してもいいですか？)"
+      ]
+    },
+    {
+      "id": "vi-fbar-06",
+      "scene": "bar",
+      "text": "Cho em thêm một ly nữa nhé.",
+      "ja": "もう1杯おかわりお願いします。",
+      "textbook": "Xin cho tôi gọi thêm một ly nữa ạ.",
+      "pronunciationTip": "チョー エム テム モット リー ヌア ニェ",
+      "nuance": "バーでもビアホイでもそのまま使える自然な「もう1杯！」。",
+      "casual": 1,
+      "alt": [
+        "Giống như cũ nhé. (さっきと同じのでお願いします)",
+        "Thêm hai chai nữa nhé! (もう2本追加で！)"
+      ]
+    },
+    {
+      "id": "vi-fbar-07",
+      "scene": "bar",
+      "text": "Pha giúp em ly cocktail nhẹ nhẹ nhé.",
+      "ja": "アルコール軽めのカクテルを作ってもらえますか？",
+      "textbook": "Bạn có thể pha cho tôi một ly cocktail nhẹ được không ạ?",
+      "pronunciationTip": "ファー ズップ エム リー コックテール ニェニェ ニェ（nhẹ＝軽い）",
+      "nuance": "隠れ家バーやルーフトップバーが多いホーチミン・ハノイでスマートに注文できる表現。",
+      "casual": 1,
+      "alt": [
+        "Có đồ uống không cồn không ạ? (ノンアルコールドリンクはありますか？)",
+        "Không ngọt quá nhé. (甘すぎないもので)"
+      ]
+    },
+    {
+      "id": "vi-fbar-08",
+      "scene": "bar",
+      "text": "Hôm nay em không uống bia đâu.",
+      "ja": "今日はお酒（ビール）は飲まないんです。",
+      "textbook": "Hôm nay tôi không uống đồ có cồn ạ.",
+      "pronunciationTip": "ホム ナイ エム ホン ウオン ビア ダウ",
+      "nuance": "ベトナムの飲み会は盛り上がって勧められがちなので、飲めない日に笑顔で柔らかく断る表現。",
+      "casual": 2,
+      "alt": [
+        "Em uống nước ngọt thôi ạ. (ソフトドリンクだけ飲みます)",
+        "Em tửu lượng yếu lắm! (私、お酒すごく弱いんです！)"
+      ]
+    },
+    {
+      "id": "vi-fbar-09",
+      "scene": "bar",
+      "text": "Quán mở tới mấy giờ ạ?",
+      "ja": "お店は何時まで開いていますか？",
+      "textbook": "Quán mở cửa đến mấy giờ ạ?",
+      "pronunciationTip": "クワン モー トイ メイ ゾー ア？",
+      "nuance": "夜カフェやルーフトップバー、ビアホイで閉店時間を確認したいときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Bếp đóng cửa lúc mấy giờ ạ? (キッチンのラストオーダーは何時ですか？)",
+        "Còn gọi đồ ăn được không ạ? (まだ食べ物は注文できますか？)"
+      ]
+    },
+    {
+      "id": "vi-fbar-10",
+      "scene": "bar",
+      "text": "Tí nữa tính tiền một thể nhé.",
+      "ja": "お会計はあとでまとめてお願いします。",
+      "textbook": "Lát nữa tôi sẽ thanh toán tất cả một lần ạ.",
+      "pronunciationTip": "ティー ヌア ティン ティエン モット テー ニェ",
+      "nuance": "バーやビアホイで1杯ずつではなく最後にまとめて払いたいときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Trả tiền luôn ạ. (今払います)",
+        "Ghi vào bàn này nhé. (このテーブルにつけておいてください)"
+      ]
+    },
+    {
+      "id": "vi-fdiet-01",
+      "scene": "dietary",
+      "text": "Không bỏ rau mùi nhé.",
+      "ja": "パクチーは入れないでください。",
+      "textbook": "Xin vui lòng không cho rau mùi ạ.",
+      "pronunciationTip": "ホン ボー ザウ ムイ ニェ（南部では rau mùi を ngò rí ゴー リー と言う）",
+      "nuance": "北部（ハノイ）は rau mùi、南部（ホーチミン）は ngò / ngò rí！両方覚えておくとベトナム縦断でも完璧。",
+      "casual": 1,
+      "alt": [
+        "Không bỏ ngò nhé. (パクチー抜きで・南部表現)",
+        "Không bỏ rau thơm nhé. (香草全般抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "vi-fdiet-02",
+      "scene": "dietary",
+      "text": "Em bị dị ứng tôm ạ.",
+      "ja": "私はエビアレルギーです。",
+      "textbook": "Tôi bị dị ứng với tôm ạ.",
+      "pronunciationTip": "エム ビー ジー ウン トム ア（dị ứng＝アレルギー、tôm＝エビ）",
+      "nuance": "生春巻きやスープの出汁にエビがよく使われるので、アレルギーがある場合は必ず先に伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Em bị dị ứng hải sản ạ. (シーフードアレルギーです)",
+        "Món này có tôm không ạ? (これにエビは入っていますか？)"
+      ]
+    },
+    {
+      "id": "vi-fdiet-03",
+      "scene": "dietary",
+      "text": "Em ăn chay ạ.",
+      "ja": "私はベジタリアン（精進料理）です。",
+      "textbook": "Tôi là người ăn chay ạ.",
+      "pronunciationTip": "エム アン チャイ ア（ăn chay＝ベジタリアン食を食べる）",
+      "nuance": "ベトナムは仏教文化で「Chay（チャイ）」の看板を掲げた絶品ベジタリアン食堂が街中にたくさんある！",
+      "casual": 1,
+      "alt": [
+        "Quán có món chay không ạ? (ベジタリアンメニューはありますか？)",
+        "Không thịt, không nước mắm nhé. (お肉もヌックマムも抜きで)"
+      ]
+    },
+    {
+      "id": "vi-fdiet-04",
+      "scene": "dietary",
+      "text": "Không bỏ mắm tôm nhé.",
+      "ja": "マムトム（発酵エビペースト）は抜きでお願いします。",
+      "textbook": "Xin vui lòng không dùng mắm tôm ạ.",
+      "pronunciationTip": "ホン ボー マム トム ニェ",
+      "nuance": "ブンダーウなどの紫色の強烈な発酵エビダレが苦手なときの救世主フレーズ。代わりにヌックマムに変えてもらえる。",
+      "casual": 1,
+      "alt": [
+        "Đổi sang nước mắm được không ạ? (ヌックマムに変えられますか？)",
+        "Cho em nước tương nhé. (醤油をください)"
+      ]
+    },
+    {
+      "id": "vi-fdiet-05",
+      "scene": "dietary",
+      "text": "Em bị dị ứng đậu phộng ạ.",
+      "ja": "ピーナッツアレルギーがあります。",
+      "textbook": "Tôi bị dị ứng với lạc / đậu phộng ạ.",
+      "pronunciationTip": "エム ビー ジー ウン ダウ フォン ア（北部では lạc ラック）",
+      "nuance": "フォーの混ぜ麺（phở trộn）やサラダ、ゴイクンの味噌ダレにピーナッツが乗ることが多いので重要。",
+      "casual": 1,
+      "alt": [
+        "Không rắc đậu phộng lên nhé. (ピーナッツを上にかけないでください)",
+        "Món này có lạc không ạ? (これにピーナッツは入っていますか？)"
+      ]
+    },
+    {
+      "id": "vi-fdiet-06",
+      "scene": "dietary",
+      "text": "Không bỏ bột ngọt nhé.",
+      "ja": "化学調味料（MSG）は入れないでください。",
+      "textbook": "Xin vui lòng không cho bột ngọt / mì chính ạ.",
+      "pronunciationTip": "ホン ボー ボット ゴット ニェ（北部では mì chính ミー チン）",
+      "nuance": "ローカル食堂ではスープにうま味調味料を入れることが多いので、控えたいときにそのまま通じる。",
+      "casual": 1,
+      "alt": [
+        "Không mì chính nhé. (MSG抜きで・北部表現)",
+        "Làm nhạt một chút nhé. (薄味で作ってください)"
+      ]
+    },
+    {
+      "id": "vi-fdiet-07",
+      "scene": "dietary",
+      "text": "Em không ăn được thịt heo ạ.",
+      "ja": "豚肉は食べられません。",
+      "textbook": "Tôi không ăn được thịt lợn / thịt heo ạ.",
+      "pronunciationTip": "エム ホン アン ドゥオック ティット ヘオ ア（北部は thịt lợn、牛肉は thịt bò）",
+      "nuance": "食べられないお肉を明確に伝える表現。鶏肉（thịt gà）や豆腐（đậu phụ）への変更相談にも繋げやすい。",
+      "casual": 1,
+      "alt": [
+        "Đổi sang thịt gà được không ạ? (鶏肉に変えられますか？)",
+        "Không bỏ pate nhé. (パテは入れないでください・バインミー用)"
+      ]
+    },
+    {
+      "id": "vi-fdiet-08",
+      "scene": "dietary",
+      "text": "Món này có chứa sữa không ạ?",
+      "ja": "これに乳製品は含まれていますか？",
+      "textbook": "Món này có thành phần từ sữa không ạ?",
+      "pronunciationTip": "モン ナイ コー チュア スア ホン ア？",
+      "nuance": "ベトナムのドリンクやパンには練乳やバターが使われやすいので、乳製品アレルギーの人が確認するときに便利。",
+      "casual": 1,
+      "alt": [
+        "Em bị dị ứng sữa ạ. (乳製品アレルギーです)",
+        "Không bỏ bơ nhé. (バター・マーガリン抜きで)"
+      ]
+    },
+    {
+      "id": "vi-fdiet-09",
+      "scene": "dietary",
+      "text": "Món này có gluten không ạ?",
+      "ja": "これにグルテン（小麦）は入っていますか？",
+      "textbook": "Món này có chứa gluten hay bột mì không ạ?",
+      "pronunciationTip": "モン ナイ コー グルーテン ホン ア？",
+      "nuance": "フォーや生春巻きは米粉製でグルテンフリーにしやすいので、醤油や揚げ衣の確認に使える。",
+      "casual": 1,
+      "alt": [
+        "Cái này làm từ bột gạo đúng không ạ? (これは米粉で作られていますよね？)",
+        "Em không ăn được bột mì ạ. (小麦粉が食べられません)"
+      ]
+    },
+    {
+      "id": "vi-fdiet-10",
+      "scene": "dietary",
+      "text": "Để nước sốt riêng giúp em nhé.",
+      "ja": "ソース（タレ）は別添えにしてもらえますか？",
+      "textbook": "Xin vui lòng để nước sốt riêng ra chén giúp tôi ạ.",
+      "pronunciationTip": "デー ヌオック ソット リエン ズップ エム ニェ",
+      "nuance": "チリソースやマヨネーズ、ヌックマムダレを自分のペースで少しずつ付けたいときのスマートなお願い。",
+      "casual": 1,
+      "alt": [
+        "Đừng rưới nước mắm lên nhé. (ヌックマムを上からかけないでください)",
+        "Ít sốt thôi nhé. (ソース少なめで)"
+      ]
+    },
+    {
+      "id": "vi-ftaste-01",
+      "scene": "taste",
+      "text": "Ngon quá!",
+      "ja": "めっちゃ美味しい！",
+      "textbook": "Món ăn này rất ngon ạ!",
+      "pronunciationTip": "ンゴン クワー！（ngは喉の奥から鼻にかける「ンガ」の音）",
+      "nuance": "ベトナムで一番喜ばれる魔法のフレーズ！屋台のおばちゃんに笑顔で言うと、お肉を少し増やしてくれることも。",
+      "casual": 2,
+      "alt": [
+        "Ngon tuyệt vời! (絶品！素晴らしい！)",
+        "Ngon lắm luôn! (ほんっとうに美味しい！)"
+      ]
+    },
+    {
+      "id": "vi-ftaste-02",
+      "scene": "taste",
+      "text": "Nước dùng đậm đà quá!",
+      "ja": "スープに深みとコクがあって最高！",
+      "textbook": "Nước dùng có hương vị rất đậm đà ạ.",
+      "pronunciationTip": "ヌオック ズン ダム ダー クワー！（đậm đà＝濃厚・奥深い）",
+      "nuance": "牛骨や香辛料をじっくり煮込んだフォーやブンボーフエのスープを褒める最高のひと言。",
+      "casual": 2,
+      "alt": [
+        "Nước phở thanh và ngọt quá! (フォーのスープが澄んでいて自然な甘み！)",
+        "Nước dùng thơm quá! (スープの香りが最高！)"
+      ]
+    },
+    {
+      "id": "vi-ftaste-03",
+      "scene": "taste",
+      "text": "Giòn rụm luôn!",
+      "ja": "パリッパリ（サックサク）！",
+      "textbook": "Rất giòn ạ!",
+      "pronunciationTip": "ゾン ルム ルオン！（北部は ゾン、南部は ヨン に近く聞こえる）",
+      "nuance": "焼きたてのバインミーの皮、揚げ春巻き（nem rán）、バインセオの食感を伝えるネイティブ表現。",
+      "casual": 3,
+      "alt": [
+        "Vỏ bánh mì giòn quá! (バインミーのパンがサクサク！)",
+        "Ngoài giòn trong mềm! (外はカリッと中はふわっと！)"
+      ]
+    },
+    {
+      "id": "vi-ftaste-04",
+      "scene": "taste",
+      "text": "Vừa miệng lắm ạ.",
+      "ja": "ちょうどいい味付けです！",
+      "textbook": "Món ăn được nêm nếm rất vừa miệng ạ.",
+      "pronunciationTip": "ヴア ミエン ラム ア（vừa miệng＝口にちょうど合う）",
+      "nuance": "濃すぎず薄すぎず、絶妙な味加減を褒める上品でネイティブらしい表現。",
+      "casual": 1,
+      "alt": [
+        "Vừa ăn lắm! (ちょうどよくて美味しい！)",
+        "Ngọt vừa phải, không bị ngấy. (甘さ控えめでくどくない！)"
+      ]
+    },
+    {
+      "id": "vi-ftaste-05",
+      "scene": "taste",
+      "text": "Thơm quá trời luôn!",
+      "ja": "めっちゃいい香り！",
+      "textbook": "Món này có mùi rất thơm ạ.",
+      "pronunciationTip": "トム クワー チョイ ルオン！（quá trời＝めちゃくちゃ・南部寄り）",
+      "nuance": "炭火焼きのブンチャーや、淹れたてのベトナムコーヒー、フレッシュハーブの香りに思わず出る感嘆表現。",
+      "casual": 3,
+      "alt": [
+        "Cà phê thơm quá! (コーヒーのいい香り！)",
+        "Thơm mùi sả quá! (レモングラスの香りが最高！)"
+      ]
+    },
+    {
+      "id": "vi-ftaste-06",
+      "scene": "taste",
+      "text": "Thanh mát quá!",
+      "ja": "さっぱりして爽やか！",
+      "textbook": "Món này có vị thanh mát rất dễ ăn ạ.",
+      "pronunciationTip": "タン マット クワー！",
+      "nuance": "生春巻き（gỏi cuốn）やフルーツチェー、サトウキビジュースなど、暑い日にスッと入る爽やかな美味しさにぴったり。",
+      "casual": 2,
+      "alt": [
+        "Ăn không bị ngán chút nào! (全然くどくなくていくらでも食べられる！)",
+        "Mát lạnh, đã quá! (キンキンに冷えてて最高！)"
+      ]
+    },
+    {
+      "id": "vi-ftaste-07",
+      "scene": "taste",
+      "text": "Thịt mềm tan trong miệng luôn!",
+      "ja": "お肉が柔らかくて口の中でとろける！",
+      "textbook": "Thịt rất mềm, như tan trong miệng ạ.",
+      "pronunciationTip": "ティット メム タン チョン ミエン ルオン！",
+      "nuance": "ベトナム風ビーフシチュー（bò kho）や角煮（thịt kho tàu）を食べたときの絶賛フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Thịt mềm quá! (お肉がすごく柔らかい！)",
+        "Hải sản tươi quá! (シーフードが超新鮮！)"
+      ]
+    },
+    {
+      "id": "vi-ftaste-08",
+      "scene": "taste",
+      "text": "Béo ngậy mà không ngán!",
+      "ja": "濃厚でクリーミーなのにくどくない！",
+      "textbook": "Có vị béo thơm nhưng không hề bị ngấy ạ.",
+      "pronunciationTip": "ベオ ゲイ マー ホン ンガン！",
+      "nuance": "エッグコーヒーやアボカドスムージー、ココナッツミルク入りのチェーを褒めるときにドンピシャの表現。",
+      "casual": 2,
+      "alt": [
+        "Béo thơm quá! (クリーミーでいい香り！)",
+        "Vị rất hài hòa. (味のバランスがすごくいい)"
+      ]
+    },
+    {
+      "id": "vi-ftaste-09",
+      "scene": "taste",
+      "text": "Ăn một lần là ghiền luôn!",
+      "ja": "一度食べたら病みつきになる！",
+      "textbook": "Món này ngon đến mức ăn một lần là nhớ mãi ạ.",
+      "pronunciationTip": "アン モット ラン ラー ギエン ルオン！（ghiền＝ハマる・病みつき）",
+      "nuance": "ホーチミンやハノイの絶品ローカル飯にハマったときのリアルな食レポ表現。",
+      "casual": 3,
+      "alt": [
+        "Ngon khó cưỡng! (抗えない美味しさ！)",
+        "Chắc chắn sẽ quay lại! (絶対また来ます！)"
+      ]
+    },
+    {
+      "id": "vi-ftaste-10",
+      "scene": "taste",
+      "text": "No quá trời luôn, cảm ơn nhiều nhé!",
+      "ja": "もうお腹パンパン！本当にありがとう！",
+      "textbook": "Tôi đã rất no rồi, cảm ơn rất nhiều ạ.",
+      "pronunciationTip": "ノー クワー チョイ ルオン、カム オン ニエウ ニェ！",
+      "nuance": "たっぷり食べて大満足のときに使える親しみやすい締めの一言。",
+      "casual": 2,
+      "alt": [
+        "No căng bụng rồi! (お腹がはち切れそう！)",
+        "Bữa ăn hôm nay tuyệt lắm! (今日の食事、最高でした！)"
+      ]
+    },
+    {
+      "id": "vi-fcheck-01",
+      "scene": "checkout",
+      "text": "Em ơi, tính tiền nhé!",
+      "ja": "すみません、お会計お願いします！",
+      "textbook": "Xin vui lòng cho tôi thanh toán ạ.",
+      "pronunciationTip": "エム オイ、ティン ティエン ニェ！（年上の店員さんなら Anh ơi / Chị ơi）",
+      "nuance": "ベトナム全土の食堂・カフェ・ビアホイで使える超定番のお会計コール！",
+      "casual": 2,
+      "alt": [
+        "Cho em xin hóa đơn ạ. (伝票・お会計をお願いします・丁寧)",
+        "Tính tiền giúp em nhé! (お会計お願いします！)"
+      ]
+    },
+    {
+      "id": "vi-fcheck-02",
+      "scene": "checkout",
+      "text": "Ở đây có quẹt thẻ được không ạ?",
+      "ja": "ここではクレジットカードは使えますか？",
+      "textbook": "Quán có chấp nhận thanh toán bằng thẻ tín dụng không ạ?",
+      "pronunciationTip": "オー デイ コー クエット テー ドゥオック ホン ア？（quẹt thẻ＝カードを切る）",
+      "nuance": "ローカル食堂や屋台は現金またはベトナム銀行QRが多いので、カードを使いたいときは先に確認すると安心。",
+      "casual": 1,
+      "alt": [
+        "Có thanh toán bằng thẻ không ạ? (カード払いはできますか？)",
+        "Em trả tiền mặt ạ. (現金で払います)"
+      ]
+    },
+    {
+      "id": "vi-fcheck-03",
+      "scene": "checkout",
+      "text": "Tách hóa đơn được không ạ?",
+      "ja": "別会計にできますか？",
+      "textbook": "Chúng tôi có thể thanh toán riêng được không ạ?",
+      "pronunciationTip": "タック ホア ドン ドゥオック ホン ア？",
+      "nuance": "友達と別々に精算したいときの表現。割り勘するなら chia đôi（2人で割る）や chia đều（均等に割る）。",
+      "casual": 1,
+      "alt": [
+        "Tính chung luôn nhé. (まとめて一緒に精算してください)",
+        "Mình chia đều nhé. (みんなで割り勘しようね)"
+      ]
+    },
+    {
+      "id": "vi-fcheck-04",
+      "scene": "checkout",
+      "text": "Gói phần còn lại mang về giúp em nhé.",
+      "ja": "残った分を持ち帰り用に包んでもらえますか？",
+      "textbook": "Làm ơn gói phần thức ăn còn thừa mang về giúp tôi ạ.",
+      "pronunciationTip": "ゴイ ファン コン ライ マン ヴェー ズップ エム ニェ",
+      "nuance": "ベトナムでも食べ残しの持ち帰りはごく自然。プラスチック容器や袋に手際よく詰めてくれる。",
+      "casual": 1,
+      "alt": [
+        "Cho em xin cái hộp mang về nhé. (持ち帰り用の箱をもらえますか？)",
+        "Gói cái này giúp em với. (これを包んでください)"
+      ]
+    },
+    {
+      "id": "vi-fcheck-05",
+      "scene": "checkout",
+      "text": "Không cần thối lại đâu ạ.",
+      "ja": "お釣りは結構です（取っておいてください）。",
+      "textbook": "Không cần trả lại tiền thừa đâu ạ.",
+      "pronunciationTip": "ホン カン トイ ライ ダウ ア（北部では thối を trả lại と言う）",
+      "nuance": "ベトナムはチップ不要だが、親切なサービスに感謝して端数のお釣りを渡したいときにスマート。",
+      "casual": 1,
+      "alt": [
+        "Gửi bạn tiền tip nhé. (これチップです、どうぞ)",
+        "Giá này đã bao gồm VAT chưa ạ? (この価格は税金込みですか？)"
+      ]
+    },
+    {
+      "id": "vi-fcheck-06",
+      "scene": "checkout",
+      "text": "Kiểm tra lại hóa đơn giúp em nhé.",
+      "ja": "伝票をもう一度確認してもらえますか？",
+      "textbook": "Xin vui lòng kiểm tra lại hóa đơn giúp tôi ạ.",
+      "pronunciationTip": "キエム チャー ライ ホア ドン ズップ エム ニェ",
+      "nuance": "おしぼり代や頼んでいないドリンクが入っていたときに、落ち着いて丁寧に確認をお願いする表現。",
+      "casual": 1,
+      "alt": [
+        "Món này em không gọi ạ. (この料理は注文していません)",
+        "Hình như tính nhầm rồi ạ. (ちょっと計算が違うみたいです)"
+      ]
+    },
+    {
+      "id": "vi-fcheck-07",
+      "scene": "checkout",
+      "text": "Em có tiền lẻ không?",
+      "ja": "細かいお金（お釣り）はありますか？",
+      "textbook": "Bạn có tiền lẻ để đổi không ạ?",
+      "pronunciationTip": "エム コー ティエン レー ホン？（tiền lẻ＝細かいお札）",
+      "nuance": "ベトナムで50万ドン札などの高額紙幣を出すと屋台ではお釣りがないことも多いので、確認に使える。",
+      "casual": 2,
+      "alt": [
+        "Em chỉ có tờ 500 nghìn thôi ạ. (50万ドン札しかないんです)",
+        "Cho em xin hóa đơn nhé. (レシートをいただけますか？)"
+      ]
+    },
+    {
+      "id": "vi-fcheck-08",
+      "scene": "checkout",
+      "text": "Hôm nay để anh mời nhé!",
+      "ja": "今日は僕のおごりだよ！",
+      "textbook": "Hôm nay hãy để tôi mời bữa này nhé.",
+      "pronunciationTip": "ホム ナイ デー アン モイ ニェ！（女性なら chị / em に）",
+      "nuance": "ベトナムでは「mời（招待する・おごる）」という言葉がとても温かい響きを持つ。",
+      "casual": 2,
+      "alt": [
+        "Để em trả cho! (私が払うよ！)",
+        "Cảm ơn anh đã mời nhé! (ごちそうさまです！)"
+      ]
+    },
+    {
+      "id": "vi-fcheck-09",
+      "scene": "checkout",
+      "text": "Cảm ơn nhiều ạ, đồ ăn ngon lắm!",
+      "ja": "ありがとうございました！料理すごく美味しかったです！",
+      "textbook": "Cảm ơn rất nhiều, các món ăn đều rất ngon ạ.",
+      "pronunciationTip": "カム オン ニエウ ア、ドー アン ンゴン ラム！",
+      "nuance": "お店を出るときにこれを言うと、店員さんや屋台の店主が最高の笑顔で送り出してくれる。",
+      "casual": 1,
+      "alt": [
+        "Cảm ơn cô/chú, ngon lắm ạ! (おばちゃん/おじちゃんありがとう、美味しかったよ！)",
+        "Chúc quán đông khách nhé! (お店が繁盛しますように！)"
+      ]
+    },
+    {
+      "id": "vi-fcheck-10",
+      "scene": "checkout",
+      "text": "Lần sau em sẽ quay lại nhé!",
+      "ja": "また今度来ますね！",
+      "textbook": "Lần tới tôi nhất định sẽ quay lại quán ạ.",
+      "pronunciationTip": "ラン サウ エム セー クワイ ライ ニェ！",
+      "nuance": "お気に入りのカフェやフォー屋を見つけたときの温かい別れ際フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Hẹn gặp lại nhé! (またね！)",
+        "Tạm biệt nhé! (さようなら！)"
+      ]
+    }
+  ]
+}

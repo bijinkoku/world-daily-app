@@ -1,0 +1,1183 @@
+{
+  "series": "travel",
+  "scenes": [
+    {
+      "id": "airport",
+      "title": "空港・入国・乗継",
+      "icon": "✈️",
+      "color": "#0ea5e9",
+      "desc": "チェックイン・入国審査・乗継・荷物トラブルまで空港で即役立つインドネシア語"
+    },
+    {
+      "id": "transit",
+      "title": "移動・タクシー・道案内",
+      "icon": "🚆",
+      "color": "#3b82f6",
+      "desc": "タクシー・Grab・Gojek・電車・道案内をスムーズにこなす移動フレーズ"
+    },
+    {
+      "id": "hotel",
+      "title": "ホテル・チェックイン・要望",
+      "icon": "🏨",
+      "color": "#8b5cf6",
+      "desc": "チェックインや荷物預け、部屋の設備トラブル対応まで頼れる表現"
+    },
+    {
+      "id": "dining",
+      "title": "食事・アレルギー・細かい注文",
+      "icon": "🍽️",
+      "color": "#f59e0b",
+      "desc": "席の案内・アレルギー伝達・辛さ調整などワルンやレストランで役立つ表現"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物・免税・交換",
+      "icon": "🛍️",
+      "color": "#ec4899",
+      "desc": "試着・サイズ確認・免税手続き・返品交換まで安心のショッピング表現"
+    },
+    {
+      "id": "sightseeing",
+      "title": "観光・チケット・予約",
+      "icon": "📸",
+      "color": "#10b981",
+      "desc": "チケット購入・待ち時間・営業時間・写真撮影など観光地で使える定番"
+    },
+    {
+      "id": "medical",
+      "title": "体調不良・薬局・病院",
+      "icon": "🏥",
+      "color": "#14b8a6",
+      "desc": "症状の伝え方・薬局での相談・受診と保険まで体調不良時のサバイバル表現"
+    },
+    {
+      "id": "emergency",
+      "title": "紛失・盗難・緊急トラブル",
+      "icon": "🚨",
+      "color": "#ef4444",
+      "desc": "盗難・紛失・決済エラー・緊急通報など万が一のときに命を守るフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "id-tr-01",
+      "scene": "airport",
+      "text": "Saya mau check-in.",
+      "ja": "チェックインをお願いします",
+      "textbook": "Saya ingin melakukan proses lapor diri.",
+      "pronunciationTip": "サヤ マウ チェックイン（ローマ字読みでOK）",
+      "nuance": "ジャカルタやバリ島デンパサール空港のカウンターでパスポートを出しながら言う定番表現。",
+      "casual": 1,
+      "alt": [
+        "Mau check-in untuk penerbangan ke Tokyo. (東京便のチェックインです)",
+        "Konter check-in di mana ya? (チェックインカウンターはどこですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-02",
+      "scene": "airport",
+      "text": "Kalau bisa, kursi dekat jendela ya.",
+      "ja": "できれば窓側の席でお願いします",
+      "textbook": "Apabila memungkinkan, saya memohon kursi di dekat jendela.",
+      "pronunciationTip": "カラウ ビサ、クルシ ドゥカット ジュンデラ ヤ",
+      "nuance": "Kalau bisa（もし可能なら）を添えるととても柔らかい印象に。通路側なら kursi dekat lorong。",
+      "casual": 1,
+      "alt": [
+        "Bisa minta kursi dekat jendela? (窓側の席をお願いできますか？)",
+        "Kursi dekat lorong saja ya. (通路側の席でお願いします)"
+      ]
+    },
+    {
+      "id": "id-tr-03",
+      "scene": "airport",
+      "text": "Saya datang untuk liburan.",
+      "ja": "観光（休暇）で来ました",
+      "textbook": "Tujuan kedatangan saya adalah untuk berwisata.",
+      "pronunciationTip": "サヤ ダタン ウントゥック リブラン",
+      "nuance": "入国審査で滞在目的を聞かれたときの即答フレーズ。仕事なら untuk kerja / bisnis に変えよう。",
+      "casual": 1,
+      "alt": [
+        "Cuma liburan saja. (ただの観光です)",
+        "Untuk urusan bisnis. (ビジネスの用事です)"
+      ]
+    },
+    {
+      "id": "id-tr-04",
+      "scene": "airport",
+      "text": "Saya tinggal lima hari.",
+      "ja": "5日間滞在します",
+      "textbook": "Saya akan tinggal di Indonesia selama lima hari.",
+      "pronunciationTip": "サヤ ティンガル リマ ハリ",
+      "nuance": "入国審査で滞在期間を答える定番。3日なら tiga hari、1週間なら satu minggu に差し替えて使える。",
+      "casual": 1,
+      "alt": [
+        "Sekitar satu minggu. (1週間くらいです)",
+        "Cuma lima hari saja. (5日間だけです)"
+      ]
+    },
+    {
+      "id": "id-tr-05",
+      "scene": "airport",
+      "text": "Pengambilan bagasi di mana ya?",
+      "ja": "手荷物受取所はどこですか？",
+      "textbook": "Di manakah lokasi pengambilan bagasi tercatat?",
+      "pronunciationTip": "プンアンビラン バガシ ディ マナ ヤ？（語尾のyaで柔らかく）",
+      "nuance": "到着後に預け荷物を受け取る場所を聞く定番。bagasi（バガシ）が「荷物」。",
+      "casual": 1,
+      "alt": [
+        "Ambil bagasi di mana ya? (荷物はどこで受け取りますか？)",
+        "Arah ke pengambilan bagasi ke mana? (手荷物受取所はどちらですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-06",
+      "scene": "airport",
+      "text": "Penerbangan saya di gate berapa ya?",
+      "ja": "私の便は何番ゲートですか？",
+      "textbook": "Dari gerbang keberangkatan nomor berapakah penerbangan saya?",
+      "pronunciationTip": "プヌルバンガン サヤ ディ ゲイト ブラパ ヤ？",
+      "nuance": "搭乗券を見せながらスタッフにパッと確認できる表現。空港では gate がそのまま通じる。",
+      "casual": 1,
+      "alt": [
+        "Gate 12 di mana ya? (12番ゲートはどこですか？)",
+        "Pesawat ini naik dari pintu mana? (この飛行機はどの搭乗口ですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-07",
+      "scene": "airport",
+      "text": "Saya ada penerbangan lanjutan.",
+      "ja": "乗り継ぎ便があります",
+      "textbook": "Saya harus melanjutkan perjalanan dengan penerbangan transit.",
+      "pronunciationTip": "サヤ アダ プヌルバンガン ランジュタン",
+      "nuance": "ジャカルタからバリ島やジョグジャカルタへ乗り継ぐとき、スタッフに事情を伝える必須表現。",
+      "casual": 1,
+      "alt": [
+        "Saya mau transit ke Bali. (バリへ乗り継ぎです)",
+        "Jalur transit ke mana ya? (乗り継ぎルートはどちらですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-08",
+      "scene": "airport",
+      "text": "Pesawat saya delay.",
+      "ja": "飛行機が遅延しました",
+      "textbook": "Penerbangan saya mengalami penundaan.",
+      "pronunciationTip": "プサワット サヤ ディレイ（口語ではdelayが一般的）",
+      "nuance": "送迎ドライバーやホテルに遅れる理由を伝える定番。欠航なら dibatalkan（ディバタルカン）。",
+      "casual": 1,
+      "alt": [
+        "Penerbangan saya ditunda. (便が延期・遅延されました)",
+        "Pesawat saya dibatalkan. (飛行機が欠航になりました)"
+      ]
+    },
+    {
+      "id": "id-tr-09",
+      "scene": "airport",
+      "text": "Koper saya belum keluar.",
+      "ja": "スーツケースが出てきませんでした",
+      "textbook": "Bagasi saya tidak muncul di ban berjalan.",
+      "pronunciationTip": "コプル サヤ ブルム クルアル",
+      "nuance": "ターンテーブルで荷物が見つからないとき、手荷物カウンターでそのまま伝えられる自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Saya tidak menemukan bagasi saya. (荷物が見当たりません)",
+        "Koper saya hilang. (スーツケースがなくなりました)"
+      ]
+    },
+    {
+      "id": "id-tr-10",
+      "scene": "airport",
+      "text": "Di sini ada Wi-Fi gratis?",
+      "ja": "ここに無料Wi-Fiはありますか？",
+      "textbook": "Apakah tersedia layanan Wi-Fi gratis di area ini?",
+      "pronunciationTip": "ディ シニ アダ ワイファイ グラティス？",
+      "nuance": "到着直後にGrabやGojekを呼ぶため通信を確保したいときの一言。カフェでもそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Ada Wi-Fi gratis di sini? (無料Wi-Fiありますか？)",
+        "Cara sambung ke Wi-Fi bagaimana ya? (Wi-Fiの繋ぎ方はどうしますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-11",
+      "scene": "transit",
+      "text": "Tolong antar ke alamat ini ya.",
+      "ja": "この住所までお願いします",
+      "textbook": "Mohon antarkan saya menuju alamat ini.",
+      "pronunciationTip": "トロン アンタル ク アラマット イニ ヤ",
+      "nuance": "タクシーやGojekに乗ったあと、スマホの地図画面を見せながら伝える最強の一言。",
+      "casual": 1,
+      "alt": [
+        "Ke hotel ini ya, Pak. (このホテルまでお願いします、運転手さん)",
+        "Bisa antar saya ke sini? (ここへ連れて行ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-12",
+      "scene": "transit",
+      "text": "Turun di sini saja, ya.",
+      "ja": "ここで降ろしてもらえますか？",
+      "textbook": "Tolong hentikan kendaraan di sini agar saya dapat turun.",
+      "pronunciationTip": "トゥルン ディ シニ サジャ、ヤ",
+      "nuance": "タクシーやGrabで「ここで大丈夫です！」と降車場所を伝えるネイティブ定番表現。",
+      "casual": 1,
+      "alt": [
+        "Stop di sini ya, Pak! (ここで停めてください！)",
+        "Di depan sini saja, makasih. (この前あたりで大丈夫です、ありがとう)"
+      ]
+    },
+    {
+      "id": "id-tr-13",
+      "scene": "transit",
+      "text": "Kereta ini ke pusat kota?",
+      "ja": "この電車は中心街に行きますか？",
+      "textbook": "Apakah kereta api ini menuju ke pusat kota?",
+      "pronunciationTip": "クレタ イニ ク プサット コタ？",
+      "nuance": "ジャカルタのMRTや空港鉄道、TransJakartaバスに乗る前の確認に必須。バスなら Bus ini に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Bus ini lewat pusat kota? (このバスは中心街を通りますか？)",
+        "Kereta ini arah ke bandara? (この電車は空港行きですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-14",
+      "scene": "transit",
+      "text": "Saya harus naik jalur yang mana ya?",
+      "ja": "どの路線に乗ればいいですか？",
+      "textbook": "Jalur kereta manakah yang harus saya gunakan?",
+      "pronunciationTip": "サヤ ハルス ナイック ジャルル ヤン マナ ヤ？",
+      "nuance": "駅員さんや現地の人に乗るべき路線・ホームを聞くときにパッと通じる表現。",
+      "casual": 1,
+      "alt": [
+        "Naik bus nomor berapa ya? (何番のバスに乗ればいいですか？)",
+        "Peron nomor berapa ya? (何番ホームですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-15",
+      "scene": "transit",
+      "text": "Transit di stasiun mana ya?",
+      "ja": "どこで乗り換えますか？",
+      "textbook": "Di stasiun manakah saya harus berganti kereta?",
+      "pronunciationTip": "トランシット ディ スタシウン マナ ヤ？",
+      "nuance": "電車やバスの乗り換え駅を確認するシンプルな一言。ganti bus（バス乗り換え）もよく使う。",
+      "casual": 1,
+      "alt": [
+        "Ganti kereta di mana ya? (どこで電車を乗り換えますか？)",
+        "Perlu transit tidak? (乗り換えは必要ですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-16",
+      "scene": "transit",
+      "text": "Benar turun di sini?",
+      "ja": "ここで降りて合っていますか？",
+      "textbook": "Apakah ini pemberhentian yang tepat untuk turun?",
+      "pronunciationTip": "ブナル トゥルン ディ シニ？",
+      "nuance": "バスや電車を降りる直前に運転手や隣の乗客へ「ここで合ってる？」と確認する実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Sudah sampai ya? (もう着きましたか？)",
+        "Halte berikutnya ya? (次の停留所ですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-17",
+      "scene": "transit",
+      "text": "Dari sini bisa jalan kaki?",
+      "ja": "ここから歩いて行けますか？",
+      "textbook": "Apakah tempat tersebut dapat dijangkau dengan berjalan kaki dari sini?",
+      "pronunciationTip": "ダリ シニ ビサ ジャラン カキ？",
+      "nuance": "暑い日や道が狭いウブドなどで、歩いて行ける距離か判断したいときの便利な質問。",
+      "casual": 2,
+      "alt": [
+        "Jauh tidak kalau jalan kaki? (歩くと遠いですか？)",
+        "Jalan kaki kira-kira berapa menit? (歩いて何分くらいですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-18",
+      "scene": "transit",
+      "text": "Boleh tunjukkan arahnya ke mana?",
+      "ja": "どちらの方向か教えてもらえますか？",
+      "textbook": "Dapatkah Anda menunjukkan arah yang benar menuju lokasi ini?",
+      "pronunciationTip": "ボレー トゥンジュッカン アラニャ ク マナ？",
+      "nuance": "スマホの地図で方向がわからなくなったとき、指さしで教えてもらえる丁寧な一言。",
+      "casual": 1,
+      "alt": [
+        "Arahnya ke sebelah mana ya? (どちら側ですか？)",
+        "Jalan ke sini benar tidak? (こっちの道で合っていますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-19",
+      "scene": "transit",
+      "text": "Busnya datang setiap berapa menit?",
+      "ja": "バスはどれくらいの間隔で来ますか？",
+      "textbook": "Berapa interval waktu kedatangan bus tersebut?",
+      "pronunciationTip": "ブスニャ ダタン スティアップ ブラパ ムニット？",
+      "nuance": "バス停や駅で次の便まであと何分くらい待つのか目安を知るための実用質問。",
+      "casual": 1,
+      "alt": [
+        "Bus berikutnya jam berapa? (次のバスは何時ですか？)",
+        "Nunggunya lama tidak? (待ち時間は長いですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-20",
+      "scene": "transit",
+      "text": "Harus beli tiket dulu?",
+      "ja": "先に切符を買う必要がありますか？",
+      "textbook": "Apakah saya wajib membeli tiket sebelum naik?",
+      "pronunciationTip": "ハルス ブリ ティケット ドゥル？",
+      "nuance": "ICカードや切符を事前に買うのか、車内で払えるのか迷ったときに確認できる一言。",
+      "casual": 1,
+      "alt": [
+        "Beli tiket di mana ya? (どこで切符を買いますか？)",
+        "Bisa bayar di dalam bus? (バスの中で払えますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-21",
+      "scene": "hotel",
+      "text": "Saya sudah punya reservasi.",
+      "ja": "予約しています",
+      "textbook": "Saya telah melakukan pemesanan kamar sebelumnya.",
+      "pronunciationTip": "サヤ スダ プニャ レセルファシ",
+      "nuance": "ホテルのフロントで最初に言う基本フレーズ。予約画面とパスポートを一緒に出せばスムーズ。",
+      "casual": 1,
+      "alt": [
+        "Saya mau check-in, sudah booking. (チェックインです、予約済みです)",
+        "Saya pesan kamar atas nama Tanaka. (タナカの名前で予約しました)"
+      ]
+    },
+    {
+      "id": "id-tr-22",
+      "scene": "hotel",
+      "text": "Boleh titip koper di sini?",
+      "ja": "ここに荷物を預けられますか？",
+      "textbook": "Apakah saya diperbolehkan menitipkan bagasi di sini?",
+      "pronunciationTip": "ボレー ティティップ コプル ディ シニ？",
+      "nuance": "チェックイン前やチェックアウト後に身軽に観光したいときの鉄板。titip（ティティップ）＝預ける。",
+      "casual": 1,
+      "alt": [
+        "Bisa titip tas sampai sore? (夕方までバッグを預けられますか？)",
+        "Ada tempat penitipan barang? (荷物預かり所はありますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-23",
+      "scene": "hotel",
+      "text": "Check-out jam berapa ya?",
+      "ja": "チェックアウトは何時ですか？",
+      "textbook": "Pukul berapakah batas waktu keluar kamar?",
+      "pronunciationTip": "チェックアウト ジャム ブラパ ヤ？",
+      "nuance": "チェックイン時に確認しておくと安心。朝食時間なら Sarapan jam berapa ya? に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Batas check-out jam berapa? (チェックアウトの締切は何時ですか？)",
+        "Sarapan mulai jam berapa? (朝食は何時からですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-24",
+      "scene": "hotel",
+      "text": "Password Wi-Fi-nya apa ya?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Apakah kata sandi untuk mengakses jaringan Wi-Fi?",
+      "pronunciationTip": "パスワード ワイファイニャ アパ ヤ？",
+      "nuance": "ホテルのフロントやバリのカフェで毎日使える最短フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Boleh minta password Wi-Fi? (Wi-Fiのパスワードをもらえますか？)",
+        "Tolong tulis password Wi-Fi-nya ya. (Wi-Fiのパスワードを書いてください)"
+      ]
+    },
+    {
+      "id": "id-tr-25",
+      "scene": "hotel",
+      "text": "Bisa late check-out?",
+      "ja": "レイトチェックアウトはできますか？",
+      "textbook": "Apakah memungkinkan untuk memperpanjang waktu check-out?",
+      "pronunciationTip": "ビサ レイト チェックアウト？",
+      "nuance": "帰国便が深夜のバリ島旅行では超頻出！料金がかかるか確認するなら Ada biaya tambahan? を続けよう。",
+      "casual": 1,
+      "alt": [
+        "Bisa perpanjang check-out sampai sore? (夕方までチェックアウトを延ばせますか？)",
+        "Ada biaya tambahan untuk late check-out? (追加料金はかかりますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-26",
+      "scene": "hotel",
+      "text": "Kartu kunci saya tidak bisa dipakai.",
+      "ja": "カードキーが使えません",
+      "textbook": "Kartu akses kamar saya tidak berfungsi untuk membuka pintu.",
+      "pronunciationTip": "カルトゥ クンチ サヤ ティダック ビサ ディパカイ",
+      "nuance": "磁気不良でドアが開かないとき、フロントで部屋番号と一緒に言えばすぐ再設定してもらえる。",
+      "casual": 1,
+      "alt": [
+        "Kunci kamar saya error. (部屋の鍵がエラーです)",
+        "Saya terkunci di luar kamar. (部屋から締め出されました)"
+      ]
+    },
+    {
+      "id": "id-tr-27",
+      "scene": "hotel",
+      "text": "Air panasnya tidak keluar.",
+      "ja": "お湯が出ません",
+      "textbook": "Air panas di kamar mandi saya tidak mengalir.",
+      "pronunciationTip": "アイル パナスニャ ティダック クルアル",
+      "nuance": "エアコンなら AC-nya tidak dingin（エアコンが冷えない）、シャワーなら Shower-nya rusak に応用自在。",
+      "casual": 1,
+      "alt": [
+        "Tidak ada air panas di kamar saya. (部屋にお湯がありません)",
+        "AC-nya tidak dingin. (エアコンが効きません)"
+      ]
+    },
+    {
+      "id": "id-tr-28",
+      "scene": "hotel",
+      "text": "Boleh minta handuk tambahan?",
+      "ja": "タオルを追加でもらえますか？",
+      "textbook": "Mohon kirimkan handuk tambahan ke kamar saya.",
+      "pronunciationTip": "ボレー ミンタ ハンドゥック タンバハン？",
+      "nuance": "Boleh minta 〜 tambahan? で何でも追加をお願いできる。水なら air mineral、枕なら bantal。",
+      "casual": 1,
+      "alt": [
+        "Minta dua handuk lagi ya. (タオルをもう2枚ください)",
+        "Boleh minta selimut tambahan? (毛布を追加でもらえますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-29",
+      "scene": "hotel",
+      "text": "Sudah termasuk sarapan?",
+      "ja": "朝食は付いていますか？",
+      "textbook": "Apakah harga kamar ini sudah mencakup sarapan pagi?",
+      "pronunciationTip": "スダ トゥルマフック サラパン？",
+      "nuance": "予約プランに朝食が含まれているか確認する定番。termasuk＝含む、sarapan＝朝食。",
+      "casual": 1,
+      "alt": [
+        "Kamar ini dapat sarapan ya? (この部屋は朝食付きですよね？)",
+        "Sarapannya di lantai berapa? (朝食は何階ですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-30",
+      "scene": "hotel",
+      "text": "Bisa tolong panggilkan taksi?",
+      "ja": "タクシーを呼んでもらえますか？",
+      "textbook": "Dapatkah Anda membantu memesan taksi untuk saya?",
+      "pronunciationTip": "ビサ トロン パンギルカン タクシ？",
+      "nuance": "空港へ向かうときや雨の日にフロントへお願いする定番。空港行きなら ke bandara を足そう。",
+      "casual": 1,
+      "alt": [
+        "Tolong pesankan taksi ke bandara ya. (空港行きのタクシーを予約してください)",
+        "Bisa pesan taksi untuk besok pagi? (明日の朝のタクシーを予約できますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-31",
+      "scene": "dining",
+      "text": "Meja untuk dua orang ya.",
+      "ja": "2名です",
+      "textbook": "Saya memerlukan meja untuk dua orang.",
+      "pronunciationTip": "メジャ ウントゥック ドゥア オラン ヤ",
+      "nuance": "レストランに入ってすぐ人数を伝える定番。1人なら satu orang、4人なら empat orang に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Kami berdua saja. (2人だけです)",
+        "Ada meja kosong untuk dua orang? (2人用の空席はありますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-32",
+      "scene": "dining",
+      "text": "Ada menu bahasa Inggris?",
+      "ja": "英語のメニューはありますか？",
+      "textbook": "Apakah tersedia daftar menu dalam bahasa Inggris?",
+      "pronunciationTip": "アダ ムヌ バハサ イングリス？",
+      "nuance": "ローカル食堂（ワルン）などで確認したいときの一言。日本語なら bahasa Jepang。",
+      "casual": 1,
+      "alt": [
+        "Ada menu bahasa Jepang? (日本語メニューはありますか？)",
+        "Ada menu yang ada fotonya? (写真付きのメニューはありますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-33",
+      "scene": "dining",
+      "text": "Saya alergi kacang.",
+      "ja": "ナッツアレルギーがあります",
+      "textbook": "Saya memiliki alergi terhadap kacang-kacangan.",
+      "pronunciationTip": "サヤ アレルギ カチャン",
+      "nuance": "サテやガドガドなどピーナッツソースが多いインドネシアでは超重要！エビは udang、卵は telur、乳製品は susu。",
+      "casual": 1,
+      "alt": [
+        "Ini pakai kacang tidak? (これにナッツは入っていますか？)",
+        "Saya alergi seafood. (シーフードアレルギーがあります)"
+      ]
+    },
+    {
+      "id": "id-tr-34",
+      "scene": "dining",
+      "text": "Tidak pakai bawang ya.",
+      "ja": "玉ねぎ抜きでお願いします",
+      "textbook": "Mohon siapkan hidangan ini tanpa bawang.",
+      "pronunciationTip": "ティダック パカイ バワン ヤ（口語では nggak pakai も頻出）",
+      "nuance": "Tidak pakai 〜（〜抜きで）は超万能！氷抜きは Tidak pakai es、唐辛子抜きは Tidak pakai cabai。",
+      "casual": 2,
+      "alt": [
+        "Jangan pakai bawang ya. (玉ねぎは入れないでね)",
+        "Tanpa es batu ya. (氷抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "id-tr-35",
+      "scene": "dining",
+      "text": "Sambalnya dipisah ya.",
+      "ja": "サンバル（ソース）は別添えにしてもらえますか？",
+      "textbook": "Mohon sajikan sambalnya di wadah terpisah.",
+      "pronunciationTip": "サンバルニャ ディピサ ヤ",
+      "nuance": "激辛のサンバルやソースを別皿にしてほしいときの現地ネイティブ定番オーダー！dipisah＝分ける。",
+      "casual": 2,
+      "alt": [
+        "Sausnya dipisah saja ya. (ソースは別にしてください)",
+        "Bisa dipisah sambalnya? (サンバルを別添えにできますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-36",
+      "scene": "dining",
+      "text": "Makanan ini pedas?",
+      "ja": "この料理は辛いですか？",
+      "textbook": "Apakah rasa hidangan ini pedas?",
+      "pronunciationTip": "マカナン イニ プダス？",
+      "nuance": "インドネシア料理は辛いものも多いので必携！辛さ控えめは Jangan terlalu pedas ya. と伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Pedas banget tidak? (すごく辛いですか？)",
+        "Jangan pedas-pedas ya. (あまり辛くしないでね)"
+      ]
+    },
+    {
+      "id": "id-tr-37",
+      "scene": "dining",
+      "text": "Ada menu vegetarian?",
+      "ja": "ベジタリアン向けのメニューはありますか？",
+      "textbook": "Apakah tersedia pilihan makanan tanpa daging?",
+      "pronunciationTip": "アダ ムヌ ヴェジタリアン？",
+      "nuance": "バリ島・ウブドはベジタリアン天国でそのまま通じる。お肉抜きなら tanpa daging。",
+      "casual": 1,
+      "alt": [
+        "Ada makanan tanpa daging? (お肉が入っていない料理はありますか？)",
+        "Saya vegetarian. (私はベジタリアンです)"
+      ]
+    },
+    {
+      "id": "id-tr-38",
+      "scene": "dining",
+      "text": "Boleh tambah air lagi?",
+      "ja": "お水をおかわりできますか？",
+      "textbook": "Dapatkah saya meminta tambahan air minum?",
+      "pronunciationTip": "ボレー タンバ アイル ラギ？",
+      "nuance": "tambah（追加する）＋ lagi（もう一回）で「おかわり」。ご飯のおかわりなら tambah nasi！",
+      "casual": 1,
+      "alt": [
+        "Bisa refill minuman? (ドリンクはおかわりできますか？)",
+        "Tambah satu lagi ya. (もう一つ追加お願いします)"
+      ]
+    },
+    {
+      "id": "id-tr-39",
+      "scene": "dining",
+      "text": "Boleh dibungkus untuk dibawa pulang?",
+      "ja": "持ち帰り用に包んでもらえますか？",
+      "textbook": "Mohon bungkus sisa makanan ini untuk saya bawa pulang.",
+      "pronunciationTip": "ボレー ディブンクス ウントゥック ディバワ プラン？",
+      "nuance": "食べきれない料理を持ち帰りたいときの定番。一言で Bungkus ya!（ブンクス ヤ！）と言っても通じる。",
+      "casual": 2,
+      "alt": [
+        "Tolong bungkus ya. (包んでください)",
+        "Bisa minta kotak untuk bawa pulang? (持ち帰り用の箱をもらえますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-40",
+      "scene": "dining",
+      "text": "Sepertinya ada salah hitung di bon.",
+      "ja": "お会計に間違いがあるようです",
+      "textbook": "Mohon maaf, tampaknya terdapat kesalahan pada tagihan ini.",
+      "pronunciationTip": "スプティニャ アダ サラ ヒトゥン ディ ボン",
+      "nuance": "Sepertinya（〜のようです）を付けて柔らかく伝える表現。bon / bill が「伝票・お会計」。",
+      "casual": 1,
+      "alt": [
+        "Boleh cek lagi bill-nya? (お会計をもう一度確認してもらえますか？)",
+        "Saya tidak pesan menu ini. (このメニューは頼んでいません)"
+      ]
+    },
+    {
+      "id": "id-tr-41",
+      "scene": "shopping",
+      "text": "Boleh coba ini?",
+      "ja": "これを試着してもいいですか？",
+      "textbook": "Apakah saya diperbolehkan mencoba pakaian ini?",
+      "pronunciationTip": "ボレー チョバ イニ？",
+      "nuance": "洋服・バティック・サンダルなど何でも試したいときに使える超シンプルな定番表現。",
+      "casual": 2,
+      "alt": [
+        "Saya boleh coba pakai ini? (これ着てみてもいいですか？)",
+        "Boleh coba sepatu ini? (この靴を試し履きしてもいいですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-42",
+      "scene": "shopping",
+      "text": "Kamar pas di mana ya?",
+      "ja": "試着室はどこですか？",
+      "textbook": "Di manakah letak ruang ganti pakaian?",
+      "pronunciationTip": "カマル パス ディ マナ ヤ？",
+      "nuance": "インドネシアでは試着室を kamar pas（カマル パス）または ruang ganti と呼ぶ。",
+      "casual": 1,
+      "alt": [
+        "Ruang ganti di mana ya? (更衣室・試着室はどこですか？)",
+        "Fitting room-nya di sebelah mana? (試着室はどちらですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-43",
+      "scene": "shopping",
+      "text": "Ada ukuran yang lebih kecil?",
+      "ja": "もう少し小さいサイズはありますか？",
+      "textbook": "Apakah barang ini tersedia dalam ukuran yang lebih kecil?",
+      "pronunciationTip": "アダ ウクラン ヤン ルビ クチル？",
+      "nuance": "ukuran（ウクラン）がサイズ。大きいサイズなら lebih besar（ルビ ブサル）に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Ada ukuran yang lebih besar? (もう少し大きいサイズはありますか？)",
+        "Ada warna lain? (他の色はありますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-44",
+      "scene": "shopping",
+      "text": "Ini lagi diskon?",
+      "ja": "これはセール品ですか？",
+      "textbook": "Apakah produk ini sedang mendapatkan potongan harga?",
+      "pronunciationTip": "イニ ラギ ディスコン？",
+      "nuance": "モールで割引対象か確認する口語表現。市場で値切るときは Boleh kurang?（安くできる？）を使おう。",
+      "casual": 1,
+      "alt": [
+        "Ini ada diskonnya? (これに割引はありますか？)",
+        "Boleh kurang sedikit? (少し安くなりますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-45",
+      "scene": "shopping",
+      "text": "Di sini bisa tax-free?",
+      "ja": "免税は対応していますか？",
+      "textbook": "Apakah toko ini menyediakan layanan bebas pajak untuk wisatawan?",
+      "pronunciationTip": "ディ シニ ビサ タックスフリー？",
+      "nuance": "ジャカルタやバリの大型モールでVATリファンド対応か確認する一言。パスポートを提示しよう。",
+      "casual": 1,
+      "alt": [
+        "Bisa urus tax refund di sini? (ここで免税手続きができますか？)",
+        "Ada layanan bebas pajak? (免税サービスはありますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-46",
+      "scene": "shopping",
+      "text": "Bisa dibungkus untuk kado?",
+      "ja": "ギフト用に包んでもらえますか？",
+      "textbook": "Dapatkah Anda membungkus barang ini sebagai hadiah?",
+      "pronunciationTip": "ビサ ディブンクス ウントゥック カド？",
+      "nuance": "kado（カド）はプレゼント・ギフトの意味で日常でよく使う。値札を外してほしいときは lepas label harganya。",
+      "casual": 1,
+      "alt": [
+        "Tolong bungkus kado ya. (プレゼント包装をお願いします)",
+        "Ini buat oleh-oleh, bisa dibungkus rapi? (お土産なので綺麗に包めますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-47",
+      "scene": "shopping",
+      "text": "Boleh minta kantong belanja?",
+      "ja": "買い物袋をもらえますか？",
+      "textbook": "Dapatkah saya meminta tas belanja?",
+      "pronunciationTip": "ボレー ミンタ カントン ブランジャ？",
+      "nuance": "バリ島やジャカルタはレジ袋規制で有料・持参が基本。袋がいらないときは Tidak usah pakai kantong。",
+      "casual": 1,
+      "alt": [
+        "Ada kantong plastik atau tas? (ビニール袋かバッグはありますか？)",
+        "Tidak perlu kantong, terima kasih. (袋はいりません、ありがとう)"
+      ]
+    },
+    {
+      "id": "id-tr-48",
+      "scene": "shopping",
+      "text": "Kalau ukurannya tidak pas, bisa ditukar?",
+      "ja": "サイズが合わなければ交換できますか？",
+      "textbook": "Apabila ukurannya tidak sesuai, apakah barang ini dapat ditukar?",
+      "pronunciationTip": "カラウ ウクランニャ ティダック パス、ビサ ディトゥカル？",
+      "nuance": "お土産や服を買う前に確認しておくと安心。返品は dikembalikan（ディクンバリカン）。",
+      "casual": 1,
+      "alt": [
+        "Bisa tukar ukuran nanti? (あとでサイズ交換できますか？)",
+        "Barang diskon bisa ditukar tidak? (セール品は交換できますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-49",
+      "scene": "shopping",
+      "text": "Saya mau tukar barang ini.",
+      "ja": "これを交換したいです",
+      "textbook": "Saya ingin menukarkan barang yang telah saya beli ini.",
+      "pronunciationTip": "サヤ マウ トゥカル バラン イニ",
+      "nuance": "不良品だったときやサイズを変えたいとき、レシートと商品を見せながら使える一言。返金は refund。",
+      "casual": 1,
+      "alt": [
+        "Ini ada cacatnya, bisa tukar yang baru? (傷があるので新しいのに交換できますか？)",
+        "Bisa minta refund? (返金してもらえますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-50",
+      "scene": "shopping",
+      "text": "Boleh minta struknya?",
+      "ja": "レシートをもらえますか？",
+      "textbook": "Mohon berikan struk bukti pembayaran kepada saya.",
+      "pronunciationTip": "ボレー ミンタ ストルックニャ？",
+      "nuance": "struk（ストルック）がレシート。免税手続きや交換、経費精算のために覚えておこう。",
+      "casual": 1,
+      "alt": [
+        "Minta kuitansinya ya. (領収書をください)",
+        "Bisa cetak struknya? (レシートを印刷できますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-51",
+      "scene": "sightseeing",
+      "text": "Tiket dewasa dua ya.",
+      "ja": "大人2枚お願いします",
+      "textbook": "Saya ingin membeli dua lembar tiket masuk untuk orang dewasa.",
+      "pronunciationTip": "ティケット デワサ ドゥア ヤ",
+      "nuance": "寺院・美術館・テーマパークの窓口でパッと言える基本。子どもは anak-anak（アナック アナック）。",
+      "casual": 1,
+      "alt": [
+        "Satu dewasa dan satu anak-anak ya. (大人1枚と子ども1枚)",
+        "Harga tiket masuk berapa? (入場券はいくらですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-52",
+      "scene": "sightseeing",
+      "text": "Antrenya kira-kira berapa lama?",
+      "ja": "待ち時間はどれくらいですか？",
+      "textbook": "Berapa lama perkiraan waktu tunggu dalam antrean ini?",
+      "pronunciationTip": "アントレニャ キラキラ ブラパ ラマ？",
+      "nuance": "人気観光地やレストランの行列で待ち時間の目安を聞くネイティブ定番表現。",
+      "casual": 1,
+      "alt": [
+        "Harus tunggu berapa lama ya? (どれくらい待つ必要がありますか？)",
+        "Antreannya panjang sekali ya. (すごい行列ですね)"
+      ]
+    },
+    {
+      "id": "id-tr-53",
+      "scene": "sightseeing",
+      "text": "Bisa pesan tiket online?",
+      "ja": "オンラインでチケットを予約できますか？",
+      "textbook": "Apakah pembelian tiket dapat dilakukan secara daring?",
+      "pronunciationTip": "ビサ プサン ティケット オンライン？",
+      "nuance": "ボロブドゥール遺跡など事前予約が必要なスポットで確認するときの実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Perlu reservasi dulu tidak? (事前予約は必要ですか？)",
+        "Saya sudah beli tiket online. (オンラインでチケットを購入済みです)"
+      ]
+    },
+    {
+      "id": "id-tr-54",
+      "scene": "sightseeing",
+      "text": "Tutup jam berapa ya?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Pukul berapakah tempat wisata ini tutup?",
+      "pronunciationTip": "トゥトゥップ ジャム ブラパ ヤ？",
+      "nuance": "観光施設やお店で閉店時間を確認する定番。開店時間なら Buka jam berapa? に変えるだけ。",
+      "casual": 1,
+      "alt": [
+        "Buka sampai jam berapa? (何時まで開いていますか？)",
+        "Masuk terakhir jam berapa? (最終入場は何時ですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-55",
+      "scene": "sightseeing",
+      "text": "Ada audio guide bahasa Jepang?",
+      "ja": "日本語の音声ガイドはありますか？",
+      "textbook": "Apakah tersedia panduan audio dalam bahasa Jepang?",
+      "pronunciationTip": "アダ オーディオ ガイド バハサ ジュパン？",
+      "nuance": "博物館や遺跡で日本語ガイドやパンフレットがあるか確認するときの一言。",
+      "casual": 1,
+      "alt": [
+        "Ada peta bahasa Jepang? (日本語の地図はありますか？)",
+        "Ada pemandu yang bisa bahasa Jepang? (日本語ができるガイドはいますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-56",
+      "scene": "sightseeing",
+      "text": "Boleh foto di sini?",
+      "ja": "ここで写真を撮ってもいいですか？",
+      "textbook": "Apakah pengunjung diperbolehkan mengambil foto di area ini?",
+      "pronunciationTip": "ボレー フォト ディ シニ？",
+      "nuance": "バリ島の寺院や美術館で撮影OKか確認するマナー表現。フラッシュなしなら tanpa flash。",
+      "casual": 1,
+      "alt": [
+        "Boleh ambil foto di dalam? (中で写真を撮ってもいいですか？)",
+        "Kalau tanpa flash boleh? (フラッシュなしなら大丈夫ですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-57",
+      "scene": "sightseeing",
+      "text": "Pintu masuknya di mana ya?",
+      "ja": "入口はどこですか？",
+      "textbook": "Di manakah lokasi pintu masuk utama?",
+      "pronunciationTip": "ピントゥ マスックニャ ディ マナ ヤ？",
+      "nuance": "広い施設や駅で入口を探す一言。出口なら Pintu keluarnya di mana ya?（ピントゥ クルアルニャ）。",
+      "casual": 1,
+      "alt": [
+        "Pintu keluarnya di mana? (出口はどこですか？)",
+        "Loket tiket di sebelah mana? (チケット売場はどちらですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-58",
+      "scene": "sightseeing",
+      "text": "Toilet di mana ya?",
+      "ja": "お手洗いはどこですか？",
+      "textbook": "Permisi, di manakah letak kamar kecil?",
+      "pronunciationTip": "トイレット ディ マナ ヤ？",
+      "nuance": "インドネシアでも Toilet（トイレット）が最も通じやすい。丁寧に言うなら kamar kecil（カマル クチル）。",
+      "casual": 1,
+      "alt": [
+        "Kamar kecil di mana ya? (お手洗いはどこですか？)",
+        "Boleh numpang ke toilet? (トイレをお借りしてもいいですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-59",
+      "scene": "sightseeing",
+      "text": "Kalau keluar dulu, boleh masuk lagi?",
+      "ja": "一度外に出て再入場できますか？",
+      "textbook": "Apakah diperbolehkan masuk kembali setelah keluar dari area ini?",
+      "pronunciationTip": "カラウ クルアル ドゥル、ボレー マスック ラギ？",
+      "nuance": "観光施設から一度食事に出て戻りたいときに確認する実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Tiket ini bisa buat masuk lagi? (このチケットで再入場できますか？)",
+        "Perlu stempel di tangan? (手にスタンプが必要ですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-60",
+      "scene": "sightseeing",
+      "text": "Boleh tolong foto satu kali lagi?",
+      "ja": "もう一枚撮ってもらえますか？",
+      "textbook": "Mohon maaf, dapatkah Anda mengambil satu foto lagi?",
+      "pronunciationTip": "ボレー トロン フォト サトゥ カリ ラギ？",
+      "nuance": "写真を撮ってもらったあと、目をつぶってしまったときや別アングルでもう一枚頼みたいときに笑顔で使える。",
+      "casual": 2,
+      "alt": [
+        "Satu lagi ya, buat jaga-jaga. (念のためもう一枚お願いします)",
+        "Tolong foto secara vertikal ya. (縦向きで撮ってください)"
+      ]
+    },
+    {
+      "id": "id-tr-61",
+      "scene": "medical",
+      "text": "Badan saya kurang enak.",
+      "ja": "体調がよくありません",
+      "textbook": "Kondisi kesehatan saya sedang tidak baik.",
+      "pronunciationTip": "バダン サヤ クラン エナック",
+      "nuance": "直訳は「体の調子があまり美味しくない」というインドネシア独特の自然な表現！体調不良の第一声に最適。",
+      "casual": 1,
+      "alt": [
+        "Saya merasa tidak enak badan. (体調が悪いです)",
+        "Saya lagi sakit. (今、具合が悪いです)"
+      ]
+    },
+    {
+      "id": "id-tr-62",
+      "scene": "medical",
+      "text": "Kepala saya sakit sekali.",
+      "ja": "ひどい頭痛がします",
+      "textbook": "Saya mengalami sakit kepala yang sangat parah.",
+      "pronunciationTip": "クパラ サヤ サキット スカリ",
+      "nuance": "sakit（痛い）は超重要単語。頭がクラクラするなら pusing（プシン）、喉が痛いなら sakit tenggorokan。",
+      "casual": 2,
+      "alt": [
+        "Saya pusing sekali. (すごく頭が痛い・めまいがする)",
+        "Tenggorokan saya sakit. (喉が痛いです)"
+      ]
+    },
+    {
+      "id": "id-tr-63",
+      "scene": "medical",
+      "text": "Sepertinya saya demam.",
+      "ja": "熱があるみたいです",
+      "textbook": "Tampaknya suhu tubuh saya sedang tinggi.",
+      "pronunciationTip": "スプティニャ サヤ ドゥマム",
+      "nuance": "demam（ドゥマム）＝発熱。寒気があるときは meriang（ムリアン）を添えよう。",
+      "casual": 2,
+      "alt": [
+        "Badan saya panas sekali. (体がすごく熱いです)",
+        "Saya merasa meriang. (寒気がして熱っぽいです)"
+      ]
+    },
+    {
+      "id": "id-tr-64",
+      "scene": "medical",
+      "text": "Perut saya sakit.",
+      "ja": "お腹が痛いです",
+      "textbook": "Saya merasakan nyeri di bagian perut.",
+      "pronunciationTip": "プルト サヤ サキット",
+      "nuance": "バリ腹（食あたり）など旅先でのお腹トラブル時の必須表現。下痢は diare（ディアレ）。",
+      "casual": 2,
+      "alt": [
+        "Saya diare. (下痢をしています)",
+        "Perut saya melilit. (お腹がキリキリ痛みます)"
+      ]
+    },
+    {
+      "id": "id-tr-65",
+      "scene": "medical",
+      "text": "Saya merasa mual.",
+      "ja": "吐き気がします",
+      "textbook": "Saya mengalami rasa mual seperti ingin muntah.",
+      "pronunciationTip": "サヤ ムラサ ムアル",
+      "nuance": "乗り物酔いや食あたりで気持ち悪いときに病院や薬局で正確に伝わる表現。車酔いは mabuk perjalanan。",
+      "casual": 2,
+      "alt": [
+        "Saya mau muntah. (吐きそうです)",
+        "Saya mabuk laut. (船酔いしました)"
+      ]
+    },
+    {
+      "id": "id-tr-66",
+      "scene": "medical",
+      "text": "Ada obat untuk masuk angin?",
+      "ja": "風邪（体調不良）に効く薬はありますか？",
+      "textbook": "Apakah ada obat yang direkomendasikan untuk flu dan masuk angin?",
+      "pronunciationTip": "アダ オバット ウントゥック マスック アンギン？",
+      "nuance": "masuk angin（風邪気味の総称）はインドネシアの国民的ワード！純粋な風邪は flu、痛み止めは obat pereda nyeri。",
+      "casual": 1,
+      "alt": [
+        "Ada obat flu? (風邪薬はありますか？)",
+        "Ada obat sakit perut? (胃腸薬はありますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-67",
+      "scene": "medical",
+      "text": "Obat ini diminum berapa kali sehari?",
+      "ja": "この薬は1日何回飲めばいいですか？",
+      "textbook": "Bagaimanakah aturan pakai dan dosis obat ini?",
+      "pronunciationTip": "オバット イニ ディミヌム ブラパ カリ スハリ？",
+      "nuance": "海外の薬は用量が異なることも多いので必ず確認。食後は sesudah makan、食前は sebelum makan。",
+      "casual": 1,
+      "alt": [
+        "Sekali minum berapa tablet? (1回何錠飲みますか？)",
+        "Diminum sesudah makan ya? (食後に飲むんですよね？)"
+      ]
+    },
+    {
+      "id": "id-tr-68",
+      "scene": "medical",
+      "text": "Saya perlu periksa ke dokter.",
+      "ja": "お医者さんに診てもらいたいです",
+      "textbook": "Saya memerlukan pemeriksaan medis oleh dokter.",
+      "pronunciationTip": "サヤ プルル プリクサ ク ドクトル",
+      "nuance": "ホテルのフロントや周囲の人に助けを求め、病院やクリニックを案内してもらうときの一言。",
+      "casual": 1,
+      "alt": [
+        "Ada klinik dekat sini? (近くにクリニックはありますか？)",
+        "Ada dokter yang bisa bahasa Jepang? (日本語を話せる先生はいますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-69",
+      "scene": "medical",
+      "text": "Apotek terdekat di mana ya?",
+      "ja": "一番近い薬局はどこですか？",
+      "textbook": "Di manakah lokasi apotek yang paling dekat dari sini?",
+      "pronunciationTip": "アポテック トゥルドゥカット ディ マナ ヤ？",
+      "nuance": "インドネシアの薬局は Apotek（アポテック）。Kimia Farma などのチェーン店が多い。",
+      "casual": 1,
+      "alt": [
+        "Ada apotek di sekitar sini? (この辺に薬局はありますか？)",
+        "Ada apotek yang buka 24 jam? (24時間営業の薬局はありますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-70",
+      "scene": "medical",
+      "text": "Saya punya asuransi perjalanan.",
+      "ja": "海外旅行保険に入っています",
+      "textbook": "Saya memiliki polis asuransi perjalanan internasional.",
+      "pronunciationTip": "サヤ プニャ アスランシ プルジャラナン",
+      "nuance": "病院の受付で必ず聞かれる保険の確認フレーズ。証券を見せながら伝えれば手続きがスムーズ。",
+      "casual": 1,
+      "alt": [
+        "Ini kartu asuransi perjalanan saya. (これが私の旅行保険証です)",
+        "Saya butuh kuitansi untuk klaim asuransi. (保険請求用の領収書が必要です)"
+      ]
+    },
+    {
+      "id": "id-tr-71",
+      "scene": "emergency",
+      "text": "Tolong! Panggil polisi!",
+      "ja": "助けて！警察を呼んでください！",
+      "textbook": "Mohon bantu saya dan segera hubungi pihak kepolisian!",
+      "pronunciationTip": "トロン！パンギル ポリシ！",
+      "nuance": "危険を感じたときや被害に遭ったときの最優先フレーズ。インドネシアの警察は110番、緊急総合は112番。",
+      "casual": 2,
+      "alt": [
+        "Tolong hubungi 110! (110番に電話してください！)",
+        "Tolong bantu saya! (助けてください！)"
+      ]
+    },
+    {
+      "id": "id-tr-72",
+      "scene": "emergency",
+      "text": "Tolong panggil ambulans!",
+      "ja": "救急車を呼んでください！",
+      "textbook": "Mohon segera panggilkan kendaraan ambulans darurat!",
+      "pronunciationTip": "トロン パンギル アンブランス！",
+      "nuance": "急病や大ケガのときの緊急表現。インドネシアの救急車は118番または119番（緊急総合112番）。",
+      "casual": 2,
+      "alt": [
+        "Kami butuh ambulans segera! (至急救急車が必要です！)",
+        "Ada orang yang terluka! (けが人がいます！)"
+      ]
+    },
+    {
+      "id": "id-tr-73",
+      "scene": "emergency",
+      "text": "Dompet saya dicuri.",
+      "ja": "財布を盗まれました",
+      "textbook": "Dompet milik saya telah diambil oleh pencuri.",
+      "pronunciationTip": "ドンペット サヤ ディチュリ",
+      "nuance": "スリや置き引き被害を警察やホテルで伝える一言。スマホなら HP saya、バッグなら Tas saya。",
+      "casual": 1,
+      "alt": [
+        "HP saya dijambret! (スマホをひったくられました！)",
+        "Saya butuh surat laporan polisi. (警察の盗難証明書が必要です)"
+      ]
+    },
+    {
+      "id": "id-tr-74",
+      "scene": "emergency",
+      "text": "Paspor saya hilang.",
+      "ja": "パスポートをなくしました",
+      "textbook": "Saya telah kehilangan paspor saya.",
+      "pronunciationTip": "パスポル サヤ ヒラン",
+      "nuance": "紛失に気づいた瞬間にホテル・空港・警察へ伝える緊急フレーズ。hilang（ヒラン）＝なくなる。",
+      "casual": 1,
+      "alt": [
+        "Saya tidak bisa menemukan paspor saya. (パスポートが見つかりません)",
+        "Paspor saya tertinggal di suatu tempat. (どこかにパスポートを置き忘れました)"
+      ]
+    },
+    {
+      "id": "id-tr-75",
+      "scene": "emergency",
+      "text": "HP saya ketinggalan di taksi.",
+      "ja": "タクシーにスマホを忘れました",
+      "textbook": "Telepon genggam saya tertinggal di dalam taksi.",
+      "pronunciationTip": "ハーペー サヤ クティンガラン ディ タクシ（スマホはHP＝ハーペー）",
+      "nuance": "インドネシアではスマホを HP（Handphone の略でハーペー）と呼ぶのが超定番！ketinggalan＝置き忘れる。",
+      "casual": 2,
+      "alt": [
+        "Tas saya ketinggalan di kafe. (カフェにバッグを忘れました)",
+        "Sepertinya HP saya jatuh di sini. (ここでスマホを落としたようです)"
+      ]
+    },
+    {
+      "id": "id-tr-76",
+      "scene": "emergency",
+      "text": "Bagian barang hilang di mana ya?",
+      "ja": "遺失物取扱所はどこですか？",
+      "textbook": "Di manakah kantor layanan barang hilang dan temuan?",
+      "pronunciationTip": "バギアン バラン ヒラン ディ マナ ヤ？",
+      "nuance": "空港や大型モールで落とし物を探すときの定番。Lost and Found も大きな施設なら通じる。",
+      "casual": 1,
+      "alt": [
+        "Ada yang menemukan HP di sini? (ここでスマホを拾った人はいますか？)",
+        "Lapor barang hilang di mana ya? (落とし物の届け出はどこですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-77",
+      "scene": "emergency",
+      "text": "Kartu saya tidak bisa diproses.",
+      "ja": "カードが通りません",
+      "textbook": "Transaksi menggunakan kartu kredit saya ditolak.",
+      "pronunciationTip": "カルトゥ サヤ ティダック ビサ ディプロスェス",
+      "nuance": "通信エラーや海外利用ロックで決済できないときの自然な一言。現金払いなら Bayar tunai saja ya.。",
+      "casual": 2,
+      "alt": [
+        "Saya coba kartu lain ya. (別のカードを試しますね)",
+        "Boleh bayar tunai saja? (現金で払ってもいいですか？)"
+      ]
+    },
+    {
+      "id": "id-tr-78",
+      "scene": "emergency",
+      "text": "Baterai HP saya habis.",
+      "ja": "スマホの充電が切れました",
+      "textbook": "Daya baterai telepon seluler saya telah habis sepenuhnya.",
+      "pronunciationTip": "バトライ ハーペー サヤ ハビス",
+      "nuance": "habis（ハビス）＝切れた・なくなった。充電スポットを聞くなら Ada tempat cas HP? を続けよう。",
+      "casual": 2,
+      "alt": [
+        "HP saya lowbat. (スマホの充電がもうすぐ切れます)",
+        "Boleh numpang cas HP sebentar? (少しスマホを充電させてもらえますか？)"
+      ]
+    },
+    {
+      "id": "id-tr-79",
+      "scene": "emergency",
+      "text": "Boleh pinjam telepon sebentar?",
+      "ja": "少し電話を借りてもいいですか？",
+      "textbook": "Apakah saya boleh meminjam telepon Anda untuk menelepon?",
+      "pronunciationTip": "ボレー ピンジャム テレポン スブンタル？",
+      "nuance": "スマホ紛失・充電切れ時にホテルやお店で借りる一言。緊急時は Ini darurat（緊急です）を添えて。",
+      "casual": 1,
+      "alt": [
+        "Ini darurat, boleh pinjam telepon? (緊急なので電話を借りてもいいですか？)",
+        "Tolong bantu telepon nomor ini ya. (この番号にかけるのを手伝ってください)"
+      ]
+    },
+    {
+      "id": "id-tr-80",
+      "scene": "emergency",
+      "text": "Saya perlu hubungi Kedutaan Jepang.",
+      "ja": "日本大使館に連絡したいです",
+      "textbook": "Saya harus segera menghubungi Kedutaan Besar Jepang.",
+      "pronunciationTip": "サヤ プルル フブンギ クドゥタアン ジュパン",
+      "nuance": "パスポート紛失など重大トラブル時にホテルや警察へ伝える重要表現。バリ島の総領事館は Konsulat Jenderal Jepang。",
+      "casual": 1,
+      "alt": [
+        "Kedutaan Jepang di mana ya? (日本大使館はどこですか？)",
+        "Tolong hubungi Konsulat Jepang di Bali. (バリの日本領事館に連絡してください)"
+      ]
+    }
+  ]
+}

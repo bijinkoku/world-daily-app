@@ -1,0 +1,1183 @@
+{
+  "series": "food",
+  "scenes": [
+    {
+      "id": "cafe",
+      "title": "チャイ・トルココーヒー・カフェ",
+      "icon": "☕",
+      "color": "#92400e",
+      "desc": "チャイの濃さ・トルココーヒーの甘さ（サデ/オルタ/シェケルリ）・バクラヴァ注文までイスタンブールのカフェ表現"
+    },
+    {
+      "id": "restaurant",
+      "title": "レストラン入店・メゼ選び",
+      "icon": "🍽️",
+      "color": "#d97706",
+      "desc": "テラス席の希望・ショーケースから選ぶメゼ（前菜）・おすすめ料理・パンのおかわりまで定番トルコ語"
+    },
+    {
+      "id": "diner",
+      "title": "ロカンタ・ケバブ・ピデ食堂",
+      "icon": "🥙",
+      "color": "#ea580c",
+      "desc": "大衆食堂ロカンタの指差し注文・アダナケバブ・ピデ・レンズ豆スープ・アイランなど本場食堂フレーズ"
+    },
+    {
+      "id": "street",
+      "title": "屋台・サバサンド・バザール食べ歩き",
+      "icon": "🥨",
+      "color": "#dc2626",
+      "desc": "名物サバサンド・シミット・ドネルケバブの辛さ調整・トルコアイス・試食まで活気ある街角トルコ語"
+    },
+    {
+      "id": "bar",
+      "title": "メイハネ居酒屋・ラク・乾杯",
+      "icon": "🥂",
+      "color": "#7c3aed",
+      "desc": "トルコ名物ラクとメゼ・エフェスビール・シェレフェ（乾杯）・おかわりまで夜のイスタンブール表現"
+    },
+    {
+      "id": "dietary",
+      "title": "食の好み・アレルギー・カスタム",
+      "icon": "🥗",
+      "color": "#16a34a",
+      "desc": "ピスタチオやナッツ・玉ねぎ抜き・ヨーグルト抜き・ベジタリアン・グルテンフリー対応の安心表現"
+    },
+    {
+      "id": "taste",
+      "title": "食レポ・リアルな味の感想",
+      "icon": "😋",
+      "color": "#ec4899",
+      "desc": "エッレリニゼ・サールック（作り手への感謝）からサクサク・絶品・病みつきまでトルコ人が喜ぶ感想表現"
+    },
+    {
+      "id": "checkout",
+      "title": "会計・持ち帰り・ごちそうさま",
+      "icon": "🧾",
+      "color": "#0284c7",
+      "desc": "ヘサップ・リュトフェン（お会計）・別会計・残り持ち帰り・ごちそうさままでスマートな締めくくり"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "tr-fcafe-01",
+      "scene": "cafe",
+      "text": "Bir çay alabilir miyim, lütfen?",
+      "ja": "チャイを1杯いただけますか？",
+      "textbook": "Lütfen bana bir bardak çay getirebilir misiniz?",
+      "pronunciationTip": "ビル チャイ アラビリル ミイム、リュトフェン？",
+      "nuance": "トルコの日常に欠かせないチューリップ型グラスの紅茶！薄めなら açık（アチュク）、濃いめなら demli（デムリ）。",
+      "casual": 1,
+      "alt": [
+        "Bir açık çay lütfen. (薄めのチャイを1杯ください)",
+        "İki demli çay alalım. (濃いめのチャイを2杯ください)"
+      ]
+    },
+    {
+      "id": "tr-fcafe-02",
+      "scene": "cafe",
+      "text": "Bir orta şekerli Türk kahvesi lütfen.",
+      "ja": "トルココーヒーを甘さ普通（中甘）で1つお願いします。",
+      "textbook": "Orta şekerli bir Türk kahvesi rica ediyorum.",
+      "pronunciationTip": "ビル オルタ シェケルリ テュルク カフヴェシ リュトフェン",
+      "nuance": "トルココーヒーは煮出す前に砂糖を入れるため注文時に甘さを指定！無糖＝sade（サデ）、中甘＝orta（オルタ）、甘め＝şekerli（シェケルリ）。",
+      "casual": 1,
+      "alt": [
+        "Bir sade Türk kahvesi lütfen. (無糖のトルココーヒーを1つ)",
+        "Az şekerli olsun lütfen. (甘さ控えめでお願いします)"
+      ]
+    },
+    {
+      "id": "tr-fcafe-03",
+      "scene": "cafe",
+      "text": "Fıstıklı baklava bir porsiyon alabilir miyim?",
+      "ja": "ピスタチオのバクラヴァを1人前いただけますか？",
+      "textbook": "Bir porsiyon Antep fıstıklı baklava rica edebilir miyim?",
+      "pronunciationTip": "フストゥクル バクラヴァ ビル ポルシヨン アラビリル ミイム？",
+      "nuance": "トルコスイーツの女王！サクサクのパイとシロップ、香ばしいピスタチオに熱いチャイを合わせるのが最高。",
+      "casual": 1,
+      "alt": [
+        "Cevizli baklava var mı? (クルミのバクラヴァはありますか？)",
+        "İki dilim alabilir miyim? (2切れだけいただけますか？)"
+      ]
+    },
+    {
+      "id": "tr-fcafe-04",
+      "scene": "cafe",
+      "text": "Yulaf sütüyle yapabilir misiniz?",
+      "ja": "オーツミルクで作ってもらえますか？",
+      "textbook": "Bunu yulaf sütü ile hazırlamanız mümkün mü?",
+      "pronunciationTip": "ユラフ スュテュイレ ヤパビリル ミシニズ？",
+      "nuance": "イスタンブールのカラキョイやカドゥキョイのおしゃれカフェでそのまま通じるカスタム表現。豆乳は soya sütü。",
+      "casual": 1,
+      "alt": [
+        "Badem sütü var mı? (アーモンドミルクはありますか？)",
+        "Laktozsuz süt var mı? (ラクトースフリーミルクはありますか？)"
+      ]
+    },
+    {
+      "id": "tr-fcafe-05",
+      "scene": "cafe",
+      "text": "Az buzlu olsun, lütfen.",
+      "ja": "氷少なめでお願いします。",
+      "textbook": "Lütfen içine az buz koyun.",
+      "pronunciationTip": "アズ ブズル オルスン、リュトフェン（buz＝氷）",
+      "nuance": "夏のイスタンブールでアイスラテやレモネード（limonata）を頼むときに便利。氷なしは Buzsuz olsun。",
+      "casual": 1,
+      "alt": [
+        "Buzsuz olsun lütfen. (氷なしでお願いします)",
+        "Bir buzlu latte alabilir miyim? (アイスラテを1つください)"
+      ]
+    },
+    {
+      "id": "tr-fcafe-06",
+      "scene": "cafe",
+      "text": "Burada içeceğim.",
+      "ja": "店内でいただきます。",
+      "textbook": "Burada tüketmek istiyorum.",
+      "pronunciationTip": "ブラダ イチェジェイム（ğは発音せず前の母音を伸ばす）",
+      "nuance": "カフェで「店内ですか、持ち帰りですか？」と聞かれたときの自然な答え。持ち帰りは Paket olsun（パケット オルスン）。",
+      "casual": 1,
+      "alt": [
+        "Karton bardakta alabilir miyim? (持ち帰り用の紙カップでもらえますか？)",
+        "Paket olsun lütfen. (持ち帰りでお願いします)"
+      ]
+    },
+    {
+      "id": "tr-fcafe-07",
+      "scene": "cafe",
+      "text": "Bunu ısıtabilir misiniz?",
+      "ja": "これを温めてもらえますか？",
+      "textbook": "Rica etsem bunu biraz ısıtabilir misiniz?",
+      "pronunciationTip": "ブヌ ウスゥタビリル ミシニズ？",
+      "nuance": "ボレキ（パイ）やポアチャ（惣菜パン）、クロワッサンを温め直してほしいときに使える表現。",
+      "casual": 1,
+      "alt": [
+        "Sıcak mı? (温かいですか？)",
+        "Yanına biraz kaymak alabilir miyim? (カイマック＝濃厚クリームを少し添えられますか？)"
+      ]
+    },
+    {
+      "id": "tr-fcafe-08",
+      "scene": "cafe",
+      "text": "Türk kahvaltısı var mı?",
+      "ja": "トルコ式朝食（カフヴァルトゥ）はありますか？",
+      "textbook": "Serpme Türk kahvaltısı servisiniz var mı?",
+      "pronunciationTip": "テュルク カフヴァルトゥス ヴァル ム？",
+      "nuance": "チーズ・オリーブ・ハチミツ・カイマック・卵料理がテーブルいっぱいに並ぶ豪華なトルコ朝食！2人前〜が基本。",
+      "casual": 1,
+      "alt": [
+        "İki kişilik serpme kahvaltı lütfen. (2人前の豪華トルコ朝食をください)",
+        "Menemen de alalım. (トルコ風トマト卵炒めメネメンもください)"
+      ]
+    },
+    {
+      "id": "tr-fcafe-09",
+      "scene": "cafe",
+      "text": "Wi-Fi şifresi nedir?",
+      "ja": "Wi-Fiのパスワードは何ですか？",
+      "textbook": "Acaba Wi-Fi şifresini öğrenebilir miyim?",
+      "pronunciationTip": "ワイファイ シフレシ ネディル？",
+      "nuance": "カフェでさっと聞けるシンプルな表現。",
+      "casual": 1,
+      "alt": [
+        "Wi-Fi var mı? (Wi-Fiはありますか？)",
+        "Priz var mı? (コンセントはありますか？)"
+      ]
+    },
+    {
+      "id": "tr-fcafe-10",
+      "scene": "cafe",
+      "text": "Bir şişe su alabilir miyim?",
+      "ja": "お水を1本いただけますか？",
+      "textbook": "Bir şişe su rica edebilir miyim?",
+      "pronunciationTip": "ビル シシェ ス アラビリル ミイム？",
+      "nuance": "トルコのレストランやカフェではペットボトルの水が基本。炭酸水なら maden suyu（マーデン スユ）または soda。",
+      "casual": 1,
+      "alt": [
+        "Bir sade soda lütfen. (プレーン炭酸水を1本)",
+        "Soğuk su olsun lütfen. (冷たいお水でお願いします)"
+      ]
+    },
+    {
+      "id": "tr-frest-01",
+      "scene": "restaurant",
+      "text": "İki kişilik masanız var mı?",
+      "ja": "2人用のテーブルは空いていますか？",
+      "textbook": "İki kişi için boş masanız var mı acaba?",
+      "pronunciationTip": "イキ キシリッキ マサヌズ ヴァル ム？（1人＝bir、3人＝üç）",
+      "nuance": "レストランに入って最初に使う丁寧で自然なフレーズ。",
+      "casual": 1,
+      "alt": [
+        "İki kişiyiz. (2人です)",
+        "Rezervasyonum var. (予約しています)"
+      ]
+    },
+    {
+      "id": "tr-frest-02",
+      "scene": "restaurant",
+      "text": "Dışarıda oturabilir miyiz?",
+      "ja": "外のテラス席に座れますか？",
+      "textbook": "Dışarıdaki masalardan birine oturabilir miyiz?",
+      "pronunciationTip": "ドゥシャルダ オトゥラビリル ミイズ？（室内なら İçeride イチェリデ）",
+      "nuance": "ボスポラス海峡を望むテラス席や街角のオープン席をリクエストするときにぴったり。",
+      "casual": 1,
+      "alt": [
+        "Deniz manzaralı masa var mı? (海が見える席はありますか？)",
+        "İçeride oturabilir miyiz? (中の席に座れますか？)"
+      ]
+    },
+    {
+      "id": "tr-frest-03",
+      "scene": "restaurant",
+      "text": "Mezelere bakabilir miyiz?",
+      "ja": "メゼ（前菜）を見せてもらえますか？",
+      "textbook": "Meze dolabına bakıp seçebilir miyiz?",
+      "pronunciationTip": "メゼレレ バカビリル ミイズ？",
+      "nuance": "トルコのレストランでは、大皿の冷たい前菜（メゼ）を店員さんがトレイで運んでくるか、ショーケースから選んで注文するのが最高に楽しい！",
+      "casual": 1,
+      "alt": [
+        "Hangi mezeleri önerirsiniz? (どのメゼがおすすめですか？)",
+        "Şundan ve bundan alalım. (あれとこれをください)"
+      ]
+    },
+    {
+      "id": "tr-frest-04",
+      "scene": "restaurant",
+      "text": "Ne önerirsiniz?",
+      "ja": "おすすめは何ですか？",
+      "textbook": "Bize hangi yemeği tavsiye edersiniz?",
+      "pronunciationTip": "ネ オネリルシニズ？",
+      "nuance": "トルコ料理は種類がとても豊富なので、お店自慢の料理を店員さんに聞くのが一番確実。",
+      "casual": 1,
+      "alt": [
+        "Burada en meşhur yemek hangisi? (ここで一番有名な料理はどれですか？)",
+        "Günün yemeği nedir? (本日のスペシャルは何ですか？)"
+      ]
+    },
+    {
+      "id": "tr-frest-05",
+      "scene": "restaurant",
+      "text": "Ortaya paylaşmak için istiyoruz.",
+      "ja": "みんなでシェアするように真ん中に出してください。",
+      "textbook": "Yemekleri ortaya paylaşmalı olarak alabilir miyiz?",
+      "pronunciationTip": "オルタヤ パイラシュマック イチン イスティヨルズ（ortaya＝テーブルの真ん中に）",
+      "nuance": "メゼやサラダ、ケバブをみんなで取り分けて食べるときにトルコ人が必ず使う表現「ortaya（真ん中に）」。",
+      "casual": 1,
+      "alt": [
+        "İki kişi için bu kadar yeter mi? (2人ならこれくらいで足りますか？)",
+        "Ortaya bir çoban salatası alalım. (シェア用にチョバンサラダを1つ)"
+      ]
+    },
+    {
+      "id": "tr-frest-06",
+      "scene": "restaurant",
+      "text": "Biraz daha ekmek alabilir miyiz?",
+      "ja": "パンをもう少しいただけますか？",
+      "textbook": "Rica etsem biraz daha ekmek getirebilir misiniz?",
+      "pronunciationTip": "ビラズ ダハ エキメッキ アラビリル ミイズ？",
+      "nuance": "トルコの食事には焼きたての温かいパン（ekmek）やラヴァシュが付き物。メゼやソースを拭って食べると絶品。",
+      "casual": 1,
+      "alt": [
+        "Sıcak lavaş var mı? (温かい薄焼きパン・ラヴァシュはありますか？)",
+        "Pide ekmeği harika! (このパン最高に美味しいですね！)"
+      ]
+    },
+    {
+      "id": "tr-frest-07",
+      "scene": "restaurant",
+      "text": "İngilizce menü var mı?",
+      "ja": "英語のメニューはありますか？",
+      "textbook": "İngilizce menünüz mevcut mu acaba?",
+      "pronunciationTip": "インギリズジェ メニュ ヴァル ム？",
+      "nuance": "ローカル食堂でも笑顔で聞けば英語メニューを出してくれたり、料理を直接見せてくれたりする。",
+      "casual": 1,
+      "alt": [
+        "Menüye bakabilir miyiz? (メニューを見てもいいですか？)",
+        "Resimli menü var mı? (写真付きメニューはありますか？)"
+      ]
+    },
+    {
+      "id": "tr-frest-08",
+      "scene": "restaurant",
+      "text": "Bu yemeğin içinde ne var?",
+      "ja": "この料理には何が入っていますか？",
+      "textbook": "Bu yemeğin malzemeleri nelerdir?",
+      "pronunciationTip": "ブ イェメイン イチンデ ネ ヴァル？",
+      "nuance": "馴染みのないトルコ料理の食材を確認するときに重宝する表現。",
+      "casual": 1,
+      "alt": [
+        "Bu acılı mı? (これは辛いですか？)",
+        "Kuzu eti mi, dana eti mi? (羊肉ですか、牛肉ですか？)"
+      ]
+    },
+    {
+      "id": "tr-frest-09",
+      "scene": "restaurant",
+      "text": "Biraz daha düşünebilir miyiz?",
+      "ja": "もう少し考えてもいいですか？",
+      "textbook": "Karar vermek için birkaç dakika daha rica edebilir miyiz?",
+      "pronunciationTip": "ビラズ ダハ ドュシュネビリル ミイズ？",
+      "nuance": "まだ注文を迷っているときに店員さんへ優しく伝えるフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Birazdan sipariş vereceğiz. (すぐ注文しますね)",
+        "Pardon, sipariş verebilir miyiz? (すみません、注文いいですか？)"
+      ]
+    },
+    {
+      "id": "tr-frest-10",
+      "scene": "restaurant",
+      "text": "Ekstra tabak alabilir miyiz?",
+      "ja": "取り皿をいただけますか？",
+      "textbook": "Paylaşmak için fazladan tabak rica edebilir miyiz?",
+      "pronunciationTip": "エクストラ タバック アラビリル ミイズ？",
+      "nuance": "メゼやケバブを取り分けるときに便利。ナプキンなら peçete（ペチェテ）。",
+      "casual": 1,
+      "alt": [
+        "Birkaç peçete alabilir miyiz? (ナプキンをいくつかいただけますか？)",
+        "Çatal bıçak alabilir miyim? (フォークとナイフをもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-fdiner-01",
+      "scene": "diner",
+      "text": "Bir mercimek çorbası alabilir miyim?",
+      "ja": "レンズ豆のスープを1杯ください。",
+      "textbook": "Başlangıç olarak bir kase mercimek çorbası rica ediyorum.",
+      "pronunciationTip": "ビル メルジメッキ チョルバス アラビリル ミイム？",
+      "nuance": "トルコのロカンタ（大衆食堂）の定番中の定番！レモンをきゅっと絞ってパンと食べるとホッとする美味しさ。",
+      "casual": 1,
+      "alt": [
+        "Günün çorbası ne? (本日のスープは何ですか？)",
+        "Limon alabilir miyim? (レモンをもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-fdiner-02",
+      "scene": "diner",
+      "text": "Bir Adana kebap, bir de ayran lütfen.",
+      "ja": "アダナケバブを1つ、それとアイラン（塩ヨーグルトドリンク）を1つ。",
+      "textbook": "Bir porsiyon Adana kebap ve bir ayran rica ediyorum.",
+      "pronunciationTip": "ビル アダナ ケバップ、ビル デ アイラン リュトフェン",
+      "nuance": "スパイシーなひき肉串焼きのアダナケバブと、さっぱり冷たい塩ヨーグルト飲料アイランはトルコ最強タッグ！辛くないのは Urfa kebap。",
+      "casual": 1,
+      "alt": [
+        "Acısız Urfa kebap olsun lütfen. (辛くないウルファケバブで)",
+        "İskender kebap alabilir miyim? (イスケンデルケバブを1つください)"
+      ]
+    },
+    {
+      "id": "tr-fdiner-03",
+      "scene": "diner",
+      "text": "Şundan az, bundan da biraz koyabilir misiniz?",
+      "ja": "あれを少し、これもちょっと盛り付けてもらえますか？",
+      "textbook": "Şu yemekten az, bundan da biraz tabağıma alabilir miyim?",
+      "pronunciationTip": "シュンダン アズ、ブンダン ダ ビラズ コヤビリル ミシニズ？",
+      "nuance": "ショーケースに家庭料理がずらっと並ぶロカンタ（大衆食堂）での指差し注文に完璧な表現！",
+      "casual": 1,
+      "alt": [
+        "Yarım porsiyon alabilir miyim? (ハーフサイズにできますか？)",
+        "Yanına pilav da olsun lütfen. (横にピラフも添えてください)"
+      ]
+    },
+    {
+      "id": "tr-fdiner-04",
+      "scene": "diner",
+      "text": "İki tane lahmacun alabilir miyim?",
+      "ja": "ラフマジュン（トルコ風ひき肉薄焼きピザ）を2枚ください。",
+      "textbook": "İki adet lahmacun rica edebilir miyim?",
+      "pronunciationTip": "イキ タネ ラフマジュン アラビリル ミイム？",
+      "nuance": "薄くパリッと焼いた生地にパセリとレモンを挟んでクルッと巻いて食べるトルコの国民的ファストフード！",
+      "casual": 1,
+      "alt": [
+        "Kaşarlı pide alabilir miyim? (チーズのピデを1つください)",
+        "Kıymalı pide olsun lütfen. (ひき肉のピデでお願いします)"
+      ]
+    },
+    {
+      "id": "tr-fdiner-05",
+      "scene": "diner",
+      "text": "Bir porsiyon mantı alabilir miyim?",
+      "ja": "マントゥ（トルコ風水餃子）を1人前ください。",
+      "textbook": "Bir porsiyon yoğurtlu mantı rica ediyorum.",
+      "pronunciationTip": "ビル ポルシヨン マントゥ アラビリル ミイム？",
+      "nuance": "一口サイズの可愛い水餃子にガーリックヨーグルトと赤唐辛子バターをかけた病みつきの一皿。",
+      "casual": 1,
+      "alt": [
+        "Sarımsaksız yoğurtla olsun lütfen. (ニンニクなしのヨーグルトで)",
+        "Sumak ve pul biber var mı? (スマックと粗挽き唐辛子はありますか？)"
+      ]
+    },
+    {
+      "id": "tr-fdiner-06",
+      "scene": "diner",
+      "text": "Et orta pişmiş olsun, lütfen.",
+      "ja": "お肉はミディアム焼きでお願いします。",
+      "textbook": "Etin orta pişmiş olmasını rica ediyorum.",
+      "pronunciationTip": "エット オルタ ピシュミシュ オルスン、リュトフェン",
+      "nuance": "ステーキやラムチョップ（pirzola）を頼むときの焼き加減。よく焼きなら iyi pişmiş（イイ ピシュミシュ）。",
+      "casual": 1,
+      "alt": [
+        "İyi pişmiş olsun lütfen. (ウェルダン・よく焼きで)",
+        "Az pişmiş olsun lütfen. (レアで)"
+      ]
+    },
+    {
+      "id": "tr-fdiner-07",
+      "scene": "diner",
+      "text": "Yanında ne geliyor?",
+      "ja": "付け合わせは何が付いてきますか？",
+      "textbook": "Bu yemeğin yanında hangi garnitürler geliyor?",
+      "pronunciationTip": "ヤヌンダ ネ ゲリヨル？",
+      "nuance": "ケバブを頼むと焼きトマトや青唐辛子、ブルグルピラフが付いてくることが多いので確認に便利。",
+      "casual": 1,
+      "alt": [
+        "Pilav yerine salata alabilir miyim? (ピラフをサラダに変えられますか？)",
+        "Közlenmiş biber de alabilir miyim? (焼き唐辛子ももらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-fdiner-08",
+      "scene": "diner",
+      "text": "Kuru fasulye ve pilav var mı?",
+      "ja": "クル・ファスリェ（白インゲン豆煮込み）とピラフはありますか？",
+      "textbook": "Bugün kuru fasulye ve pirinç pilavı var mı?",
+      "pronunciationTip": "クル ファスリェ ヴェ ピラヴ ヴァル ム？",
+      "nuance": "トルコ人が愛してやまない国民的ソウル定食！トマト風味の豆煮込みとバターピラフの組み合わせは外せない。",
+      "casual": 1,
+      "alt": [
+        "Turşu da alabilir miyim? (ピクルスも一緒にください)",
+        "Karnıyarık var mı? (ナスのひき肉詰め・カルヌヤルクはありますか？)"
+      ]
+    },
+    {
+      "id": "tr-fdiner-09",
+      "scene": "diner",
+      "text": "Yemekten sonra çay ikramınız var mı?",
+      "ja": "食後のサービスチャイはありますか？",
+      "textbook": "Yemek sonrası ikram çay alabilir miyiz?",
+      "pronunciationTip": "イェメクテン ソンラ チャイ イクラムヌズ ヴァル ム？",
+      "nuance": "トルコの多くのレストランでは食後にチャイが無料サービス（ikram）で出てくる温かいおもてなし文化がある。",
+      "casual": 1,
+      "alt": [
+        "Birer çay içelim mi? (食後にチャイ1杯ずつ飲もうか？)",
+        "İkramınız için teşekkürler! (サービスありがとうございます！)"
+      ]
+    },
+    {
+      "id": "tr-fdiner-10",
+      "scene": "diner",
+      "text": "Aynısından bir tane daha lütfen.",
+      "ja": "同じものをもう1つお願いします。",
+      "textbook": "Aynı yemekten bir porsiyon daha rica edebilir miyim?",
+      "pronunciationTip": "アイヌスンダン ビル タネ ダハ リュトフェン",
+      "nuance": "美味しすぎておかわりしたいときや、連れの注文と同じものを頼むときに超便利な表現。",
+      "casual": 1,
+      "alt": [
+        "Ben de aynısından alayım. (私も同じのにします)",
+        "Bir ayran daha alabilir miyim? (アイランをもう1杯ください)"
+      ]
+    },
+    {
+      "id": "tr-fstreet-01",
+      "scene": "street",
+      "text": "Bir balık ekmek alabilir miyim?",
+      "ja": "サバサンドを1つください。",
+      "textbook": "Bir adet balık ekmek rica edebilir miyim?",
+      "pronunciationTip": "ビル バルック エキメッキ アラビリル ミイム？",
+      "nuance": "イスタンブール・エミノニュ名物のサバサンド！焼きたてのサバと玉ねぎ・レタスにレモンを絞って頬張る至福。",
+      "casual": 1,
+      "alt": [
+        "Soğansız balık ekmek olsun lütfen. (玉ねぎ抜きのサバサンドで)",
+        "Bol limonlu olsun lütfen. (レモンたっぷりでお願いします)"
+      ]
+    },
+    {
+      "id": "tr-fstreet-02",
+      "scene": "street",
+      "text": "Bir tavuk döner dürüm, acısız olsun.",
+      "ja": "チキンドネルのラップを1つ、辛くないのでお願いします。",
+      "textbook": "Acısız bir adet tavuk döner dürüm alabilir miyim?",
+      "pronunciationTip": "ビル タヴック ドネル デュリュム、アジュスズ オルスン",
+      "nuance": "街角のドネルケバブ屋で定番の注文！牛肉なら et döner、パン挟みなら ekmek arası。ピリ辛なら az acılı。",
+      "casual": 1,
+      "alt": [
+        "Et döner dürüm, az acılı olsun. (ビーフドネルラップをピリ辛で)",
+        "Bol soslu olsun lütfen. (ソース多めでお願いします)"
+      ]
+    },
+    {
+      "id": "tr-fstreet-03",
+      "scene": "street",
+      "text": "Bir taze simit alabilir miyim?",
+      "ja": "焼きたてのシミット（ゴマパン）を1つください。",
+      "textbook": "Bir adet taze simit alabilir miyim lütfen?",
+      "pronunciationTip": "ビル ターゼ シミット アラビリル ミイム？",
+      "nuance": "赤い屋台で売られているイスタンブールの象徴！外はカリッと香ばしく中はもっちり。フェリーで食べると最高。",
+      "casual": 1,
+      "alt": [
+        "Çıtır çıtır olanından lütfen. (カリカリのやつをください)",
+        "Üçgen peynirle birlikte lütfen. (チーズも一緒にください)"
+      ]
+    },
+    {
+      "id": "tr-fstreet-04",
+      "scene": "street",
+      "text": "Bu ne kadar?",
+      "ja": "これはいくらですか？",
+      "textbook": "Bunun fiyatı ne kadar acaba?",
+      "pronunciationTip": "ブ ネ カダル？",
+      "nuance": "グランドバザールや屋台で値段を聞く必須フレーズ。とても短くて覚えやすい！",
+      "casual": 1,
+      "alt": [
+        "Tanesi ne kadar? (1個いくらですか？)",
+        "Kilosu kaç lira? (1キロ何リラですか？)"
+      ]
+    },
+    {
+      "id": "tr-fstreet-05",
+      "scene": "street",
+      "text": "Tadına bakabilir miyim?",
+      "ja": "試食してもいいですか？",
+      "textbook": "Mümkünse bir parça tadına bakabilir miyim?",
+      "pronunciationTip": "タドゥナ バカビリル ミイム？",
+      "nuance": "エジプシャンバザール（スパイスバザール）でロクム（ターキッシュデライト）やドライフルーツを選ぶときの定番。",
+      "casual": 1,
+      "alt": [
+        "Bu lokumun içi neyli? (このロクムは何味ですか？)",
+        "Biraz tatlı mı? (少し甘いですか？)"
+      ]
+    },
+    {
+      "id": "tr-fstreet-06",
+      "scene": "street",
+      "text": "İki top dondurma alabilir miyim?",
+      "ja": "トルコアイス（ドンドゥルマ）を2スクープください。",
+      "textbook": "İki top Maraş dondurması rica edebilir miyim?",
+      "pronunciationTip": "イキ トップ ドンドゥルマ アラビリル ミイム？",
+      "nuance": "のび〜るマラスアイス！店員さんのユーモラスなパフォーマンスもイスタンブール観光の醍醐味。",
+      "casual": 1,
+      "alt": [
+        "Fıstıklı ve sade olsun lütfen. (ピスタチオとバニラでお願いします)",
+        "Külah yerine kapta olsun lütfen. (コーンではなくカップで)"
+      ]
+    },
+    {
+      "id": "tr-fstreet-07",
+      "scene": "street",
+      "text": "Taze sıkılmış nar suyu var mı?",
+      "ja": "搾りたてのザクロジュースはありますか？",
+      "textbook": "Taze sıkılmış nar suyu alabilir miyim?",
+      "pronunciationTip": "ターゼ スクルムシュ ナル スユ ヴァル ム？",
+      "nuance": "秋冬のイスタンブール屋台の風物詩！甘酸っぱい100%ザクロジュースは歩き疲れに染み渡る。",
+      "casual": 1,
+      "alt": [
+        "Portakal ve nar karışık olsun. (オレンジとザクロのミックスで)",
+        "Küçük boy alabilir miyim? (Sサイズでお願いします)"
+      ]
+    },
+    {
+      "id": "tr-fstreet-08",
+      "scene": "street",
+      "text": "Yüz gram kestane alabilir miyim?",
+      "ja": "焼き栗を100グラムください。",
+      "textbook": "Yüz gram közlenmiş kestane rica ediyorum.",
+      "pronunciationTip": "ユズ グラム ケスターネ アラビリル ミイム？",
+      "nuance": "肌寒い季節のイスティクラル通りで漂う香ばしい焼き栗（kestane）や焼きトウモロコシ（mısır）の屋台で使える。",
+      "casual": 1,
+      "alt": [
+        "Bir közde mısır lütfen. (焼きトウモロコシを1本)",
+        "Sıcak sıcak olsun lütfen. (熱々のやつをお願いします)"
+      ]
+    },
+    {
+      "id": "tr-fstreet-09",
+      "scene": "street",
+      "text": "Paket yapar mısınız?",
+      "ja": "持ち帰り用に包んでもらえますか？",
+      "textbook": "Bunu paket olarak hazırlayabilir misiniz?",
+      "pronunciationTip": "パケット ヤパル ムスヌズ？",
+      "nuance": "バクラヴァやボレキ、ドネルケバブを持ち帰りたいときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Hediye paketi yapabilir misiniz? (ギフト用に包んでもらえますか？)",
+        "Poşet alabilir miyim? (袋をもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-fstreet-10",
+      "scene": "street",
+      "text": "Midye dolma beş tane alabilir miyim?",
+      "ja": "ムール貝のご飯詰め（ミディエ・ドルマ）を5個ください。",
+      "textbook": "Beş adet midye dolma rica edebilir miyim?",
+      "pronunciationTip": "ミディエ ドルマ ベシュ タネ アラビリル ミイム？",
+      "nuance": "イスタンブールの夜の食べ歩き定番！スパイシーなご飯が詰まったムール貝にレモンを絞って食べる絶品グルメ。",
+      "casual": 1,
+      "alt": [
+        "Bir tane daha alayım! (もう1個追加で！)",
+        "Limon sıkabilir misiniz? (レモンを絞ってもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-fbar-01",
+      "scene": "bar",
+      "text": "Bir duble rakı alabilir miyim?",
+      "ja": "ラク（トルコの蒸留酒）をダブルで1杯ください。",
+      "textbook": "Bir duble rakı ve yanında su ile buz rica ediyorum.",
+      "pronunciationTip": "ビル ドゥブレ ラク アラビリル ミイム？",
+      "nuance": "水を加えると白く濁るアニス香のトルコ名物酒「獅子のミルク」。メゼやメロン・白チーズと一緒にゆっくり楽しむ。",
+      "casual": 1,
+      "alt": [
+        "Tek rakı olsun lütfen. (ラクをシングルで)",
+        "Yanına soğuk su ve buz lütfen. (冷たい水と氷も一緒に)"
+      ]
+    },
+    {
+      "id": "tr-fbar-02",
+      "scene": "bar",
+      "text": "Şerefe!",
+      "ja": "乾杯！",
+      "textbook": "Sağlığınıza, şerefe!",
+      "pronunciationTip": "シェレフェ！（トルコ語で「名誉に・乾杯！」）",
+      "nuance": "メイハネ（トルコ式居酒屋）やバーでグラスを合わせる最高の掛け声！相手の目を見て言うのがマナー。",
+      "casual": 2,
+      "alt": [
+        "Sağlığına! (君の健康に乾杯！)",
+        "Güzel akşamlara! (素敵な夜に乾杯！)"
+      ]
+    },
+    {
+      "id": "tr-fbar-03",
+      "scene": "bar",
+      "text": "Bir soğuk Efes bira lütfen.",
+      "ja": "冷えたエフェスビールを1本ください。",
+      "textbook": "Bir şişe soğuk Efes bira rica edebilir miyim?",
+      "pronunciationTip": "ビル ソウク エフェス ビラ リュトフェン",
+      "nuance": "トルコを代表する爽やかな国民的ビール！生ビールなら fıçı bira（フチュ ビラ）。",
+      "casual": 1,
+      "alt": [
+        "Bir fıçı bira alabilir miyim? (生ビールを1杯ください)",
+        "Buz gibi olsun lütfen! (キンキンに冷えたやつで！)"
+      ]
+    },
+    {
+      "id": "tr-fbar-04",
+      "scene": "bar",
+      "text": "Yerli kırmızı şarap önerir misiniz?",
+      "ja": "トルコ産の赤ワインでおすすめはありますか？",
+      "textbook": "Türk yapımı güzel bir kırmızı şarap önerebilir misiniz?",
+      "pronunciationTip": "イェルリ クルムズ シャラップ オネリル ミシニズ？",
+      "nuance": "実はトルコ（特にカッパドキアやアナトリア）は歴史あるワイン名産地！Öküzgözü や Kalecik Karası などの固有種が絶品。",
+      "casual": 1,
+      "alt": [
+        "Bir kadeh beyaz şarap lütfen. (白ワインをグラスで1杯)",
+        "Sek mi yoksa tatlı mı? (辛口ですか、甘口ですか？)"
+      ]
+    },
+    {
+      "id": "tr-fbar-05",
+      "scene": "bar",
+      "text": "Kavun ve beyaz peynir alabilir miyiz?",
+      "ja": "メロンと白チーズをいただけますか？",
+      "textbook": "Rakının yanına kavun ve beyaz peynir rica edebilir miyiz?",
+      "pronunciationTip": "カヴン ヴェ ベヤズ ペイニル アラビリル ミイズ？",
+      "nuance": "ラクのお供の黄金トリオ！甘いメロンと塩気のある白チーズ（フェタ系）の組み合わせは驚きの美味しさ。",
+      "casual": 1,
+      "alt": [
+        "Haydari ve humus alalım. (ハイダリとフムスをください)",
+        "Kalamar tava var mı? (イカリング揚げはありますか？)"
+      ]
+    },
+    {
+      "id": "tr-fbar-06",
+      "scene": "bar",
+      "text": "Aynısından bir tane daha alabilir miyim?",
+      "ja": "同じものをもう1杯いただけますか？",
+      "textbook": "Aynı içecekten bir kadeh daha rica edebilir miyim?",
+      "pronunciationTip": "アイヌスンダン ビル タネ ダハ アラビリル ミイム？",
+      "nuance": "メイハネでもルーフトップバーでもスマートに使えるおかわり表現。",
+      "casual": 1,
+      "alt": [
+        "Bir bira daha lütfen. (ビールもう1杯ください)",
+        "Buz takviyesi alabilir miyiz? (氷を追加でもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-fbar-07",
+      "scene": "bar",
+      "text": "Alkolsüz kokteyl var mı?",
+      "ja": "ノンアルコールカクテルはありますか？",
+      "textbook": "Alkolsüz kokteyl seçenekleriniz var mı?",
+      "pronunciationTip": "アルコルスュズ コクテイル ヴァル ム？",
+      "nuance": "お酒を飲まない人も一緒にバーの雰囲気を楽しめる丁寧なフレーズ。自家製レモネードも絶品。",
+      "casual": 1,
+      "alt": [
+        "Ev yapımı limonata var mı? (自家製レモネードはありますか？)",
+        "Bugün alkol almıyorum. (今日はお酒を飲みません)"
+      ]
+    },
+    {
+      "id": "tr-fbar-08",
+      "scene": "bar",
+      "text": "Ferahlatıcı bir kokteyl önerir misiniz?",
+      "ja": "さっぱり爽やかなカクテルをおすすめしてもらえますか？",
+      "textbook": "Hafif ve ferahlatıcı bir kokteyl tavsiye edebilir misiniz?",
+      "pronunciationTip": "フェラフらトゥジュ ビル コクテイル オネリル ミシニズ？",
+      "nuance": "ベイオールやカドゥキョイのバーでバーテンダーに好みを伝えるおしゃれな一言。",
+      "casual": 1,
+      "alt": [
+        "Çok tatlı olmasın lütfen. (あまり甘すぎないもので)",
+        "Ekşi tatları seviyorum. (酸味のある味が好きです)"
+      ]
+    },
+    {
+      "id": "tr-fbar-09",
+      "scene": "bar",
+      "text": "Hesabı sonra tek seferde ödeyebilir miyiz?",
+      "ja": "お会計は後でまとめて払えますか？",
+      "textbook": "Hesabı en son toplu olarak ödeyebilir miyiz?",
+      "pronunciationTip": "ヘサーブ ソンラ テック セフェルデ オデイェビリル ミイズ？",
+      "nuance": "バーで最後にまとめて精算したいときの表現。",
+      "casual": 1,
+      "alt": [
+        "Masaya yazabilir misiniz? (テーブルにつけておいてもらえますか？)",
+        "Şimdi ödeyeyim. (今払いますね)"
+      ]
+    },
+    {
+      "id": "tr-fbar-10",
+      "scene": "bar",
+      "text": "Saat kaçta kapanıyorsunuz?",
+      "ja": "何時に閉まりますか？",
+      "textbook": "Mekanınız saat kaçta kapanıyor?",
+      "pronunciationTip": "サーット カチタ カパヌヨルスヌズ？",
+      "nuance": "夜のメイハネやバーで営業時間やラストオーダーを確認するときの定番。",
+      "casual": 1,
+      "alt": [
+        "Mutfak saat kaçta kapanıyor? (キッチンは何時に閉まりますか？)",
+        "Hâlâ sipariş verebilir miyiz? (まだ注文できますか？)"
+      ]
+    },
+    {
+      "id": "tr-fdiet-01",
+      "scene": "dietary",
+      "text": "Fıstık ve kuruyemiş alerjim var.",
+      "ja": "ピスタチオやナッツ類のアレルギーがあります。",
+      "textbook": "Kuruyemiş ve fıstığa karşı alerjim var.",
+      "pronunciationTip": "フストゥック ヴェ クルイェミシュ アレルジム ヴァル",
+      "nuance": "トルコのスイーツ（バクラヴァ等）やメゼにはピスタチオ・クルミが多用されるので、アレルギーがある人は必ず伝えよう。",
+      "casual": 1,
+      "alt": [
+        "Bunun içinde fıstık var mı? (これにピスタチオは入っていますか？)",
+        "Cevizsiz olsun lütfen. (クルミ抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "tr-fdiet-02",
+      "scene": "dietary",
+      "text": "Soğansız olsun, lütfen.",
+      "ja": "玉ねぎ抜きでお願いします。",
+      "textbook": "Lütfen içine soğan koymayın.",
+      "pronunciationTip": "ソアンスズ オルスン、リュトフェン（-sız＝〜抜き）",
+      "nuance": "サバサンドやドネルケバブ、サラダには生玉ねぎがたっぷり入りやすいので、苦手な人の救世主フレーズ！",
+      "casual": 1,
+      "alt": [
+        "Sarımsaksız olsun lütfen. (ニンニク抜きでお願いします)",
+        "Maydanozsuz olsun lütfen. (パセリ抜きでお願いします)"
+      ]
+    },
+    {
+      "id": "tr-fdiet-03",
+      "scene": "dietary",
+      "text": "Yoğurtsuz yapabilir misiniz?",
+      "ja": "ヨーグルト抜きで作ってもらえますか？",
+      "textbook": "Bu yemeği yoğurtsuz olarak hazırlayabilir misiniz?",
+      "pronunciationTip": "ヨウルトゥスズ ヤパビリル ミシニズ？",
+      "nuance": "トルコ料理はケバブやマントゥ、メゼにヨーグルトソースがかかることが多いので、乳製品が苦手な人に超重要。",
+      "casual": 1,
+      "alt": [
+        "Süt ürünlerine alerjim var. (乳製品アレルギーです)",
+        "Tereyağsız yapabilir misiniz? (バター抜きで作れますか？)"
+      ]
+    },
+    {
+      "id": "tr-fdiet-04",
+      "scene": "dietary",
+      "text": "Vejetaryenim, etsiz ne önerirsiniz?",
+      "ja": "ベジタリアンなのですが、お肉なしの料理でおすすめは？",
+      "textbook": "Ben vejetaryenim, et içermeyen hangi yemekleri önerirsiniz?",
+      "pronunciationTip": "ヴェジェタリェニム、エッツィズ ネ オネリルシニズ？",
+      "nuance": "トルコはオリーブオイル煮込み野菜（zeytinyağlılar）やメゼが豊富なのでベジタリアンでも大満足できる！",
+      "casual": 1,
+      "alt": [
+        "Zeytinyağlı yemekleriniz neler? (オリーブオイル野菜料理は何がありますか？)",
+        "Vegan seçenekleriniz var mı? (ヴィーガンメニューはありますか？)"
+      ]
+    },
+    {
+      "id": "tr-fdiet-05",
+      "scene": "dietary",
+      "text": "Glütensiz seçeneğiniz var mı?",
+      "ja": "グルテンフリーのメニューはありますか？",
+      "textbook": "Glütensiz yemek veya ekmek seçeneğiniz mevcut mu?",
+      "pronunciationTip": "グリュテンスィズ セチェネイニズ ヴァル ム？",
+      "nuance": "パン文化のトルコだが、グリルケバブやメゼ、サラダはグルテンフリーにしやすいので確認に便利。",
+      "casual": 1,
+      "alt": [
+        "Bunun içinde un var mı? (これに小麦粉は入っていますか？)",
+        "Çölyak hastasıyım. (セリアック病・重度グルテン不耐症です)"
+      ]
+    },
+    {
+      "id": "tr-fdiet-06",
+      "scene": "dietary",
+      "text": "Acısız olsun, lütfen.",
+      "ja": "辛くしないでお願いします。",
+      "textbook": "Lütfen hiç acı olmasın.",
+      "pronunciationTip": "アジュスズ オルスン、リュトフェン（acı＝辛い）",
+      "nuance": "南東部（ガズィアンテプやアダナ）の料理は辛いこともあるので、苦手なときにさっと言える一言。",
+      "casual": 1,
+      "alt": [
+        "Az acılı olsun lütfen. (少しだけ辛くしてください)",
+        "Pul biber koymayın lütfen. (粗挽き唐辛子は入れないでください)"
+      ]
+    },
+    {
+      "id": "tr-fdiet-07",
+      "scene": "dietary",
+      "text": "Kuzu eti yemiyorum.",
+      "ja": "羊肉（ラム）は食べられないんです。",
+      "textbook": "Kuzu eti tüketmiyorum, dana veya tavuk tercih ederim.",
+      "pronunciationTip": "クズ エティ イェミヨルム",
+      "nuance": "ケバブやキョフテには羊肉が混ざっていることがあるので、牛肉（dana eti）や鶏肉（tavuk）だけを選びたいときに便利。",
+      "casual": 1,
+      "alt": [
+        "Sadece dana eti olan var mı? (牛肉だけのものはありますか？)",
+        "Tavuklu olsun lütfen. (鶏肉の方でお願いします)"
+      ]
+    },
+    {
+      "id": "tr-fdiet-08",
+      "scene": "dietary",
+      "text": "Deniz ürünlerine alerjim var.",
+      "ja": "シーフードアレルギーがあります。",
+      "textbook": "Balık ve deniz ürünlerine karşı alerjim var.",
+      "pronunciationTip": "デニズ ウリュンレリネ アレルジム ヴァル",
+      "nuance": "ボスポラス海峡沿いのシーフードレストランやメイハネで安全に注文するための表現。",
+      "casual": 1,
+      "alt": [
+        "Karides alerjim var. (エビアレルギーです)",
+        "Bunun içinde balık var mı? (これに魚は入っていますか？)"
+      ]
+    },
+    {
+      "id": "tr-fdiet-09",
+      "scene": "dietary",
+      "text": "Sosu ayrı getirebilir misiniz?",
+      "ja": "ソースを別添えで持ってきてもらえますか？",
+      "textbook": "Sosunu ayrı bir kapta servis edebilir misiniz?",
+      "pronunciationTip": "ソス アイル ゲティレビリル ミシニズ？",
+      "nuance": "イスケンデルケバブのバターソースやサラダのザクロシロップ（nar ekşisi）を自分でかけたいときに便利。",
+      "casual": 1,
+      "alt": [
+        "Üzerine sos dökmeyin lütfen. (上にソースをかけないでください)",
+        "Az yağlı olsun lütfen. (油少なめでお願いします)"
+      ]
+    },
+    {
+      "id": "tr-fdiet-10",
+      "scene": "dietary",
+      "text": "Şekersiz bir tatlı var mı?",
+      "ja": "砂糖不使用（甘さ控えめ）のデザートはありますか？",
+      "textbook": "Şeker ilavesiz veya hafif bir tatlınız var mı?",
+      "pronunciationTip": "シェケルスィズ ビル タトル ヴァル ム？",
+      "nuance": "トルコのシロップ系スイーツは超濃厚なので、あっさり系（ライスプディングの sütlaç 等）を探すときに便利。",
+      "casual": 1,
+      "alt": [
+        "Hafif bir tatlı önerir misiniz? (軽めのデザートをおすすめしてもらえますか？)",
+        "Sütlaç var mı? (トルコ風ライスプディングはありますか？)"
+      ]
+    },
+    {
+      "id": "tr-ftaste-01",
+      "scene": "taste",
+      "text": "Ellerinize sağlık!",
+      "ja": "（作ってくれてありがとう！）すごく美味しかったです！",
+      "textbook": "Yemekler harikaydı, ellerinize sağlık.",
+      "pronunciationTip": "エッレリニゼ サールック！（直訳：あなたの手に健康あれ）",
+      "nuance": "トルコで料理を褒める最高の魔法の言葉！シェフや店員さんに言うと心から喜ばれる文化的な名表現。",
+      "casual": 1,
+      "alt": [
+        "Eline sağlık! (親しい人へ：美味しかったよありがとう！)",
+        "Çok lezzetliydi! (とても美味しかったです！)"
+      ]
+    },
+    {
+      "id": "tr-ftaste-02",
+      "scene": "taste",
+      "text": "Afiyet olsun!",
+      "ja": "召し上がれ！（美味しく食べてね！）",
+      "textbook": "Afiyet olsun, iyi yemekler dilerim.",
+      "pronunciationTip": "アフィイェット オルスン！",
+      "nuance": "トルコでは食べる前・食べている最中・食後までいつでも飛び交う温かい挨拶。言われたら Teşekkürler! と返そう。",
+      "casual": 1,
+      "alt": [
+        "Size de afiyet olsun! (そちらも召し上がれ！)",
+        "Afiyet bal şeker olsun! (蜂蜜と砂糖みたいに美味しく食べてね！)"
+      ]
+    },
+    {
+      "id": "tr-ftaste-03",
+      "scene": "taste",
+      "text": "Bayıldım, gerçekten enfes!",
+      "ja": "もうメロメロ！本当に絶品です！",
+      "textbook": "Bu yemeği gerçekten çok beğendim, enfes olmuş.",
+      "pronunciationTip": "バイルドゥム、ゲルチェクテン エンフェス！（bayıldım＝気絶するほど気に入った）",
+      "nuance": "想像以上の美味しさに感動したときのトルコ人らしい情熱的な褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Harika olmuş! (完璧な仕上がり！)",
+        "Muhteşem! (素晴らしい！)"
+      ]
+    },
+    {
+      "id": "tr-ftaste-04",
+      "scene": "taste",
+      "text": "Çıtır çıtır, harika!",
+      "ja": "サックサク（パリッパリ）で最高！",
+      "textbook": "Çok çıtır ve taze olmuş.",
+      "pronunciationTip": "チュトゥル チュトゥル、ハリカ！",
+      "nuance": "バクラヴァの薄いパイ層や、焼きたてのシミット、ラフマジュンの香ばしい食感を褒める擬音フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Sıcacık ve çıtır çıtır! (熱々でサクサク！)",
+        "Tazecik! (できたて新鮮！)"
+      ]
+    },
+    {
+      "id": "tr-ftaste-05",
+      "scene": "taste",
+      "text": "Ağızda dağılıyor!",
+      "ja": "口の中でほろほろ溶ける！",
+      "textbook": "Et o kadar yumuşak ki ağızda dağılıyor.",
+      "pronunciationTip": "アウズダ ダウルヨル！",
+      "nuance": "壺焼きケバブ（testi kebabı）やじっくり煮込んだラム肉、上質なバクラヴァを褒めるときの絶賛表現。",
+      "casual": 2,
+      "alt": [
+        "Lokum gibi olmuş! (ロクムみたいに柔らかい！＝お肉を褒めるトルコ定番)",
+        "Çok yumuşak! (すごく柔らかい！)"
+      ]
+    },
+    {
+      "id": "tr-ftaste-06",
+      "scene": "taste",
+      "text": "Tam kıvamında olmuş!",
+      "ja": "まさに完璧な仕上がり（ちょうどいい加減）！",
+      "textbook": "Pişme derecesi ve tadı tam kıvamında.",
+      "pronunciationTip": "タム クヴァームンダ オルスン → オルムシュ！",
+      "nuance": "トルココーヒーの泡立ち、ケバブの焼き加減、スイーツの甘さなど、すべてが絶妙なときに使える通な一言。",
+      "casual": 2,
+      "alt": [
+        "Tadı tam yerinde! (味がちょうどいい！)",
+        "Acısı tam kararında. (辛さがちょうどいい加減です)"
+      ]
+    },
+    {
+      "id": "tr-ftaste-07",
+      "scene": "taste",
+      "text": "Mis gibi kokuyor!",
+      "ja": "うっとりするほどいい香り！",
+      "textbook": "Çok güzel ve iştah açıcı kokuyor.",
+      "pronunciationTip": "ミス ギビ コクヨル！（mis＝ムスクのように極上の香り）",
+      "nuance": "炭火のケバブや焼きたてのピデ、挽きたてトルココーヒーが運ばれてきた瞬間のリアクションに最高。",
+      "casual": 2,
+      "alt": [
+        "Çok güzel kokuyor! (すごくいい匂い！)",
+        "Baharatları harika! (スパイスの香りが最高！)"
+      ]
+    },
+    {
+      "id": "tr-ftaste-08",
+      "scene": "taste",
+      "text": "Hiç ağır değil, çok hafif!",
+      "ja": "全然重くなくて、すごく軽やか！",
+      "textbook": "Hiç ağır gelmedi, aksine çok hafif ve dengeli.",
+      "pronunciationTip": "ヒチ アウル デイル、チョク ハフィフ！",
+      "nuance": "シロップたっぷりに見えるのに上品な甘さのバクラヴァや、オリーブオイル料理を褒めるときにぴったり。",
+      "casual": 1,
+      "alt": [
+        "Çok ferah! (すごく爽やか！)",
+        "Şekeri tam kararında. (甘さがちょうどいい)"
+      ]
+    },
+    {
+      "id": "tr-ftaste-09",
+      "scene": "taste",
+      "text": "Yedikçe yiyesim geliyor!",
+      "ja": "食べれば食べるほど止まらない（病みつき）！",
+      "textbook": "O kadar lezzetli ki yemeye doyamıyorum.",
+      "pronunciationTip": "イェディクチェ イイェシム ゲリヨル！",
+      "nuance": "メゼやピデ、ミディエドルマなど、次々手が伸びてしまう美味しさを表す生き生きとしたトルコ語。",
+      "casual": 2,
+      "alt": [
+        "Buna bağımlı oldum! (これにハマっちゃいました！)",
+        "Kesinlikle tekrar geleceğiz! (絶対また来ます！)"
+      ]
+    },
+    {
+      "id": "tr-ftaste-10",
+      "scene": "taste",
+      "text": "Çok doydum, her şey harikaydı!",
+      "ja": "お腹いっぱいです！すべて最高でした！",
+      "textbook": "Çok güzel doyduk, her şey için teşekkür ederiz.",
+      "pronunciationTip": "チョク ドイドゥム、ヘル シェイ ハリカイディ！",
+      "nuance": "食後の満足感と感謝をスマートに伝える定番の締めフレーズ。",
+      "casual": 1,
+      "alt": [
+        "Tıka basa doydum! (お腹パンパン！)",
+        "Çok güzel bir akşam yemeğiydi. (とても素敵なディナーでした)"
+      ]
+    },
+    {
+      "id": "tr-fcheck-01",
+      "scene": "checkout",
+      "text": "Hesabı alabilir miyiz, lütfen?",
+      "ja": "お会計をお願いできますか？",
+      "textbook": "Mümkünse hesabı alabilir miyiz lütfen?",
+      "pronunciationTip": "ヘサーブ アラビリル ミイズ、リュトフェン？（短く Hesap lütfen! でもOK）",
+      "nuance": "トルコのレストラン・カフェ・メイハネどこでも通じる王道のお会計フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Hesap lütfen! (お会計お願いします！)",
+        "Pardon, hesaba bakabilir miyiz? (すみません、伝票を見せていただけますか？)"
+      ]
+    },
+    {
+      "id": "tr-fcheck-02",
+      "scene": "checkout",
+      "text": "Kredi kartı geçiyor mu?",
+      "ja": "クレジットカードは使えますか？",
+      "textbook": "Kredi kartı ile ödeme yapabilir miyiz?",
+      "pronunciationTip": "クレディ カルトゥ ゲチヨル ム？",
+      "nuance": "イスタンブールは小さなカフェでもタッチ決済（temassız）が普及しているが、念のため聞くときの定番。",
+      "casual": 1,
+      "alt": [
+        "Kartla ödeyebilir miyim? (カードで払えますか？)",
+        "Nakit ödeyeceğim. (現金で払います)"
+      ]
+    },
+    {
+      "id": "tr-fcheck-03",
+      "scene": "checkout",
+      "text": "Ayrı ayrı ödeyebilir miyiz?",
+      "ja": "別々にお会計できますか？",
+      "textbook": "Hesabı ayrı ayrı ödememiz mümkün mü?",
+      "pronunciationTip": "アイル アイル オデイェビリル ミイズ？",
+      "nuance": "友達と別会計にしたいときの表現。割り勘は Alman usulü（直訳：ドイツ式）と言う面白い文化がある！",
+      "casual": 1,
+      "alt": [
+        "Hepsini birlikte ödeyeceğim. (全部まとめて払います)",
+        "Alman usulü yapalım. (割り勘にしよう)"
+      ]
+    },
+    {
+      "id": "tr-fcheck-04",
+      "scene": "checkout",
+      "text": "Kalanları paket yapar mısınız?",
+      "ja": "残った分を持ち帰り用に包んでもらえますか？",
+      "textbook": "Kalan yemekleri paket yapabilir misiniz lütfen?",
+      "pronunciationTip": "カランラル パケット ヤパル ムスヌズ？",
+      "nuance": "ピデやケバブが食べきれなかったときにお願いすると快く包んでくれる。",
+      "casual": 1,
+      "alt": [
+        "Bunu paket alabilir miyim? (これを持ち帰れますか？)",
+        "Bir kutu alabilir miyim? (箱をもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-fcheck-05",
+      "scene": "checkout",
+      "text": "Üstü kalsın, teşekkürler.",
+      "ja": "お釣りは結構です（チップとしてどうぞ）、ありがとう。",
+      "textbook": "Para üstü kalsın lütfen, her şey için teşekkürler.",
+      "pronunciationTip": "ユステュ カルスン、テシェッキュルレル",
+      "nuance": "トルコのレストランでは5〜10%程度のチップが喜ばれる。端数のお釣りをスマートに渡す定番表現。",
+      "casual": 1,
+      "alt": [
+        "Servis ücreti dahil mi? (サービス料は含まれていますか？)",
+        "Bahşişi karttan ekleyebilir miyiz? (チップをカード払いに追加できますか？)"
+      ]
+    },
+    {
+      "id": "tr-fcheck-06",
+      "scene": "checkout",
+      "text": "Pardon, hesapta bir yanlışlık olabilir mi?",
+      "ja": "すみません、伝票に何か間違いがあるかもしれません。",
+      "textbook": "Affedersiniz, hesabı tekrar kontrol edebilir misiniz?",
+      "pronunciationTip": "パルドン、ヘサプタ ビル ヤンルシュルック オラビリル ミ？",
+      "nuance": "注文していない品やカバーチャージが気になったときに、柔らかく確認をお願いできる表現。",
+      "casual": 1,
+      "alt": [
+        "Bunu sipariş etmemiştik. (これは注文していませんでした)",
+        "Tekrar kontrol edebilir misiniz? (もう一度確認してもらえますか？)"
+      ]
+    },
+    {
+      "id": "tr-fcheck-07",
+      "scene": "checkout",
+      "text": "Fiş alabilir miyim?",
+      "ja": "レシートをいただけますか？",
+      "textbook": "Ödeme fişini alabilir miyim lütfen?",
+      "pronunciationTip": "フィシュ アラビリル ミイム？",
+      "nuance": "カフェやレストランでレシートをもらうときの簡潔な一言。",
+      "casual": 1,
+      "alt": [
+        "Fişe gerek yok, teşekkürler. (レシートは不要です、ありがとう)",
+        "Bozuk paranız var mı? (細かいお金はありますか？)"
+      ]
+    },
+    {
+      "id": "tr-fcheck-08",
+      "scene": "checkout",
+      "text": "Bugün benden olsun!",
+      "ja": "今日は僕のおごりだよ！",
+      "textbook": "Bugünkü yemek benden olsun lütfen.",
+      "pronunciationTip": "ブギュン ベンデン オルスン！（benden＝私から）",
+      "nuance": "トルコはおもてなしとおごり合いの文化が熱い国！短くてカッコいいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Kesinlikle olmaz, ben ödeyeceğim! (ダメダメ、私が払うよ！)",
+        "Kesene bereket! (おごってくれた人へ：あなたの財布に祝福を！)"
+      ]
+    },
+    {
+      "id": "tr-fcheck-09",
+      "scene": "checkout",
+      "text": "Her şey çok güzeldi, elinize sağlık!",
+      "ja": "すべてすごく美味しかったです、ごちそうさまでした！",
+      "textbook": "Her şey mükemmeldi, ellerinize sağlık, teşekkür ederiz.",
+      "pronunciationTip": "ヘル シェイ チョク ギュゼルディ、エリニゼ サールック！",
+      "nuance": "帰り際にこれを笑顔で伝えると、トルコの店員さんは本当に嬉しそうに送り出してくれる。",
+      "casual": 1,
+      "alt": [
+        "Çok teşekkürler, yine geleceğiz! (ありがとう、また来ます！)",
+        "Kolay gelsin! (お仕事頑張ってください！＝店員さんへの温かい挨拶)"
+      ]
+    },
+    {
+      "id": "tr-fcheck-10",
+      "scene": "checkout",
+      "text": "İyi akşamlar, görüşmek üzere!",
+      "ja": "良い夜を！またお会いしましょう！",
+      "textbook": "İyi akşamlar dilerim, tekrar görüşmek üzere.",
+      "pronunciationTip": "イイ アクシャムラル、ギョリュシュメック ユゼレ！",
+      "nuance": "ディナー後にお店を出るときの爽やかな別れ際の挨拶。昼間なら İyi günler!（良い一日を！）。",
+      "casual": 1,
+      "alt": [
+        "İyi günler! (良い一日を！)",
+        "Hoşça kalın! (さようなら！)"
+      ]
+    }
+  ]
+}
