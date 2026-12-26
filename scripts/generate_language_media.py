@@ -399,19 +399,26 @@ async def ensure_tts_wav(cache_dir: Path, text: str, voice: str, sem: asyncio.Se
     import edge_tts
     mp3_tmp = cache_dir / f"{h}.raw.mp3"
     async with sem:
-        voices_to_try = [voice] + ([fallback_voice] if fallback_voice and fallback_voice != voice else [])
+        attempts_cfg = [(voice, rate)]
+        if rate != "+0%":
+            attempts_cfg.append((voice, "+0%"))
+        if fallback_voice and fallback_voice != voice:
+            attempts_cfg.append((fallback_voice, rate))
+            if rate != "+0%":
+                attempts_cfg.append((fallback_voice, "+0%"))
         last_err = None
         success = False
-        for v_try in voices_to_try:
-            for attempt in range(6):
+        for v_try, r_try in attempts_cfg:
+            for attempt in range(3):
                 try:
-                    await asyncio.wait_for(edge_tts.Communicate(text=text, voice=v_try, rate=rate).save(str(mp3_tmp)), timeout=20.0)
-                    await asyncio.sleep(0.15)
-                    success = True
-                    break
+                    await asyncio.wait_for(edge_tts.Communicate(text=text, voice=v_try, rate=r_try).save(str(mp3_tmp)), timeout=20.0)
+                    if mp3_tmp.exists() and mp3_tmp.stat().st_size > 500:
+                        await asyncio.sleep(0.4)
+                        success = True
+                        break
                 except Exception as e:
                     last_err = e
-                    print(f"  [TTS retry {attempt+1}/6] {v_try} | {text[:30]} | {type(e).__name__}: {e}", flush=True)
+                    print(f"  [TTS retry {attempt+1}/3] {v_try} ({r_try}) | {text[:30]} | {type(e).__name__}: {e}", flush=True)
                     mp3_tmp.unlink(missing_ok=True)
                     await asyncio.sleep(1.5 * (attempt + 1))
             if success:
@@ -903,7 +910,7 @@ async def run_for_language(lang_id: str, audio_only: bool = False, video_only: b
     audio_out_dir.mkdir(parents=True, exist_ok=True)
     video_out_dir.mkdir(parents=True, exist_ok=True)
 
-    sem = asyncio.Semaphore(2)
+    sem = asyncio.Semaphore(1)
     print(f"[{lang_id}] Generating TTS WAV cache for {len(phrases)} phrases ({cfg['vf']} / {cfg['vm']})...", flush=True)
     tasks = []
     for p in phrases:

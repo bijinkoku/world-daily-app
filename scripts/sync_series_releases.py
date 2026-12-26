@@ -200,7 +200,7 @@ def main() -> None:
 
     if not args.no_queue and UPLOAD_QUEUE.exists():
         q = json.loads(UPLOAD_QUEUE.read_text(encoding="utf-8"))
-        items = q.get("items", [])
+        items = q.get("queue", [])
         existing_ids = {it.get("id") for it in items}
         added_q = 0
         for lang in lang_data["languages"]:
@@ -244,7 +244,7 @@ def main() -> None:
                 existing_ids.add(qid)
                 added_q += 1
         if added_q > 0:
-            q["items"] = items
+            q["queue"] = items
             UPLOAD_QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             print(f"[QUEUE] Registered {added_q} new videos to upload_queue.json", flush=True)
 
