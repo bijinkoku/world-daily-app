@@ -179,6 +179,16 @@
             "filename": "WorldDaily_KO_TravelPhrases80.mp3"
           },
           {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "19分13秒",
+            "size": "26MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_KO_FoodPhrases80.mp3",
+            "filename": "WorldDaily_KO_FoodPhrases80.mp3"
+          },
+          {
             "series": "movie",
             "title": "映画・ドラマ定番ワンフレーズ 80選（通し版）",
             "desc": "映画や海外ドラマの名シーンで頻出するリアクション・励まし・皮肉・別れまで8シーン×10フレーズを一気に聞き流し",
@@ -237,6 +247,16 @@
             "filename": "WorldDaily_ZH_TW_TravelPhrases80.mp3"
           },
           {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "23分44秒",
+            "size": "33MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_ZH_TW_FoodPhrases80.mp3",
+            "filename": "WorldDaily_ZH_TW_FoodPhrases80.mp3"
+          },
+          {
             "series": "movie",
             "title": "映画・ドラマ定番ワンフレーズ 80選（通し版）",
             "desc": "映画や海外ドラマの名シーンで頻出するリアクション・励まし・皮肉・別れまで8シーン×10フレーズを一気に聞き流し",
@@ -292,6 +312,16 @@
             "badge": "NEW",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_ZH_CN_TravelPhrases80.mp3",
             "filename": "WorldDaily_ZH_CN_TravelPhrases80.mp3"
+          },
+          {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "22分11秒",
+            "size": "30MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_ZH_CN_FoodPhrases80.mp3",
+            "filename": "WorldDaily_ZH_CN_FoodPhrases80.mp3"
           },
           {
             "series": "movie",
@@ -749,6 +779,16 @@
             "filename": "WorldDaily_ZH_HK_TravelPhrases80.mp3"
           },
           {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "23分12秒",
+            "size": "32MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_ZH_HK_FoodPhrases80.mp3",
+            "filename": "WorldDaily_ZH_HK_FoodPhrases80.mp3"
+          },
+          {
             "series": "movie",
             "title": "映画・ドラマ定番ワンフレーズ 80選（通し版）",
             "desc": "映画や海外ドラマの名シーンで頻出するリアクション・励まし・皮肉・別れまで8シーン×10フレーズを一気に聞き流し",
@@ -853,6 +893,16 @@
             "badge": "NEW",
             "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_TH_TravelPhrases80.mp3",
             "filename": "WorldDaily_TH_TravelPhrases80.mp3"
+          },
+          {
+            "series": "food",
+            "title": "グルメ・カフェ・ローカル食 80選（通し版）",
+            "desc": "カフェ注文・レストラン・ローカル食堂・屋台・バー・食事制限・味の感想・お会計まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "16分49秒",
+            "size": "23MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_TH_FoodPhrases80.mp3",
+            "filename": "WorldDaily_TH_FoodPhrases80.mp3"
           },
           {
             "series": "movie",
