@@ -965,6 +965,16 @@
             "filename": "WorldDaily_TH_FoodPhrases80.mp3"
           },
           {
+            "series": "casual",
+            "title": "ネイティブ会話・本音編 80選（通し版）",
+            "desc": "本音・共感・ツッコミ・やんわり否定・今の気分・ネイティブの口癖・友達トーク・別れ際まで8シーン×10フレーズを一気に聞き流し",
+            "duration": "17分05秒",
+            "size": "23MB",
+            "badge": "NEW",
+            "url": "https://github.com/bijinkoku/world-daily-app/releases/download/audio-v2/WorldDaily_TH_CasualPhrases80.mp3",
+            "filename": "WorldDaily_TH_CasualPhrases80.mp3"
+          },
+          {
             "series": "movie",
             "title": "映画・ドラマ定番ワンフレーズ 80選（通し版）",
             "desc": "映画や海外ドラマの名シーンで頻出するリアクション・励まし・皮肉・別れまで8シーン×10フレーズを一気に聞き流し",
