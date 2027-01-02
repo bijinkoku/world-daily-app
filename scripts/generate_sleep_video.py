@@ -58,7 +58,7 @@ BAR_FG = (96, 165, 250)
 
 
 def norm_phrase_key(text: str) -> str:
-    return re.sub(r"[^0-9a-z\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7a3]+", "", text.lower()).strip()
+    return "".join(ch for ch in text.lower() if ch.isalnum())
 
 
 def load_sleep_dataset(lang_id: str) -> tuple[list[dict], list[str]]:

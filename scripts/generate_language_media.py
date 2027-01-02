@@ -409,18 +409,19 @@ async def ensure_tts_wav(cache_dir: Path, text: str, voice: str, sem: asyncio.Se
         last_err = None
         success = False
         for v_try, r_try in attempts_cfg:
-            for attempt in range(3):
+            tries = 2 if v_try == voice else 3
+            for attempt in range(tries):
                 try:
-                    await asyncio.wait_for(edge_tts.Communicate(text=text, voice=v_try, rate=r_try).save(str(mp3_tmp)), timeout=20.0)
+                    await asyncio.wait_for(edge_tts.Communicate(text=text, voice=v_try, rate=r_try).save(str(mp3_tmp)), timeout=15.0)
                     if mp3_tmp.exists() and mp3_tmp.stat().st_size > 500:
-                        await asyncio.sleep(0.4)
+                        await asyncio.sleep(0.3)
                         success = True
                         break
                 except Exception as e:
                     last_err = e
-                    print(f"  [TTS retry {attempt+1}/3] {v_try} ({r_try}) | {text[:30]} | {type(e).__name__}: {e}", flush=True)
+                    print(f"  [TTS retry {attempt+1}/{tries}] {v_try} ({r_try}) | {text[:30]} | {type(e).__name__}: {e}", flush=True)
                     mp3_tmp.unlink(missing_ok=True)
-                    await asyncio.sleep(1.5 * (attempt + 1))
+                    await asyncio.sleep(0.8 * (attempt + 1))
             if success:
                 break
         if not success:
